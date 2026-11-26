@@ -1,0 +1,861 @@
+{
+ "id": "u14-breakfast-store",
+ "level": "novice2",
+ "order": 14,
+ "title": "Breakfast shop and convenience store",
+ "goal": "I can order a Taiwanese breakfast and get through a convenience store checkout.",
+ "situation": "food",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-dian4",
+   "hant": "店",
+   "pinyin": "diàn",
+   "en": "shop",
+   "pos": "noun",
+   "en_alt": [
+    "store"
+   ],
+   "example": "s-u14-017"
+  },
+  {
+   "id": "w-bianlishangdian",
+   "hant": "便利商店",
+   "pinyin": "biàn lì shāng diàn",
+   "en": "convenience store",
+   "pos": "noun",
+   "note": "Open all hours and everywhere. People pay bills, collect parcels, print tickets and eat meals there.",
+   "example": "s-u14-016"
+  },
+  {
+   "id": "w-dan",
+   "hant": "蛋",
+   "pinyin": "dàn",
+   "en": "egg",
+   "pos": "noun",
+   "example": "s-u14-004"
+  },
+  {
+   "id": "w-danbing",
+   "hant": "蛋餅",
+   "pinyin": "dàn bǐng",
+   "en": "egg crepe",
+   "pos": "noun",
+   "en_alt": [
+    "egg pancake",
+    "egg roll"
+   ],
+   "note": "A thin crepe rolled around egg, the classic Taiwanese breakfast.",
+   "hans": "蛋饼",
+   "example": "s-u14-001"
+  },
+  {
+   "id": "w-doujiang",
+   "hant": "豆漿",
+   "pinyin": "dòu jiāng",
+   "en": "soy milk",
+   "pos": "noun",
+   "hans": "豆浆",
+   "example": "s-u14-001"
+  },
+  {
+   "id": "w-fantuan",
+   "hant": "飯糰",
+   "pinyin": "fàn tuán",
+   "en": "rice ball",
+   "pos": "noun",
+   "en_alt": [
+    "rice roll"
+   ],
+   "hans": "饭团",
+   "example": "s-u14-005"
+  },
+  {
+   "id": "w-sanmingzhi",
+   "hant": "三明治",
+   "pinyin": "sān míng zhì",
+   "en": "sandwich",
+   "pos": "noun",
+   "example": "s-u14-006"
+  },
+  {
+   "id": "w-mianbao",
+   "hant": "麵包",
+   "pinyin": "miàn bāo",
+   "en": "bread",
+   "pos": "noun",
+   "hans": "面包",
+   "example": "s-u14-007"
+  },
+  {
+   "id": "w-qisi",
+   "hant": "起司",
+   "pinyin": "qǐ sī",
+   "en": "cheese",
+   "pos": "noun",
+   "note": "The Taiwan word for cheese. The mainland says 奶酪 or 芝士.",
+   "example": "s-u14-003"
+  },
+  {
+   "id": "w-biandang",
+   "hant": "便當",
+   "pinyin": "biàn dāng",
+   "en": "boxed meal",
+   "pos": "noun",
+   "en_alt": [
+    "lunch box",
+    "bento"
+   ],
+   "note": "The Taiwan word. The mainland says 盒飯.",
+   "hans": "便当",
+   "example": "s-u14-008"
+  },
+  {
+   "id": "w-yinliao",
+   "hant": "飲料",
+   "pinyin": "yǐn liào",
+   "en": "drink, beverage",
+   "pos": "noun",
+   "en_alt": [
+    "drink",
+    "beverage",
+    "soft drink"
+   ],
+   "hans": "饮料",
+   "example": "s-u14-014"
+  },
+  {
+   "id": "w-jia1",
+   "hant": "加",
+   "pinyin": "jiā",
+   "en": "to add",
+   "pos": "verb",
+   "en_alt": [
+    "plus"
+   ],
+   "example": "s-u14-003"
+  },
+  {
+   "id": "w-jiare",
+   "hant": "加熱",
+   "pinyin": "jiā rè",
+   "en": "to heat up",
+   "pos": "verb",
+   "en_alt": [
+    "to warm up",
+    "to microwave"
+   ],
+   "hans": "加热",
+   "example": "s-u14-008"
+  },
+  {
+   "id": "w-xuyao",
+   "hant": "需要",
+   "pinyin": "xū yào",
+   "en": "to need",
+   "pos": "verb",
+   "example": "s-u14-010"
+  },
+  {
+   "id": "w-fapiao",
+   "hant": "發票",
+   "pinyin": "fā piào",
+   "en": "receipt",
+   "pos": "noun",
+   "en_alt": [
+    "invoice"
+   ],
+   "note": "Every receipt carries a number for a government lottery drawn every two months.",
+   "hans": "发票",
+   "example": "s-u14-012"
+  },
+  {
+   "id": "w-zaiju",
+   "hant": "載具",
+   "pinyin": "zài jù",
+   "en": "e-receipt barcode",
+   "pos": "noun",
+   "en_alt": [
+    "receipt carrier"
+   ],
+   "note": "A barcode on your phone that stores receipts. Cashiers ask about it at every purchase.",
+   "hans": "载具",
+   "example": "s-u14-011"
+  },
+  {
+   "id": "w-lingqian",
+   "hant": "零錢",
+   "pinyin": "líng qián",
+   "en": "small change",
+   "pos": "noun",
+   "en_alt": [
+    "change",
+    "coins"
+   ],
+   "hans": "零钱",
+   "example": "s-u14-013"
+  },
+  {
+   "id": "w-yiyang",
+   "hant": "一樣",
+   "pinyin": "yī yàng",
+   "en": "the same",
+   "pos": "adj",
+   "en_alt": [
+    "same",
+    "alike"
+   ],
+   "hans": "一样",
+   "example": "s-u14-015"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u14-001",
+   "hant": "我要一份蛋餅跟一杯豆漿。",
+   "pinyin": "wǒ yào yī fèn dàn bǐng gēn yī bēi dòu jiāng .",
+   "en": "I'd like an egg crepe and a soy milk.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-yi",
+    "w-fen4",
+    "w-danbing",
+    "w-gen",
+    "w-bei",
+    "w-doujiang"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "One egg crepe and one soy milk, please."
+   ]
+  },
+  {
+   "id": "s-u14-002",
+   "hant": "豆漿要冰的還是熱的？",
+   "pinyin": "dòu jiāng yào bīng de hái shì rè de ?",
+   "en": "Do you want the soy milk iced or hot?",
+   "words": [
+    "w-doujiang",
+    "w-yao",
+    "w-bing",
+    "w-de",
+    "w-haishi",
+    "w-re"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Iced or hot soy milk?"
+   ]
+  },
+  {
+   "id": "s-u14-003",
+   "hant": "蛋餅要加起司嗎？",
+   "pinyin": "dàn bǐng yào jiā qǐ sī ma ?",
+   "en": "Do you want cheese in the egg crepe?",
+   "words": [
+    "w-danbing",
+    "w-yao",
+    "w-jia1",
+    "w-qisi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Would you like cheese added to the egg crepe?"
+   ]
+  },
+  {
+   "id": "s-u14-004",
+   "hant": "我要加蛋。",
+   "pinyin": "wǒ yào jiā dàn .",
+   "en": "I'd like to add an egg.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-jia1",
+    "w-dan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Add an egg, please.",
+    "I want an egg added."
+   ]
+  },
+  {
+   "id": "s-u14-005",
+   "hant": "我要一個飯糰，外帶。",
+   "pinyin": "wǒ yào yī ge fàn tuán , wài dài .",
+   "en": "I'd like one rice ball, to go.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-yi",
+    "w-ge",
+    "w-fantuan",
+    "w-waidai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "One rice ball to go, please."
+   ]
+  },
+  {
+   "id": "s-u14-006",
+   "hant": "我早上喜歡吃三明治。",
+   "pinyin": "wǒ zǎo shàng xǐ huān chī sān míng zhì .",
+   "en": "I like to eat a sandwich in the morning.",
+   "words": [
+    "w-wo",
+    "w-zaoshang",
+    "w-xihuan",
+    "w-chi",
+    "w-sanmingzhi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I like having a sandwich in the morning."
+   ]
+  },
+  {
+   "id": "s-u14-007",
+   "hant": "這個麵包多少錢？",
+   "pinyin": "zhè ge miàn bāo duō shǎo qián ?",
+   "en": "How much is this bread?",
+   "words": [
+    "w-zhege",
+    "w-mianbao",
+    "w-duoshao",
+    "w-qian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How much does this bread cost?"
+   ]
+  },
+  {
+   "id": "s-u14-008",
+   "hant": "便當要加熱嗎？",
+   "pinyin": "biàn dāng yào jiā rè ma ?",
+   "en": "Would you like the boxed meal heated?",
+   "words": [
+    "w-biandang",
+    "w-yao",
+    "w-jiare",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you want the lunch box warmed up?",
+    "Shall I heat up the bento?"
+   ]
+  },
+  {
+   "id": "s-u14-009",
+   "hant": "要，謝謝。",
+   "pinyin": "yào , xiè xie .",
+   "en": "Yes, please.",
+   "words": [
+    "w-yao",
+    "w-xiexie"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Yes, thank you."
+   ]
+  },
+  {
+   "id": "s-u14-010",
+   "hant": "需要袋子嗎？",
+   "pinyin": "xū yào dài zi ma ?",
+   "en": "Do you need a bag?",
+   "words": [
+    "w-xuyao",
+    "w-daizi",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Would you like a bag?"
+   ]
+  },
+  {
+   "id": "s-u14-011",
+   "hant": "有載具嗎？",
+   "pinyin": "yǒu zài jù ma ?",
+   "en": "Do you have an e-receipt barcode?",
+   "words": [
+    "w-you",
+    "w-zaiju",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Do you have a receipt carrier?"
+   ]
+  },
+  {
+   "id": "s-u14-012",
+   "hant": "沒有，我要發票。",
+   "pinyin": "méi yǒu , wǒ yào fā piào .",
+   "en": "No, I'd like the receipt.",
+   "words": [
+    "w-meiyou",
+    "w-wo",
+    "w-yao",
+    "w-fapiao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "No, I want a paper receipt."
+   ]
+  },
+  {
+   "id": "s-u14-013",
+   "hant": "我沒有零錢。",
+   "pinyin": "wǒ méi yǒu líng qián .",
+   "en": "I don't have any change.",
+   "words": [
+    "w-wo",
+    "w-meiyou",
+    "w-lingqian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I have no small change."
+   ]
+  },
+  {
+   "id": "s-u14-014",
+   "hant": "你要喝什麼飲料？",
+   "pinyin": "nǐ yào hē shén me yǐn liào ?",
+   "en": "What drink would you like?",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-he",
+    "w-shenme",
+    "w-yinliao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you want to drink?"
+   ]
+  },
+  {
+   "id": "s-u14-015",
+   "hant": "我也一樣。",
+   "pinyin": "wǒ yě yī yàng .",
+   "en": "Same for me.",
+   "words": [
+    "w-wo",
+    "w-ye",
+    "w-yiyang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'll have the same.",
+    "Me too, the same."
+   ]
+  },
+  {
+   "id": "s-u14-016",
+   "hant": "便利商店在哪裡？",
+   "pinyin": "biàn lì shāng diàn zài nǎ lǐ ?",
+   "en": "Where is the convenience store?",
+   "words": [
+    "w-bianlishangdian",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Where is there a convenience store?"
+   ]
+  },
+  {
+   "id": "s-u14-017",
+   "hant": "那個早餐店很便宜。",
+   "pinyin": "nà ge zǎo cān diàn hěn pián yí .",
+   "en": "That breakfast shop is very cheap.",
+   "words": [
+    "w-nage",
+    "w-zaocan",
+    "w-dian4",
+    "w-hen",
+    "w-pianyi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "That breakfast place is cheap."
+   ]
+  },
+  {
+   "id": "s-u14-018",
+   "hant": "台灣的早餐真的很好吃。",
+   "pinyin": "tái wān de zǎo cān zhēn de hěn hǎo chī .",
+   "en": "Taiwanese breakfast is really delicious.",
+   "words": [
+    "w-taiwan",
+    "w-de",
+    "w-zaocan",
+    "w-zhende",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Breakfast in Taiwan is really good."
+   ]
+  },
+  {
+   "id": "s-u14-019",
+   "hant": "這兩個一樣嗎？",
+   "pinyin": "zhè liǎng ge yī yàng ma ?",
+   "en": "Are these two the same?",
+   "words": [
+    "w-zhe",
+    "w-liang",
+    "w-ge",
+    "w-yiyang",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u14-020",
+   "hant": "早安！要吃什麼？",
+   "pinyin": "zǎo ān ! yào chī shén me ?",
+   "en": "Good morning! What would you like to eat?",
+   "words": [
+    "w-zaoan",
+    "w-yao",
+    "w-chi",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Morning! What can I get you?"
+   ]
+  },
+  {
+   "id": "s-u14-021",
+   "hant": "好，加起司。豆漿要熱的。",
+   "pinyin": "hǎo , jiā qǐ sī . dòu jiāng yào rè de .",
+   "en": "OK, add cheese. I'd like the soy milk hot.",
+   "words": [
+    "w-hao",
+    "w-jia1",
+    "w-qisi",
+    "w-doujiang",
+    "w-yao",
+    "w-re",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Yes, with cheese. Hot soy milk, please."
+   ]
+  },
+  {
+   "id": "s-u14-022",
+   "hant": "內用還是外帶？",
+   "pinyin": "nèi yòng hái shì wài dài ?",
+   "en": "For here or to go?",
+   "words": [
+    "w-neiyong",
+    "w-haishi",
+    "w-waidai"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u14-023",
+   "hant": "內用。",
+   "pinyin": "nèi yòng .",
+   "en": "For here.",
+   "words": [
+    "w-neiyong"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Eating in."
+   ]
+  },
+  {
+   "id": "s-u14-024",
+   "hant": "一共六十五塊。",
+   "pinyin": "yī gòng liù shí wǔ kuài .",
+   "en": "Sixty-five dollars altogether.",
+   "words": [
+    "w-yigong",
+    "w-liu",
+    "w-shi2",
+    "w-wu",
+    "w-kuai4"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "That's 65 dollars."
+   ]
+  },
+  {
+   "id": "s-u14-025",
+   "hant": "不用了。",
+   "pinyin": "bù yòng le .",
+   "en": "No need.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "No, thanks.",
+    "I'm fine."
+   ]
+  },
+  {
+   "id": "s-u14-026",
+   "hant": "沒有，我要發票。可以用悠遊卡嗎？",
+   "pinyin": "méi yǒu , wǒ yào fā piào . kě yǐ yòng yōu yóu kǎ ma ?",
+   "en": "No, I'd like the receipt. Can I use an EasyCard?",
+   "words": [
+    "w-meiyou",
+    "w-wo",
+    "w-yao",
+    "w-fapiao",
+    "w-keyi",
+    "w-yong",
+    "w-youyouka",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u14-027",
+   "hant": "可以。一共一百二十塊。",
+   "pinyin": "kě yǐ . yī gòng yī bǎi èr shí kuài .",
+   "en": "Yes. One hundred and twenty dollars altogether.",
+   "words": [
+    "w-keyi",
+    "w-yigong",
+    "w-yi",
+    "w-bai",
+    "w-er",
+    "w-shi2",
+    "w-kuai4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u14-1",
+   "title": "At the breakfast shop",
+   "setting": "Seven in the morning, a queue of scooters outside.",
+   "lines": [
+    {
+     "speaker": "Owner",
+     "sentence": "s-u14-020"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u14-001"
+    },
+    {
+     "speaker": "Owner",
+     "sentence": "s-u14-003"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u14-021"
+    },
+    {
+     "speaker": "Owner",
+     "sentence": "s-u14-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u14-023"
+    },
+    {
+     "speaker": "Owner",
+     "sentence": "s-u14-024"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner add to the egg crepe?",
+     "options": [
+      "An egg",
+      "Cheese",
+      "Nothing"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does he want the soy milk?",
+     "options": [
+      "Iced",
+      "Hot",
+      "With no sugar"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u14-2",
+   "title": "At the checkout",
+   "setting": "Buying lunch in a convenience store.",
+   "lines": [
+    {
+     "speaker": "Staff",
+     "sentence": "s-u14-008"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u14-009"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u14-010"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u14-025"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u14-011"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u14-026"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u14-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Does the learner want a bag?",
+     "options": [
+      "Yes",
+      "No",
+      "He is not asked"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does he pay?",
+     "options": [
+      "Cash",
+      "Credit card",
+      "EasyCard"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u14-1",
+   "title": "Adding extras with 加",
+   "pattern": "加 + ingredient",
+   "explanation": "加 means to add. On a menu it marks an extra, and you use it the same way when ordering: 加蛋, 加起司. To leave something out, say 不要 and the ingredient.",
+   "examples": [
+    "s-u14-003",
+    "s-u14-004"
+   ]
+  },
+  {
+   "id": "g-u14-2",
+   "title": "Short answers repeat the verb",
+   "pattern": "要 / 不要 / 不用",
+   "explanation": "There is no single word for yes or no. Answer by repeating the verb of the question: 要 to 要加熱嗎, 有 to 有載具嗎. 不用 is the polite way to say you do not need something.",
+   "examples": [
+    "s-u14-008",
+    "s-u14-009"
+   ]
+  },
+  {
+   "id": "g-u14-3",
+   "title": "The same",
+   "pattern": "A 跟 B 一樣 / 我也一樣",
+   "explanation": "一樣 means 'the same'. 我也一樣 is the quick way to order whatever the person before you ordered.",
+   "examples": [
+    "s-u14-015",
+    "s-u14-019"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Breakfast shops",
+   "body": "Taiwanese people usually buy breakfast out. Shops open at dawn, close by late morning and sell egg crepes, rice balls, sandwiches, soy milk and milk tea for very little money."
+  },
+  {
+   "title": "The checkout script",
+   "body": "A convenience store cashier asks the same three things at speed: heating, bag, and 載具. Knowing them in advance turns a stressful moment into an easy win."
+  },
+  {
+   "title": "The receipt lottery",
+   "body": "Every 發票 is a lottery ticket, and winning numbers are announced every two months. Families collect them, so handing your receipts to her mother is a nice gesture."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u14-1",
+   "title": "First tone, high and steady",
+   "body": "漿 in 豆漿, 包 in 麵包 and 三 in 三明治 are first tone: high, level and held. Do not let the pitch drift down at the end.",
+   "examples": [
+    "w-doujiang",
+    "w-mianbao",
+    "w-sanmingzhi"
+   ]
+  },
+  {
+   "id": "p-u14-2",
+   "title": "The x sound",
+   "body": "需 is xū, with the tongue flat behind the lower teeth and the lips rounded. It is not the English 'sh'.",
+   "examples": [
+    "w-xuyao",
+    "w-xishoujian",
+    "w-xiexie"
+   ]
+  }
+ ],
+ "mission": "Read a breakfast shop menu online with {partner} and decide in Chinese what you would each order."
+}

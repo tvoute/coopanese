@@ -1,0 +1,963 @@
+{
+ "id": "u30-temples-festivals",
+ "level": "level1",
+ "order": 30,
+ "title": "Temples and festivals",
+ "goal": "I can join in at a temple, give the right greeting at the main festivals and ask about a custom.",
+ "situation": "other",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-miao",
+   "hant": "廟",
+   "pinyin": "miào",
+   "en": "temple",
+   "pos": "noun",
+   "hans": "庙",
+   "example": "s-u30-001"
+  },
+  {
+   "id": "w-baibai44",
+   "hant": "拜拜",
+   "pinyin": "bài bài",
+   "en": "to pray at a temple or shrine",
+   "pos": "verb",
+   "en_alt": [
+    "to worship",
+    "to pray",
+    "to make offerings"
+   ],
+   "note": "A Taiwan word that covers praying, offering incense and laying out food for gods or ancestors.",
+   "example": "s-u30-002"
+  },
+  {
+   "id": "w-shen",
+   "hant": "神",
+   "pinyin": "shén",
+   "en": "god, deity",
+   "pos": "noun",
+   "en_alt": [
+    "god",
+    "gods",
+    "spirit"
+   ],
+   "example": "s-u30-005"
+  },
+  {
+   "id": "w-baoyou",
+   "hant": "保佑",
+   "pinyin": "bǎo yòu",
+   "en": "to bless and protect",
+   "pos": "verb",
+   "en_alt": [
+    "to bless",
+    "to protect"
+   ],
+   "example": "s-u30-005"
+  },
+  {
+   "id": "w-zuxian",
+   "hant": "祖先",
+   "pinyin": "zǔ xiān",
+   "en": "ancestors",
+   "pos": "noun",
+   "en_alt": [
+    "ancestor"
+   ],
+   "example": "s-u30-006"
+  },
+  {
+   "id": "w-pingan",
+   "hant": "平安",
+   "pinyin": "píng ān",
+   "en": "safe and well",
+   "pos": "adj",
+   "en_alt": [
+    "safe",
+    "peace",
+    "safe and sound"
+   ],
+   "example": "s-u30-007"
+  },
+  {
+   "id": "w-facai",
+   "hant": "發財",
+   "pinyin": "fā cái",
+   "en": "to get rich",
+   "pos": "verb",
+   "en_alt": [
+    "to make a fortune",
+    "to prosper"
+   ],
+   "hans": "发财",
+   "example": "s-u30-016"
+  },
+  {
+   "id": "w-jieri",
+   "hant": "節日",
+   "pinyin": "jié rì",
+   "en": "festival, holiday",
+   "pos": "noun",
+   "en_alt": [
+    "festival",
+    "public holiday"
+   ],
+   "hans": "节日",
+   "example": "s-u30-019"
+  },
+  {
+   "id": "w-chuantong",
+   "hant": "傳統",
+   "pinyin": "chuán tǒng",
+   "en": "tradition, traditional",
+   "pos": "noun",
+   "en_alt": [
+    "tradition",
+    "traditional"
+   ],
+   "hans": "传统",
+   "example": "s-u30-017"
+  },
+  {
+   "id": "w-xisu",
+   "hant": "習俗",
+   "pinyin": "xí sú",
+   "en": "custom",
+   "pos": "noun",
+   "en_alt": [
+    "customs"
+   ],
+   "hans": "习俗",
+   "example": "s-u30-018"
+  },
+  {
+   "id": "w-zhongqiujie",
+   "hant": "中秋節",
+   "pinyin": "zhōng qiū jié",
+   "en": "Mid-Autumn Festival",
+   "pos": "noun",
+   "en_alt": [
+    "Moon Festival"
+   ],
+   "hans": "中秋节",
+   "example": "s-u30-009"
+  },
+  {
+   "id": "w-yuebing",
+   "hant": "月餅",
+   "pinyin": "yuè bǐng",
+   "en": "mooncake",
+   "pos": "noun",
+   "en_alt": [
+    "mooncakes"
+   ],
+   "hans": "月饼",
+   "example": "s-u30-010"
+  },
+  {
+   "id": "w-duanwujie",
+   "hant": "端午節",
+   "pinyin": "duān wǔ jié",
+   "en": "Dragon Boat Festival",
+   "pos": "noun",
+   "hans": "端午节",
+   "example": "s-u30-011"
+  },
+  {
+   "id": "w-zongzi",
+   "hant": "粽子",
+   "pinyin": "zòng zi",
+   "en": "sticky rice dumpling",
+   "pos": "noun",
+   "en_alt": [
+    "zongzi",
+    "rice dumpling"
+   ],
+   "note": "Sticky rice with fillings, wrapped in bamboo leaves and steamed or boiled.",
+   "example": "s-u30-011"
+  },
+  {
+   "id": "w-nianyefan",
+   "hant": "年夜飯",
+   "pinyin": "nián yè fàn",
+   "en": "New Year's Eve family dinner",
+   "pos": "noun",
+   "en_alt": [
+    "reunion dinner",
+    "New Year's Eve dinner"
+   ],
+   "hans": "年夜饭",
+   "example": "s-u30-014"
+  },
+  {
+   "id": "w-bianpao",
+   "hant": "鞭炮",
+   "pinyin": "biān pào",
+   "en": "firecrackers",
+   "pos": "noun",
+   "en_alt": [
+    "firecracker"
+   ],
+   "example": "s-u30-013"
+  },
+  {
+   "id": "w-denglong",
+   "hant": "燈籠",
+   "pinyin": "dēng lóng",
+   "en": "lantern",
+   "pos": "noun",
+   "en_alt": [
+    "lanterns"
+   ],
+   "hans": "灯笼",
+   "example": "s-u30-021"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u30-001",
+   "hant": "這間廟很有名。",
+   "pinyin": "zhè jiān miào hěn yǒu míng .",
+   "en": "This temple is very famous.",
+   "words": [
+    "w-zhe",
+    "w-jian1",
+    "w-miao",
+    "w-hen",
+    "w-youming"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is a famous temple."
+   ]
+  },
+  {
+   "id": "s-u30-002",
+   "hant": "我們明天去廟拜拜。",
+   "pinyin": "wǒ men míng tiān qù miào bài bài .",
+   "en": "We're going to the temple to pray tomorrow.",
+   "words": [
+    "w-women",
+    "w-mingtian",
+    "w-qu",
+    "w-miao",
+    "w-baibai44"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Tomorrow we are going to pray at the temple."
+   ]
+  },
+  {
+   "id": "s-u30-003",
+   "hant": "我第一次拜拜，有一點緊張。",
+   "pinyin": "wǒ dì yī cì bài bài , yǒu yī diǎn jǐn zhāng .",
+   "en": "It's my first time praying at a temple and I'm a little nervous.",
+   "words": [
+    "w-wo",
+    "w-di",
+    "w-yici",
+    "w-baibai44",
+    "w-you",
+    "w-yidian",
+    "w-jinzhang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-004",
+   "hant": "這裡可以拍照嗎？",
+   "pinyin": "zhè lǐ kě yǐ pāi zhào ma ?",
+   "en": "Is it all right to take photos here?",
+   "words": [
+    "w-zheli",
+    "w-keyi",
+    "w-paizhao",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can I take pictures here?"
+   ]
+  },
+  {
+   "id": "s-u30-005",
+   "hant": "神會保佑你。",
+   "pinyin": "shén huì bǎo yòu nǐ .",
+   "en": "The gods will protect you.",
+   "words": [
+    "w-shen",
+    "w-hui",
+    "w-baoyou",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The god will bless you."
+   ]
+  },
+  {
+   "id": "s-u30-006",
+   "hant": "祖先會保佑我們。",
+   "pinyin": "zǔ xiān huì bǎo yòu wǒ men .",
+   "en": "Our ancestors will watch over us.",
+   "words": [
+    "w-zuxian",
+    "w-hui",
+    "w-baoyou",
+    "w-women"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The ancestors will protect us."
+   ]
+  },
+  {
+   "id": "s-u30-007",
+   "hant": "祝你們平安健康。",
+   "pinyin": "zhù nǐ men píng ān jiàn kāng .",
+   "en": "I wish you all safety and good health.",
+   "words": [
+    "w-zhu4",
+    "w-nimen",
+    "w-pingan",
+    "w-jiankang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Wishing you peace and health."
+   ]
+  },
+  {
+   "id": "s-u30-008",
+   "hant": "祝您身體健康。",
+   "pinyin": "zhù nín shēn tǐ jiàn kāng .",
+   "en": "I wish you good health.",
+   "words": [
+    "w-zhu4",
+    "w-nin",
+    "w-shenti",
+    "w-jiankang"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Wishing you good health."
+   ]
+  },
+  {
+   "id": "s-u30-009",
+   "hant": "中秋節快樂！",
+   "pinyin": "zhōng qiū jié kuài lè !",
+   "en": "Happy Mid-Autumn Festival!",
+   "words": [
+    "w-zhongqiujie",
+    "w-kuaile"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Happy Moon Festival!"
+   ]
+  },
+  {
+   "id": "s-u30-010",
+   "hant": "中秋節的時候，大家吃月餅，也烤肉。",
+   "pinyin": "zhōng qiū jié de shí hòu , dà jiā chī yuè bǐng , yě kǎo ròu .",
+   "en": "At the Mid-Autumn Festival everyone eats mooncakes and has a barbecue too.",
+   "words": [
+    "w-zhongqiujie",
+    "w-de",
+    "w-shihou",
+    "w-dajia",
+    "w-chi",
+    "w-yuebing",
+    "w-ye",
+    "w-kaorou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-011",
+   "hant": "端午節要吃粽子。",
+   "pinyin": "duān wǔ jié yào chī zòng zi .",
+   "en": "At the Dragon Boat Festival you are supposed to eat sticky rice dumplings.",
+   "words": [
+    "w-duanwujie",
+    "w-yao",
+    "w-chi",
+    "w-zongzi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You have to eat zongzi at the Dragon Boat Festival."
+   ]
+  },
+  {
+   "id": "s-u30-012",
+   "hant": "你吃過粽子嗎？",
+   "pinyin": "nǐ chī guò zòng zi ma ?",
+   "en": "Have you ever eaten a sticky rice dumpling?",
+   "words": [
+    "w-ni",
+    "w-chi",
+    "w-guo4",
+    "w-zongzi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Have you tried zongzi?"
+   ]
+  },
+  {
+   "id": "s-u30-013",
+   "hant": "過年的時候，很多人放鞭炮。",
+   "pinyin": "guò nián de shí hòu , hěn duō rén fàng biān pào .",
+   "en": "At New Year a lot of people set off firecrackers.",
+   "words": [
+    "w-guonian",
+    "w-de",
+    "w-shihou",
+    "w-hen",
+    "w-duo",
+    "w-ren",
+    "w-fang",
+    "w-bianpao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-014",
+   "hant": "年夜飯一定要跟家人一起吃。",
+   "pinyin": "nián yè fàn yī dìng yào gēn jiā rén yī qǐ chī .",
+   "en": "You must eat New Year's Eve dinner with your family.",
+   "words": [
+    "w-nianyefan",
+    "w-yiding",
+    "w-yao",
+    "w-gen",
+    "w-jia",
+    "w-ren",
+    "w-yiqi",
+    "w-chi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The reunion dinner has to be eaten together with family."
+   ]
+  },
+  {
+   "id": "s-u30-015",
+   "hant": "我們每年都回老家過年。",
+   "pinyin": "wǒ men měi nián dōu huí lǎo jiā guò nián .",
+   "en": "We go back to the family home for New Year every year.",
+   "words": [
+    "w-women",
+    "w-mei",
+    "w-nian",
+    "w-dou",
+    "w-hui2",
+    "w-laojia",
+    "w-guonian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Every year we return to our hometown to celebrate New Year."
+   ]
+  },
+  {
+   "id": "s-u30-016",
+   "hant": "恭喜發財！",
+   "pinyin": "gōng xǐ fā cái !",
+   "en": "Wishing you prosperity!",
+   "words": [
+    "w-gongxi",
+    "w-facai"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "May you get rich!",
+    "Happy New Year and good fortune!"
+   ]
+  },
+  {
+   "id": "s-u30-017",
+   "hant": "這是台灣的傳統。",
+   "pinyin": "zhè shì tái wān de chuán tǒng .",
+   "en": "This is a Taiwanese tradition.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-taiwan",
+    "w-de",
+    "w-chuantong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It is a tradition in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u30-018",
+   "hant": "這個習俗很有趣。",
+   "pinyin": "zhè ge xí sú hěn yǒu qù .",
+   "en": "This custom is very interesting.",
+   "words": [
+    "w-zhege",
+    "w-xisu",
+    "w-hen",
+    "w-youqu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-019",
+   "hant": "台灣有很多傳統節日。",
+   "pinyin": "tái wān yǒu hěn duō chuán tǒng jié rì .",
+   "en": "Taiwan has a lot of traditional festivals.",
+   "words": [
+    "w-taiwan",
+    "w-you",
+    "w-hen",
+    "w-duo",
+    "w-chuantong",
+    "w-jieri"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-020",
+   "hant": "你最喜歡哪個節日？",
+   "pinyin": "nǐ zuì xǐ huān nǎ ge jié rì ?",
+   "en": "Which festival do you like best?",
+   "words": [
+    "w-ni",
+    "w-zui",
+    "w-xihuan",
+    "w-na",
+    "w-ge",
+    "w-jieri"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "What's your favourite holiday?"
+   ]
+  },
+  {
+   "id": "s-u30-021",
+   "hant": "晚上的燈籠很漂亮。",
+   "pinyin": "wǎn shàng de dēng lóng hěn piào liàng .",
+   "en": "The lanterns are beautiful at night.",
+   "words": [
+    "w-wanshang",
+    "w-de",
+    "w-denglong",
+    "w-hen",
+    "w-piaoliang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The lanterns in the evening are very pretty."
+   ]
+  },
+  {
+   "id": "s-u30-022",
+   "hant": "這間廟很有名。我們去拜拜吧。",
+   "pinyin": "zhè jiān miào hěn yǒu míng . wǒ men qù bài bài ba .",
+   "en": "This temple is very famous. Let's go and pray.",
+   "words": [
+    "w-zhe",
+    "w-jian1",
+    "w-miao",
+    "w-hen",
+    "w-youming",
+    "w-women",
+    "w-qu",
+    "w-baibai44",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-023",
+   "hant": "我第一次拜拜，有一點緊張。我應該做什麼？",
+   "pinyin": "wǒ dì yī cì bài bài , yǒu yī diǎn jǐn zhāng . wǒ yīng gāi zuò shén me ?",
+   "en": "It's my first time praying at a temple and I'm a little nervous. What should I do?",
+   "words": [
+    "w-wo",
+    "w-di",
+    "w-yici",
+    "w-baibai44",
+    "w-you",
+    "w-yidian",
+    "w-jinzhang",
+    "w-yinggai",
+    "w-zuo4",
+    "w-shenme"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-024",
+   "hant": "你先告訴神你的名字，然後說你的希望。",
+   "pinyin": "nǐ xiān gào sù shén nǐ de míng zi , rán hòu shuō nǐ de xī wàng .",
+   "en": "First tell the god your name, then say what you hope for.",
+   "words": [
+    "w-ni",
+    "w-xian",
+    "w-gaosu",
+    "w-shen",
+    "w-de",
+    "w-mingzi",
+    "w-ranhou",
+    "w-shuo",
+    "w-xiwang"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-025",
+   "hant": "可以用英文說嗎？",
+   "pinyin": "kě yǐ yòng yīng wén shuō ma ?",
+   "en": "Can I say it in English?",
+   "words": [
+    "w-keyi",
+    "w-yong",
+    "w-yingwen",
+    "w-shuo",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-026",
+   "hant": "當然可以！",
+   "pinyin": "dāng rán kě yǐ !",
+   "en": "Of course you can!",
+   "words": [
+    "w-dangran",
+    "w-keyi"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-027",
+   "hant": "好。我希望大家平安健康。",
+   "pinyin": "hǎo . wǒ xī wàng dà jiā píng ān jiàn kāng .",
+   "en": "OK. I hope everyone stays safe and healthy.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-xiwang",
+    "w-dajia",
+    "w-pingan",
+    "w-jiankang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-028",
+   "hant": "來，吃年夜飯了！",
+   "pinyin": "lái , chī nián yè fàn le !",
+   "en": "Come on, it's time for New Year's Eve dinner!",
+   "words": [
+    "w-lai",
+    "w-chi",
+    "w-nianyefan",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-029",
+   "hant": "阿嬤，恭喜發財！祝您身體健康。",
+   "pinyin": "ā mà , gōng xǐ fā cái ! zhù nín shēn tǐ jiàn kāng .",
+   "en": "Grandma, wishing you prosperity! I wish you good health.",
+   "words": [
+    "w-ama",
+    "w-gongxi",
+    "w-facai",
+    "w-zhu4",
+    "w-nin",
+    "w-shenti",
+    "w-jiankang"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u30-030",
+   "hant": "好！這是你的紅包。",
+   "pinyin": "hǎo ! zhè shì nǐ de hóng bāo .",
+   "en": "Good! Here's your red envelope.",
+   "words": [
+    "w-hao",
+    "w-zhe",
+    "w-shi",
+    "w-ni",
+    "w-de",
+    "w-hongbao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-031",
+   "hant": "謝謝阿嬤！可是我已經不是小孩了。",
+   "pinyin": "xiè xie ā mà ! kě shì wǒ yǐ jīng bù shì xiǎo hái le .",
+   "en": "Thank you, Grandma! But I'm not a child any more.",
+   "words": [
+    "w-xiexie",
+    "w-ama",
+    "w-keshi",
+    "w-wo",
+    "w-yijing",
+    "w-bu",
+    "w-shi",
+    "w-xiaohai",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-032",
+   "hant": "還沒結婚的都是小孩。",
+   "pinyin": "hái méi jié hūn de dōu shì xiǎo hái .",
+   "en": "Anyone who isn't married yet is a child.",
+   "words": [
+    "w-haimei",
+    "w-jiehun",
+    "w-de",
+    "w-dou",
+    "w-shi",
+    "w-xiaohai"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u30-033",
+   "hant": "謝謝阿嬤，新年快樂！",
+   "pinyin": "xiè xie ā mà , xīn nián kuài lè !",
+   "en": "Thank you, Grandma. Happy New Year!",
+   "words": [
+    "w-xiexie",
+    "w-ama",
+    "w-xinnian",
+    "w-kuaile"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u30-1",
+   "title": "At the temple",
+   "setting": "{partner} takes you to her family's neighbourhood temple.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u30-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u30-023"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u30-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u30-025"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u30-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u30-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What should the learner tell the god first?",
+     "options": [
+      "His wish",
+      "His name",
+      "His job"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does he wish for?",
+     "options": [
+      "Money",
+      "A new job",
+      "Safety and health for everyone"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u30-2",
+   "title": "New Year's Eve",
+   "setting": "The whole family has gathered at her grandmother's house.",
+   "lines": [
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u30-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u30-029"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u30-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u30-031"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u30-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u30-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Grandma give the learner?",
+     "options": [
+      "A mooncake",
+      "A red envelope",
+      "A lantern"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does he still receive one?",
+     "options": [
+      "He is the guest",
+      "He is not married yet",
+      "He is the youngest"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u30-1",
+   "title": "What you are supposed to do, with 要",
+   "pattern": "occasion + (一定) 要 + verb",
+   "explanation": "要 can mean that custom or duty expects something: 端午節要吃粽子. Adding 一定 makes it a firm rule: 年夜飯一定要跟家人一起吃.",
+   "examples": [
+    "s-u30-011",
+    "s-u30-014"
+   ]
+  },
+  {
+   "id": "g-u30-2",
+   "title": "Every time, with 每 … 都",
+   "pattern": "每 + time word + 都 + verb",
+   "explanation": "When 每 comes before the verb, 都 usually follows it: 每年都回老家, 每天都運動. Leaving out 都 sounds unfinished.",
+   "examples": [
+    "s-u30-015"
+   ]
+  },
+  {
+   "id": "g-u30-3",
+   "title": "Festival greetings",
+   "pattern": "festival + 快樂",
+   "explanation": "Most festivals take 快樂: 中秋節快樂, 端午節快樂, 新年快樂. At Lunar New Year you can add four-character wishes such as 恭喜發財 and 身體健康.",
+   "examples": [
+    "s-u30-009"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Visiting a temple",
+   "body": "Temples are open to everyone and free. By custom you go in through the door on the right as you face the building and come out through the one on the left, and you step over the raised threshold rather than on it. People tell the god their name and where they live before asking for anything."
+  },
+  {
+   "title": "Three big festivals",
+   "body": "Lunar New Year in January or February is the great family reunion. The Dragon Boat Festival in early summer means boat races and 粽子. The Mid-Autumn Festival in September or October means mooncakes, pomelos and a barbecue with the neighbours."
+  },
+  {
+   "title": "Who gets a red envelope",
+   "body": "At New Year working adults give 紅包 to children and to their own parents and grandparents. By tradition anyone unmarried still counts as a child, so you may well be handed one. Accept it with both hands and a wish for good health."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u30-1",
+   "title": "Taiwan reading: 燈籠",
+   "body": "Taiwan says dēng lóng with a full rising second syllable. Mainland speakers say dēnglong.",
+   "examples": [
+    "w-denglong",
+    "w-houlong"
+   ]
+  },
+  {
+   "id": "p-u30-2",
+   "title": "z and c",
+   "body": "Pinyin z is 'ds' as in 'kids' and c is 'ts' as in 'cats', with a puff of air. 粽子 starts with z, and 發財 ends with c.",
+   "examples": [
+    "w-zongzi",
+    "w-zuxian",
+    "w-facai",
+    "w-canjia"
+   ]
+  }
+ ],
+ "mission": "Ask {partner} which festival her family cares about most and what they do, then learn the greeting for it.",
+ "family_focus": [
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "mother",
+  "partner"
+ ]
+}

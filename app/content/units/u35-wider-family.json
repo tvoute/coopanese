@@ -1,0 +1,1022 @@
+{
+ "id": "u35-wider-family",
+ "level": "level2",
+ "order": 35,
+ "title": "Aunts, uncles and cousins",
+ "goal": "I can work out who is who in a big family, ask how to address someone and greet each relative by the right title.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-qinqi",
+   "hant": "親戚",
+   "pinyin": "qīn qī",
+   "en": "relatives",
+   "pos": "noun",
+   "en_alt": [
+    "relative",
+    "relations",
+    "extended family"
+   ],
+   "note": "Taiwan gives 戚 its full first tone.",
+   "hans": "亲戚",
+   "example": "s-u35-001"
+  },
+  {
+   "id": "w-zhangbei",
+   "hant": "長輩",
+   "pinyin": "zhǎng bèi",
+   "en": "elders, the older generation",
+   "pos": "noun",
+   "en_alt": [
+    "elder",
+    "elders",
+    "senior relatives"
+   ],
+   "hans": "长辈",
+   "example": "s-u35-019"
+  },
+  {
+   "id": "w-chenghu",
+   "hant": "稱呼",
+   "pinyin": "chēng hū",
+   "en": "to address, form of address",
+   "pos": "verb",
+   "en_alt": [
+    "to call",
+    "to address",
+    "title"
+   ],
+   "hans": "称呼",
+   "example": "s-u35-002"
+  },
+  {
+   "id": "w-shushu",
+   "hant": "叔叔",
+   "pinyin": "shú shu",
+   "en": "uncle (father's younger brother)",
+   "pos": "noun",
+   "en_alt": [
+    "uncle"
+   ],
+   "note": "Taiwan says shú shu. It is also what children call any man of their parents' age.",
+   "example": "s-u35-006"
+  },
+  {
+   "id": "w-gugu",
+   "hant": "姑姑",
+   "pinyin": "gū gu",
+   "en": "aunt (father's sister)",
+   "pos": "noun",
+   "en_alt": [
+    "aunt"
+   ],
+   "example": "s-u35-007"
+  },
+  {
+   "id": "w-jiujiu",
+   "hant": "舅舅",
+   "pinyin": "jiù jiu",
+   "en": "uncle (mother's brother)",
+   "pos": "noun",
+   "en_alt": [
+    "uncle"
+   ],
+   "example": "s-u35-004"
+  },
+  {
+   "id": "w-ayi",
+   "hant": "阿姨",
+   "pinyin": "ā yí",
+   "en": "aunt (mother's sister)",
+   "pos": "noun",
+   "en_alt": [
+    "aunt",
+    "auntie"
+   ],
+   "note": "Also what children call any woman of their parents' age.",
+   "example": "s-u35-005"
+  },
+  {
+   "id": "w-waigong",
+   "hant": "外公",
+   "pinyin": "wài gōng",
+   "en": "grandfather (mother's father)",
+   "pos": "noun",
+   "en_alt": [
+    "grandpa",
+    "maternal grandfather"
+   ],
+   "example": "s-u35-008"
+  },
+  {
+   "id": "w-waipo",
+   "hant": "外婆",
+   "pinyin": "wài pó",
+   "en": "grandmother (mother's mother)",
+   "pos": "noun",
+   "en_alt": [
+    "grandma",
+    "maternal grandmother"
+   ],
+   "example": "s-u35-008"
+  },
+  {
+   "id": "w-biaoge",
+   "hant": "表哥",
+   "pinyin": "biǎo gē",
+   "en": "older male cousin (not father's brother's son)",
+   "pos": "noun",
+   "en_alt": [
+    "cousin",
+    "older cousin"
+   ],
+   "example": "s-u35-009"
+  },
+  {
+   "id": "w-biaomei",
+   "hant": "表妹",
+   "pinyin": "biǎo mèi",
+   "en": "younger female cousin (not father's brother's daughter)",
+   "pos": "noun",
+   "en_alt": [
+    "cousin",
+    "younger cousin"
+   ],
+   "example": "s-u35-012"
+  },
+  {
+   "id": "w-tangge",
+   "hant": "堂哥",
+   "pinyin": "táng gē",
+   "en": "older male cousin (father's brother's son)",
+   "pos": "noun",
+   "en_alt": [
+    "cousin",
+    "older cousin"
+   ],
+   "example": "s-u35-010"
+  },
+  {
+   "id": "w-jiefu",
+   "hant": "姊夫",
+   "pinyin": "jiě fū",
+   "en": "older sister's husband",
+   "pos": "noun",
+   "en_alt": [
+    "brother-in-law"
+   ],
+   "example": "s-u35-011"
+  },
+  {
+   "id": "w-erzi",
+   "hant": "兒子",
+   "pinyin": "ér zi",
+   "en": "son",
+   "pos": "noun",
+   "hans": "儿子",
+   "example": "s-u35-009"
+  },
+  {
+   "id": "w-nver",
+   "hant": "女兒",
+   "pinyin": "nǚ ér",
+   "en": "daughter",
+   "pos": "noun",
+   "hans": "女儿",
+   "example": "s-u35-013"
+  },
+  {
+   "id": "w-sunzi",
+   "hant": "孫子",
+   "pinyin": "sūn zi",
+   "en": "grandchild, grandson",
+   "pos": "noun",
+   "en_alt": [
+    "grandson",
+    "grandchildren"
+   ],
+   "hans": "孙子",
+   "example": "s-u35-014"
+  },
+  {
+   "id": "w-laogong",
+   "hant": "老公",
+   "pinyin": "lǎo gōng",
+   "en": "husband (informal)",
+   "pos": "noun",
+   "en_alt": [
+    "husband",
+    "hubby"
+   ],
+   "example": "s-u35-018"
+  },
+  {
+   "id": "w-laopo",
+   "hant": "老婆",
+   "pinyin": "lǎo pó",
+   "en": "wife (informal)",
+   "pos": "noun",
+   "en_alt": [
+    "wife"
+   ],
+   "example": "s-u35-017"
+  },
+  {
+   "id": "w-laoda",
+   "hant": "老大",
+   "pinyin": "lǎo dà",
+   "en": "the eldest child",
+   "pos": "noun",
+   "en_alt": [
+    "eldest",
+    "firstborn",
+    "the oldest"
+   ],
+   "example": "s-u35-015"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u35-001",
+   "hant": "她家的親戚很多。",
+   "pinyin": "tā jiā de qīn qī hěn duō .",
+   "en": "Her family has a lot of relatives.",
+   "words": [
+    "w-ta-she",
+    "w-jia",
+    "w-de",
+    "w-qinqi",
+    "w-hen",
+    "w-duo"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "She has many relatives."
+   ]
+  },
+  {
+   "id": "s-u35-002",
+   "hant": "請問我應該怎麼稱呼您？",
+   "pinyin": "qǐng wèn wǒ yīng gāi zěn me chēng hū nín ?",
+   "en": "Excuse me, how should I address you?",
+   "words": [
+    "w-qingwen",
+    "w-wo",
+    "w-yinggai",
+    "w-zenme",
+    "w-chenghu",
+    "w-nin"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "May I ask what I should call you?"
+   ]
+  },
+  {
+   "id": "s-u35-003",
+   "hant": "我不知道怎麼稱呼大家。",
+   "pinyin": "wǒ bù zhī dào zěn me chēng hū dà jiā .",
+   "en": "I don't know how to address everyone.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-zhidao",
+    "w-zenme",
+    "w-chenghu",
+    "w-dajia"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I don't know what to call everybody."
+   ]
+  },
+  {
+   "id": "s-u35-004",
+   "hant": "舅舅是媽媽的哥哥或是弟弟。",
+   "pinyin": "jiù jiu shì mā ma de gē ge huò shì dì di .",
+   "en": "A 舅舅 is your mother's older or younger brother.",
+   "words": [
+    "w-jiujiu",
+    "w-shi",
+    "w-mama",
+    "w-de",
+    "w-gege",
+    "w-huoshi",
+    "w-didi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Jiujiu is mum's brother."
+   ]
+  },
+  {
+   "id": "s-u35-005",
+   "hant": "阿姨是媽媽的姊姊或是妹妹。",
+   "pinyin": "ā yí shì mā ma de jiě jie huò shì mèi mei .",
+   "en": "An 阿姨 is your mother's older or younger sister.",
+   "words": [
+    "w-ayi",
+    "w-shi",
+    "w-mama",
+    "w-de",
+    "w-jiejie",
+    "w-huoshi",
+    "w-meimei"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Ayi is mum's sister."
+   ]
+  },
+  {
+   "id": "s-u35-006",
+   "hant": "叔叔是爸爸的弟弟。",
+   "pinyin": "shú shu shì bà ba de dì di .",
+   "en": "A 叔叔 is your father's younger brother.",
+   "words": [
+    "w-shushu",
+    "w-shi",
+    "w-baba",
+    "w-de",
+    "w-didi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Shushu is dad's younger brother."
+   ]
+  },
+  {
+   "id": "s-u35-007",
+   "hant": "姑姑是爸爸的姊姊或是妹妹。",
+   "pinyin": "gū gu shì bà ba de jiě jie huò shì mèi mei .",
+   "en": "A 姑姑 is your father's older or younger sister.",
+   "words": [
+    "w-gugu",
+    "w-shi",
+    "w-baba",
+    "w-de",
+    "w-jiejie",
+    "w-huoshi",
+    "w-meimei"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Gugu is dad's sister."
+   ]
+  },
+  {
+   "id": "s-u35-008",
+   "hant": "外公外婆是媽媽的父母。",
+   "pinyin": "wài gōng wài pó shì mā ma de fù mǔ .",
+   "en": "外公 and 外婆 are your mother's parents.",
+   "words": [
+    "w-waigong",
+    "w-waipo",
+    "w-shi",
+    "w-mama",
+    "w-de",
+    "w-fumu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Waigong and waipo are mum's parents."
+   ]
+  },
+  {
+   "id": "s-u35-009",
+   "hant": "表哥是阿姨的兒子。",
+   "pinyin": "biǎo gē shì ā yí de ér zi .",
+   "en": "A 表哥 is your aunt's son.",
+   "words": [
+    "w-biaoge",
+    "w-shi",
+    "w-ayi",
+    "w-de",
+    "w-erzi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Biaoge is the son of your mother's sister."
+   ]
+  },
+  {
+   "id": "s-u35-010",
+   "hant": "堂哥是叔叔的兒子。",
+   "pinyin": "táng gē shì shú shu de ér zi .",
+   "en": "A 堂哥 is your father's brother's son.",
+   "words": [
+    "w-tangge",
+    "w-shi",
+    "w-shushu",
+    "w-de",
+    "w-erzi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Tangge is the son of dad's brother."
+   ]
+  },
+  {
+   "id": "s-u35-011",
+   "hant": "姊夫是姊姊的先生。",
+   "pinyin": "jiě fū shì jiě jie de xiān shēng .",
+   "en": "A 姊夫 is your older sister's husband.",
+   "words": [
+    "w-jiefu",
+    "w-shi",
+    "w-jiejie",
+    "w-de",
+    "w-xiansheng"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Jiefu is your older sister's husband."
+   ]
+  },
+  {
+   "id": "s-u35-012",
+   "hant": "她的表妹明年要結婚。",
+   "pinyin": "tā de biǎo mèi míng nián yào jié hūn .",
+   "en": "Her cousin is getting married next year.",
+   "words": [
+    "w-ta-she",
+    "w-de",
+    "w-biaomei",
+    "w-mingnian",
+    "w-yao",
+    "w-jiehun"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Her younger cousin will marry next year."
+   ]
+  },
+  {
+   "id": "s-u35-013",
+   "hant": "他們有一個兒子跟一個女兒。",
+   "pinyin": "tā men yǒu yī ge ér zi gēn yī ge nǚ ér .",
+   "en": "They have a son and a daughter.",
+   "words": [
+    "w-tamen",
+    "w-you",
+    "w-yi",
+    "w-ge",
+    "w-erzi",
+    "w-gen",
+    "w-nver"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "They have one son and one daughter."
+   ]
+  },
+  {
+   "id": "s-u35-014",
+   "hant": "阿嬤有五個孫子。",
+   "pinyin": "ā mà yǒu wǔ ge sūn zi .",
+   "en": "Grandma has five grandchildren.",
+   "words": [
+    "w-ama",
+    "w-you",
+    "w-wu",
+    "w-ge",
+    "w-sunzi"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-015",
+   "hant": "他是老大，有兩個妹妹。",
+   "pinyin": "tā shì lǎo dà , yǒu liǎng ge mèi mei .",
+   "en": "He's the eldest and has two younger sisters.",
+   "words": [
+    "w-ta",
+    "w-shi",
+    "w-laoda",
+    "w-you",
+    "w-liang",
+    "w-ge",
+    "w-meimei"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-016",
+   "hant": "你是老大還是最小的？",
+   "pinyin": "nǐ shì lǎo dà hái shì zuì xiǎo de ?",
+   "en": "Are you the eldest or the youngest?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-laoda",
+    "w-haishi",
+    "w-zui",
+    "w-xiao",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Are you the oldest child or the youngest?"
+   ]
+  },
+  {
+   "id": "s-u35-017",
+   "hant": "結婚以後，她就是我老婆了。",
+   "pinyin": "jié hūn yǐ hòu , tā jiù shì wǒ lǎo pó le .",
+   "en": "Once we're married, she'll be my wife.",
+   "words": [
+    "w-jiehun",
+    "w-yihou",
+    "w-ta-she",
+    "w-jiu4",
+    "w-shi",
+    "w-wo",
+    "w-laopo",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "After the wedding she will be my wife."
+   ]
+  },
+  {
+   "id": "s-u35-018",
+   "hant": "他是她阿姨的老公。",
+   "pinyin": "tā shì tā ā yí de lǎo gōng .",
+   "en": "He's her aunt's husband.",
+   "words": [
+    "w-ta",
+    "w-shi",
+    "w-ta-she",
+    "w-ayi",
+    "w-de",
+    "w-laogong"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-019",
+   "hant": "看到長輩要先叫人。",
+   "pinyin": "kàn dào zhǎng bèi yào xiān jiào rén .",
+   "en": "When you see an elder, greet them by their title first.",
+   "words": [
+    "w-kandao",
+    "w-zhangbei",
+    "w-yao",
+    "w-xian",
+    "w-jiao",
+    "w-ren"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "You should greet elders by title as soon as you see them."
+   ]
+  },
+  {
+   "id": "s-u35-020",
+   "hant": "過年的時候，要先跟長輩說新年快樂。",
+   "pinyin": "guò nián de shí hòu , yào xiān gēn zhǎng bèi shuō xīn nián kuài lè .",
+   "en": "At New Year you should wish the elders a happy New Year first.",
+   "words": [
+    "w-guonian",
+    "w-de",
+    "w-shihou",
+    "w-yao",
+    "w-xian",
+    "w-gen",
+    "w-zhangbei",
+    "w-shuo",
+    "w-xinnian",
+    "w-kuaile"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-021",
+   "hant": "明天會來很多親戚。你準備好了嗎？",
+   "pinyin": "míng tiān huì lái hěn duō qīn qī . nǐ zhǔn bèi hǎo le ma ?",
+   "en": "A lot of relatives are coming tomorrow. Are you ready?",
+   "words": [
+    "w-mingtian",
+    "w-hui",
+    "w-lai",
+    "w-hen",
+    "w-duo",
+    "w-qinqi",
+    "w-ni",
+    "w-zhunbei",
+    "w-hao",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-022",
+   "hant": "還沒！我不知道怎麼稱呼大家。",
+   "pinyin": "hái méi ! wǒ bù zhī dào zěn me chēng hū dà jiā .",
+   "en": "Not yet! I don't know how to address everyone.",
+   "words": [
+    "w-haimei",
+    "w-wo",
+    "w-bu",
+    "w-zhidao",
+    "w-zenme",
+    "w-chenghu",
+    "w-dajia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-023",
+   "hant": "很簡單。媽媽的哥哥叫舅舅，媽媽的妹妹叫阿姨。",
+   "pinyin": "hěn jiǎn dān . mā ma de gē ge jiào jiù jiu , mā ma de mèi mei jiào ā yí .",
+   "en": "It's simple. Mum's older brother is called 舅舅 and Mum's younger sister is called 阿姨.",
+   "words": [
+    "w-hen",
+    "w-jiandan",
+    "w-mama",
+    "w-de",
+    "w-gege",
+    "w-jiao",
+    "w-jiujiu",
+    "w-meimei",
+    "w-ayi"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-024",
+   "hant": "那爸爸的弟弟呢？",
+   "pinyin": "nà bà ba de dì di ne ?",
+   "en": "And Dad's younger brother?",
+   "words": [
+    "w-na4",
+    "w-baba",
+    "w-de",
+    "w-didi",
+    "w-ne"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-025",
+   "hant": "叫叔叔。看到長輩要先叫人喔。",
+   "pinyin": "jiào shú shu . kàn dào zhǎng bèi yào xiān jiào rén o .",
+   "en": "He's called 叔叔. When you see an elder, greet them by their title first, OK?",
+   "words": [
+    "w-jiao",
+    "w-shushu",
+    "w-kandao",
+    "w-zhangbei",
+    "w-yao",
+    "w-xian",
+    "w-ren",
+    "w-o"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-026",
+   "hant": "好。如果我忘記了呢？",
+   "pinyin": "hǎo . rú guǒ wǒ wàng jì le ne ?",
+   "en": "OK. And what if I forget?",
+   "words": [
+    "w-hao",
+    "w-ruguo",
+    "w-wo",
+    "w-wangji",
+    "w-le",
+    "w-ne"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-027",
+   "hant": "沒關係，你問我。",
+   "pinyin": "méi guān xi , nǐ wèn wǒ .",
+   "en": "It doesn't matter, just ask me.",
+   "words": [
+    "w-meiguanxi",
+    "w-ni",
+    "w-wen",
+    "w-wo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-028",
+   "hant": "您好！我是{learner}。請問我應該怎麼稱呼您？",
+   "pinyin": "nín hǎo ! wǒ shì {learner} . qǐng wèn wǒ yīng gāi zěn me chēng hū nín ?",
+   "en": "Hello! I'm {learner}. Excuse me, how should I address you?",
+   "words": [
+    "w-nin",
+    "w-hao",
+    "w-wo",
+    "w-shi",
+    "w-qingwen",
+    "w-yinggai",
+    "w-zenme",
+    "w-chenghu"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u35-029",
+   "hant": "你跟{partner}一樣，叫我阿姨就好。",
+   "pinyin": "nǐ gēn {partner} yī yàng , jiào wǒ ā yí jiù hǎo .",
+   "en": "Do the same as {partner} and just call me 阿姨.",
+   "words": [
+    "w-ni",
+    "w-gen",
+    "w-yiyang",
+    "w-jiao",
+    "w-wo",
+    "w-ayi",
+    "w-jiu4",
+    "w-hao"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Just call me Auntie, the same as {partner} does."
+   ]
+  },
+  {
+   "id": "s-u35-030",
+   "hant": "阿姨好！這是您的女兒嗎？",
+   "pinyin": "ā yí hǎo ! zhè shì nín de nǚ ér ma ?",
+   "en": "Hello, Auntie! Is this your daughter?",
+   "words": [
+    "w-ayi",
+    "w-hao",
+    "w-zhe",
+    "w-shi",
+    "w-nin",
+    "w-de",
+    "w-nver",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u35-031",
+   "hant": "對，她是{partner}的表妹，今年大學畢業。",
+   "pinyin": "duì , tā shì {partner} de biǎo mèi , jīn nián dà xué bì yè .",
+   "en": "Yes, she's {partner}'s cousin. She graduates from university this year.",
+   "words": [
+    "w-dui",
+    "w-ta-she",
+    "w-shi",
+    "w-de",
+    "w-biaomei",
+    "w-jinnian",
+    "w-daxue",
+    "w-biye"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u35-032",
+   "hant": "你好！恭喜你畢業。",
+   "pinyin": "nǐ hǎo ! gōng xǐ nǐ bì yè .",
+   "en": "Hello! Congratulations on graduating.",
+   "words": [
+    "w-nihao",
+    "w-gongxi",
+    "w-ni",
+    "w-biye"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u35-1",
+   "title": "Before the big gathering",
+   "setting": "{partner} briefs you the night before a family reunion.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u35-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u35-022"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u35-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u35-024"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u35-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u35-026"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u35-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the learner worried about?",
+     "options": [
+      "What to wear",
+      "How to address everyone",
+      "What gift to bring"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is Mum's older brother called?",
+     "options": [
+      "舅舅",
+      "叔叔",
+      "姑姑"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u35-2",
+   "title": "Meeting an aunt",
+   "setting": "A woman you have not met before comes over at the reunion.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u35-028"
+    },
+    {
+     "speaker": "Relative",
+     "sentence": "s-u35-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u35-030"
+    },
+    {
+     "speaker": "Relative",
+     "sentence": "s-u35-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u35-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What should the learner call this relative?",
+     "options": [
+      "阿姨",
+      "姑姑",
+      "伯母"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is the younger woman?",
+     "options": [
+      "{partner}'s sister",
+      "{partner}'s cousin",
+      "{partner}'s classmate"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "aunt"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u35-1",
+   "title": "Chains of 的",
+   "pattern": "A + 的 + B + 的 + C",
+   "explanation": "Family relationships are spelled out with 的: 媽媽的哥哥, 阿姨的兒子. With your own close family the first 的 is usually dropped: 我媽媽, 她阿姨.",
+   "examples": [
+    "s-u35-004",
+    "s-u35-005",
+    "s-u35-006",
+    "s-u35-007",
+    "s-u35-008",
+    "s-u35-011"
+   ]
+  },
+  {
+   "id": "g-u35-2",
+   "title": "表 or 堂",
+   "pattern": "表 / 堂 + 哥, 姊, 弟, 妹",
+   "explanation": "Cousins are named like brothers and sisters, with a prefix. 堂 is only for the children of your father's brothers, who share your surname. Every other cousin is 表.",
+   "examples": [
+    "s-u35-009",
+    "s-u35-010"
+   ]
+  },
+  {
+   "id": "g-u35-3",
+   "title": "Birth order",
+   "pattern": "老大, 老二 … 最小的",
+   "explanation": "Children are numbered: 老大 is the eldest, 老二 the second and 最小的 the youngest. Aunts and uncles are numbered the same way: 大阿姨, 二舅, 小姑姑.",
+   "examples": [
+    "s-u35-015",
+    "s-u35-016"
+   ]
+  },
+  {
+   "id": "g-u35-4",
+   "title": "Greeting by title",
+   "pattern": "title + 好",
+   "explanation": "Greet an older relative with their title plus 好, and never with their name: 舅舅好, 阿姨好. This is what 叫人 means, and children are reminded to do it every time.",
+   "examples": [
+    "s-u35-019"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "叫人",
+   "body": "The first thing you do on entering a room is greet each older person by title. Getting a title wrong is forgiven. Saying nothing is not. If you are unsure, ask 請問我應該怎麼稱呼您, which shows you care about getting it right."
+  },
+  {
+   "title": "Follow her lead",
+   "body": "You call her relatives exactly what she calls them. Her 舅舅 is your 舅舅. After the wedding this also applies to her parents, and 伯父 and 伯母 become 爸 and 媽."
+  },
+  {
+   "title": "Mother's side, father's side",
+   "body": "Chinese has different words for relatives on each side. 外 means 'outside', so 外公 and 外婆 are the mother's parents. In everyday Taiwan speech both sets of grandparents are often simply 阿公 and 阿嬤."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u35-1",
+   "title": "Doubled titles",
+   "body": "In 舅舅, 姑姑 and 叔叔 the second syllable is short and light. 阿姨 is different: both syllables keep their tones, ā yí.",
+   "examples": [
+    "w-jiujiu",
+    "w-gugu",
+    "w-shushu",
+    "w-ayi"
+   ]
+  },
+  {
+   "id": "p-u35-2",
+   "title": "Taiwan reading: 親戚",
+   "body": "Taiwan says qīn qī with two high level tones. Mainland speakers say qīnqi. Both start with q, a 'ch' made with a flat tongue and a smile.",
+   "examples": [
+    "w-qinqi",
+    "w-chenghu"
+   ]
+  }
+ ],
+ "mission": "Draw {partner}'s family tree with her and write the title you should call each person next to their name.",
+ "family_focus": [
+  "aunt",
+  "uncle",
+  "cousin",
+  "sibling_spouse",
+  "niece_or_nephew"
+ ]
+}

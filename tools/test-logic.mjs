@@ -1,0 +1,59 @@
+// Logic checks that need no browser: pinyin alignment, sandhi, scheduling, tone classifier.
+import assert from 'node:assert';
+globalThis.localStorage = { getItem: () => null, setItem() {} }; globalThis.window = { addEventListener() {} }; globalThis.document = { addEventListener() {}, hidden: false };
+const { align, applySandhi, toMarked, similarity, parseSyllable } = await import('../app/js/pinyin.js');
+const { analyzeTones, trackPitch } = await import('../app/js/pitch.js');
+const { schedule, newCard } = await import('../app/js/srs.js');
+
+let u = align('你好，我叫{learner}。', 'nǐ hǎo , wǒ jiào {learner} .');
+assert.deepEqual(u.map(x => x.kind), ['syl', 'syl', 'punct', 'syl', 'syl', 'name', 'punct']);
+assert.deepEqual(applySandhi(u).filter(x => x.kind === 'syl').map(x => x.spoken), [2, 3, 3, 4]);
+u = applySandhi(align('我不是一個學生', 'wǒ bù shì yī ge xué shēng')).map(x => x.spoken);
+assert.deepEqual(u, [3, 2, 4, 2, 5, 2, 1]);
+assert.equal(applySandhi(align('我很好', 'wǒ hěn hǎo')).map(x => x.spoken).join(''), '223');
+assert.equal(applySandhi(align('一百', 'yī bǎi')).map(x => x.spoken).join(''), '13');
+assert.equal(applySandhi(align('一起', 'yī qǐ')).map(x => x.spoken).join(''), '43');
+assert.equal(toMarked('hao', 3), 'hǎo'); assert.equal(toMarked('gui', 4), 'guì'); assert.equal(toMarked('liu', 2), 'liú'); assert.equal(toMarked('dou', 1), 'dōu'); assert.equal(toMarked('lü', 4), 'lǜ');
+assert.equal(parseSyllable('lǜ').base, 'lü');
+assert.ok(similarity('我要一杯咖啡', '我要一杯咖啡。') === 1); assert.ok(similarity('我要咖啡', '我要一杯咖啡') < 0.8);
+
+// scheduling grows and lapses reset
+let c = newCard(); c = schedule(c, 2); assert.equal(c.interval, 1); c = schedule(c, 2); assert.equal(c.interval, 3); c = schedule(c, 2); assert.ok(c.interval > 6);
+const lapsed = schedule(c, 0); assert.equal(lapsed.reps, 0); assert.equal(lapsed.lapses, 1);
+
+// synthetic voice: harmonics following a pitch contour per syllable, with gaps between syllables
+function synth(contours, base = 120, span = 12) {
+  const SR = 16000, out = []; let ph = 0;
+  const hz = lvl => base * 2 ** (((lvl - 1) / 4) * span / 12);
+  for (const pts of contours) {
+    const n = Math.floor(SR * 0.28);
+    for (let i = 0; i < n; i++) {
+      const t = i / (n - 1) * (pts.length - 1), a = Math.floor(t), b = Math.min(pts.length - 1, a + 1);
+      const f = hz(pts[a] + (pts[b] - pts[a]) * (t - a)); ph += 2 * Math.PI * f / SR;
+      const env = Math.min(1, i / 300, (n - i) / 300);
+      out.push(env * 0.3 * (Math.sin(ph) + 0.5 * Math.sin(2 * ph) + 0.25 * Math.sin(3 * ph)) + (Math.random() - 0.5) * 0.004);
+    }
+    for (let i = 0; i < SR * 0.09; i++) out.push((Math.random() - 0.5) * 0.002);
+  }
+  return Float32Array.from(out);
+}
+const T = { 1: [4.6, 4.6, 4.6], 2: [2.6, 3.2, 4.6], 3: [2.2, 1.3, 1.3], 4: [4.8, 3.2, 1.4] };
+const tr = trackPitch(synth([T[1]], 150)); const voiced = Array.from(tr.f0).filter(Boolean);
+assert.ok(voiced.length > 15, 'pitch found'); 
+const med = voiced.sort((a, b) => a - b)[voiced.length >> 1]; assert.ok(Math.abs(med - 150 * 2 ** (3.6 / 4)) < 12, 'pitch near expected, got ' + med);
+let total = 0, right = 0;
+for (const base of [110, 150, 210]) for (const seq of [[1, 2, 3, 4], [4, 1], [2, 4, 3], [3, 3, 1], [1, 4, 2, 2], [4, 4]]) {
+  const r = analyzeTones(synth(seq.map(t => T[t]), base), seq, null, 'standard');
+  assert.ok(r.ok, 'analysed ' + seq);
+  r.syllables.forEach((s, i) => { total++; if (s.heard === seq[i]) right++; });
+  // the same audio must fail when a different tone is expected
+}
+console.log(`tone classifier on synthetic voice: ${right}/${total} syllables identified`);
+assert.ok(right / total > 0.85);
+let caught = 0, tries = 0;
+for (const [said, expected] of [[[1, 1], [4, 4]], [[4, 4], [2, 2]], [[2, 2], [4, 1]], [[3, 4], [1, 2]]]) {
+  const r = analyzeTones(synth(said.map(t => T[t]), 140), expected, null, 'standard');
+  r.syllables.forEach(s => { tries++; if (!s.ok) caught++; });
+}
+console.log(`wrong tones flagged: ${caught}/${tries}`); assert.ok(caught / tries >= 0.75);
+console.log('logic tests passed');

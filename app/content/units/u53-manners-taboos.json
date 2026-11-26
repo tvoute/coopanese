@@ -1,0 +1,1028 @@
+{
+ "id": "u53-manners-taboos",
+ "level": "level2",
+ "order": 53,
+ "title": "Manners, gifts and taboos",
+ "goal": "I can ask what is polite, avoid the classic gift and table mistakes, explain why something is unlucky, and apologise for getting it wrong.",
+ "situation": "family",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-limao",
+   "hant": "禮貌",
+   "pinyin": "lǐ mào",
+   "en": "polite, manners",
+   "pos": "noun",
+   "en_alt": [
+    "polite",
+    "politeness",
+    "good manners"
+   ],
+   "note": "有禮貌 is 'polite' and 沒禮貌 or 不禮貌 is 'rude'.",
+   "hans": "礼貌",
+   "example": "s-u53-001"
+  },
+  {
+   "id": "w-guiju",
+   "hant": "規矩",
+   "pinyin": "guī jǔ",
+   "en": "rules of behaviour, custom",
+   "pos": "noun",
+   "en_alt": [
+    "rules",
+    "manners",
+    "the done thing"
+   ],
+   "hans": "规矩",
+   "example": "s-u53-003"
+  },
+  {
+   "id": "w-zunzhong",
+   "hant": "尊重",
+   "pinyin": "zūn zhòng",
+   "en": "to respect",
+   "pos": "verb",
+   "en_alt": [
+    "respect"
+   ],
+   "example": "s-u53-004"
+  },
+  {
+   "id": "w-mianzi",
+   "hant": "面子",
+   "pinyin": "miàn zi",
+   "en": "face, reputation",
+   "pos": "noun",
+   "en_alt": [
+    "face",
+    "pride"
+   ],
+   "example": "s-u53-010"
+  },
+  {
+   "id": "w-diulian",
+   "hant": "丟臉",
+   "pinyin": "diū liǎn",
+   "en": "embarrassing, to lose face",
+   "pos": "adj",
+   "en_alt": [
+    "to lose face",
+    "humiliating",
+    "shameful"
+   ],
+   "hans": "丢脸",
+   "example": "s-u53-011"
+  },
+  {
+   "id": "w-jili",
+   "hant": "吉利",
+   "pinyin": "jí lì",
+   "en": "lucky, auspicious",
+   "pos": "adj",
+   "en_alt": [
+    "auspicious",
+    "lucky"
+   ],
+   "example": "s-u53-006"
+  },
+  {
+   "id": "w-mixin",
+   "hant": "迷信",
+   "pinyin": "mí xìn",
+   "en": "superstition, superstitious",
+   "pos": "noun",
+   "en_alt": [
+    "superstitious"
+   ],
+   "example": "s-u53-012"
+  },
+  {
+   "id": "w-shuzi",
+   "hant": "數字",
+   "pinyin": "shù zì",
+   "en": "number, figure",
+   "pos": "noun",
+   "en_alt": [
+    "numbers",
+    "digit"
+   ],
+   "hans": "数字",
+   "example": "s-u53-007"
+  },
+  {
+   "id": "w-si3",
+   "hant": "死",
+   "pinyin": "sǐ",
+   "en": "to die, death",
+   "pos": "verb",
+   "en_alt": [
+    "death",
+    "dead"
+   ],
+   "example": "s-u53-006"
+  },
+  {
+   "id": "w-zhong1",
+   "hant": "鐘",
+   "pinyin": "zhōng",
+   "en": "clock",
+   "pos": "noun",
+   "hans": "钟",
+   "example": "s-u53-008"
+  },
+  {
+   "id": "w-cha1",
+   "hant": "插",
+   "pinyin": "chā",
+   "en": "to stick in",
+   "pos": "verb",
+   "en_alt": [
+    "to insert",
+    "to plug in"
+   ],
+   "example": "s-u53-005"
+  },
+  {
+   "id": "w-chai",
+   "hant": "拆",
+   "pinyin": "chāi",
+   "en": "to unwrap, to open up",
+   "pos": "verb",
+   "en_alt": [
+    "to open",
+    "to take apart"
+   ],
+   "example": "s-u53-009"
+  },
+  {
+   "id": "w-dangmian",
+   "hant": "當面",
+   "pinyin": "dāng miàn",
+   "en": "in front of someone, face to face",
+   "pos": "adv",
+   "en_alt": [
+    "to someone's face",
+    "in person"
+   ],
+   "hans": "当面",
+   "example": "s-u53-009"
+  },
+  {
+   "id": "w-bieren",
+   "hant": "別人",
+   "pinyin": "bié rén",
+   "en": "other people",
+   "pos": "noun",
+   "en_alt": [
+    "others",
+    "someone else"
+   ],
+   "hans": "别人",
+   "example": "s-u53-010"
+  },
+  {
+   "id": "w-darao",
+   "hant": "打擾",
+   "pinyin": "dǎ rǎo",
+   "en": "to disturb",
+   "pos": "verb",
+   "en_alt": [
+    "to bother",
+    "to intrude"
+   ],
+   "note": "打擾了 is what a guest says on arriving and again on leaving.",
+   "hans": "打扰",
+   "example": "s-u53-013"
+  },
+  {
+   "id": "w-sheng4",
+   "hant": "剩",
+   "pinyin": "shèng",
+   "en": "to leave over, to be left",
+   "pos": "verb",
+   "en_alt": [
+    "to be left over",
+    "to remain"
+   ],
+   "example": "s-u53-014"
+  },
+  {
+   "id": "w-jujue",
+   "hant": "拒絕",
+   "pinyin": "jù jué",
+   "en": "to refuse",
+   "pos": "verb",
+   "en_alt": [
+    "to turn down",
+    "to say no"
+   ],
+   "hans": "拒绝",
+   "example": "s-u53-015"
+  },
+  {
+   "id": "w-jieyi",
+   "hant": "介意",
+   "pinyin": "jiè yì",
+   "en": "to mind",
+   "pos": "verb",
+   "en_alt": [
+    "to take offence",
+    "to be bothered"
+   ],
+   "example": "s-u53-016"
+  },
+  {
+   "id": "w-zheyang",
+   "hant": "這樣",
+   "pinyin": "zhè yàng",
+   "en": "like this, this way",
+   "pos": "other",
+   "en_alt": [
+    "this way",
+    "so",
+    "like that"
+   ],
+   "hans": "这样",
+   "example": "s-u53-001"
+  },
+  {
+   "id": "w-deng",
+   "hant": "等",
+   "pinyin": "děng",
+   "en": "to wait",
+   "pos": "verb",
+   "en_alt": [
+    "to wait for"
+   ],
+   "example": "s-u53-017"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u53-001",
+   "hant": "這樣對長輩不禮貌。",
+   "pinyin": "zhè yàng duì zhǎng bèi bù lǐ mào .",
+   "en": "That's rude to your elders.",
+   "words": [
+    "w-zheyang",
+    "w-dui",
+    "w-zhangbei",
+    "w-bu",
+    "w-limao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Doing that is impolite to elders."
+   ]
+  },
+  {
+   "id": "s-u53-002",
+   "hant": "這樣可以嗎？",
+   "pinyin": "zhè yàng kě yǐ ma ?",
+   "en": "Is it all right like this?",
+   "words": [
+    "w-zheyang",
+    "w-keyi",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Is this OK?"
+   ]
+  },
+  {
+   "id": "s-u53-003",
+   "hant": "每個家有每個家的規矩。",
+   "pinyin": "měi ge jiā yǒu měi ge jiā de guī jǔ .",
+   "en": "Every family has its own rules.",
+   "words": [
+    "w-mei",
+    "w-ge",
+    "w-jia",
+    "w-you",
+    "w-de",
+    "w-guiju"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-004",
+   "hant": "我尊重你們的習慣。",
+   "pinyin": "wǒ zūn zhòng nǐ men de xí guàn .",
+   "en": "I respect your customs.",
+   "words": [
+    "w-wo",
+    "w-zunzhong",
+    "w-nimen",
+    "w-de",
+    "w-xiguan"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-005",
+   "hant": "不要把筷子插在飯上面。",
+   "pinyin": "bù yào bǎ kuài zi chā zài fàn shàng miàn .",
+   "en": "Don't stick your chopsticks upright in the rice.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-ba3",
+    "w-kuaizi",
+    "w-cha1",
+    "w-zai4",
+    "w-fan",
+    "w-shangmian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-006",
+   "hant": "四跟死聽起來很像，所以不吉利。",
+   "pinyin": "sì gēn sǐ tīng qǐ lái hěn xiàng , suǒ yǐ bù jí lì .",
+   "en": "Four sounds a lot like death, so it's unlucky.",
+   "words": [
+    "w-si",
+    "w-gen",
+    "w-si3",
+    "w-ting",
+    "w-qilai",
+    "w-hen",
+    "w-xiang4",
+    "w-suoyi",
+    "w-bu",
+    "w-jili"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-007",
+   "hant": "八是很吉利的數字。",
+   "pinyin": "bā shì hěn jí lì de shù zì .",
+   "en": "Eight is a very lucky number.",
+   "words": [
+    "w-ba",
+    "w-shi",
+    "w-hen",
+    "w-jili",
+    "w-de",
+    "w-shuzi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-008",
+   "hant": "不可以送鐘。",
+   "pinyin": "bù kě yǐ sòng zhōng .",
+   "en": "You mustn't give a clock as a present.",
+   "words": [
+    "w-bu",
+    "w-keyi",
+    "w-song",
+    "w-zhong1"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-009",
+   "hant": "不要當面拆禮物。",
+   "pinyin": "bù yào dāng miàn chāi lǐ wù .",
+   "en": "Don't unwrap a present in front of the person who gave it.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-dangmian",
+    "w-chai",
+    "w-liwu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-010",
+   "hant": "不要讓別人沒有面子。",
+   "pinyin": "bù yào ràng bié rén méi yǒu miàn zi .",
+   "en": "Don't make other people lose face.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-rang",
+    "w-bieren",
+    "w-meiyou",
+    "w-mianzi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-011",
+   "hant": "好丟臉喔！",
+   "pinyin": "hǎo diū liǎn o !",
+   "en": "How embarrassing!",
+   "words": [
+    "w-hao",
+    "w-diulian",
+    "w-o"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-012",
+   "hant": "這是迷信，可是很多人相信。",
+   "pinyin": "zhè shì mí xìn , kě shì hěn duō rén xiāng xìn .",
+   "en": "It's superstition, but a lot of people believe it.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-mixin",
+    "w-keshi",
+    "w-hen",
+    "w-duo",
+    "w-ren",
+    "w-xiangxin"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-013",
+   "hant": "不好意思，打擾了。",
+   "pinyin": "bù hǎo yì si , dǎ rǎo le .",
+   "en": "Sorry to disturb you.",
+   "words": [
+    "w-buhaoyisi",
+    "w-darao",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me for intruding."
+   ]
+  },
+  {
+   "id": "s-u53-014",
+   "hant": "碗裡面不要剩飯。",
+   "pinyin": "wǎn lǐ miàn bù yào shèng fàn .",
+   "en": "Don't leave rice in your bowl.",
+   "words": [
+    "w-wan",
+    "w-limian",
+    "w-bu",
+    "w-yao",
+    "w-sheng4",
+    "w-fan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-015",
+   "hant": "長輩給的紅包不可以拒絕。",
+   "pinyin": "zhǎng bèi gěi de hóng bāo bù kě yǐ jù jué .",
+   "en": "You can't refuse a red envelope from an elder.",
+   "words": [
+    "w-zhangbei",
+    "w-gei",
+    "w-de",
+    "w-hongbao",
+    "w-bu",
+    "w-keyi",
+    "w-jujue"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-016",
+   "hant": "如果我說錯了，請不要介意。",
+   "pinyin": "rú guǒ wǒ shuō cuò le , qǐng bù yào jiè yì .",
+   "en": "If I say something wrong, please don't take offence.",
+   "words": [
+    "w-ruguo",
+    "w-wo",
+    "w-shuo",
+    "w-cuo",
+    "w-le",
+    "w-qing",
+    "w-bu",
+    "w-yao",
+    "w-jieyi"
+   ],
+   "difficulty": 4,
+   "register": "polite",
+   "en_alt": [
+    "Please don't mind if I say the wrong thing."
+   ]
+  },
+  {
+   "id": "s-u53-017",
+   "hant": "等長輩開動，我們才可以吃。",
+   "pinyin": "děng zhǎng bèi kāi dòng , wǒ men cái kě yǐ chī .",
+   "en": "We wait for the elders to start before we can eat.",
+   "words": [
+    "w-deng",
+    "w-zhangbei",
+    "w-kaidong",
+    "w-women",
+    "w-cai2",
+    "w-keyi",
+    "w-chi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-018",
+   "hant": "這樣對身體不好。",
+   "pinyin": "zhè yàng duì shēn tǐ bù hǎo .",
+   "en": "That's bad for you.",
+   "words": [
+    "w-zheyang",
+    "w-dui",
+    "w-shenti",
+    "w-bu",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Doing that is bad for your health."
+   ]
+  },
+  {
+   "id": "s-u53-019",
+   "hant": "把禮物放在桌子上面。",
+   "pinyin": "bǎ lǐ wù fàng zài zhuō zi shàng miàn .",
+   "en": "Put the present on the table.",
+   "words": [
+    "w-ba3",
+    "w-liwu",
+    "w-fang",
+    "w-zai4",
+    "w-zhuozi",
+    "w-shangmian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-020",
+   "hant": "明天去看長輩，我們帶什麼禮物？",
+   "pinyin": "míng tiān qù kàn zhǎng bèi , wǒ men dài shén me lǐ wù ?",
+   "en": "We're visiting my elders tomorrow. What present shall we take?",
+   "words": [
+    "w-mingtian",
+    "w-qu",
+    "w-kan",
+    "w-zhangbei",
+    "w-women",
+    "w-dai",
+    "w-shenme",
+    "w-liwu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-021",
+   "hant": "送一個鐘，好不好？很漂亮。",
+   "pinyin": "sòng yī ge zhōng , hǎo bù hǎo ? hěn piào liàng .",
+   "en": "How about giving a clock? It's really pretty.",
+   "words": [
+    "w-song",
+    "w-yi",
+    "w-ge",
+    "w-zhong1",
+    "w-hao",
+    "w-bu",
+    "w-hen",
+    "w-piaoliang"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-022",
+   "hant": "千萬不可以送鐘！很不吉利。",
+   "pinyin": "qiān wàn bù kě yǐ sòng zhōng ! hěn bù jí lì .",
+   "en": "Whatever you do, you mustn't give a clock! It's very unlucky.",
+   "words": [
+    "w-qianwan",
+    "w-bu",
+    "w-keyi",
+    "w-song",
+    "w-zhong1",
+    "w-hen",
+    "w-jili"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-023",
+   "hant": "為什麼？這是迷信吧。",
+   "pinyin": "wèi shén me ? zhè shì mí xìn ba .",
+   "en": "Why? That's just superstition, isn't it?",
+   "words": [
+    "w-weishenme",
+    "w-zhe",
+    "w-shi",
+    "w-mixin",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-024",
+   "hant": "是迷信，可是長輩很介意。送水果比較好。",
+   "pinyin": "shì mí xìn , kě shì zhǎng bèi hěn jiè yì . sòng shuǐ guǒ bǐ jiào hǎo .",
+   "en": "It is superstition, but older people really mind. Fruit is a better present.",
+   "words": [
+    "w-shi",
+    "w-mixin",
+    "w-keshi",
+    "w-zhangbei",
+    "w-hen",
+    "w-jieyi",
+    "w-song",
+    "w-shuiguo",
+    "w-bijiao",
+    "w-hao"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-025",
+   "hant": "好。買四個，可以嗎？",
+   "pinyin": "hǎo . mǎi sì ge , kě yǐ ma ?",
+   "en": "OK. Can I buy four?",
+   "words": [
+    "w-hao",
+    "w-mai",
+    "w-si",
+    "w-ge",
+    "w-keyi",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-026",
+   "hant": "四也不可以！四跟死聽起來很像。",
+   "pinyin": "sì yě bù kě yǐ ! sì gēn sǐ tīng qǐ lái hěn xiàng .",
+   "en": "Not four either! Four sounds a lot like death.",
+   "words": [
+    "w-si",
+    "w-ye",
+    "w-bu",
+    "w-keyi",
+    "w-gen",
+    "w-si3",
+    "w-ting",
+    "w-qilai",
+    "w-hen",
+    "w-xiang4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-027",
+   "hant": "哇，規矩好多！那買八個吧。",
+   "pinyin": "wā , guī jǔ hǎo duō ! nà mǎi bā ge ba .",
+   "en": "Wow, so many rules! Let's buy eight, then.",
+   "words": [
+    "w-wa",
+    "w-guiju",
+    "w-hao",
+    "w-duo",
+    "w-na4",
+    "w-mai",
+    "w-ba",
+    "w-ge",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-028",
+   "hant": "伯母，不好意思，打擾了。這是一點小意思。",
+   "pinyin": "bó mǔ , bù hǎo yì si , dǎ rǎo le . zhè shì yī diǎn xiǎo yì si .",
+   "en": "Sorry to disturb you, Auntie. This is just a little something.",
+   "words": [
+    "w-bomu",
+    "w-buhaoyisi",
+    "w-darao",
+    "w-le",
+    "w-zhe",
+    "w-shi",
+    "w-yidian",
+    "w-xiao",
+    "w-yisi"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u53-029",
+   "hant": "你太客氣了！人來就好，不用帶禮物。",
+   "pinyin": "nǐ tài kè qì le ! rén lái jiù hǎo , bù yòng dài lǐ wù .",
+   "en": "You're too polite! It's enough that you came. There's no need to bring a present.",
+   "words": [
+    "w-ni",
+    "w-tai",
+    "w-keqi",
+    "w-le",
+    "w-ren",
+    "w-lai",
+    "w-jiu4",
+    "w-hao",
+    "w-bu",
+    "w-yong",
+    "w-dai",
+    "w-liwu"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-030",
+   "hant": "應該的。",
+   "pinyin": "yīng gāi de .",
+   "en": "It's the least I can do.",
+   "words": [
+    "w-yinggai",
+    "w-de"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-031",
+   "hant": "來，吃飯。你筷子用得很好喔。",
+   "pinyin": "lái , chī fàn . nǐ kuài zi yòng de hěn hǎo o .",
+   "en": "Come and eat. You use chopsticks very well.",
+   "words": [
+    "w-lai",
+    "w-chi",
+    "w-fan",
+    "w-ni",
+    "w-kuaizi",
+    "w-yong",
+    "w-de-complement",
+    "w-hen",
+    "w-hao",
+    "w-o"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-032",
+   "hant": "謝謝。我知道不可以把筷子插在飯上面。",
+   "pinyin": "xiè xie . wǒ zhī dào bù kě yǐ bǎ kuài zi chā zài fàn shàng miàn .",
+   "en": "Thank you. I know you mustn't stick chopsticks upright in the rice.",
+   "words": [
+    "w-xiexie",
+    "w-wo",
+    "w-zhidao",
+    "w-bu",
+    "w-keyi",
+    "w-ba3",
+    "w-kuaizi",
+    "w-cha1",
+    "w-zai4",
+    "w-fan",
+    "w-shangmian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u53-033",
+   "hant": "哇，你很懂我們的規矩，很有禮貌。",
+   "pinyin": "wā , nǐ hěn dǒng wǒ men de guī jǔ , hěn yǒu lǐ mào .",
+   "en": "Wow, you really know our customs. Very polite.",
+   "words": [
+    "w-wa",
+    "w-ni",
+    "w-hen",
+    "w-dong",
+    "w-women",
+    "w-de",
+    "w-guiju",
+    "w-you",
+    "w-limao"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u53-1",
+   "title": "Choosing a present",
+   "setting": "You and {partner} are going to visit an older relative tomorrow.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u53-020"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u53-021"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u53-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u53-023"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u53-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u53-025"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u53-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u53-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is a clock a bad present?",
+     "options": [
+      "It is too cheap",
+      "It is unlucky",
+      "The relative already has one"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many pieces of fruit do they decide to buy?",
+     "options": [
+      "Four",
+      "Six",
+      "Eight"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u53-2",
+   "title": "A well-behaved guest",
+   "setting": "You arrive at {partner}'s parents' home with a small present.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u53-028"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u53-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u53-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u53-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u53-032"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u53-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner say about his present?",
+     "options": [
+      "It was expensive",
+      "It is just a little something",
+      "It is a clock"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Auntie praise?",
+     "options": [
+      "His cooking",
+      "His use of chopsticks",
+      "His clothes"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u53-1",
+   "title": "Polite or rude to someone, with 對",
+   "pattern": "action + 對 + person + (很) 有禮貌 / 不禮貌",
+   "explanation": "對 marks the person on the receiving end: 這樣對長輩不禮貌. It is the same 對 as in 對身體不好. 這樣 sums up whatever has just been done or said.",
+   "examples": [
+    "s-u53-001",
+    "s-u53-018"
+   ]
+  },
+  {
+   "id": "g-u53-2",
+   "title": "Where something ends up, with verb + 在",
+   "pattern": "把 + thing + verb + 在 + place",
+   "explanation": "After 把, the verb can be followed by 在 and the place where the thing ends up: 把筷子插在飯上面, 把禮物放在桌子上面.",
+   "examples": [
+    "s-u53-005",
+    "s-u53-019",
+    "s-u53-032"
+   ]
+  },
+  {
+   "id": "g-u53-3",
+   "title": "Sounds like, so …",
+   "pattern": "A + 跟 + B + 聽起來很像",
+   "explanation": "Many taboos come from words that sound alike. 四 sì sounds like 死 sǐ. Giving a clock, 送鐘, sounds exactly like a phrase for attending a deathbed. Say A 跟 B 聽起來很像 to explain, or to ask why.",
+   "examples": [
+    "s-u53-006",
+    "s-u53-026"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Presents to avoid",
+   "body": "Never give a clock, and avoid umbrellas, sharp things and anything in a set of four. Fruit, tea or good biscuits in a handsome box are always safe. Hand a present over with both hands. It will be put aside and opened after you have gone, which is good manners and not a lack of interest."
+  },
+  {
+   "title": "Lucky and unlucky numbers",
+   "body": "Four is avoided because it sounds like death, and many hospitals and blocks of flats have no fourth floor. Eight suggests wealth and six suggests things going smoothly. Money in a wedding red envelope should be an even amount with no four in it."
+  },
+  {
+   "title": "Face",
+   "body": "Do not correct, contradict or tease an older person in front of others. Disagree later and in private, or let {partner} do it. Turning down praise is part of the same habit: when someone admires your Chinese, the modest answer is 沒有啦 or 還好."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u53-1",
+   "title": "sì and sǐ",
+   "body": "四 sì falls sharply. 死 sǐ dips low. Nothing but the tone separates them, which is exactly why four is unlucky.",
+   "examples": [
+    "w-si",
+    "w-si3",
+    "w-shuzi"
+   ]
+  },
+  {
+   "id": "p-u53-2",
+   "title": "z and zh once more",
+   "body": "尊 zūn starts with a flat-tongue z. 重 zhòng and 鐘 zhōng curl the tongue back. 尊重 has one of each.",
+   "examples": [
+    "w-zunzhong",
+    "w-zhong1",
+    "w-zheyang"
+   ]
+  }
+ ],
+ "mission": "Ask {partner} or one of her relatives for three things a guest should never do in a Taiwanese home, and repeat each one back in Chinese.",
+ "family_focus": [
+  "mother",
+  "father",
+  "aunt",
+  "grandmother_paternal",
+  "grandmother_maternal"
+ ]
+}

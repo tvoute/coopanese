@@ -1,0 +1,1052 @@
+{
+ "id": "u42-work-talk",
+ "level": "level2",
+ "order": 42,
+ "title": "Talking about work",
+ "goal": "I can describe my job and experience, talk about overtime, leave and interviews, and say why I am doing something.",
+ "situation": "smalltalk",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-dang",
+   "hant": "當",
+   "pinyin": "dāng",
+   "en": "to work as, to be",
+   "pos": "verb",
+   "en_alt": [
+    "to be",
+    "to serve as",
+    "to become"
+   ],
+   "hans": "当",
+   "example": "s-u42-001"
+  },
+  {
+   "id": "w-fuze",
+   "hant": "負責",
+   "pinyin": "fù zé",
+   "en": "to be responsible for",
+   "pos": "verb",
+   "en_alt": [
+    "to be in charge of",
+    "responsible"
+   ],
+   "hans": "负责",
+   "example": "s-u42-016"
+  },
+  {
+   "id": "w-kaihui",
+   "hant": "開會",
+   "pinyin": "kāi huì",
+   "en": "to have a meeting",
+   "pos": "verb",
+   "en_alt": [
+    "to be in a meeting",
+    "to hold a meeting",
+    "meeting"
+   ],
+   "hans": "开会",
+   "example": "s-u42-002"
+  },
+  {
+   "id": "w-jiaban",
+   "hant": "加班",
+   "pinyin": "jiā bān",
+   "en": "to work overtime",
+   "pos": "verb",
+   "en_alt": [
+    "overtime"
+   ],
+   "example": "s-u42-003"
+  },
+  {
+   "id": "w-qingjia",
+   "hant": "請假",
+   "pinyin": "qǐng jià",
+   "en": "to take time off",
+   "pos": "verb",
+   "en_alt": [
+    "to ask for leave",
+    "to take leave"
+   ],
+   "hans": "请假",
+   "example": "s-u42-004"
+  },
+  {
+   "id": "w-chuchai",
+   "hant": "出差",
+   "pinyin": "chū chāi",
+   "en": "to go on a business trip",
+   "pos": "verb",
+   "en_alt": [
+    "business trip",
+    "to travel for work"
+   ],
+   "example": "s-u42-005"
+  },
+  {
+   "id": "w-cizhi",
+   "hant": "辭職",
+   "pinyin": "cí zhí",
+   "en": "to resign",
+   "pos": "verb",
+   "en_alt": [
+    "to quit",
+    "to hand in your notice"
+   ],
+   "hans": "辞职",
+   "example": "s-u42-010"
+  },
+  {
+   "id": "w-mianshi",
+   "hant": "面試",
+   "pinyin": "miàn shì",
+   "en": "job interview",
+   "pos": "noun",
+   "en_alt": [
+    "interview",
+    "to interview"
+   ],
+   "hans": "面试",
+   "example": "s-u42-007"
+  },
+  {
+   "id": "w-lvli",
+   "hant": "履歷",
+   "pinyin": "lǚ lì",
+   "en": "CV, résumé",
+   "pos": "noun",
+   "en_alt": [
+    "CV",
+    "resume"
+   ],
+   "hans": "履历",
+   "example": "s-u42-009"
+  },
+  {
+   "id": "w-xinshui",
+   "hant": "薪水",
+   "pinyin": "xīn shuǐ",
+   "en": "salary",
+   "pos": "noun",
+   "en_alt": [
+    "pay",
+    "wages"
+   ],
+   "example": "s-u42-006"
+  },
+  {
+   "id": "w-zhuanqian",
+   "hant": "賺錢",
+   "pinyin": "zhuàn qián",
+   "en": "to earn money",
+   "pos": "verb",
+   "en_alt": [
+    "to make money"
+   ],
+   "hans": "赚钱",
+   "example": "s-u42-019"
+  },
+  {
+   "id": "w-bangongshi",
+   "hant": "辦公室",
+   "pinyin": "bàn gōng shì",
+   "en": "office",
+   "pos": "noun",
+   "hans": "办公室",
+   "example": "s-u42-011"
+  },
+  {
+   "id": "w-zhuguan",
+   "hant": "主管",
+   "pinyin": "zhǔ guǎn",
+   "en": "manager, supervisor",
+   "pos": "noun",
+   "en_alt": [
+    "manager",
+    "supervisor",
+    "boss"
+   ],
+   "note": "The usual Taiwan word for the person you report to.",
+   "example": "s-u42-013"
+  },
+  {
+   "id": "w-yuangong",
+   "hant": "員工",
+   "pinyin": "yuán gōng",
+   "en": "employee, staff",
+   "pos": "noun",
+   "en_alt": [
+    "employee",
+    "staff",
+    "worker"
+   ],
+   "hans": "员工",
+   "example": "s-u42-014"
+  },
+  {
+   "id": "w-kehu",
+   "hant": "客戶",
+   "pinyin": "kè hù",
+   "en": "client",
+   "pos": "noun",
+   "en_alt": [
+    "customer"
+   ],
+   "hans": "客户",
+   "example": "s-u42-012"
+  },
+  {
+   "id": "w-jingyan",
+   "hant": "經驗",
+   "pinyin": "jīng yàn",
+   "en": "experience",
+   "pos": "noun",
+   "hans": "经验",
+   "example": "s-u42-015"
+  },
+  {
+   "id": "w-jihui",
+   "hant": "機會",
+   "pinyin": "jī huì",
+   "en": "opportunity",
+   "pos": "noun",
+   "en_alt": [
+    "chance"
+   ],
+   "note": "Taiwan gives 會 its full falling tone.",
+   "hans": "机会",
+   "example": "s-u42-033"
+  },
+  {
+   "id": "w-shunli",
+   "hant": "順利",
+   "pinyin": "shùn lì",
+   "en": "smooth, to go well",
+   "pos": "adj",
+   "en_alt": [
+    "smoothly",
+    "successful",
+    "without a hitch"
+   ],
+   "hans": "顺利",
+   "example": "s-u42-008"
+  },
+  {
+   "id": "w-weile",
+   "hant": "為了",
+   "pinyin": "wèi le",
+   "en": "for the sake of, in order to",
+   "pos": "other",
+   "en_alt": [
+    "for",
+    "in order to",
+    "so as to"
+   ],
+   "hans": "为了",
+   "example": "s-u42-019"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u42-001",
+   "hant": "我當{job}五年了。",
+   "pinyin": "wǒ dāng {job} wǔ nián le .",
+   "en": "I've been {job} for five years.",
+   "words": [
+    "w-wo",
+    "w-dang",
+    "w-wu",
+    "w-nian",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have worked as {job} for five years."
+   ]
+  },
+  {
+   "id": "s-u42-002",
+   "hant": "我們每個星期一開會。",
+   "pinyin": "wǒ men měi ge xīng qí yī kāi huì .",
+   "en": "We have a meeting every Monday.",
+   "words": [
+    "w-women",
+    "w-mei",
+    "w-ge",
+    "w-xingqi",
+    "w-yi",
+    "w-kaihui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "We meet every Monday."
+   ]
+  },
+  {
+   "id": "s-u42-003",
+   "hant": "我最近常常加班。",
+   "pinyin": "wǒ zuì jìn cháng cháng jiā bān .",
+   "en": "I've been working a lot of overtime recently.",
+   "words": [
+    "w-wo",
+    "w-zuijin",
+    "w-changchang",
+    "w-jiaban"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Lately I often work overtime."
+   ]
+  },
+  {
+   "id": "s-u42-004",
+   "hant": "我明天想請假。",
+   "pinyin": "wǒ míng tiān xiǎng qǐng jià .",
+   "en": "I'd like to take tomorrow off.",
+   "words": [
+    "w-wo",
+    "w-mingtian",
+    "w-xiang",
+    "w-qingjia"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "I want to ask for leave tomorrow."
+   ]
+  },
+  {
+   "id": "s-u42-005",
+   "hant": "我下個月要去高雄出差。",
+   "pinyin": "wǒ xià ge yuè yào qù gāo xióng chū chāi .",
+   "en": "I'm going to Kaohsiung on business next month.",
+   "words": [
+    "w-wo",
+    "w-xia",
+    "w-ge",
+    "w-yue",
+    "w-yao",
+    "w-qu",
+    "w-gaoxiong",
+    "w-chuchai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Next month I have a business trip to Kaohsiung."
+   ]
+  },
+  {
+   "id": "s-u42-006",
+   "hant": "這個工作的薪水不錯。",
+   "pinyin": "zhè ge gōng zuò de xīn shuǐ bù cuò .",
+   "en": "The pay for this job is pretty good.",
+   "words": [
+    "w-zhege",
+    "w-gongzuo",
+    "w-de",
+    "w-xinshui",
+    "w-bucuo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This job has a decent salary."
+   ]
+  },
+  {
+   "id": "s-u42-007",
+   "hant": "我下個星期有一個面試。",
+   "pinyin": "wǒ xià ge xīng qí yǒu yī ge miàn shì .",
+   "en": "I've got an interview next week.",
+   "words": [
+    "w-wo",
+    "w-xia",
+    "w-ge",
+    "w-xingqi",
+    "w-you",
+    "w-yi",
+    "w-mianshi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have a job interview next week."
+   ]
+  },
+  {
+   "id": "s-u42-008",
+   "hant": "祝你面試順利！",
+   "pinyin": "zhù nǐ miàn shì shùn lì !",
+   "en": "Good luck with your interview!",
+   "words": [
+    "w-zhu4",
+    "w-ni",
+    "w-mianshi",
+    "w-shunli"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I hope your interview goes well!"
+   ]
+  },
+  {
+   "id": "s-u42-009",
+   "hant": "我正在準備中文的履歷。",
+   "pinyin": "wǒ zhèng zài zhǔn bèi zhōng wén de lǚ lì .",
+   "en": "I'm preparing a CV in Chinese.",
+   "words": [
+    "w-wo",
+    "w-zhengzai",
+    "w-zhunbei",
+    "w-zhongwen",
+    "w-de",
+    "w-lvli"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm working on my Chinese résumé."
+   ]
+  },
+  {
+   "id": "s-u42-010",
+   "hant": "他上個月辭職了。",
+   "pinyin": "tā shàng ge yuè cí zhí le .",
+   "en": "He resigned last month.",
+   "words": [
+    "w-ta",
+    "w-shang",
+    "w-ge",
+    "w-yue",
+    "w-cizhi",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "He quit his job last month."
+   ]
+  },
+  {
+   "id": "s-u42-011",
+   "hant": "我們的辦公室在十樓。",
+   "pinyin": "wǒ men de bàn gōng shì zài shí lóu .",
+   "en": "Our office is on the tenth floor.",
+   "words": [
+    "w-women",
+    "w-de",
+    "w-bangongshi",
+    "w-zai4",
+    "w-shi2",
+    "w-lou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-012",
+   "hant": "我今天要跟客戶吃飯。",
+   "pinyin": "wǒ jīn tiān yào gēn kè hù chī fàn .",
+   "en": "I'm having a meal with a client today.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-yao",
+    "w-gen",
+    "w-kehu",
+    "w-chi",
+    "w-fan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Today I have to eat with a client."
+   ]
+  },
+  {
+   "id": "s-u42-013",
+   "hant": "我的主管人很好。",
+   "pinyin": "wǒ de zhǔ guǎn rén hěn hǎo .",
+   "en": "My manager is a really nice person.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-zhuguan",
+    "w-ren",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My supervisor is very nice."
+   ]
+  },
+  {
+   "id": "s-u42-014",
+   "hant": "我們公司有五十個員工。",
+   "pinyin": "wǒ men gōng sī yǒu wǔ shí ge yuán gōng .",
+   "en": "Our company has fifty employees.",
+   "words": [
+    "w-women",
+    "w-gongsi",
+    "w-you",
+    "w-wu",
+    "w-shi2",
+    "w-ge",
+    "w-yuangong"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "There are fifty staff at our company."
+   ]
+  },
+  {
+   "id": "s-u42-015",
+   "hant": "我有五年的工作經驗。",
+   "pinyin": "wǒ yǒu wǔ nián de gōng zuò jīng yàn .",
+   "en": "I have five years of work experience.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-wu",
+    "w-nian",
+    "w-de",
+    "w-gongzuo",
+    "w-jingyan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-016",
+   "hant": "這件事是我負責的。",
+   "pinyin": "zhè jiàn shì shì wǒ fù zé de .",
+   "en": "I'm the one responsible for this.",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-shi-matter",
+    "w-shi",
+    "w-wo",
+    "w-fuze",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This matter is my responsibility."
+   ]
+  },
+  {
+   "id": "s-u42-017",
+   "hant": "我一下班就回家。",
+   "pinyin": "wǒ yī xià bān jiù huí jiā .",
+   "en": "I go home as soon as I finish work.",
+   "words": [
+    "w-wo",
+    "w-yi",
+    "w-xiaban",
+    "w-jiu4",
+    "w-hui2",
+    "w-jia"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "As soon as I get off work, I go home."
+   ]
+  },
+  {
+   "id": "s-u42-018",
+   "hant": "我一到台灣就想吃牛肉麵。",
+   "pinyin": "wǒ yī dào tái wān jiù xiǎng chī niú ròu miàn .",
+   "en": "As soon as I get to Taiwan I want beef noodles.",
+   "words": [
+    "w-wo",
+    "w-yi",
+    "w-dao",
+    "w-taiwan",
+    "w-jiu4",
+    "w-xiang",
+    "w-chi",
+    "w-niuroumian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The moment I arrive in Taiwan, I want to eat beef noodle soup."
+   ]
+  },
+  {
+   "id": "s-u42-019",
+   "hant": "為了賺錢，他每天加班。",
+   "pinyin": "wèi le zhuàn qián , tā měi tiān jiā bān .",
+   "en": "He works overtime every day to earn money.",
+   "words": [
+    "w-weile",
+    "w-zhuanqian",
+    "w-ta",
+    "w-mei",
+    "w-tian",
+    "w-jiaban"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "In order to make money he does overtime every day."
+   ]
+  },
+  {
+   "id": "s-u42-020",
+   "hant": "為了{partner}，我想在台灣工作。",
+   "pinyin": "wèi le {partner} , wǒ xiǎng zài tái wān gōng zuò .",
+   "en": "For {partner}'s sake, I'd like to work in Taiwan.",
+   "words": [
+    "w-weile",
+    "w-wo",
+    "w-xiang",
+    "w-zai4",
+    "w-taiwan",
+    "w-gongzuo"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want to work in Taiwan for {partner}."
+   ]
+  },
+  {
+   "id": "s-u42-021",
+   "hant": "你在{home_country}做什麼工作？",
+   "pinyin": "nǐ zài {home_country} zuò shén me gōng zuò ?",
+   "en": "What work do you do in {home_country}?",
+   "words": [
+    "w-ni",
+    "w-zai4",
+    "w-zuo4",
+    "w-shenme",
+    "w-gongzuo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-022",
+   "hant": "我是{job}，已經做五年了。",
+   "pinyin": "wǒ shì {job} , yǐ jīng zuò wǔ nián le .",
+   "en": "I'm {job}, and I've been doing it for five years.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-yijing",
+    "w-zuo4",
+    "w-wu",
+    "w-nian",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-023",
+   "hant": "常常加班嗎？",
+   "pinyin": "cháng cháng jiā bān ma ?",
+   "en": "Do you often work overtime?",
+   "words": [
+    "w-changchang",
+    "w-jiaban",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-024",
+   "hant": "有時候。可是我一下班就回家。",
+   "pinyin": "yǒu shí hòu . kě shì wǒ yī xià bān jiù huí jiā .",
+   "en": "Sometimes. But I go home as soon as I finish work.",
+   "words": [
+    "w-youshihou",
+    "w-keshi",
+    "w-wo",
+    "w-yi",
+    "w-xiaban",
+    "w-jiu4",
+    "w-hui2",
+    "w-jia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-025",
+   "hant": "你以後想在台灣找工作嗎？",
+   "pinyin": "nǐ yǐ hòu xiǎng zài tái wān zhǎo gōng zuò ma ?",
+   "en": "Would you like to look for work in Taiwan in the future?",
+   "words": [
+    "w-ni",
+    "w-yihou",
+    "w-xiang",
+    "w-zai4",
+    "w-taiwan",
+    "w-zhao",
+    "w-gongzuo",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-026",
+   "hant": "想。我正在準備中文的履歷。",
+   "pinyin": "xiǎng . wǒ zhèng zài zhǔn bèi zhōng wén de lǚ lì .",
+   "en": "Yes. I'm preparing a CV in Chinese.",
+   "words": [
+    "w-xiang",
+    "w-wo",
+    "w-zhengzai",
+    "w-zhunbei",
+    "w-zhongwen",
+    "w-de",
+    "w-lvli"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-027",
+   "hant": "很好。祝你順利！",
+   "pinyin": "hěn hǎo . zhù nǐ shùn lì !",
+   "en": "Very good. I hope it goes well for you!",
+   "words": [
+    "w-hen",
+    "w-hao",
+    "w-zhu4",
+    "w-ni",
+    "w-shunli"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-028",
+   "hant": "你的面試順利嗎？",
+   "pinyin": "nǐ de miàn shì shùn lì ma ?",
+   "en": "Did your interview go well?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-mianshi",
+    "w-shunli",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-029",
+   "hant": "還不錯。主管問我有沒有在台灣工作的經驗。",
+   "pinyin": "hái bù cuò . zhǔ guǎn wèn wǒ yǒu méi yǒu zài tái wān gōng zuò de jīng yàn .",
+   "en": "Not bad. The manager asked whether I had any experience of working in Taiwan.",
+   "words": [
+    "w-hai",
+    "w-bucuo",
+    "w-zhuguan",
+    "w-wen",
+    "w-wo",
+    "w-you",
+    "w-meiyou",
+    "w-zai4",
+    "w-taiwan",
+    "w-gongzuo",
+    "w-de",
+    "w-jingyan"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-030",
+   "hant": "你怎麼說？",
+   "pinyin": "nǐ zěn me shuō ?",
+   "en": "What did you say?",
+   "words": [
+    "w-ni",
+    "w-zenme",
+    "w-shuo"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-031",
+   "hant": "我說沒有，但是我有五年的工作經驗。",
+   "pinyin": "wǒ shuō méi yǒu , dàn shì wǒ yǒu wǔ nián de gōng zuò jīng yàn .",
+   "en": "I said no, but that I have five years of work experience.",
+   "words": [
+    "w-wo",
+    "w-shuo",
+    "w-meiyou",
+    "w-danshi",
+    "w-you",
+    "w-wu",
+    "w-nian",
+    "w-de",
+    "w-gongzuo",
+    "w-jingyan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-032",
+   "hant": "薪水呢？",
+   "pinyin": "xīn shuǐ ne ?",
+   "en": "And the salary?",
+   "words": [
+    "w-xinshui",
+    "w-ne"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-033",
+   "hant": "還不知道。如果他們給我這個機會，我就辭職。",
+   "pinyin": "hái bù zhī dào . rú guǒ tā men gěi wǒ zhè ge jī huì , wǒ jiù cí zhí .",
+   "en": "I don't know yet. If they give me this opportunity, I'll resign.",
+   "words": [
+    "w-hai",
+    "w-bu",
+    "w-zhidao",
+    "w-ruguo",
+    "w-tamen",
+    "w-gei",
+    "w-wo",
+    "w-zhege",
+    "w-jihui",
+    "w-jiu4",
+    "w-cizhi"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u42-034",
+   "hant": "加油！",
+   "pinyin": "jiā yóu !",
+   "en": "Go for it!",
+   "words": [
+    "w-jiayou"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u42-1",
+   "title": "What exactly do you do?",
+   "setting": "{partner}'s father wants to understand your career.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u42-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u42-022"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u42-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u42-024"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u42-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u42-026"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u42-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How often does the learner work overtime?",
+     "options": [
+      "Never",
+      "Sometimes",
+      "Every day"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is he preparing?",
+     "options": [
+      "A CV in Chinese",
+      "A business trip",
+      "His resignation"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "d-u42-2",
+   "title": "How was the interview?",
+   "setting": "A friend calls the evening after your first interview in Taipei.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u42-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u42-029"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u42-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u42-031"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u42-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u42-033"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u42-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did the interview go?",
+     "options": [
+      "Badly",
+      "Quite well",
+      "It was cancelled"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will he do if he gets the job?",
+     "options": [
+      "Ask for more money",
+      "Resign from his current job",
+      "Take a holiday"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u42-1",
+   "title": "Working as, with 當",
+   "pattern": "當 + job (+ length of time + 了)",
+   "explanation": "當 means to hold a role: 當老師, 當工程師. With a length of time and 了 it says how long so far: 當工程師五年了.",
+   "examples": [
+    "s-u42-001"
+   ]
+  },
+  {
+   "id": "g-u42-2",
+   "title": "Years of experience",
+   "pattern": "有 + length of time + 的 + 經驗",
+   "explanation": "The length of time goes before 的經驗: 有五年的工作經驗. To ask, say 你有幾年的經驗？ or 你有沒有 … 的經驗？",
+   "examples": [
+    "s-u42-015"
+   ]
+  },
+  {
+   "id": "g-u42-3",
+   "title": "As soon as",
+   "pattern": "一 + verb, 就 + verb",
+   "explanation": "一 before the first action and 就 before the second mean the second follows at once: 我一下班就回家. Both actions share the subject unless a new one is named after the comma.",
+   "examples": [
+    "s-u42-017",
+    "s-u42-018"
+   ]
+  },
+  {
+   "id": "g-u42-4",
+   "title": "For the sake of, with 為了",
+   "pattern": "為了 + purpose or person, …",
+   "explanation": "為了 opens the sentence with the goal or the person you are doing it for: 為了賺錢，他每天加班. Do not confuse it with 因為, which gives a cause and not a purpose.",
+   "examples": [
+    "s-u42-019",
+    "s-u42-020"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Overtime",
+   "body": "Long hours are common, and staying until the manager leaves is still expected in many offices. Relatives may praise someone as hard-working, 很努力, for it. Saying that you go straight home after work to be with your partner is also well received."
+  },
+  {
+   "title": "How much do you earn?",
+   "body": "Older relatives may ask directly about your salary, your rent or the price of your flat. It is practical concern for their daughter's future. If you would rather not give a number, 還可以 or 夠用 is a polite way round it."
+  },
+  {
+   "title": "Year-end banquet",
+   "body": "Before Lunar New Year every company holds a big dinner for all its staff with a prize draw, and pays a year-end bonus. Partners are sometimes invited, so you may find yourself at hers."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u42-1",
+   "title": "Taiwan reading: 機會",
+   "body": "Taiwan says jī huì with a full falling tone on 會. Mainland speakers say jīhui.",
+   "examples": [
+    "w-jihui",
+    "w-kaihui",
+    "w-jingyan"
+   ]
+  },
+  {
+   "id": "p-u42-2",
+   "title": "lǚ and lì",
+   "body": "履 in 履歷 has the rounded ü: say 'lee' with the lips pushed forward. 歷 is a plain 'lee' with a falling tone. The word moves from rounded to spread lips.",
+   "examples": [
+    "w-lvli",
+    "w-lvxing",
+    "w-shunli"
+   ]
+  }
+ ],
+ "mission": "Explain to {partner}'s family in Chinese what your job involves, how long you have done it and what you would like to do next.",
+ "family_focus": [
+  "father",
+  "uncle",
+  "older_brother"
+ ]
+}

@@ -1,0 +1,996 @@
+{
+ "id": "u27-travel-taiwan",
+ "level": "level1",
+ "order": 27,
+ "title": "Travelling around Taiwan",
+ "goal": "I can check in to a hotel, talk about how and when I arrived, and plan a trip to well-known places.",
+ "situation": "travel",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-fandian",
+   "hant": "飯店",
+   "pinyin": "fàn diàn",
+   "en": "hotel",
+   "pos": "noun",
+   "note": "The Taiwan word for a hotel. The mainland usually says 酒店.",
+   "hans": "饭店",
+   "example": "s-u27-002"
+  },
+  {
+   "id": "w-ding",
+   "hant": "訂",
+   "pinyin": "dìng",
+   "en": "to book",
+   "pos": "verb",
+   "en_alt": [
+    "to reserve",
+    "to order"
+   ],
+   "hans": "订",
+   "example": "s-u27-001"
+  },
+  {
+   "id": "w-tuifang",
+   "hant": "退房",
+   "pinyin": "tuì fáng",
+   "en": "to check out",
+   "pos": "verb",
+   "en_alt": [
+    "check-out"
+   ],
+   "example": "s-u27-006"
+  },
+  {
+   "id": "w-huzhao",
+   "hant": "護照",
+   "pinyin": "hù zhào",
+   "en": "passport",
+   "pos": "noun",
+   "hans": "护照",
+   "example": "s-u27-005"
+  },
+  {
+   "id": "w-xingli",
+   "hant": "行李",
+   "pinyin": "xíng lǐ",
+   "en": "luggage",
+   "pos": "noun",
+   "en_alt": [
+    "baggage",
+    "suitcase",
+    "bags"
+   ],
+   "note": "Taiwan gives 李 its full third tone.",
+   "example": "s-u27-007"
+  },
+  {
+   "id": "w-jichang",
+   "hant": "機場",
+   "pinyin": "jī chǎng",
+   "en": "airport",
+   "pos": "noun",
+   "hans": "机场",
+   "example": "s-u27-011"
+  },
+  {
+   "id": "w-feiji",
+   "hant": "飛機",
+   "pinyin": "fēi jī",
+   "en": "aeroplane",
+   "pos": "noun",
+   "en_alt": [
+    "plane",
+    "airplane",
+    "flight"
+   ],
+   "hans": "飞机",
+   "example": "s-u27-010"
+  },
+  {
+   "id": "w-chufa",
+   "hant": "出發",
+   "pinyin": "chū fā",
+   "en": "to set off",
+   "pos": "verb",
+   "en_alt": [
+    "to leave",
+    "to depart",
+    "to head out"
+   ],
+   "hans": "出发",
+   "example": "s-u27-008"
+  },
+  {
+   "id": "w-canguan",
+   "hant": "參觀",
+   "pinyin": "cān guān",
+   "en": "to visit, to look round",
+   "pos": "verb",
+   "en_alt": [
+    "to visit",
+    "to tour"
+   ],
+   "hans": "参观",
+   "example": "s-u27-020"
+  },
+  {
+   "id": "w-fengjing",
+   "hant": "風景",
+   "pinyin": "fēng jǐng",
+   "en": "scenery",
+   "pos": "noun",
+   "en_alt": [
+    "view",
+    "landscape"
+   ],
+   "hans": "风景",
+   "example": "s-u27-015"
+  },
+  {
+   "id": "w-youming",
+   "hant": "有名",
+   "pinyin": "yǒu míng",
+   "en": "famous",
+   "pos": "adj",
+   "en_alt": [
+    "well-known"
+   ],
+   "example": "s-u27-016"
+  },
+  {
+   "id": "w-ditu",
+   "hant": "地圖",
+   "pinyin": "dì tú",
+   "en": "map",
+   "pos": "noun",
+   "hans": "地图",
+   "example": "s-u27-019"
+  },
+  {
+   "id": "w-wenquan",
+   "hant": "溫泉",
+   "pinyin": "wēn quán",
+   "en": "hot spring",
+   "pos": "noun",
+   "en_alt": [
+    "hot springs"
+   ],
+   "hans": "温泉",
+   "example": "s-u27-018"
+  },
+  {
+   "id": "w-pao",
+   "hant": "泡",
+   "pinyin": "pào",
+   "en": "to soak",
+   "pos": "verb",
+   "en_alt": [
+    "to soak in",
+    "to steep",
+    "to brew"
+   ],
+   "note": "You 泡 a hot spring and you also 泡 tea.",
+   "example": "s-u27-018"
+  },
+  {
+   "id": "w-hualian",
+   "hant": "花蓮",
+   "pinyin": "huā lián",
+   "en": "Hualien",
+   "pos": "noun",
+   "note": "A county on the east coast, known for its mountains and sea cliffs.",
+   "hans": "花莲",
+   "example": "s-u27-015"
+  },
+  {
+   "id": "w-taizhong",
+   "hant": "台中",
+   "pinyin": "tái zhōng",
+   "en": "Taichung",
+   "pos": "noun",
+   "note": "The big city in the middle of the west coast.",
+   "example": "s-u27-017"
+  },
+  {
+   "id": "w-riyuetan",
+   "hant": "日月潭",
+   "pinyin": "rì yuè tán",
+   "en": "Sun Moon Lake",
+   "pos": "noun",
+   "note": "A mountain lake in the centre of the island.",
+   "example": "s-u27-016"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u27-001",
+   "hant": "我想訂一間房間。",
+   "pinyin": "wǒ xiǎng dìng yī jiān fáng jiān .",
+   "en": "I'd like to book a room.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-ding",
+    "w-yi",
+    "w-jian1",
+    "w-fangjian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want to reserve one room."
+   ]
+  },
+  {
+   "id": "s-u27-002",
+   "hant": "這間飯店很不錯。",
+   "pinyin": "zhè jiān fàn diàn hěn bù cuò .",
+   "en": "This hotel is pretty good.",
+   "words": [
+    "w-zhe",
+    "w-jian1",
+    "w-fandian",
+    "w-hen",
+    "w-bucuo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This hotel is quite nice."
+   ]
+  },
+  {
+   "id": "s-u27-003",
+   "hant": "我訂了兩個晚上。",
+   "pinyin": "wǒ dìng le liǎng ge wǎn shàng .",
+   "en": "I've booked two nights.",
+   "words": [
+    "w-wo",
+    "w-ding",
+    "w-le",
+    "w-liang",
+    "w-ge",
+    "w-wanshang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I reserved two nights."
+   ]
+  },
+  {
+   "id": "s-u27-004",
+   "hant": "我們要住三天。",
+   "pinyin": "wǒ men yào zhù sān tiān .",
+   "en": "We're staying three days.",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-zhu",
+    "w-san",
+    "w-tian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We will stay for three days."
+   ]
+  },
+  {
+   "id": "s-u27-005",
+   "hant": "這是我的護照。",
+   "pinyin": "zhè shì wǒ de hù zhào .",
+   "en": "Here's my passport.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-de",
+    "w-huzhao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is my passport."
+   ]
+  },
+  {
+   "id": "s-u27-006",
+   "hant": "請問幾點退房？",
+   "pinyin": "qǐng wèn jǐ diǎn tuì fáng ?",
+   "en": "What time is check-out, please?",
+   "words": [
+    "w-qingwen",
+    "w-ji",
+    "w-dian",
+    "w-tuifang"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me, when do we check out?"
+   ]
+  },
+  {
+   "id": "s-u27-007",
+   "hant": "我的行李還沒到。",
+   "pinyin": "wǒ de xíng lǐ hái méi dào .",
+   "en": "My luggage hasn't arrived yet.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-xingli",
+    "w-haimei",
+    "w-dao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My bags aren't here yet."
+   ]
+  },
+  {
+   "id": "s-u27-008",
+   "hant": "我們幾點出發？",
+   "pinyin": "wǒ men jǐ diǎn chū fā ?",
+   "en": "What time do we set off?",
+   "words": [
+    "w-women",
+    "w-ji",
+    "w-dian",
+    "w-chufa"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When are we leaving?"
+   ]
+  },
+  {
+   "id": "s-u27-009",
+   "hant": "明天早上七點出發。",
+   "pinyin": "míng tiān zǎo shàng qī diǎn chū fā .",
+   "en": "We set off at seven tomorrow morning.",
+   "words": [
+    "w-mingtian",
+    "w-zaoshang",
+    "w-qi",
+    "w-dian",
+    "w-chufa"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We leave at 7 tomorrow morning."
+   ]
+  },
+  {
+   "id": "s-u27-010",
+   "hant": "飛機幾點到？",
+   "pinyin": "fēi jī jǐ diǎn dào ?",
+   "en": "What time does the plane get in?",
+   "words": [
+    "w-feiji",
+    "w-ji",
+    "w-dian",
+    "w-dao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When does the flight arrive?"
+   ]
+  },
+  {
+   "id": "s-u27-011",
+   "hant": "我去機場接你。",
+   "pinyin": "wǒ qù jī chǎng jiē nǐ .",
+   "en": "I'll come and pick you up at the airport.",
+   "words": [
+    "w-wo",
+    "w-qu",
+    "w-jichang",
+    "w-jie",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll go to the airport to meet you."
+   ]
+  },
+  {
+   "id": "s-u27-012",
+   "hant": "你是怎麼來的？",
+   "pinyin": "nǐ shì zěn me lái de ?",
+   "en": "How did you get here?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-zenme",
+    "w-lai",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How did you come?"
+   ]
+  },
+  {
+   "id": "s-u27-013",
+   "hant": "我是坐高鐵來的。",
+   "pinyin": "wǒ shì zuò gāo tiě lái de .",
+   "en": "I came by high-speed rail.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-zuo",
+    "w-gaotie",
+    "w-lai",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I took the high-speed train here."
+   ]
+  },
+  {
+   "id": "s-u27-014",
+   "hant": "你們是什麼時候到的？",
+   "pinyin": "nǐ men shì shén me shí hòu dào de ?",
+   "en": "When did you arrive?",
+   "words": [
+    "w-nimen",
+    "w-shi",
+    "w-shenme",
+    "w-shihou",
+    "w-dao",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "When did you get here?"
+   ]
+  },
+  {
+   "id": "s-u27-015",
+   "hant": "花蓮的風景很漂亮。",
+   "pinyin": "huā lián de fēng jǐng hěn piào liàng .",
+   "en": "The scenery in Hualien is beautiful.",
+   "words": [
+    "w-hualian",
+    "w-de",
+    "w-fengjing",
+    "w-hen",
+    "w-piaoliang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Hualien has beautiful scenery."
+   ]
+  },
+  {
+   "id": "s-u27-016",
+   "hant": "日月潭很有名。",
+   "pinyin": "rì yuè tán hěn yǒu míng .",
+   "en": "Sun Moon Lake is very famous.",
+   "words": [
+    "w-riyuetan",
+    "w-hen",
+    "w-youming"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Sun Moon Lake is well known."
+   ]
+  },
+  {
+   "id": "s-u27-017",
+   "hant": "台中有什麼好玩的地方？",
+   "pinyin": "tái zhōng yǒu shén me hǎo wán de dì fāng ?",
+   "en": "What fun places are there in Taichung?",
+   "words": [
+    "w-taizhong",
+    "w-you",
+    "w-shenme",
+    "w-haowan",
+    "w-de",
+    "w-difang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Where is fun to go in Taichung?"
+   ]
+  },
+  {
+   "id": "s-u27-018",
+   "hant": "我想去泡溫泉。",
+   "pinyin": "wǒ xiǎng qù pào wēn quán .",
+   "en": "I'd like to go for a soak in a hot spring.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-qu",
+    "w-pao",
+    "w-wenquan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want to go to the hot springs."
+   ]
+  },
+  {
+   "id": "s-u27-019",
+   "hant": "我用手機看地圖。",
+   "pinyin": "wǒ yòng shǒu jī kàn dì tú .",
+   "en": "I use my phone to look at the map.",
+   "words": [
+    "w-wo",
+    "w-yong",
+    "w-shouji",
+    "w-kan",
+    "w-ditu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I check the map on my phone."
+   ]
+  },
+  {
+   "id": "s-u27-020",
+   "hant": "這裡可以參觀嗎？",
+   "pinyin": "zhè lǐ kě yǐ cān guān ma ?",
+   "en": "Is it possible to look round here?",
+   "words": [
+    "w-zheli",
+    "w-keyi",
+    "w-canguan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can we visit this place?"
+   ]
+  },
+  {
+   "id": "s-u27-021",
+   "hant": "我們快到了。",
+   "pinyin": "wǒ men kuài dào le .",
+   "en": "We're nearly there.",
+   "words": [
+    "w-women",
+    "w-kuai",
+    "w-dao",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We're about to arrive.",
+    "We'll be there soon."
+   ]
+  },
+  {
+   "id": "s-u27-022",
+   "hant": "從台北到花蓮要多久？",
+   "pinyin": "cóng tái běi dào huā lián yào duō jiǔ ?",
+   "en": "How long does it take from Taipei to Hualien?",
+   "words": [
+    "w-cong",
+    "w-taibei",
+    "w-dao",
+    "w-hualian",
+    "w-yao",
+    "w-duojiu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "How long is the trip from Taipei to Hualien?"
+   ]
+  },
+  {
+   "id": "s-u27-023",
+   "hant": "你好，歡迎。請問有訂房間嗎？",
+   "pinyin": "nǐ hǎo , huān yíng . qǐng wèn yǒu dìng fáng jiān ma ?",
+   "en": "Hello, welcome. Have you booked a room?",
+   "words": [
+    "w-nihao",
+    "w-huanying",
+    "w-qingwen",
+    "w-you",
+    "w-ding",
+    "w-fangjian",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Hello and welcome. Do you have a reservation?"
+   ]
+  },
+  {
+   "id": "s-u27-024",
+   "hant": "有，我訂了兩個晚上。這是我的護照。",
+   "pinyin": "yǒu , wǒ dìng le liǎng ge wǎn shàng . zhè shì wǒ de hù zhào .",
+   "en": "Yes, I've booked two nights. Here's my passport.",
+   "words": [
+    "w-you",
+    "w-wo",
+    "w-ding",
+    "w-le",
+    "w-liang",
+    "w-ge",
+    "w-wanshang",
+    "w-zhe",
+    "w-shi",
+    "w-de",
+    "w-huzhao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-025",
+   "hant": "謝謝。你的房間在八樓。",
+   "pinyin": "xiè xie . nǐ de fáng jiān zài bā lóu .",
+   "en": "Thank you. Your room is on the eighth floor.",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-de",
+    "w-fangjian",
+    "w-zai4",
+    "w-ba",
+    "w-lou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-026",
+   "hant": "中午十二點。",
+   "pinyin": "zhōng wǔ shí èr diǎn .",
+   "en": "Twelve noon.",
+   "words": [
+    "w-zhongwu",
+    "w-shi2",
+    "w-er",
+    "w-dian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-027",
+   "hant": "這裡有溫泉嗎？",
+   "pinyin": "zhè lǐ yǒu wēn quán ma ?",
+   "en": "Is there a hot spring here?",
+   "words": [
+    "w-zheli",
+    "w-you",
+    "w-wenquan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-028",
+   "hant": "有，在一樓。晚上十點結束。",
+   "pinyin": "yǒu , zài yī lóu . wǎn shàng shí diǎn jié shù .",
+   "en": "Yes, on the ground floor. It closes at ten at night.",
+   "words": [
+    "w-you",
+    "w-zai4",
+    "w-yi",
+    "w-lou",
+    "w-wanshang",
+    "w-shi2",
+    "w-dian",
+    "w-jieshu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Yes, on the first floor. It finishes at 10 pm."
+   ]
+  },
+  {
+   "id": "s-u27-029",
+   "hant": "你們到了！你們是怎麼來的？",
+   "pinyin": "nǐ men dào le ! nǐ men shì zěn me lái de ?",
+   "en": "You've arrived! How did you get here?",
+   "words": [
+    "w-nimen",
+    "w-dao",
+    "w-le",
+    "w-shi",
+    "w-zenme",
+    "w-lai",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-030",
+   "hant": "我們是坐火車來的。",
+   "pinyin": "wǒ men shì zuò huǒ chē lái de .",
+   "en": "We came by train.",
+   "words": [
+    "w-women",
+    "w-shi",
+    "w-zuo",
+    "w-huoche",
+    "w-lai",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-031",
+   "hant": "差不多三個小時。風景非常漂亮！",
+   "pinyin": "chà bù duō sān ge xiǎo shí . fēng jǐng fēi cháng piào liàng !",
+   "en": "About three hours. The scenery is really beautiful!",
+   "words": [
+    "w-chabuduo",
+    "w-san",
+    "w-ge",
+    "w-xiaoshi",
+    "w-fengjing",
+    "w-feichang",
+    "w-piaoliang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-032",
+   "hant": "對，花蓮的風景很有名。明天我帶你們去泡溫泉。",
+   "pinyin": "duì , huā lián de fēng jǐng hěn yǒu míng . míng tiān wǒ dài nǐ men qù pào wēn quán .",
+   "en": "Yes, Hualien's scenery is famous. Tomorrow I'll take you for a soak in a hot spring.",
+   "words": [
+    "w-dui",
+    "w-hualian",
+    "w-de",
+    "w-fengjing",
+    "w-hen",
+    "w-youming",
+    "w-mingtian",
+    "w-wo",
+    "w-dai",
+    "w-nimen",
+    "w-qu",
+    "w-pao",
+    "w-wenquan"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u27-033",
+   "hant": "太好了！謝謝伯父。",
+   "pinyin": "tài hǎo le ! xiè xie bó fù .",
+   "en": "Wonderful! Thank you, Uncle.",
+   "words": [
+    "w-tai",
+    "w-hao",
+    "w-le",
+    "w-xiexie",
+    "w-bofu"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u27-1",
+   "title": "Checking in",
+   "setting": "You arrive at a hot spring hotel after a long train ride.",
+   "lines": [
+    {
+     "speaker": "Clerk",
+     "sentence": "s-u27-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u27-024"
+    },
+    {
+     "speaker": "Clerk",
+     "sentence": "s-u27-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u27-006"
+    },
+    {
+     "speaker": "Clerk",
+     "sentence": "s-u27-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u27-027"
+    },
+    {
+     "speaker": "Clerk",
+     "sentence": "s-u27-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many nights has the learner booked?",
+     "options": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When is check-out?",
+     "options": [
+      "Ten in the morning",
+      "Eleven in the morning",
+      "Twelve noon"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u27-2",
+   "title": "Met at the station",
+   "setting": "{partner}'s father is waiting for you both in Hualien.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u27-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u27-030"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u27-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u27-031"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u27-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u27-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did they travel to Hualien?",
+     "options": [
+      "By plane",
+      "By train",
+      "By bus"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the plan for tomorrow?",
+     "options": [
+      "A hot spring",
+      "Sun Moon Lake",
+      "A night market"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "father",
+    "uncle"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u27-1",
+   "title": "Rooms and buildings take 間",
+   "pattern": "number + 間 + noun",
+   "explanation": "間 is the measure word for rooms and, in Taiwan, for most buildings and businesses too: 一間房間, 這間飯店, 那間餐廳.",
+   "examples": [
+    "s-u27-001",
+    "s-u27-002"
+   ]
+  },
+  {
+   "id": "g-u27-2",
+   "title": "How long you stay",
+   "pattern": "住 + number + 天 / 個晚上",
+   "explanation": "The length of time follows the verb. 天 needs no measure word, so it is 三天, but nights are 兩個晚上.",
+   "examples": [
+    "s-u27-003",
+    "s-u27-004"
+   ]
+  },
+  {
+   "id": "g-u27-3",
+   "title": "Details of a past event, with 是 … 的",
+   "pattern": "是 + how / when / where + verb + 的",
+   "explanation": "When something has clearly already happened and you want to ask or say how, when or where, wrap that detail in 是 … 的: 你是怎麼來的？ 我是坐高鐵來的。",
+   "examples": [
+    "s-u27-012",
+    "s-u27-013",
+    "s-u27-014",
+    "s-u27-030"
+   ]
+  },
+  {
+   "id": "g-u27-4",
+   "title": "About to, with 快 … 了",
+   "pattern": "快 + verb + 了",
+   "explanation": "快 before the verb and 了 at the end mean something is about to happen: 快到了 is 'nearly there' and 快結束了 is 'almost over'.",
+   "examples": [
+    "s-u27-021"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Hot springs",
+   "body": "Taiwan has hot springs from Beitou in Taipei to the east coast, and a weekend soak is a favourite family outing. Wash before you get in. Public pools usually require a swimsuit and a swimming cap, and many hotels have private tubs."
+  },
+  {
+   "title": "The east coast",
+   "body": "Hualien and Taitung face the Pacific, with mountains dropping straight into the sea. The train ride from Taipei is one of the prettiest on the island, and seats sell out before holidays, so book early."
+  },
+  {
+   "title": "Bringing something back",
+   "body": "After any trip people bring 伴手禮 home for family and colleagues. Each place has its speciality, such as sun cakes from Taichung and mochi from Hualien."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u27-1",
+   "title": "Taiwan reading: 行李",
+   "body": "Taiwan says xíng lǐ, with a full low third tone on 李. Mainland speakers say xíngli.",
+   "examples": [
+    "w-xingli",
+    "w-huzhao",
+    "w-jichang"
+   ]
+  },
+  {
+   "id": "p-u27-2",
+   "title": "The r in 日月潭",
+   "body": "Mandarin r is not rolled. Curl the tongue slightly and let it buzz, somewhere between an English r and the s in 'pleasure'. In Taiwan it is often softer still.",
+   "examples": [
+    "w-riyuetan",
+    "w-ren",
+    "w-re"
+   ]
+  }
+ ],
+ "mission": "Plan a two-day trip with {partner} in Chinese: where to go, how to get there, when to set off and where to stay.",
+ "family_focus": [
+  "father",
+  "uncle",
+  "cousin"
+ ]
+}

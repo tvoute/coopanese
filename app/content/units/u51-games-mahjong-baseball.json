@@ -1,0 +1,1009 @@
+{
+ "id": "u51-games-mahjong-baseball",
+ "level": "level2",
+ "order": 51,
+ "title": "Mahjong, games and baseball",
+ "goal": "I can join a family game, ask for the rules, say who won and lost, and chat about a baseball match.",
+ "situation": "family",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-youxi",
+   "hant": "遊戲",
+   "pinyin": "yóu xì",
+   "en": "game",
+   "pos": "noun",
+   "en_alt": [
+    "games"
+   ],
+   "hans": "游戏",
+   "example": "s-u51-004"
+  },
+  {
+   "id": "w-majiang",
+   "hant": "麻將",
+   "pinyin": "má jiàng",
+   "en": "mahjong",
+   "pos": "noun",
+   "note": "Taiwan gives 將 its full falling tone.",
+   "hans": "麻将",
+   "example": "s-u51-001"
+  },
+  {
+   "id": "w-pai2",
+   "hant": "牌",
+   "pinyin": "pái",
+   "en": "card, tile",
+   "pos": "noun",
+   "en_alt": [
+    "card",
+    "tile",
+    "playing cards"
+   ],
+   "example": "s-u51-014"
+  },
+  {
+   "id": "w-pukepai",
+   "hant": "撲克牌",
+   "pinyin": "pū kè pái",
+   "en": "playing cards",
+   "pos": "noun",
+   "en_alt": [
+    "poker cards",
+    "a pack of cards"
+   ],
+   "hans": "扑克牌",
+   "example": "s-u51-006"
+  },
+  {
+   "id": "w-zhuoyou",
+   "hant": "桌遊",
+   "pinyin": "zhuō yóu",
+   "en": "board game",
+   "pos": "noun",
+   "en_alt": [
+    "board games",
+    "tabletop game"
+   ],
+   "hans": "桌游",
+   "example": "s-u51-005"
+  },
+  {
+   "id": "w-guize",
+   "hant": "規則",
+   "pinyin": "guī zé",
+   "en": "rules",
+   "pos": "noun",
+   "en_alt": [
+    "rule"
+   ],
+   "hans": "规则",
+   "example": "s-u51-002"
+  },
+  {
+   "id": "w-ying",
+   "hant": "贏",
+   "pinyin": "yíng",
+   "en": "to win",
+   "pos": "verb",
+   "hans": "赢",
+   "example": "s-u51-007"
+  },
+  {
+   "id": "w-shu1",
+   "hant": "輸",
+   "pinyin": "shū",
+   "en": "to lose",
+   "pos": "verb",
+   "hans": "输",
+   "example": "s-u51-008"
+  },
+  {
+   "id": "w-yunqi",
+   "hant": "運氣",
+   "pinyin": "yùn qì",
+   "en": "luck",
+   "pos": "noun",
+   "hans": "运气",
+   "example": "s-u51-010"
+  },
+  {
+   "id": "w-duqian",
+   "hant": "賭錢",
+   "pinyin": "dǔ qián",
+   "en": "to play for money",
+   "pos": "verb",
+   "en_alt": [
+    "to gamble",
+    "to bet money"
+   ],
+   "hans": "赌钱",
+   "example": "s-u51-011"
+  },
+  {
+   "id": "w-hu",
+   "hant": "胡",
+   "pinyin": "hú",
+   "en": "to go out (win a mahjong hand)",
+   "pos": "verb",
+   "en_alt": [
+    "to win a hand",
+    "mahjong!"
+   ],
+   "example": "s-u51-012"
+  },
+  {
+   "id": "w-peng",
+   "hant": "碰",
+   "pinyin": "pèng",
+   "en": "pung (claim a tile for three of a kind)",
+   "pos": "verb",
+   "en_alt": [
+    "pung",
+    "to bump",
+    "to touch"
+   ],
+   "example": "s-u51-027"
+  },
+  {
+   "id": "w-xinshou",
+   "hant": "新手",
+   "pinyin": "xīn shǒu",
+   "en": "beginner",
+   "pos": "noun",
+   "en_alt": [
+    "novice",
+    "newbie"
+   ],
+   "example": "s-u51-023"
+  },
+  {
+   "id": "w-gaoshou",
+   "hant": "高手",
+   "pinyin": "gāo shǒu",
+   "en": "expert",
+   "pos": "noun",
+   "en_alt": [
+    "master",
+    "ace"
+   ],
+   "example": "s-u51-015"
+  },
+  {
+   "id": "w-chayidian",
+   "hant": "差一點",
+   "pinyin": "chà yī diǎn",
+   "en": "nearly, almost",
+   "pos": "adv",
+   "en_alt": [
+    "almost",
+    "very nearly"
+   ],
+   "hans": "差一点",
+   "example": "s-u51-016"
+  },
+  {
+   "id": "w-bisai",
+   "hant": "比賽",
+   "pinyin": "bǐ sài",
+   "en": "match, competition",
+   "pos": "noun",
+   "en_alt": [
+    "game",
+    "contest",
+    "to compete"
+   ],
+   "hans": "比赛",
+   "example": "s-u51-018"
+  },
+  {
+   "id": "w-bangqiu",
+   "hant": "棒球",
+   "pinyin": "bàng qiú",
+   "en": "baseball",
+   "pos": "noun",
+   "example": "s-u51-018"
+  },
+  {
+   "id": "w-lanqiu",
+   "hant": "籃球",
+   "pinyin": "lán qiú",
+   "en": "basketball",
+   "pos": "noun",
+   "hans": "篮球",
+   "example": "s-u51-020"
+  },
+  {
+   "id": "w-dui4",
+   "hant": "隊",
+   "pinyin": "duì",
+   "en": "team",
+   "pos": "noun",
+   "hans": "队",
+   "example": "s-u51-019"
+  },
+  {
+   "id": "w-zhichi",
+   "hant": "支持",
+   "pinyin": "zhī chí",
+   "en": "to support",
+   "pos": "verb",
+   "en_alt": [
+    "to back",
+    "support"
+   ],
+   "example": "s-u51-019"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u51-001",
+   "hant": "你會打麻將嗎？",
+   "pinyin": "nǐ huì dǎ má jiàng ma ?",
+   "en": "Can you play mahjong?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-da3",
+    "w-majiang",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-002",
+   "hant": "你可以教我規則嗎？",
+   "pinyin": "nǐ kě yǐ jiāo wǒ guī zé ma ?",
+   "en": "Could you teach me the rules?",
+   "words": [
+    "w-ni",
+    "w-keyi",
+    "w-jiao1",
+    "w-wo",
+    "w-guize",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-003",
+   "hant": "過年的時候，我們家都打麻將。",
+   "pinyin": "guò nián de shí hòu , wǒ men jiā dōu dǎ má jiàng .",
+   "en": "At New Year our family always plays mahjong.",
+   "words": [
+    "w-guonian",
+    "w-de",
+    "w-shihou",
+    "w-women",
+    "w-jia",
+    "w-dou",
+    "w-da3",
+    "w-majiang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-004",
+   "hant": "我們來玩遊戲吧！",
+   "pinyin": "wǒ men lái wán yóu xì ba !",
+   "en": "Let's play a game!",
+   "words": [
+    "w-women",
+    "w-lai",
+    "w-wan2",
+    "w-youxi",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-005",
+   "hant": "你們喜歡玩桌遊嗎？",
+   "pinyin": "nǐ men xǐ huān wán zhuō yóu ma ?",
+   "en": "Do you like playing board games?",
+   "words": [
+    "w-nimen",
+    "w-xihuan",
+    "w-wan2",
+    "w-zhuoyou",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-006",
+   "hant": "我帶了撲克牌。",
+   "pinyin": "wǒ dài le pū kè pái .",
+   "en": "I've brought a pack of cards.",
+   "words": [
+    "w-wo",
+    "w-dai",
+    "w-le",
+    "w-pukepai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I brought playing cards."
+   ]
+  },
+  {
+   "id": "s-u51-007",
+   "hant": "我贏了！",
+   "pinyin": "wǒ yíng le !",
+   "en": "I won!",
+   "words": [
+    "w-wo",
+    "w-ying",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I've won!"
+   ]
+  },
+  {
+   "id": "s-u51-008",
+   "hant": "我又輸了。",
+   "pinyin": "wǒ yòu shū le .",
+   "en": "I've lost again.",
+   "words": [
+    "w-wo",
+    "w-you4",
+    "w-shu1",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I lost again."
+   ]
+  },
+  {
+   "id": "s-u51-009",
+   "hant": "我輸給她三百塊。",
+   "pinyin": "wǒ shū gěi tā sān bǎi kuài .",
+   "en": "I lost three hundred dollars to her.",
+   "words": [
+    "w-wo",
+    "w-shu1",
+    "w-gei",
+    "w-ta-she",
+    "w-san",
+    "w-bai",
+    "w-kuai4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-010",
+   "hant": "你今天運氣很好。",
+   "pinyin": "nǐ jīn tiān yùn qì hěn hǎo .",
+   "en": "You're very lucky today.",
+   "words": [
+    "w-ni",
+    "w-jintian",
+    "w-yunqi",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Your luck is good today."
+   ]
+  },
+  {
+   "id": "s-u51-011",
+   "hant": "我們不賭錢，只是玩。",
+   "pinyin": "wǒ men bù dǔ qián , zhǐ shì wán .",
+   "en": "We're not playing for money, just for fun.",
+   "words": [
+    "w-women",
+    "w-bu",
+    "w-duqian",
+    "w-zhi",
+    "w-shi",
+    "w-wan2"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-012",
+   "hant": "胡了！",
+   "pinyin": "hú le !",
+   "en": "Mahjong!",
+   "words": [
+    "w-hu",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm out!",
+    "I've won the hand!"
+   ]
+  },
+  {
+   "id": "s-u51-013",
+   "hant": "輪到誰了？",
+   "pinyin": "lún dào shéi le ?",
+   "en": "Whose turn is it?",
+   "words": [
+    "w-lundao",
+    "w-shei",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-014",
+   "hant": "這張牌很好。",
+   "pinyin": "zhè zhāng pái hěn hǎo .",
+   "en": "This is a very good tile.",
+   "words": [
+    "w-zhe",
+    "w-zhang",
+    "w-pai2",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This card is great."
+   ]
+  },
+  {
+   "id": "s-u51-015",
+   "hant": "阿嬤是麻將高手。",
+   "pinyin": "ā mà shì má jiàng gāo shǒu .",
+   "en": "Grandma is a mahjong expert.",
+   "words": [
+    "w-ama",
+    "w-shi",
+    "w-majiang",
+    "w-gaoshou"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Grandma is a master at mahjong."
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  },
+  {
+   "id": "s-u51-016",
+   "hant": "我差一點就贏了。",
+   "pinyin": "wǒ chà yī diǎn jiù yíng le .",
+   "en": "I very nearly won.",
+   "words": [
+    "w-wo",
+    "w-chayidian",
+    "w-jiu4",
+    "w-ying",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I almost won."
+   ]
+  },
+  {
+   "id": "s-u51-017",
+   "hant": "我差一點遲到。",
+   "pinyin": "wǒ chà yī diǎn chí dào .",
+   "en": "I was nearly late.",
+   "words": [
+    "w-wo",
+    "w-chayidian",
+    "w-chidao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I almost arrived late."
+   ]
+  },
+  {
+   "id": "s-u51-018",
+   "hant": "今天晚上有棒球比賽。",
+   "pinyin": "jīn tiān wǎn shàng yǒu bàng qiú bǐ sài .",
+   "en": "There's a baseball match tonight.",
+   "words": [
+    "w-jintian",
+    "w-wanshang",
+    "w-you",
+    "w-bangqiu",
+    "w-bisai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "There is a baseball game this evening."
+   ]
+  },
+  {
+   "id": "s-u51-019",
+   "hant": "你支持哪一隊？",
+   "pinyin": "nǐ zhī chí nǎ yī duì ?",
+   "en": "Which team do you support?",
+   "words": [
+    "w-ni",
+    "w-zhichi",
+    "w-na",
+    "w-yi",
+    "w-dui4"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-020",
+   "hant": "你喜歡打籃球還是看棒球？",
+   "pinyin": "nǐ xǐ huān dǎ lán qiú hái shì kàn bàng qiú ?",
+   "en": "Do you prefer playing basketball or watching baseball?",
+   "words": [
+    "w-ni",
+    "w-xihuan",
+    "w-da3",
+    "w-lanqiu",
+    "w-haishi",
+    "w-kan",
+    "w-bangqiu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-021",
+   "hant": "再玩一次！",
+   "pinyin": "zài wán yī cì !",
+   "en": "Let's play again!",
+   "words": [
+    "w-zai",
+    "w-wan2",
+    "w-yici"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "One more game!"
+   ]
+  },
+  {
+   "id": "s-u51-022",
+   "hant": "來，坐這裡。你會打麻將嗎？",
+   "pinyin": "lái , zuò zhè lǐ . nǐ huì dǎ má jiàng ma ?",
+   "en": "Come, sit here. Can you play mahjong?",
+   "words": [
+    "w-lai",
+    "w-zuo",
+    "w-zheli",
+    "w-ni",
+    "w-hui",
+    "w-da3",
+    "w-majiang",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-023",
+   "hant": "阿嬤，我是新手。你可以教我規則嗎？",
+   "pinyin": "ā mà , wǒ shì xīn shǒu . nǐ kě yǐ jiāo wǒ guī zé ma ?",
+   "en": "Grandma, I'm a beginner. Could you teach me the rules?",
+   "words": [
+    "w-ama",
+    "w-wo",
+    "w-shi",
+    "w-xinshou",
+    "w-ni",
+    "w-keyi",
+    "w-jiao1",
+    "w-guize",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-024",
+   "hant": "很簡單，打一次就會了。",
+   "pinyin": "hěn jiǎn dān , dǎ yī cì jiù huì le .",
+   "en": "It's very simple. Play once and you'll know how.",
+   "words": [
+    "w-hen",
+    "w-jiandan",
+    "w-da3",
+    "w-yici",
+    "w-jiu4",
+    "w-hui",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-025",
+   "hant": "我們賭錢嗎？",
+   "pinyin": "wǒ men dǔ qián ma ?",
+   "en": "Are we playing for money?",
+   "words": [
+    "w-women",
+    "w-duqian",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-026",
+   "hant": "只玩一點，過年嘛！",
+   "pinyin": "zhǐ wán yī diǎn , guò nián ma !",
+   "en": "Only for a little. It's New Year, after all!",
+   "words": [
+    "w-zhi",
+    "w-wan2",
+    "w-yidian",
+    "w-guonian",
+    "w-ma-obviously"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-027",
+   "hant": "碰！胡了！我贏了嗎？",
+   "pinyin": "pèng ! hú le ! wǒ yíng le ma ?",
+   "en": "Pung! Mahjong! Have I won?",
+   "words": [
+    "w-peng",
+    "w-hu",
+    "w-le",
+    "w-wo",
+    "w-ying",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-028",
+   "hant": "哇，新手運氣最好！",
+   "pinyin": "wā , xīn shǒu yùn qì zuì hǎo !",
+   "en": "Wow, beginners have the best luck!",
+   "words": [
+    "w-wa",
+    "w-xinshou",
+    "w-yunqi",
+    "w-zui",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-029",
+   "hant": "今天晚上有棒球比賽，你要不要一起去看？",
+   "pinyin": "jīn tiān wǎn shàng yǒu bàng qiú bǐ sài , nǐ yào bù yào yī qǐ qù kàn ?",
+   "en": "There's a baseball match tonight. Do you want to come and watch?",
+   "words": [
+    "w-jintian",
+    "w-wanshang",
+    "w-you",
+    "w-bangqiu",
+    "w-bisai",
+    "w-ni",
+    "w-yao",
+    "w-bu",
+    "w-yiqi",
+    "w-qu",
+    "w-kan"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-030",
+   "hant": "好啊！可是我不太懂棒球的規則。",
+   "pinyin": "hǎo a ! kě shì wǒ bù tài dǒng bàng qiú de guī zé .",
+   "en": "Sure! But I don't really understand the rules of baseball.",
+   "words": [
+    "w-hao",
+    "w-a",
+    "w-keshi",
+    "w-wo",
+    "w-bu",
+    "w-tai",
+    "w-dong",
+    "w-bangqiu",
+    "w-de",
+    "w-guize"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-031",
+   "hant": "沒關係，我教你。你支持哪一隊？",
+   "pinyin": "méi guān xi , wǒ jiāo nǐ . nǐ zhī chí nǎ yī duì ?",
+   "en": "It doesn't matter, I'll teach you. Which team do you support?",
+   "words": [
+    "w-meiguanxi",
+    "w-wo",
+    "w-jiao1",
+    "w-ni",
+    "w-zhichi",
+    "w-na",
+    "w-yi",
+    "w-dui4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-032",
+   "hant": "我不知道。你支持的那一隊厲害嗎？",
+   "pinyin": "wǒ bù zhī dào . nǐ zhī chí de nà yī duì lì hài ma ?",
+   "en": "I don't know. Is the team you support any good?",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-zhidao",
+    "w-ni",
+    "w-zhichi",
+    "w-de",
+    "w-na4",
+    "w-yi",
+    "w-dui4",
+    "w-lihai",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-033",
+   "hant": "去年差一點就贏了。今年一直輸。",
+   "pinyin": "qù nián chà yī diǎn jiù yíng le . jīn nián yī zhí shū .",
+   "en": "Last year they very nearly won. This year they keep losing.",
+   "words": [
+    "w-qunian",
+    "w-chayidian",
+    "w-jiu4",
+    "w-ying",
+    "w-le",
+    "w-jinnian",
+    "w-yizhi",
+    "w-shu1"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u51-034",
+   "hant": "那我跟你一起支持他們。加油！",
+   "pinyin": "nà wǒ gēn nǐ yī qǐ zhī chí tā men . jiā yóu !",
+   "en": "Then I'll support them with you. Come on!",
+   "words": [
+    "w-na4",
+    "w-wo",
+    "w-gen",
+    "w-ni",
+    "w-yiqi",
+    "w-zhichi",
+    "w-tamen",
+    "w-jiayou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u51-1",
+   "title": "New Year mahjong",
+   "setting": "After the New Year's Eve dinner the table is cleared and the tiles come out.",
+   "lines": [
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u51-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u51-023"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u51-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u51-025"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u51-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u51-027"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u51-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How well does the learner know mahjong?",
+     "options": [
+      "He is an expert",
+      "He is a beginner",
+      "He has played for years"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who wins the hand?",
+     "options": [
+      "Grandma",
+      "The learner",
+      "Nobody"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  },
+  {
+   "id": "d-u51-2",
+   "title": "Tonight's match",
+   "setting": "A friend has a spare ticket.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u51-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u51-030"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u51-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u51-032"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u51-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u51-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How well does the learner know baseball?",
+     "options": [
+      "Very well",
+      "Not very well",
+      "He plays it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How is the friend's team doing this year?",
+     "options": [
+      "They keep winning",
+      "They keep losing",
+      "They have stopped playing"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u51-1",
+   "title": "打 or 玩",
+   "pattern": "打 + mahjong, cards or a ball game / 玩 + game",
+   "explanation": "Games played with the hands take 打: 打麻將, 打牌, 打棒球, 打籃球. Board games and games in general take 玩: 玩桌遊, 玩遊戲.",
+   "examples": [
+    "s-u51-001",
+    "s-u51-003",
+    "s-u51-005",
+    "s-u51-020"
+   ]
+  },
+  {
+   "id": "g-u51-2",
+   "title": "Winning and losing",
+   "pattern": "贏 / 輸 + (給 + person) + amount",
+   "explanation": "贏了 and 輸了 report the result. The amount follows directly: 贏了三百塊. To say who you lost to, add 給: 輸給她.",
+   "examples": [
+    "s-u51-007",
+    "s-u51-008",
+    "s-u51-009"
+   ]
+  },
+  {
+   "id": "g-u51-3",
+   "title": "Nearly, with 差一點",
+   "pattern": "差一點 (就) + verb",
+   "explanation": "差一點 says something almost happened but did not: 差一點就贏了, 差一點遲到. 就 is common before a result you wanted.",
+   "examples": [
+    "s-u51-016",
+    "s-u51-017"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Mahjong at New Year",
+   "body": "Many families play mahjong for hours over the New Year holiday, for small stakes that keep things lively. Taiwan plays with sixteen tiles in each hand. A newcomer who sits down, loses a little and laughs about it will be invited back every year."
+  },
+  {
+   "title": "Baseball",
+   "body": "Baseball is Taiwan's favourite sport, and the national team's games stop the country. Professional matches are noisy and friendly, with a song for every batter and organised cheering all the way through. Going to one needs no knowledge of the rules."
+  },
+  {
+   "title": "Board game cafes",
+   "body": "Board game cafes, where you pay by the hour and staff explain the rules, are a popular way for friends to spend an afternoon. They are also very good, low-pressure Chinese practice."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u51-1",
+   "title": "Taiwan reading: 麻將",
+   "body": "Taiwan says má jiàng with a full falling 將. Mainland speakers say májiang.",
+   "examples": [
+    "w-majiang",
+    "w-yunqi",
+    "w-guize"
+   ]
+  },
+  {
+   "id": "p-u51-2",
+   "title": "yíng and yùn",
+   "body": "贏 yíng ends in ng and rises. 運 yùn has the rounded ü and falls. Winning, 贏, and luck, 運氣, turn up together all the time, so keep the vowels apart.",
+   "examples": [
+    "w-ying",
+    "w-yunqi",
+    "w-yundong"
+   ]
+  }
+ ],
+ "mission": "Ask {partner}'s family to teach you one game they play at New Year, and learn to say when you win.",
+ "family_focus": [
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "father",
+  "older_brother",
+  "younger_brother"
+ ]
+}

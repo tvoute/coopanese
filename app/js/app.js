@@ -1,0 +1,74 @@
+import { html, render, useState, useEffect } from './vendor/preact-htm.js';
+import { getState, update } from './store.js';
+import { loadContent, C } from './content.js';
+import { Icon, nav, useStore } from './ui.js';
+import { audioCtx } from './speech.js';
+import { Onboarding } from './screens/onboarding.js';
+import { Placement } from './screens/placement.js';
+import { Today } from './screens/today.js';
+import { Learn, Unit, UnitCheck, Family } from './screens/learn.js';
+import { Practice, Cards, Speak, Translate, Tones } from './screens/practice.js';
+import { TestHub, LevelTest, ProgressScreen, Settings, applyTheme } from './screens/more.js';
+
+// A setup link (#setup=<base64 json>) carries the speech key so the learner never has to type it.
+function readSetupLink() {
+  const m = location.hash.match(/^#setup=(.+)$/);
+  if (!m) return;
+  try {
+    const d = JSON.parse(atob(decodeURIComponent(m[1])));
+    update(s => { if (d.key) s.settings.azureKey = d.key; if (d.region) s.settings.azureRegion = d.region; if (d.voice) s.settings.voice = d.voice; });
+  } catch (e) { console.warn('bad setup link'); }
+  history.replaceState(null, '', location.pathname + '#/today');
+}
+
+function parseHash() {
+  const raw = location.hash.replace(/^#/, '') || '/today';
+  const [path, qs] = raw.split('?');
+  const query = Object.fromEntries(new URLSearchParams(qs || ''));
+  return { path, parts: path.split('/').filter(Boolean), query };
+}
+
+const TABS = [['/today', 'home', 'Today'], ['/learn', 'book', 'Learn'], ['/practice', 'cards', 'Practice'], ['/progress', 'chart', 'Progress']];
+
+function App() {
+  const st = useStore();
+  const [route, setRoute] = useState(parseHash());
+  const [ready, setReady] = useState(C.ready);
+  useEffect(() => {
+    const on = () => { setRoute(parseHash()); window.scrollTo(0, 0); };
+    window.addEventListener('hashchange', on);
+    loadContent().then(() => setReady(true));
+    const unlock = () => { try { audioCtx(); } catch (e) { /* ignore */ } window.removeEventListener('pointerdown', unlock); };
+    window.addEventListener('pointerdown', unlock);
+    return () => window.removeEventListener('hashchange', on);
+  }, []);
+  if (!ready) return html`<div class="splash"><div class="seal-big" lang="zh-Hant">你好</div></div>`;
+  if (!st.profile.onboarded) return html`<main class="app"><${Onboarding} /></main>`;
+  const [a, b] = route.parts; let view, tabs = false;
+  switch (a) {
+    case 'learn': view = html`<${Learn} />`; tabs = true; break;
+    case 'family': view = html`<${Family} />`; break;
+    case 'unit': view = html`<${Unit} key=${b} id=${b} />`; break;
+    case 'check': view = html`<${UnitCheck} key=${b} id=${b} />`; break;
+    case 'practice': view = html`<${Practice} />`; tabs = true; break;
+    case 'cards': view = html`<${Cards} key=${route.query.unit || 'all'} query=${route.query} />`; break;
+    case 'speak': view = html`<${Speak} query=${route.query} />`; break;
+    case 'translate': view = html`<${Translate} query=${route.query} />`; break;
+    case 'tones': view = html`<${Tones} />`; break;
+    case 'test': view = html`<${TestHub} />`; break;
+    case 'leveltest': view = html`<${LevelTest} key=${b} id=${b} />`; break;
+    case 'placement': view = html`<${Placement} />`; break;
+    case 'progress': view = html`<${ProgressScreen} />`; tabs = true; break;
+    case 'settings': view = html`<${Settings} />`; break;
+    default: view = html`<${Today} />`; tabs = true;
+  }
+  const active = '/' + (a || 'today');
+  return html`<main class=${'app' + (tabs ? ' has-tabs' : '')}>${view}
+    ${tabs && html`<nav class="tabbar" aria-label="Main">${TABS.map(([go, icon, label]) => html`<button class=${active === go ? 'is-on' : ''} aria-current=${active === go ? 'page' : null} onClick=${() => nav(go)}><${Icon} name=${icon} /><span>${label}</span></button>`)}</nav>`}
+  </main>`;
+}
+
+readSetupLink();
+applyTheme(getState().settings.theme);
+render(html`<${App} />`, document.getElementById('root'));
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

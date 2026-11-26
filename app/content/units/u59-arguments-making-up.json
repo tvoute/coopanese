@@ -1,0 +1,1044 @@
+{
+ "id": "u59-arguments-making-up",
+ "level": "level2",
+ "order": 59,
+ "title": "Arguments and making up",
+ "goal": "I can say what upset me, explain a misunderstanding, apologise properly, promise to do better and make peace.",
+ "situation": "family",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-chaojia",
+   "hant": "吵架",
+   "pinyin": "chǎo jià",
+   "en": "to have a row",
+   "pos": "verb",
+   "en_alt": [
+    "to argue",
+    "to quarrel",
+    "an argument"
+   ],
+   "example": "s-u59-001"
+  },
+  {
+   "id": "w-daoqian",
+   "hant": "道歉",
+   "pinyin": "dào qiàn",
+   "en": "to apologise",
+   "pos": "verb",
+   "en_alt": [
+    "to say sorry",
+    "apology"
+   ],
+   "example": "s-u59-008"
+  },
+  {
+   "id": "w-yuanliang",
+   "hant": "原諒",
+   "pinyin": "yuán liàng",
+   "en": "to forgive",
+   "pos": "verb",
+   "en_alt": [
+    "forgiveness"
+   ],
+   "hans": "原谅",
+   "example": "s-u59-009"
+  },
+  {
+   "id": "w-wuhui",
+   "hant": "誤會",
+   "pinyin": "wù huì",
+   "en": "misunderstanding, to get the wrong idea",
+   "pos": "noun",
+   "en_alt": [
+    "to misunderstand",
+    "misunderstanding"
+   ],
+   "hans": "误会",
+   "example": "s-u59-010"
+  },
+  {
+   "id": "w-guyi",
+   "hant": "故意",
+   "pinyin": "gù yì",
+   "en": "on purpose",
+   "pos": "adv",
+   "en_alt": [
+    "deliberately",
+    "intentionally"
+   ],
+   "example": "s-u59-005"
+  },
+  {
+   "id": "w-jieshi",
+   "hant": "解釋",
+   "pinyin": "jiě shì",
+   "en": "to explain",
+   "pos": "verb",
+   "en_alt": [
+    "explanation"
+   ],
+   "hans": "解释",
+   "example": "s-u59-011"
+  },
+  {
+   "id": "w-lengjing",
+   "hant": "冷靜",
+   "pinyin": "lěng jìng",
+   "en": "calm, to calm down",
+   "pos": "adj",
+   "en_alt": [
+    "to calm down",
+    "cool-headed"
+   ],
+   "hans": "冷静",
+   "example": "s-u59-012"
+  },
+  {
+   "id": "w-taidu",
+   "hant": "態度",
+   "pinyin": "tài dù",
+   "en": "attitude",
+   "pos": "noun",
+   "en_alt": [
+    "manner",
+    "tone"
+   ],
+   "hans": "态度",
+   "example": "s-u59-013"
+  },
+  {
+   "id": "w-goutong",
+   "hant": "溝通",
+   "pinyin": "gōu tōng",
+   "en": "to communicate",
+   "pos": "verb",
+   "en_alt": [
+    "to talk things through",
+    "communication"
+   ],
+   "hans": "沟通",
+   "example": "s-u59-014"
+  },
+  {
+   "id": "w-guai4",
+   "hant": "怪",
+   "pinyin": "guài",
+   "en": "to blame",
+   "pos": "verb",
+   "example": "s-u59-007"
+  },
+  {
+   "id": "w-shangxin",
+   "hant": "傷心",
+   "pinyin": "shāng xīn",
+   "en": "hurt, heartbroken",
+   "pos": "adj",
+   "en_alt": [
+    "sad",
+    "upset",
+    "heartbroken"
+   ],
+   "hans": "伤心",
+   "example": "s-u59-015"
+  },
+  {
+   "id": "w-hehao",
+   "hant": "和好",
+   "pinyin": "hé hǎo",
+   "en": "to make up",
+   "pos": "verb",
+   "en_alt": [
+    "to make peace",
+    "to be friends again"
+   ],
+   "example": "s-u59-020"
+  },
+  {
+   "id": "w-suanle",
+   "hant": "算了",
+   "pinyin": "suàn le",
+   "en": "forget it",
+   "pos": "phrase",
+   "en_alt": [
+    "never mind",
+    "let it go",
+    "drop it"
+   ],
+   "example": "s-u59-016"
+  },
+  {
+   "id": "w-daodi",
+   "hant": "到底",
+   "pinyin": "dào dǐ",
+   "en": "on earth, in the end",
+   "pos": "adv",
+   "en_alt": [
+    "exactly",
+    "after all"
+   ],
+   "example": "s-u59-002"
+  },
+  {
+   "id": "w-zongshi",
+   "hant": "總是",
+   "pinyin": "zǒng shì",
+   "en": "always",
+   "pos": "adv",
+   "en_alt": [
+    "all the time",
+    "invariably"
+   ],
+   "hans": "总是",
+   "example": "s-u59-003"
+  },
+  {
+   "id": "w-conglai",
+   "hant": "從來",
+   "pinyin": "cóng lái",
+   "en": "ever (with 不 or 沒: never)",
+   "pos": "adv",
+   "en_alt": [
+    "never",
+    "at any time"
+   ],
+   "hans": "从来",
+   "example": "s-u59-004"
+  },
+  {
+   "id": "w-baozheng",
+   "hant": "保證",
+   "pinyin": "bǎo zhèng",
+   "en": "to promise, to guarantee",
+   "pos": "verb",
+   "en_alt": [
+    "to promise",
+    "guarantee"
+   ],
+   "hans": "保证",
+   "example": "s-u59-018"
+  },
+  {
+   "id": "w-li-heed",
+   "hant": "理",
+   "pinyin": "lǐ",
+   "en": "to pay attention to",
+   "pos": "verb",
+   "en_alt": [
+    "to take notice of",
+    "to speak to"
+   ],
+   "note": "Nearly always negative: 不理我 means 'ignores me' or 'won't speak to me'.",
+   "example": "s-u59-017"
+  },
+  {
+   "id": "w-jiejue",
+   "hant": "解決",
+   "pinyin": "jiě jué",
+   "en": "to solve, to sort out",
+   "pos": "verb",
+   "en_alt": [
+    "to resolve",
+    "solution"
+   ],
+   "hans": "解决",
+   "example": "s-u59-020"
+  },
+  {
+   "id": "w-zaihu",
+   "hant": "在乎",
+   "pinyin": "zài hū",
+   "en": "to care about",
+   "pos": "verb",
+   "en_alt": [
+    "to mind",
+    "to care"
+   ],
+   "example": "s-u59-019"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u59-001",
+   "hant": "我們昨天吵架了。",
+   "pinyin": "wǒ men zuó tiān chǎo jià le .",
+   "en": "We had a row yesterday.",
+   "words": [
+    "w-women",
+    "w-zuotian",
+    "w-chaojia",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We argued yesterday."
+   ]
+  },
+  {
+   "id": "s-u59-002",
+   "hant": "你到底怎麼了？",
+   "pinyin": "nǐ dào dǐ zěn me le ?",
+   "en": "What on earth is the matter with you?",
+   "words": [
+    "w-ni",
+    "w-daodi",
+    "w-zenme",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What exactly is wrong?"
+   ]
+  },
+  {
+   "id": "s-u59-003",
+   "hant": "你總是遲到。",
+   "pinyin": "nǐ zǒng shì chí dào .",
+   "en": "You're always late.",
+   "words": [
+    "w-ni",
+    "w-zongshi",
+    "w-chidao"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-004",
+   "hant": "我從來沒有忘記過你的生日。",
+   "pinyin": "wǒ cóng lái méi yǒu wàng jì guò nǐ de shēng rì .",
+   "en": "I have never once forgotten your birthday.",
+   "words": [
+    "w-wo",
+    "w-conglai",
+    "w-meiyou",
+    "w-wangji",
+    "w-guo4",
+    "w-ni",
+    "w-de",
+    "w-shengri"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-005",
+   "hant": "對不起，我不是故意的。",
+   "pinyin": "duì bù qǐ , wǒ bù shì gù yì de .",
+   "en": "I'm sorry, I didn't mean to.",
+   "words": [
+    "w-duibuqi",
+    "w-wo",
+    "w-bu",
+    "w-shi",
+    "w-guyi",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Sorry, it wasn't on purpose."
+   ]
+  },
+  {
+   "id": "s-u59-006",
+   "hant": "都是我的錯。",
+   "pinyin": "dōu shì wǒ de cuò .",
+   "en": "It's all my fault.",
+   "words": [
+    "w-dou",
+    "w-shi",
+    "w-wo",
+    "w-de",
+    "w-cuo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-007",
+   "hant": "不要怪他，是我不好。",
+   "pinyin": "bù yào guài tā , shì wǒ bù hǎo .",
+   "en": "Don't blame him. It was my fault.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-guai4",
+    "w-ta",
+    "w-shi",
+    "w-wo",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-008",
+   "hant": "我跟你道歉。",
+   "pinyin": "wǒ gēn nǐ dào qiàn .",
+   "en": "I apologise to you.",
+   "words": [
+    "w-wo",
+    "w-gen",
+    "w-ni",
+    "w-daoqian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I owe you an apology."
+   ]
+  },
+  {
+   "id": "s-u59-009",
+   "hant": "你可以原諒我嗎？",
+   "pinyin": "nǐ kě yǐ yuán liàng wǒ ma ?",
+   "en": "Can you forgive me?",
+   "words": [
+    "w-ni",
+    "w-keyi",
+    "w-yuanliang",
+    "w-wo",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-010",
+   "hant": "這是一個誤會。",
+   "pinyin": "zhè shì yī ge wù huì .",
+   "en": "This is a misunderstanding.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-yi",
+    "w-ge",
+    "w-wuhui"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-011",
+   "hant": "你聽我解釋。",
+   "pinyin": "nǐ tīng wǒ jiě shì .",
+   "en": "Let me explain.",
+   "words": [
+    "w-ni",
+    "w-ting",
+    "w-wo",
+    "w-jieshi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Hear me out."
+   ]
+  },
+  {
+   "id": "s-u59-012",
+   "hant": "我們都冷靜一下。",
+   "pinyin": "wǒ men dōu lěng jìng yī xià .",
+   "en": "Let's both calm down.",
+   "words": [
+    "w-women",
+    "w-dou",
+    "w-lengjing",
+    "w-yixia"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-013",
+   "hant": "你這是什麼態度？",
+   "pinyin": "nǐ zhè shì shén me tài dù ?",
+   "en": "What kind of attitude is that?",
+   "words": [
+    "w-ni",
+    "w-zhe",
+    "w-shi",
+    "w-shenme",
+    "w-taidu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-014",
+   "hant": "我們需要好好溝通。",
+   "pinyin": "wǒ men xū yào hǎo hǎo gōu tōng .",
+   "en": "We need to talk this through properly.",
+   "words": [
+    "w-women",
+    "w-xuyao",
+    "w-haohao",
+    "w-goutong"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-015",
+   "hant": "你這樣說，我很傷心。",
+   "pinyin": "nǐ zhè yàng shuō , wǒ hěn shāng xīn .",
+   "en": "It hurts me when you talk like that.",
+   "words": [
+    "w-ni",
+    "w-zheyang",
+    "w-shuo",
+    "w-wo",
+    "w-hen",
+    "w-shangxin"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-016",
+   "hant": "算了，不說了。",
+   "pinyin": "suàn le , bù shuō le .",
+   "en": "Forget it, let's drop it.",
+   "words": [
+    "w-suanle",
+    "w-bu",
+    "w-shuo",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-017",
+   "hant": "她生氣了，都不理我。",
+   "pinyin": "tā shēng qì le , dōu bù lǐ wǒ .",
+   "en": "She's angry and won't speak to me.",
+   "words": [
+    "w-ta-she",
+    "w-shengqi",
+    "w-le",
+    "w-dou",
+    "w-bu",
+    "w-li-heed",
+    "w-wo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-018",
+   "hant": "我保證，我再也不遲到了。",
+   "pinyin": "wǒ bǎo zhèng , wǒ zài yě bù chí dào le .",
+   "en": "I promise I'll never be late again.",
+   "words": [
+    "w-wo",
+    "w-baozheng",
+    "w-zai",
+    "w-ye",
+    "w-bu",
+    "w-chidao",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-019",
+   "hant": "我生氣是因為我在乎你。",
+   "pinyin": "wǒ shēng qì shì yīn wèi wǒ zài hū nǐ .",
+   "en": "I'm angry because I care about you.",
+   "words": [
+    "w-wo",
+    "w-shengqi",
+    "w-shi",
+    "w-yinwei",
+    "w-zaihu",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-020",
+   "hant": "問題解決了，我們和好了。",
+   "pinyin": "wèn tí jiě jué le , wǒ men hé hǎo le .",
+   "en": "The problem is sorted out and we've made up.",
+   "words": [
+    "w-wenti",
+    "w-jiejue",
+    "w-le",
+    "w-women",
+    "w-hehao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-021",
+   "hant": "你又遲到了！我等了一個小時。",
+   "pinyin": "nǐ yòu chí dào le ! wǒ děng le yī ge xiǎo shí .",
+   "en": "You're late again! I've been waiting for an hour.",
+   "words": [
+    "w-ni",
+    "w-you4",
+    "w-chidao",
+    "w-le",
+    "w-wo",
+    "w-deng",
+    "w-yi",
+    "w-ge",
+    "w-xiaoshi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-022",
+   "hant": "對不起，我不是故意的。我突然要加班。",
+   "pinyin": "duì bù qǐ , wǒ bù shì gù yì de . wǒ tú rán yào jiā bān .",
+   "en": "I'm sorry, I didn't mean to be. I suddenly had to work late.",
+   "words": [
+    "w-duibuqi",
+    "w-wo",
+    "w-bu",
+    "w-shi",
+    "w-guyi",
+    "w-de",
+    "w-turan",
+    "w-yao",
+    "w-jiaban"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-023",
+   "hant": "你總是這樣。你到底在不在乎我？",
+   "pinyin": "nǐ zǒng shì zhè yàng . nǐ dào dǐ zài bù zài hū wǒ ?",
+   "en": "You're always like this. Do you care about me or not?",
+   "words": [
+    "w-ni",
+    "w-zongshi",
+    "w-zheyang",
+    "w-daodi",
+    "w-zai4",
+    "w-bu",
+    "w-zaihu",
+    "w-wo"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-024",
+   "hant": "當然在乎！你聽我解釋，我真的沒有辦法先告訴你。",
+   "pinyin": "dāng rán zài hū ! nǐ tīng wǒ jiě shì , wǒ zhēn de méi yǒu bàn fǎ xiān gào sù nǐ .",
+   "en": "Of course I do! Let me explain. I really had no way of telling you beforehand.",
+   "words": [
+    "w-dangran",
+    "w-zaihu",
+    "w-ni",
+    "w-ting",
+    "w-wo",
+    "w-jieshi",
+    "w-zhende",
+    "w-meiyou",
+    "w-banfa",
+    "w-xian",
+    "w-gaosu"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-025",
+   "hant": "算了，我不想聽。",
+   "pinyin": "suàn le , wǒ bù xiǎng tīng .",
+   "en": "Forget it, I don't want to hear it.",
+   "words": [
+    "w-suanle",
+    "w-wo",
+    "w-bu",
+    "w-xiang",
+    "w-ting"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-026",
+   "hant": "都是我的錯。我保證再也不遲到了。你可以原諒我嗎？",
+   "pinyin": "dōu shì wǒ de cuò . wǒ bǎo zhèng zài yě bù chí dào le . nǐ kě yǐ yuán liàng wǒ ma ?",
+   "en": "It's all my fault. I promise I'll never be late again. Can you forgive me?",
+   "words": [
+    "w-dou",
+    "w-shi",
+    "w-wo",
+    "w-de",
+    "w-cuo",
+    "w-baozheng",
+    "w-zai",
+    "w-ye",
+    "w-bu",
+    "w-chidao",
+    "w-le",
+    "w-ni",
+    "w-keyi",
+    "w-yuanliang",
+    "w-ma"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-027",
+   "hant": "好啦，原諒你。下次再遲到，你請我吃一個月的晚餐！",
+   "pinyin": "hǎo la , yuán liàng nǐ . xià cì zài chí dào , nǐ qǐng wǒ chī yī ge yuè de wǎn cān !",
+   "en": "Oh, all right, you're forgiven. If you're late again, you're buying me dinner for a month!",
+   "words": [
+    "w-hao",
+    "w-la0",
+    "w-yuanliang",
+    "w-ni",
+    "w-xiaci",
+    "w-zai",
+    "w-chidao",
+    "w-qing",
+    "w-wo",
+    "w-chi",
+    "w-yi",
+    "w-ge",
+    "w-yue",
+    "w-de",
+    "w-wancan"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u59-028",
+   "hant": "我媽媽有一點傷心。她覺得你不喜歡她煮的菜。",
+   "pinyin": "wǒ mā ma yǒu yī diǎn shāng xīn . tā jué de nǐ bù xǐ huān tā zhǔ de cài .",
+   "en": "My mum is a bit hurt. She thinks you don't like her cooking.",
+   "words": [
+    "w-wo",
+    "w-mama",
+    "w-you",
+    "w-yidian",
+    "w-shangxin",
+    "w-ta-she",
+    "w-juede",
+    "w-ni",
+    "w-bu",
+    "w-xihuan",
+    "w-zhu3",
+    "w-de",
+    "w-cai"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-029",
+   "hant": "什麼？這是誤會！我只是吃不下了。",
+   "pinyin": "shén me ? zhè shì wù huì ! wǒ zhǐ shì chī bù xià le .",
+   "en": "What? That's a misunderstanding! I just couldn't eat any more.",
+   "words": [
+    "w-shenme",
+    "w-zhe",
+    "w-shi",
+    "w-wuhui",
+    "w-wo",
+    "w-zhi",
+    "w-chi",
+    "w-bu",
+    "w-xia",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-030",
+   "hant": "你說不要了，聽起來態度不太好。",
+   "pinyin": "nǐ shuō bù yào le , tīng qǐ lái tài dù bù tài hǎo .",
+   "en": "You said you didn't want any more, and it sounded rather rude.",
+   "words": [
+    "w-ni",
+    "w-shuo",
+    "w-bu",
+    "w-yao",
+    "w-le",
+    "w-ting",
+    "w-qilai",
+    "w-taidu",
+    "w-tai",
+    "w-hao"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-031",
+   "hant": "我不是故意的。我去跟她道歉。",
+   "pinyin": "wǒ bù shì gù yì de . wǒ qù gēn tā dào qiàn .",
+   "en": "I didn't mean it that way. I'll go and apologise to her.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-shi",
+    "w-guyi",
+    "w-de",
+    "w-qu",
+    "w-gen",
+    "w-ta-she",
+    "w-daoqian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u59-032",
+   "hant": "伯母，對不起，我的中文不好，說錯話了。你煮的菜我最喜歡。",
+   "pinyin": "bó mǔ , duì bù qǐ , wǒ de zhōng wén bù hǎo , shuō cuò huà le . nǐ zhǔ de cài wǒ zuì xǐ huān .",
+   "en": "Auntie, I'm sorry. My Chinese isn't good and I said the wrong thing. I love your cooking more than anything.",
+   "words": [
+    "w-bomu",
+    "w-duibuqi",
+    "w-wo",
+    "w-de",
+    "w-zhongwen",
+    "w-bu",
+    "w-hao",
+    "w-shuo",
+    "w-cuo",
+    "w-hua4",
+    "w-le",
+    "w-ni",
+    "w-zhu3",
+    "w-cai",
+    "w-zui",
+    "w-xihuan"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u59-033",
+   "hant": "沒關係，沒關係！是我誤會了。來，再吃一點。",
+   "pinyin": "méi guān xi , méi guān xi ! shì wǒ wù huì le . lái , zài chī yī diǎn .",
+   "en": "It's all right, it's all right! I got the wrong idea. Come, have a little more.",
+   "words": [
+    "w-meiguanxi",
+    "w-shi",
+    "w-wo",
+    "w-wuhui",
+    "w-le",
+    "w-lai",
+    "w-zai",
+    "w-chi",
+    "w-yidian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u59-1",
+   "title": "Late again",
+   "setting": "{partner} has been waiting outside the restaurant for an hour.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u59-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u59-022"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u59-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u59-024"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u59-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u59-026"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u59-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was the learner late?",
+     "options": [
+      "He overslept",
+      "He had to work late",
+      "He got lost"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens if he is late again?",
+     "options": [
+      "She will leave",
+      "He buys dinner for a month",
+      "Nothing"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u59-2",
+   "title": "A misunderstanding",
+   "setting": "After Sunday lunch at her parents' home, {partner} takes you aside.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u59-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u59-029"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u59-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u59-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u59-032"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u59-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is her mother hurt?",
+     "options": [
+      "He arrived late",
+      "She thinks he dislikes her food",
+      "He forgot her birthday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What had he really meant?",
+     "options": [
+      "He was full",
+      "He was in a hurry",
+      "He does not eat meat"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u59-1",
+   "title": "Pressing for an answer, with 到底",
+   "pattern": "subject + 到底 + question",
+   "explanation": "到底 goes before the question part and shows you want a straight answer at last: 你到底怎麼了？ 你到底在不在乎我？ It cannot be used in a question that ends in 嗎.",
+   "examples": [
+    "s-u59-002",
+    "s-u59-023"
+   ]
+  },
+  {
+   "id": "g-u59-2",
+   "title": "Always and never",
+   "pattern": "總是 + verb ・ 從來不 + verb ・ 從來沒 (有) + verb + 過",
+   "explanation": "總是 is 'always' as a habit, often a complaint: 你總是遲到. 從來不 is 'never' as a habit: 他從來不生氣. 從來沒有 … 過 is 'never once' up to now: 我從來沒有忘記過你的生日.",
+   "examples": [
+    "s-u59-003",
+    "s-u59-004"
+   ]
+  },
+  {
+   "id": "g-u59-3",
+   "title": "I didn't mean to",
+   "pattern": "不是故意的",
+   "explanation": "是 … 的 frames how or why something was done. 我不是故意的 says the act happened but the intent was not there. Its opposite, 你是故意的！, is an accusation.",
+   "examples": [
+    "s-u59-005",
+    "s-u59-031"
+   ]
+  },
+  {
+   "id": "g-u59-4",
+   "title": "Never again, with 再也不 … 了",
+   "pattern": "再也不 + verb + 了",
+   "explanation": "再也不 … 了 promises that something stops for good from this moment: 我再也不遲到了. It is much stronger than 不 … 了.",
+   "examples": [
+    "s-u59-018",
+    "s-u59-026"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Arguing quietly",
+   "body": "Open confrontation is avoided where possible, above all with elders. Displeasure tends to show as silence, as in 不理你, or it travels through a go-between. If her mother is upset with you, you will probably hear it from {partner} first, and the way back is through her as well."
+  },
+  {
+   "title": "Turning down food",
+   "body": "A bare 不要 or 不要了 can sound like rejecting the cook. Praise first, then say you are full: 很好吃，可是我真的吃不下了. Accepting one more small spoonful ends the matter kindly."
+  },
+  {
+   "title": "Making up",
+   "body": "An apology is often completed with an action: a favourite drink, a plate of cut fruit or a small errand done without being asked. On the other side, 好啦 is the signal that peace has been made, even when it sounds grudging."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u59-1",
+   "title": "Tones in 道歉 and 原諒",
+   "body": "道歉 dào qiàn falls twice and sounds firm. 原諒 yuán liàng rises and then falls, like a question that receives its answer.",
+   "examples": [
+    "w-daoqian",
+    "w-yuanliang",
+    "w-wuhui"
+   ]
+  },
+  {
+   "id": "p-u59-2",
+   "title": "z and c: 總是 and 從來",
+   "body": "總 zǒng begins with z, like the 'ds' in 'kids'. 從 cóng begins with c, like the 'ts' in 'cats' with a puff of air. 'Always' and 'never' depend on that puff.",
+   "examples": [
+    "w-zongshi",
+    "w-conglai",
+    "w-zaihu"
+   ]
+  }
+ ],
+ "mission": "Next time you and {partner} disagree about something small, try saying one sentence of it in Chinese. Then ask her how a Taiwanese couple would make up.",
+ "family_focus": [
+  "partner",
+  "mother"
+ ]
+}

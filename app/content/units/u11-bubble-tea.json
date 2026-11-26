@@ -1,0 +1,924 @@
+{
+ "id": "u11-bubble-tea",
+ "level": "novice2",
+ "order": 11,
+ "title": "Ordering bubble tea",
+ "goal": "I can order a drink with the size, sugar and ice I want.",
+ "situation": "food",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-zhenzhunaicha",
+   "hant": "珍珠奶茶",
+   "pinyin": "zhēn zhū nǎi chá",
+   "en": "bubble tea",
+   "pos": "noun",
+   "en_alt": [
+    "boba tea",
+    "pearl milk tea",
+    "boba"
+   ],
+   "note": "Invented in Taiwan in the 1980s. The 珍珠 are the chewy tapioca pearls.",
+   "example": "s-u11-001"
+  },
+  {
+   "id": "w-naicha",
+   "hant": "奶茶",
+   "pinyin": "nǎi chá",
+   "en": "milk tea",
+   "pos": "noun",
+   "example": "s-u11-015"
+  },
+  {
+   "id": "w-hongcha",
+   "hant": "紅茶",
+   "pinyin": "hóng chá",
+   "en": "black tea",
+   "pos": "noun",
+   "note": "Literally 'red tea', named for the colour of the drink and not the leaf.",
+   "hans": "红茶",
+   "example": "s-u11-015"
+  },
+  {
+   "id": "w-lvcha",
+   "hant": "綠茶",
+   "pinyin": "lǜ chá",
+   "en": "green tea",
+   "pos": "noun",
+   "hans": "绿茶",
+   "example": "s-u11-007"
+  },
+  {
+   "id": "w-da",
+   "hant": "大",
+   "pinyin": "dà",
+   "en": "big, large",
+   "pos": "adj",
+   "en_alt": [
+    "big",
+    "large"
+   ],
+   "example": "s-u11-002"
+  },
+  {
+   "id": "w-zhong",
+   "hant": "中",
+   "pinyin": "zhōng",
+   "en": "medium, middle",
+   "pos": "adj",
+   "en_alt": [
+    "medium",
+    "middle"
+   ],
+   "example": "s-u11-002"
+  },
+  {
+   "id": "w-xiao",
+   "hant": "小",
+   "pinyin": "xiǎo",
+   "en": "small",
+   "pos": "adj",
+   "en_alt": [
+    "little"
+   ],
+   "example": "s-u11-015"
+  },
+  {
+   "id": "w-tian2",
+   "hant": "甜",
+   "pinyin": "tián",
+   "en": "sweet",
+   "pos": "adj",
+   "example": "s-u11-013"
+  },
+  {
+   "id": "w-tiandu",
+   "hant": "甜度",
+   "pinyin": "tián dù",
+   "en": "sweetness level",
+   "pos": "noun",
+   "en_alt": [
+    "sweetness",
+    "sugar level"
+   ],
+   "example": "s-u11-004"
+  },
+  {
+   "id": "w-tang",
+   "hant": "糖",
+   "pinyin": "táng",
+   "en": "sugar",
+   "pos": "noun",
+   "example": "s-u11-005"
+  },
+  {
+   "id": "w-bing",
+   "hant": "冰",
+   "pinyin": "bīng",
+   "en": "ice, iced",
+   "pos": "noun",
+   "en_alt": [
+    "ice",
+    "iced",
+    "cold"
+   ],
+   "example": "s-u11-005"
+  },
+  {
+   "id": "w-bingkuai",
+   "hant": "冰塊",
+   "pinyin": "bīng kuài",
+   "en": "ice cubes, ice level",
+   "pos": "noun",
+   "en_alt": [
+    "ice",
+    "ice cubes"
+   ],
+   "hans": "冰块",
+   "example": "s-u11-004"
+  },
+  {
+   "id": "w-re",
+   "hant": "熱",
+   "pinyin": "rè",
+   "en": "hot",
+   "pos": "adj",
+   "hans": "热",
+   "example": "s-u11-011"
+  },
+  {
+   "id": "w-zhengchang",
+   "hant": "正常",
+   "pinyin": "zhèng cháng",
+   "en": "regular, normal",
+   "pos": "adj",
+   "en_alt": [
+    "regular",
+    "normal"
+   ],
+   "note": "On a drink order it means the standard full amount of sugar or ice.",
+   "example": "s-u11-008"
+  },
+  {
+   "id": "w-shao",
+   "hant": "少",
+   "pinyin": "shǎo",
+   "en": "less, few",
+   "pos": "adj",
+   "en_alt": [
+    "less",
+    "few",
+    "little"
+   ],
+   "example": "s-u11-005"
+  },
+  {
+   "id": "w-wei",
+   "hant": "微",
+   "pinyin": "wéi",
+   "en": "slight, a touch of",
+   "pos": "adj",
+   "en_alt": [
+    "slight",
+    "light"
+   ],
+   "note": "微糖 is about 30 percent sugar. Taiwan reads this character wéi and the mainland reads it wēi.",
+   "example": "s-u11-006"
+  },
+  {
+   "id": "w-wutang",
+   "hant": "無糖",
+   "pinyin": "wú táng",
+   "en": "no sugar",
+   "pos": "phrase",
+   "en_alt": [
+    "sugar-free",
+    "unsweetened"
+   ],
+   "hans": "无糖",
+   "example": "s-u11-007"
+  },
+  {
+   "id": "w-qubing",
+   "hant": "去冰",
+   "pinyin": "qù bīng",
+   "en": "no ice",
+   "pos": "phrase",
+   "en_alt": [
+    "without ice"
+   ],
+   "example": "s-u11-006"
+  },
+  {
+   "id": "w-neiyong",
+   "hant": "內用",
+   "pinyin": "nèi yòng",
+   "en": "for here, eat in",
+   "pos": "phrase",
+   "en_alt": [
+    "for here",
+    "eat in",
+    "dine in"
+   ],
+   "hans": "内用",
+   "example": "s-u11-009"
+  },
+  {
+   "id": "w-waidai",
+   "hant": "外帶",
+   "pinyin": "wài dài",
+   "en": "to go, takeaway",
+   "pos": "phrase",
+   "en_alt": [
+    "to go",
+    "takeaway",
+    "take out"
+   ],
+   "hans": "外带",
+   "example": "s-u11-009"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u11-001",
+   "hant": "我要一杯珍珠奶茶。",
+   "pinyin": "wǒ yào yī bēi zhēn zhū nǎi chá .",
+   "en": "I'd like a bubble tea.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-yi",
+    "w-bei",
+    "w-zhenzhunaicha"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want one bubble tea.",
+    "One bubble tea, please.",
+    "I'd like a cup of bubble tea."
+   ]
+  },
+  {
+   "id": "s-u11-002",
+   "hant": "大杯還是中杯？",
+   "pinyin": "dà bēi hái shì zhōng bēi ?",
+   "en": "Large or medium?",
+   "words": [
+    "w-da",
+    "w-bei",
+    "w-haishi",
+    "w-zhong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "A large or a medium?"
+   ]
+  },
+  {
+   "id": "s-u11-003",
+   "hant": "我要大杯的。",
+   "pinyin": "wǒ yào dà bēi de .",
+   "en": "I want a large one.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-da",
+    "w-bei",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like a large.",
+    "A large one, please."
+   ],
+   "hant_alt": [
+    "大杯的。"
+   ]
+  },
+  {
+   "id": "s-u11-004",
+   "hant": "甜度冰塊呢？",
+   "pinyin": "tián dù bīng kuài ne ?",
+   "en": "What about sugar and ice?",
+   "words": [
+    "w-tiandu",
+    "w-bingkuai",
+    "w-ne"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "How about the sweetness and ice?",
+    "Sugar and ice level?"
+   ]
+  },
+  {
+   "id": "s-u11-005",
+   "hant": "半糖少冰。",
+   "pinyin": "bàn táng shǎo bīng .",
+   "en": "Half sugar, less ice.",
+   "words": [
+    "w-ban",
+    "w-tang",
+    "w-shao",
+    "w-bing"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Half sugar and less ice."
+   ]
+  },
+  {
+   "id": "s-u11-006",
+   "hant": "微糖去冰。",
+   "pinyin": "wéi táng qù bīng .",
+   "en": "Light sugar, no ice.",
+   "words": [
+    "w-wei",
+    "w-tang",
+    "w-qubing"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "A little sugar, no ice.",
+    "Slight sugar, no ice."
+   ]
+  },
+  {
+   "id": "s-u11-007",
+   "hant": "我要無糖的綠茶。",
+   "pinyin": "wǒ yào wú táng de lǜ chá .",
+   "en": "I want an unsweetened green tea.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-wutang",
+    "w-de",
+    "w-lvcha"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like a green tea with no sugar.",
+    "A sugar-free green tea, please."
+   ]
+  },
+  {
+   "id": "s-u11-008",
+   "hant": "甜度正常，冰塊也正常。",
+   "pinyin": "tián dù zhèng cháng , bīng kuài yě zhèng cháng .",
+   "en": "Regular sugar and regular ice.",
+   "words": [
+    "w-tiandu",
+    "w-zhengchang",
+    "w-bingkuai",
+    "w-ye"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Normal sweetness, normal ice too."
+   ]
+  },
+  {
+   "id": "s-u11-009",
+   "hant": "內用還是外帶？",
+   "pinyin": "nèi yòng hái shì wài dài ?",
+   "en": "For here or to go?",
+   "words": [
+    "w-neiyong",
+    "w-haishi",
+    "w-waidai"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Eat in or takeaway?",
+    "Is that for here or to go?"
+   ]
+  },
+  {
+   "id": "s-u11-010",
+   "hant": "外帶，謝謝。",
+   "pinyin": "wài dài , xiè xie .",
+   "en": "To go, thanks.",
+   "words": [
+    "w-waidai",
+    "w-xiexie"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Takeaway, thank you.",
+    "To go, please."
+   ]
+  },
+  {
+   "id": "s-u11-011",
+   "hant": "你要冰的還是熱的？",
+   "pinyin": "nǐ yào bīng de hái shì rè de ?",
+   "en": "Do you want it iced or hot?",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-bing",
+    "w-de",
+    "w-haishi",
+    "w-re"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Iced or hot?",
+    "Would you like a cold one or a hot one?"
+   ]
+  },
+  {
+   "id": "s-u11-012",
+   "hant": "我要熱的。",
+   "pinyin": "wǒ yào rè de .",
+   "en": "I want a hot one.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-re",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like it hot.",
+    "Hot, please."
+   ]
+  },
+  {
+   "id": "s-u11-013",
+   "hant": "這杯太甜了。",
+   "pinyin": "zhè bēi tài tián le .",
+   "en": "This one is too sweet.",
+   "words": [
+    "w-zhe",
+    "w-bei",
+    "w-tai",
+    "w-tian2",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This cup is too sweet.",
+    "This drink is too sweet."
+   ]
+  },
+  {
+   "id": "s-u11-014",
+   "hant": "我不喜歡太甜的。",
+   "pinyin": "wǒ bù xǐ huān tài tián de .",
+   "en": "I don't like it too sweet.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-xihuan",
+    "w-tai",
+    "w-tian2",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I don't like things that are too sweet."
+   ]
+  },
+  {
+   "id": "s-u11-015",
+   "hant": "一杯大杯紅茶，兩杯小杯奶茶。",
+   "pinyin": "yī bēi dà bēi hóng chá , liǎng bēi xiǎo bēi nǎi chá .",
+   "en": "One large black tea and two small milk teas.",
+   "words": [
+    "w-yi",
+    "w-bei",
+    "w-da",
+    "w-hongcha",
+    "w-liang",
+    "w-xiao",
+    "w-naicha"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "A large black tea and two small milk teas."
+   ]
+  },
+  {
+   "id": "s-u11-016",
+   "hant": "今天很熱，我想喝冰的。",
+   "pinyin": "jīn tiān hěn rè , wǒ xiǎng hē bīng de .",
+   "en": "It's hot today, so I'd like something iced.",
+   "words": [
+    "w-jintian",
+    "w-hen",
+    "w-re",
+    "w-wo",
+    "w-xiang",
+    "w-he",
+    "w-bing",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's very hot today. I want a cold drink.",
+    "Today is hot, I'd like an iced one."
+   ]
+  },
+  {
+   "id": "s-u11-017",
+   "hant": "{partner}喜歡喝微糖的奶茶。",
+   "pinyin": "{partner} xǐ huān hē wéi táng de nǎi chá .",
+   "en": "{partner} likes milk tea with light sugar.",
+   "words": [
+    "w-xihuan",
+    "w-he",
+    "w-wei",
+    "w-tang",
+    "w-de",
+    "w-naicha"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "{partner} likes light-sugar milk tea."
+   ]
+  },
+  {
+   "id": "s-u11-018",
+   "hant": "台灣的珍珠奶茶很好喝！",
+   "pinyin": "tái wān de zhēn zhū nǎi chá hěn hǎo hē !",
+   "en": "Taiwanese bubble tea is so good!",
+   "words": [
+    "w-taiwan",
+    "w-de",
+    "w-zhenzhunaicha",
+    "w-hen",
+    "w-haohe"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Bubble tea in Taiwan is delicious!"
+   ]
+  },
+  {
+   "id": "s-u11-019",
+   "hant": "我的是五十八號。",
+   "pinyin": "wǒ de shì wǔ shí bā hào .",
+   "en": "Mine is number fifty-eight.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-shi",
+    "w-wu",
+    "w-shi2",
+    "w-ba",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm number 58.",
+    "My number is 58."
+   ]
+  },
+  {
+   "id": "s-u11-020",
+   "hant": "小杯的多少錢？",
+   "pinyin": "xiǎo bēi de duō shǎo qián ?",
+   "en": "How much is a small one?",
+   "words": [
+    "w-xiao",
+    "w-bei",
+    "w-de",
+    "w-duoshao",
+    "w-qian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How much for a small?"
+   ]
+  },
+  {
+   "id": "s-u11-021",
+   "hant": "你好，要喝什麼？",
+   "pinyin": "nǐ hǎo , yào hē shén me ?",
+   "en": "Hello, what would you like to drink?",
+   "words": [
+    "w-nihao",
+    "w-yao",
+    "w-he",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Hi, what can I get you?"
+   ]
+  },
+  {
+   "id": "s-u11-022",
+   "hant": "大杯的。",
+   "pinyin": "dà bēi de .",
+   "en": "A large one.",
+   "words": [
+    "w-da",
+    "w-bei",
+    "w-de"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Large.",
+    "The large one."
+   ]
+  },
+  {
+   "id": "s-u11-023",
+   "hant": "好，一共六十塊。你是五十八號。",
+   "pinyin": "hǎo , yī gòng liù shí kuài . nǐ shì wǔ shí bā hào .",
+   "en": "OK, sixty dollars altogether. You are number fifty-eight.",
+   "words": [
+    "w-hao",
+    "w-yigong",
+    "w-liu",
+    "w-shi2",
+    "w-kuai4",
+    "w-ni",
+    "w-shi",
+    "w-wu",
+    "w-ba",
+    "w-hao4"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "OK, that's 60 dollars. You're number 58."
+   ]
+  },
+  {
+   "id": "s-u11-024",
+   "hant": "伯母，您想喝什麼？",
+   "pinyin": "bó mǔ , nín xiǎng hē shén me ?",
+   "en": "Auntie, what would you like to drink?",
+   "words": [
+    "w-bomu",
+    "w-nin",
+    "w-xiang",
+    "w-he",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u11-025",
+   "hant": "我要熱的綠茶，無糖。",
+   "pinyin": "wǒ yào rè de lǜ chá , wú táng .",
+   "en": "I'd like a hot green tea, no sugar.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-re",
+    "w-de",
+    "w-lvcha",
+    "w-wutang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "A hot green tea with no sugar for me."
+   ]
+  },
+  {
+   "id": "s-u11-026",
+   "hant": "大杯還是小杯？",
+   "pinyin": "dà bēi hái shì xiǎo bēi ?",
+   "en": "Large or small?",
+   "words": [
+    "w-da",
+    "w-bei",
+    "w-haishi",
+    "w-xiao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u11-027",
+   "hant": "小杯的。我不喜歡太甜的。",
+   "pinyin": "xiǎo bēi de . wǒ bù xǐ huān tài tián de .",
+   "en": "A small one. I don't like it too sweet.",
+   "words": [
+    "w-xiao",
+    "w-bei",
+    "w-de",
+    "w-wo",
+    "w-bu",
+    "w-xihuan",
+    "w-tai",
+    "w-tian2"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u11-028",
+   "hant": "好，我去買！",
+   "pinyin": "hǎo , wǒ qù mǎi !",
+   "en": "OK, I'll go and buy them!",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-qu",
+    "w-mai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "OK, I'll go get it!"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u11-1",
+   "title": "At the tea counter",
+   "setting": "A busy drink shop near the night market.",
+   "lines": [
+    {
+     "speaker": "Staff",
+     "sentence": "s-u11-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u11-001"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u11-002"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u11-022"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u11-004"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u11-005"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u11-023"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What size does the learner order?",
+     "options": [
+      "Small",
+      "Medium",
+      "Large"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is his order number?",
+     "options": [
+      "18",
+      "58",
+      "60"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u11-2",
+   "title": "Drinks for everyone",
+   "setting": "You offer to fetch drinks for her parents.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u11-024"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u11-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u11-026"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u11-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u11-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does her mother order?",
+     "options": [
+      "Hot green tea with no sugar",
+      "Iced black tea with half sugar",
+      "Bubble tea"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which size does she want?",
+     "options": [
+      "Large",
+      "Medium",
+      "Small"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u11-1",
+   "title": "The ordering formula",
+   "pattern": "number + 杯 + drink ， sugar + ice",
+   "explanation": "Say how many and what first, then sugar, then ice. Staff ask for the pieces in that order, so you can also wait for each question. The sugar ladder runs 正常, 少糖, 半糖, 微糖, 無糖 and the ice ladder runs 正常, 少冰, 微冰, 去冰.",
+   "examples": [
+    "s-u11-001",
+    "s-u11-005",
+    "s-u11-006"
+   ]
+  },
+  {
+   "id": "g-u11-2",
+   "title": "The ... one, with 的",
+   "pattern": "adjective + 的",
+   "explanation": "An adjective plus 的 can stand in for a noun you have already mentioned: 大杯的 is 'the large one', 熱的 is 'a hot one' and 太甜的 is 'ones that are too sweet'.",
+   "examples": [
+    "s-u11-003",
+    "s-u11-007",
+    "s-u11-011",
+    "s-u11-012"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Drink shops",
+   "body": "Taiwan has a tea shop on almost every corner and most people order several times a week. Every shop asks the same questions in the same order, so this one script works everywhere."
+  },
+  {
+   "title": "Your number",
+   "body": "After paying you get a numbered receipt. Staff call the number when the drink is ready, so listening for numbers is real practice."
+  },
+  {
+   "title": "Ordering for elders",
+   "body": "Older relatives often choose hot tea with no sugar. Offering to fetch drinks for her parents is a small, easy way to be helpful."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u11-1",
+   "title": "The r in 熱",
+   "body": "The Mandarin r is made with the tongue curled back and not touching anything, a little like the s in 'measure'. In Taiwan it is often very soft. Do not roll it or use an English r.",
+   "examples": [
+    "w-re",
+    "w-ren"
+   ]
+  },
+  {
+   "id": "p-u11-2",
+   "title": "lü and lu",
+   "body": "綠 is lǜ, with the rounded-lip ü. It is a different sound from lù. Say 'lee' and round your lips without moving your tongue.",
+   "examples": [
+    "w-lvcha",
+    "w-nvpengyou"
+   ]
+  }
+ ],
+ "mission": "Order a real drink for yourself and one for {partner}, each with a different sugar and ice level."
+}

@@ -1,0 +1,1136 @@
+{
+ "version": 1,
+ "skills": [
+  "tones",
+  "listening",
+  "reading",
+  "vocabulary",
+  "grammar",
+  "speaking"
+ ],
+ "rules": {
+  "items_per_level": 10,
+  "pass": 0.8,
+  "stop_below": 0.5
+ },
+ "items": [
+  {
+   "id": "pl-n1-01",
+   "level": "novice1",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "謝謝",
+   "pinyin": "xiè xie",
+   "en": "thank you",
+   "options": [
+    "xiě xie",
+    "xié xie",
+    "xiē xie",
+    "xiè xie"
+   ],
+   "units": [
+    "u01-hello"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n1-02",
+   "level": "novice1",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "買",
+   "pinyin": "mǎi",
+   "en": "to buy",
+   "options": [
+    "māi",
+    "mài",
+    "mǎi",
+    "mái"
+   ],
+   "units": [
+    "u07-paying"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-n1-03",
+   "level": "novice1",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "十",
+   "pinyin": "shí",
+   "en": "ten",
+   "options": [
+    "shǐ",
+    "shī",
+    "shì",
+    "shí"
+   ],
+   "units": [
+    "u04-numbers"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n1-04",
+   "level": "novice1",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "你叫什麼名字？",
+   "pinyin": "nǐ jiào shén me míng zi ?",
+   "en": "What is your name?",
+   "options": [
+    "Where are you from?",
+    "How old are you?",
+    "What do you do for work?",
+    "What is your name?"
+   ],
+   "units": [
+    "u01-hello"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n1-05",
+   "level": "novice1",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "這個多少錢？",
+   "pinyin": "zhè ge duō shǎo qián ?",
+   "en": "How much is this?",
+   "options": [
+    "Do you want this one?",
+    "What is this?",
+    "Is this one tasty?",
+    "How much is this?"
+   ],
+   "units": [
+    "u07-paying"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n1-06",
+   "level": "novice1",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "她是我媽媽。",
+   "pinyin": "tā shì wǒ mā ma .",
+   "en": "She is my mum.",
+   "options": [
+    "She is my friend.",
+    "He is my dad.",
+    "She is my mum.",
+    "She is my older sister."
+   ],
+   "units": [
+    "u03-family"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-n1-07",
+   "level": "novice1",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "洗手間在哪裡？",
+   "pinyin": "xǐ shǒu jiān zài nǎ lǐ ?",
+   "en": "Where is the restroom?",
+   "options": [
+    "Where is the restroom?",
+    "Where do you live?",
+    "Is the station far?",
+    "Where are you going?"
+   ],
+   "units": [
+    "u09-places"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-n1-08",
+   "level": "novice1",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "謝謝",
+   "pinyin": "xiè xie",
+   "en": "thank you",
+   "options": [
+    {
+     "hant": "再見",
+     "pinyin": "zài jiàn"
+    },
+    {
+     "hant": "謝謝",
+     "pinyin": "xiè xie"
+    },
+    {
+     "hant": "請問",
+     "pinyin": "qǐng wèn"
+    },
+    {
+     "hant": "對不起",
+     "pinyin": "duì bù qǐ"
+    }
+   ],
+   "units": [
+    "u01-hello"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-n1-09",
+   "level": "novice1",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "明天",
+   "pinyin": "míng tiān",
+   "en": "tomorrow",
+   "options": [
+    {
+     "hant": "今天",
+     "pinyin": "jīn tiān"
+    },
+    {
+     "hant": "昨天",
+     "pinyin": "zuó tiān"
+    },
+    {
+     "hant": "現在",
+     "pinyin": "xiàn zài"
+    },
+    {
+     "hant": "明天",
+     "pinyin": "míng tiān"
+    }
+   ],
+   "units": [
+    "u08-time"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n1-10",
+   "level": "novice1",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "你是台灣人＿＿？",
+   "hant_full": "你是台灣人嗎？",
+   "pinyin": "nǐ shì tái wān rén ma ?",
+   "en": "Are you Taiwanese?",
+   "options": [
+    "嗎",
+    "的",
+    "也",
+    "很"
+   ],
+   "units": [
+    "u01-hello",
+    "u02-where-from"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-n1-11",
+   "level": "novice1",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "我＿＿有弟弟。",
+   "hant_full": "我沒有弟弟。",
+   "pinyin": "wǒ méi yǒu dì di .",
+   "en": "I don't have a younger brother.",
+   "options": [
+    "太",
+    "都",
+    "沒",
+    "不"
+   ],
+   "units": [
+    "u03-family"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-n1-12",
+   "level": "novice1",
+   "skill": "speaking",
+   "type": "speak_translate",
+   "hant": "我要一杯咖啡。",
+   "pinyin": "wǒ yào yī bēi kā fēi .",
+   "en": "I want a cup of coffee.",
+   "hant_alt": [
+    "我想要一杯咖啡。",
+    "我要一杯咖啡，謝謝。"
+   ],
+   "units": [
+    "u06-eat-drink"
+   ]
+  },
+  {
+   "id": "pl-n2-01",
+   "level": "novice2",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "漂亮",
+   "pinyin": "piào liàng",
+   "en": "pretty",
+   "options": [
+    "piào liàng",
+    "piào liǎng",
+    "piǎo liàng",
+    "piāo liáng"
+   ],
+   "units": [
+    "u18-people-feelings"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-n2-02",
+   "level": "novice2",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "天氣",
+   "pinyin": "tiān qì",
+   "en": "weather",
+   "options": [
+    "tiān qì",
+    "tiàn qì",
+    "tián qǐ",
+    "tiān qī"
+   ],
+   "units": [
+    "u16-weather"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-n2-03",
+   "level": "novice2",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "生日",
+   "pinyin": "shēng rì",
+   "en": "birthday",
+   "options": [
+    "shěng rì",
+    "shéng rǐ",
+    "shēng rì",
+    "shēng rí"
+   ],
+   "units": [
+    "u15-dates"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-n2-04",
+   "level": "novice2",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "我要一杯珍珠奶茶，半糖少冰。",
+   "pinyin": "wǒ yào yī bēi zhēn zhū nǎi chá , bàn táng shǎo bīng .",
+   "en": "One bubble tea, half sugar, less ice.",
+   "options": [
+    "One hot bubble tea with regular sugar.",
+    "Two bubble teas with less sugar.",
+    "One black tea, no sugar, no ice.",
+    "One bubble tea, half sugar, less ice."
+   ],
+   "units": [
+    "u11-bubble-tea"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n2-05",
+   "level": "novice2",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "今天很冷，你要穿外套。",
+   "pinyin": "jīn tiān hěn lěng , nǐ yào chuān wài tào .",
+   "en": "It's cold today, you need to wear a jacket.",
+   "options": [
+    "It's hot today, you don't need a jacket.",
+    "It's cold today, so I bought a jacket.",
+    "It's cold today, you need to wear a jacket.",
+    "It might rain today, so bring an umbrella."
+   ],
+   "units": [
+    "u16-weather"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-n2-06",
+   "level": "novice2",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "內用還是外帶？",
+   "pinyin": "nèi yòng hái shì wài dài ?",
+   "en": "For here or to go?",
+   "options": [
+    "Cash or card?",
+    "Large or small?",
+    "Hot or iced?",
+    "For here or to go?"
+   ],
+   "units": [
+    "u11-bubble-tea"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n2-07",
+   "level": "novice2",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "你的生日是幾月幾號？",
+   "pinyin": "nǐ de shēng rì shì jǐ yuè jǐ hào ?",
+   "en": "When is your birthday?",
+   "options": [
+    "How old are you?",
+    "What day is it today?",
+    "What time is it now?",
+    "When is your birthday?"
+   ],
+   "units": [
+    "u15-dates"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n2-08",
+   "level": "novice2",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "左邊",
+   "pinyin": "zuǒ biān",
+   "en": "on the left",
+   "options": [
+    {
+     "hant": "前面",
+     "pinyin": "qián miàn"
+    },
+    {
+     "hant": "旁邊",
+     "pinyin": "páng biān"
+    },
+    {
+     "hant": "左邊",
+     "pinyin": "zuǒ biān"
+    },
+    {
+     "hant": "右邊",
+     "pinyin": "yòu biān"
+    }
+   ],
+   "units": [
+    "u17-getting-around"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-n2-09",
+   "level": "novice2",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "辣",
+   "pinyin": "là",
+   "en": "spicy",
+   "options": [
+    {
+     "hant": "辣",
+     "pinyin": "là"
+    },
+    {
+     "hant": "甜",
+     "pinyin": "tián"
+    },
+    {
+     "hant": "香",
+     "pinyin": "xiāng"
+    },
+    {
+     "hant": "冷",
+     "pinyin": "lěng"
+    }
+   ],
+   "units": [
+    "u12-restaurant"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-n2-10",
+   "level": "novice2",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "我去＿＿台南。",
+   "hant_full": "我去過台南。",
+   "pinyin": "wǒ qù guò tái nán .",
+   "en": "I have been to Tainan.",
+   "options": [
+    "的",
+    "在",
+    "很",
+    "過"
+   ],
+   "units": [
+    "u20-experience"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n2-11",
+   "level": "novice2",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "我＿＿沒吃過臭豆腐。",
+   "hant_full": "我還沒吃過臭豆腐。",
+   "pinyin": "wǒ hái méi chī guò chòu dòu fǔ .",
+   "en": "I haven't eaten stinky tofu yet.",
+   "options": [
+    "也",
+    "都",
+    "再",
+    "還"
+   ],
+   "units": [
+    "u20-experience"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-n2-12",
+   "level": "novice2",
+   "skill": "speaking",
+   "type": "speak_translate",
+   "hant": "生日快樂！",
+   "pinyin": "shēng rì kuài lè !",
+   "en": "Happy birthday!",
+   "hant_alt": [
+    "祝你生日快樂！"
+   ],
+   "units": [
+    "u15-dates"
+   ]
+  },
+  {
+   "id": "pl-l1-01",
+   "level": "level1",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "準備",
+   "pinyin": "zhǔn bèi",
+   "en": "to prepare",
+   "options": [
+    "zhùn bèi",
+    "zhūn bēi",
+    "zhǔn bèi",
+    "zhún běi"
+   ],
+   "units": [
+    "u22-daily-routine"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l1-02",
+   "level": "level1",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "我感冒了，喉嚨很痛，想去藥局買藥。",
+   "pinyin": "wǒ gǎn mào le , hóu lóng hěn tòng , xiǎng qù yào jú mǎi yào .",
+   "en": "I have a cold and a sore throat, and I want to go to the pharmacy for medicine.",
+   "options": [
+    "I have a cold and a sore throat, and I want to go to the pharmacy for medicine.",
+    "My stomach hurts and I want to see a doctor.",
+    "I have a cold but I don't want to take medicine.",
+    "I have a headache and want to go home to sleep."
+   ],
+   "units": [
+    "u25-health"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-l1-03",
+   "level": "level1",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "這件衣服有沒有大一點的？",
+   "pinyin": "zhè jiàn yī fú yǒu méi yǒu dà yī diǎn de ?",
+   "en": "Do you have this in a bigger size?",
+   "options": [
+    "Can I try this on?",
+    "Do you have this in a bigger size?",
+    "Do you have this in another colour?",
+    "Is there a cheaper one?"
+   ],
+   "units": [
+    "u23-shopping-clothes"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l1-04",
+   "level": "level1",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "週末我常常跟朋友去爬山。",
+   "pinyin": "zhōu mò wǒ cháng cháng gēn péng yǒu qù pá shān .",
+   "en": "At weekends I often go hiking with friends.",
+   "options": [
+    "At weekends I sometimes go swimming with friends.",
+    "At weekends I often go hiking with friends.",
+    "At weekends I often go to the cinema with friends.",
+    "Last weekend I went hiking with my family."
+   ],
+   "units": [
+    "u21-weekend-hobbies"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l1-05",
+   "level": "level1",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "我對花生過敏，不能吃。",
+   "pinyin": "wǒ duì huā shēng guò mǐn , bù néng chī .",
+   "en": "I'm allergic to peanuts and can't eat them.",
+   "options": [
+    "I don't like peanuts but I can eat them.",
+    "I love peanuts and eat them every day.",
+    "I'm allergic to peanuts and can't eat them.",
+    "I'm allergic to seafood so I can't eat it."
+   ],
+   "units": [
+    "u25-health"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l1-06",
+   "level": "level1",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "錢包",
+   "pinyin": "qián bāo",
+   "en": "wallet",
+   "options": [
+    {
+     "hant": "行李",
+     "pinyin": "xíng lǐ"
+    },
+    {
+     "hant": "衣服",
+     "pinyin": "yī fú"
+    },
+    {
+     "hant": "拖鞋",
+     "pinyin": "tuō xié"
+    },
+    {
+     "hant": "錢包",
+     "pinyin": "qián bāo"
+    }
+   ],
+   "units": [
+    "u31-telling-a-story"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-l1-07",
+   "level": "level1",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "休息",
+   "pinyin": "xiū xí",
+   "en": "to rest",
+   "options": [
+    {
+     "hant": "旅行",
+     "pinyin": "lǚ xíng"
+    },
+    {
+     "hant": "運動",
+     "pinyin": "yùn dòng"
+    },
+    {
+     "hant": "打掃",
+     "pinyin": "dǎ sǎo"
+    },
+    {
+     "hant": "休息",
+     "pinyin": "xiū xí"
+    }
+   ],
+   "units": [
+    "u21-weekend-hobbies"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-l1-08",
+   "level": "level1",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "他＿＿我高。",
+   "hant_full": "他比我高。",
+   "pinyin": "tā bǐ wǒ gāo .",
+   "en": "He is taller than me.",
+   "options": [
+    "在",
+    "跟",
+    "很",
+    "比"
+   ],
+   "units": [
+    "u24-comparing"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-l1-09",
+   "level": "level1",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "我是坐高鐵來＿＿。",
+   "hant_full": "我是坐高鐵來的。",
+   "pinyin": "wǒ shì zuò gāo tiě lái de .",
+   "en": "I came by high-speed rail.",
+   "options": [
+    "了",
+    "嗎",
+    "的",
+    "過"
+   ],
+   "units": [
+    "u28-hometown-family",
+    "u27-travel-taiwan"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l1-10",
+   "level": "level1",
+   "skill": "speaking",
+   "type": "speak_translate",
+   "hant": "對不起，我遲到了。",
+   "pinyin": "duì bù qǐ , wǒ chí dào le .",
+   "en": "Sorry, I'm late.",
+   "hant_alt": [
+    "不好意思，我遲到了。",
+    "抱歉，我遲到了。",
+    "對不起，我來晚了。",
+    "不好意思，我來晚了。"
+   ],
+   "units": [
+    "u29-invitations"
+   ]
+  },
+  {
+   "id": "pl-l2-01",
+   "level": "level2",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "願意",
+   "pinyin": "yuàn yì",
+   "en": "to be willing",
+   "options": [
+    "yuàn yí",
+    "yuán yī",
+    "yuǎn yì",
+    "yuàn yì"
+   ],
+   "units": [
+    "u57-hopes-dreams"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-l2-02",
+   "level": "level2",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "雖然我的中文還不太好，但是我每天都在練習。",
+   "pinyin": "suī rán wǒ de zhōng wén hái bù tài hǎo , dàn shì wǒ měi tiān dōu zài liàn xí .",
+   "en": "Although my Chinese still isn't very good, I practise every day.",
+   "options": [
+    "Because my Chinese isn't good, I don't dare to speak.",
+    "Although I practise every day, my Chinese hasn't improved.",
+    "My Chinese is already good, so I don't need to practise.",
+    "Although my Chinese still isn't very good, I practise every day."
+   ],
+   "units": [
+    "u39-learning-chinese"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "pl-l2-03",
+   "level": "level2",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "不管多難，我都不會放棄。",
+   "pinyin": "bù guǎn duō nán , wǒ dōu bù huì fàng qì .",
+   "en": "However hard it is, I won't give up.",
+   "options": [
+    "If it gets too hard, I will give up.",
+    "It isn't hard at all, so I won't give up.",
+    "However hard it is, I won't give up.",
+    "It is too hard, so I have given up."
+   ],
+   "units": [
+    "u57-hopes-dreams"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l2-04",
+   "level": "level2",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "我把手機忘在計程車上了。",
+   "pinyin": "wǒ bǎ shǒu jī wàng zài jì chéng chē shàng le .",
+   "en": "I left my phone in the taxi.",
+   "options": [
+    "I left my phone in the taxi.",
+    "I called a taxi with my phone.",
+    "I found a phone in the taxi.",
+    "My phone was stolen on the MRT."
+   ],
+   "units": [
+    "u37-in-the-kitchen",
+    "u40-problems-requests"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-l2-05",
+   "level": "level2",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "我們是三年前在朋友的婚禮上認識的。",
+   "pinyin": "wǒ men shì sān nián qián zài péng yǒu de hūn lǐ shàng rèn shì de .",
+   "en": "We met three years ago at a friend's wedding.",
+   "options": [
+    "We are going to a friend's wedding in three years.",
+    "We met three years ago at a friend's wedding.",
+    "We have known our friends for three years.",
+    "We got married three years ago."
+   ],
+   "units": [
+    "u33-how-we-met"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l2-06",
+   "level": "level2",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "誤會",
+   "pinyin": "wù huì",
+   "en": "misunderstanding",
+   "options": [
+    {
+     "hant": "態度",
+     "pinyin": "tài dù"
+    },
+    {
+     "hant": "道歉",
+     "pinyin": "dào qiàn"
+    },
+    {
+     "hant": "誤會",
+     "pinyin": "wù huì"
+    },
+    {
+     "hant": "規矩",
+     "pinyin": "guī jǔ"
+    }
+   ],
+   "units": [
+    "u59-arguments-making-up"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l2-07",
+   "level": "level2",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "房東",
+   "pinyin": "fáng dōng",
+   "en": "landlord",
+   "options": [
+    {
+     "hant": "鄰居",
+     "pinyin": "lín jū"
+    },
+    {
+     "hant": "房東",
+     "pinyin": "fáng dōng"
+    },
+    {
+     "hant": "長輩",
+     "pinyin": "zhǎng bèi"
+    },
+    {
+     "hant": "客戶",
+     "pinyin": "kè hù"
+    }
+   ],
+   "units": [
+    "u48-renting-a-home"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l2-08",
+   "level": "level2",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "飯已經被他吃＿＿了。",
+   "hant_full": "飯已經被他吃完了。",
+   "pinyin": "fàn yǐ jīng bèi tā chī wán le .",
+   "en": "The food has already been eaten up by him.",
+   "options": [
+    "見",
+    "完",
+    "會",
+    "到"
+   ],
+   "units": [
+    "u40-problems-requests",
+    "u37-in-the-kitchen"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l2-09",
+   "level": "level2",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "請你＿＿門關上。",
+   "hant_full": "請你把門關上。",
+   "pinyin": "qǐng nǐ bǎ mén guān shàng .",
+   "en": "Please close the door.",
+   "options": [
+    "把",
+    "讓",
+    "被",
+    "給"
+   ],
+   "units": [
+    "u37-in-the-kitchen"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-l2-10",
+   "level": "level2",
+   "skill": "speaking",
+   "type": "speak_translate",
+   "hant": "對不起，我不是故意的。",
+   "pinyin": "duì bù qǐ , wǒ bù shì gù yì de .",
+   "en": "I'm sorry, I didn't mean to.",
+   "hant_alt": [
+    "不好意思，我不是故意的。",
+    "抱歉，我不是故意的。",
+    "對不起，我不是故意的喔。"
+   ],
+   "units": [
+    "u59-arguments-making-up"
+   ]
+  },
+  {
+   "id": "pl-l3-01",
+   "level": "level3",
+   "skill": "tones",
+   "type": "tone_choose",
+   "hant": "環境",
+   "pinyin": "huán jìng",
+   "en": "environment",
+   "options": [
+    "huán jīng",
+    "huán jìng",
+    "huān jǐng",
+    "huàn jīng"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l3-02",
+   "level": "level3",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "最近物價漲得很厲害，很多年輕人覺得買房子越來越難。",
+   "pinyin": "zuì jìn wù jià zhǎng de hěn lì hài , hěn duō nián qīng rén jué de mǎi fáng zi yuè lái yuè nán .",
+   "en": "Prices have risen sharply lately, and many young people feel buying a home is getting harder and harder.",
+   "options": [
+    "House prices have fallen recently, so many young people are buying homes.",
+    "Young people would rather rent because it is getting cheaper.",
+    "Prices have risen sharply lately, and many young people feel buying a home is getting harder and harder.",
+    "Many young people think salaries are rising faster than prices."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l3-03",
+   "level": "level3",
+   "skill": "listening",
+   "type": "listen_choose_meaning",
+   "hant": "與其在家裡滑手機，不如出去走走。",
+   "pinyin": "yǔ qí zài jiā lǐ huá shǒu jī , bù rú chū qù zǒu zǒu .",
+   "en": "Rather than staying home scrolling on your phone, you would be better off going out for a walk.",
+   "options": [
+    "Rather than staying home scrolling on your phone, you would be better off going out for a walk.",
+    "After going for a walk, I scroll on my phone at home.",
+    "Neither staying home nor going out sounds good.",
+    "I would rather stay home on my phone than go out."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-l3-04",
+   "level": "level3",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "這家公司不但薪水高，而且福利也很好，難怪大家都想進去。",
+   "pinyin": "zhè jiā gōng sī bù dàn xīn shuǐ gāo , ér qiě fú lì yě hěn hǎo , nán guài dà jiā dōu xiǎng jìn qù .",
+   "en": "This company not only pays well but also has good benefits, so no wonder everyone wants to work there.",
+   "options": [
+    "Although the salary is low, the benefits are good.",
+    "No one knows why everyone wants to join this company.",
+    "This company not only pays well but also has good benefits, so no wonder everyone wants to work there.",
+    "This company pays well but the benefits are poor, so few people apply."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l3-05",
+   "level": "level3",
+   "skill": "reading",
+   "type": "read_choose_meaning",
+   "hant": "為了保護環境，政府鼓勵民眾多搭大眾運輸。",
+   "pinyin": "wèi le bǎo hù huán jìng , zhèng fǔ gǔ lì mín zhòng duō dā dà zhòng yùn shū .",
+   "en": "To protect the environment, the government encourages people to use public transport more.",
+   "options": [
+    "To protect the environment, the government encourages people to use public transport more.",
+    "The government is building more roads to reduce traffic.",
+    "People are complaining that public transport is too expensive.",
+    "To save money, the government is cutting public transport."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-l3-06",
+   "level": "level3",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "經驗",
+   "pinyin": "jīng yàn",
+   "en": "experience",
+   "options": [
+    {
+     "hant": "經驗",
+     "pinyin": "jīng yàn"
+    },
+    {
+     "hant": "經濟",
+     "pinyin": "jīng jì"
+    },
+    {
+     "hant": "經理",
+     "pinyin": "jīng lǐ"
+    },
+    {
+     "hant": "經過",
+     "pinyin": "jīng guò"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "pl-l3-07",
+   "level": "level3",
+   "skill": "vocabulary",
+   "type": "vocab_choose",
+   "hant": "習慣",
+   "pinyin": "xí guàn",
+   "en": "to get used to",
+   "options": [
+    {
+     "hant": "複習",
+     "pinyin": "fù xí"
+    },
+    {
+     "hant": "學習",
+     "pinyin": "xué xí"
+    },
+    {
+     "hant": "習慣",
+     "pinyin": "xí guàn"
+    },
+    {
+     "hant": "練習",
+     "pinyin": "liàn xí"
+    }
+   ],
+   "answer": 2
+  },
+  {
+   "id": "pl-l3-08",
+   "level": "level3",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "他連一句中文＿＿不會說。",
+   "hant_full": "他連一句中文都不會說。",
+   "pinyin": "tā lián yī jù zhōng wén dōu bù huì shuō .",
+   "en": "He can't say even one sentence of Chinese.",
+   "options": [
+    "就",
+    "都",
+    "還",
+    "才"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l3-09",
+   "level": "level3",
+   "skill": "grammar",
+   "type": "grammar_fill",
+   "hant": "只要你願意練習，＿＿一定會進步。",
+   "hant_full": "只要你願意練習，就一定會進步。",
+   "pinyin": "zhǐ yào nǐ yuàn yì liàn xí , jiù yī dìng huì jìn bù .",
+   "en": "As long as you are willing to practise, you will definitely improve.",
+   "options": [
+    "才",
+    "就",
+    "卻",
+    "而"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "pl-l3-10",
+   "level": "level3",
+   "skill": "speaking",
+   "type": "speak_translate",
+   "hant": "我慢慢習慣台灣的生活了。",
+   "pinyin": "wǒ màn màn xí guàn tái wān de shēng huó le .",
+   "en": "I have slowly got used to life in Taiwan.",
+   "hant_alt": [
+    "我已經慢慢習慣台灣的生活了。",
+    "我漸漸習慣台灣的生活了。",
+    "我慢慢習慣了台灣的生活。"
+   ]
+  }
+ ]
+}

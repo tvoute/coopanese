@@ -1,0 +1,987 @@
+{
+ "id": "u24-comparing",
+ "level": "level1",
+ "order": 24,
+ "title": "Comparing things",
+ "goal": "I can compare people, places and things, and say that something is the same, more so or not as much.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-bi",
+   "hant": "比",
+   "pinyin": "bǐ",
+   "en": "than, compared with",
+   "pos": "other",
+   "en_alt": [
+    "than",
+    "to compare"
+   ],
+   "example": "s-u24-001"
+  },
+  {
+   "id": "w-geng",
+   "hant": "更",
+   "pinyin": "gèng",
+   "en": "even more",
+   "pos": "adv",
+   "en_alt": [
+    "more",
+    "even"
+   ],
+   "example": "s-u24-010"
+  },
+  {
+   "id": "w-chabuduo",
+   "hant": "差不多",
+   "pinyin": "chà bù duō",
+   "en": "about the same",
+   "pos": "adj",
+   "en_alt": [
+    "almost",
+    "more or less",
+    "similar"
+   ],
+   "example": "s-u24-008"
+  },
+  {
+   "id": "w-zheme",
+   "hant": "這麼",
+   "pinyin": "zhè me",
+   "en": "so, this (much)",
+   "pos": "adv",
+   "en_alt": [
+    "so",
+    "this",
+    "like this"
+   ],
+   "hans": "这么",
+   "example": "s-u24-009"
+  },
+  {
+   "id": "w-name",
+   "hant": "那麼",
+   "pinyin": "nà me",
+   "en": "so, that (much)",
+   "pos": "adv",
+   "en_alt": [
+    "so",
+    "that",
+    "like that"
+   ],
+   "hans": "那么",
+   "example": "s-u24-013"
+  },
+  {
+   "id": "w-chang",
+   "hant": "長",
+   "pinyin": "cháng",
+   "en": "long",
+   "pos": "adj",
+   "hans": "长",
+   "example": "s-u24-020"
+  },
+  {
+   "id": "w-duan",
+   "hant": "短",
+   "pinyin": "duǎn",
+   "en": "short (in length)",
+   "pos": "adj",
+   "en_alt": [
+    "short"
+   ],
+   "note": "短 is for length and time. A short person is 矮.",
+   "example": "s-u24-020"
+  },
+  {
+   "id": "w-pang",
+   "hant": "胖",
+   "pinyin": "pàng",
+   "en": "fat, to put on weight",
+   "pos": "adj",
+   "en_alt": [
+    "fat",
+    "chubby",
+    "overweight"
+   ],
+   "example": "s-u24-021"
+  },
+  {
+   "id": "w-shou",
+   "hant": "瘦",
+   "pinyin": "shòu",
+   "en": "thin, to lose weight",
+   "pos": "adj",
+   "en_alt": [
+    "thin",
+    "slim",
+    "skinny"
+   ],
+   "example": "s-u24-028"
+  },
+  {
+   "id": "w-zhong4",
+   "hant": "重",
+   "pinyin": "zhòng",
+   "en": "heavy",
+   "pos": "adj",
+   "example": "s-u24-019"
+  },
+  {
+   "id": "w-rongyi",
+   "hant": "容易",
+   "pinyin": "róng yì",
+   "en": "easy",
+   "pos": "adj",
+   "example": "s-u24-017"
+  },
+  {
+   "id": "w-jiandan",
+   "hant": "簡單",
+   "pinyin": "jiǎn dān",
+   "en": "simple",
+   "pos": "adj",
+   "en_alt": [
+    "easy",
+    "straightforward"
+   ],
+   "hans": "简单",
+   "example": "s-u24-018"
+  },
+  {
+   "id": "w-fangbian",
+   "hant": "方便",
+   "pinyin": "fāng biàn",
+   "en": "convenient",
+   "pos": "adj",
+   "en_alt": [
+    "handy"
+   ],
+   "example": "s-u24-014"
+  },
+  {
+   "id": "w-anjing",
+   "hant": "安靜",
+   "pinyin": "ān jìng",
+   "en": "quiet",
+   "pos": "adj",
+   "en_alt": [
+    "peaceful",
+    "calm"
+   ],
+   "hans": "安静",
+   "example": "s-u24-015"
+  },
+  {
+   "id": "w-renao",
+   "hant": "熱鬧",
+   "pinyin": "rè nào",
+   "en": "lively, bustling",
+   "pos": "adj",
+   "en_alt": [
+    "lively",
+    "bustling",
+    "busy and fun"
+   ],
+   "note": "A compliment in Taiwan. A good night market, festival or family dinner should be 熱鬧.",
+   "hans": "热闹",
+   "example": "s-u24-009"
+  },
+  {
+   "id": "w-ganjing",
+   "hant": "乾淨",
+   "pinyin": "gān jìng",
+   "en": "clean",
+   "pos": "adj",
+   "hans": "干净",
+   "example": "s-u24-016"
+  },
+  {
+   "id": "w-chengshi",
+   "hant": "城市",
+   "pinyin": "chéng shì",
+   "en": "city",
+   "pos": "noun",
+   "example": "s-u24-014"
+  },
+  {
+   "id": "w-xiangxia",
+   "hant": "鄉下",
+   "pinyin": "xiāng xià",
+   "en": "the countryside",
+   "pos": "noun",
+   "en_alt": [
+    "countryside",
+    "rural area",
+    "the country"
+   ],
+   "hans": "乡下",
+   "example": "s-u24-015"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u24-001",
+   "hant": "台北比台南大。",
+   "pinyin": "tái běi bǐ tái nán dà .",
+   "en": "Taipei is bigger than Tainan.",
+   "words": [
+    "w-taibei",
+    "w-bi",
+    "w-tainan",
+    "w-da"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-002",
+   "hant": "今天比昨天熱。",
+   "pinyin": "jīn tiān bǐ zuó tiān rè .",
+   "en": "Today is hotter than yesterday.",
+   "words": [
+    "w-jintian",
+    "w-bi",
+    "w-zuotian",
+    "w-re"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's hotter today than yesterday."
+   ]
+  },
+  {
+   "id": "s-u24-003",
+   "hant": "他比我高一點。",
+   "pinyin": "tā bǐ wǒ gāo yī diǎn .",
+   "en": "He's a little taller than me.",
+   "words": [
+    "w-ta",
+    "w-bi",
+    "w-wo",
+    "w-gao",
+    "w-yidian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He is a bit taller than I am."
+   ]
+  },
+  {
+   "id": "s-u24-004",
+   "hant": "捷運比計程車便宜。",
+   "pinyin": "jié yùn bǐ jì chéng chē pián yí .",
+   "en": "The metro is cheaper than a taxi.",
+   "words": [
+    "w-jieyun",
+    "w-bi",
+    "w-jichengche",
+    "w-pianyi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The MRT is cheaper than taxis."
+   ]
+  },
+  {
+   "id": "s-u24-005",
+   "hant": "中文比英文難嗎？",
+   "pinyin": "zhōng wén bǐ yīng wén nán ma ?",
+   "en": "Is Chinese harder than English?",
+   "words": [
+    "w-zhongwen",
+    "w-bi",
+    "w-yingwen",
+    "w-nan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is Chinese more difficult than English?"
+   ]
+  },
+  {
+   "id": "s-u24-006",
+   "hant": "我跟她一樣高。",
+   "pinyin": "wǒ gēn tā yī yàng gāo .",
+   "en": "I'm the same height as her.",
+   "words": [
+    "w-wo",
+    "w-gen",
+    "w-ta-she",
+    "w-yiyang",
+    "w-gao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She and I are equally tall.",
+    "I am as tall as she is."
+   ]
+  },
+  {
+   "id": "s-u24-007",
+   "hant": "這件跟那件一樣貴。",
+   "pinyin": "zhè jiàn gēn nà jiàn yī yàng guì .",
+   "en": "This one costs as much as that one.",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-gen",
+    "w-na4",
+    "w-yiyang",
+    "w-gui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This one is as expensive as that one."
+   ]
+  },
+  {
+   "id": "s-u24-008",
+   "hant": "這兩個差不多。",
+   "pinyin": "zhè liǎng ge chà bù duō .",
+   "en": "These two are about the same.",
+   "words": [
+    "w-zhe",
+    "w-liang",
+    "w-ge",
+    "w-chabuduo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "These two are more or less the same."
+   ]
+  },
+  {
+   "id": "s-u24-009",
+   "hant": "台南沒有台北這麼熱鬧。",
+   "pinyin": "tái nán méi yǒu tái běi zhè me rè nào .",
+   "en": "Tainan isn't as lively as Taipei.",
+   "words": [
+    "w-tainan",
+    "w-meiyou",
+    "w-taibei",
+    "w-zheme",
+    "w-renao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Tainan is not as bustling as Taipei."
+   ]
+  },
+  {
+   "id": "s-u24-010",
+   "hant": "這個更好吃。",
+   "pinyin": "zhè ge gèng hǎo chī .",
+   "en": "This one is even tastier.",
+   "words": [
+    "w-zhege",
+    "w-geng",
+    "w-haochi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "This is even more delicious."
+   ]
+  },
+  {
+   "id": "s-u24-011",
+   "hant": "明天會更冷。",
+   "pinyin": "míng tiān huì gèng lěng .",
+   "en": "It'll be even colder tomorrow.",
+   "words": [
+    "w-mingtian",
+    "w-hui",
+    "w-geng",
+    "w-leng"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Tomorrow will be colder still."
+   ]
+  },
+  {
+   "id": "s-u24-012",
+   "hant": "你怎麼這麼早起床？",
+   "pinyin": "nǐ zěn me zhè me zǎo qǐ chuáng ?",
+   "en": "How come you're up so early?",
+   "words": [
+    "w-ni",
+    "w-zenme",
+    "w-zheme",
+    "w-zao",
+    "w-qichuang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Why did you get up so early?"
+   ]
+  },
+  {
+   "id": "s-u24-013",
+   "hant": "為什麼那麼貴？",
+   "pinyin": "wèi shén me nà me guì ?",
+   "en": "Why is it so expensive?",
+   "words": [
+    "w-weishenme",
+    "w-name",
+    "w-gui"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Why does it cost that much?"
+   ]
+  },
+  {
+   "id": "s-u24-014",
+   "hant": "住在城市很方便。",
+   "pinyin": "zhù zài chéng shì hěn fāng biàn .",
+   "en": "Living in a city is convenient.",
+   "words": [
+    "w-zhu",
+    "w-zai4",
+    "w-chengshi",
+    "w-hen",
+    "w-fangbian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's convenient to live in the city."
+   ]
+  },
+  {
+   "id": "s-u24-015",
+   "hant": "鄉下比較安靜。",
+   "pinyin": "xiāng xià bǐ jiào ān jìng .",
+   "en": "The countryside is quieter.",
+   "words": [
+    "w-xiangxia",
+    "w-bijiao",
+    "w-anjing"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It is more peaceful in the country."
+   ]
+  },
+  {
+   "id": "s-u24-016",
+   "hant": "這個地方很乾淨。",
+   "pinyin": "zhè ge dì fāng hěn gān jìng .",
+   "en": "This place is very clean.",
+   "words": [
+    "w-zhege",
+    "w-difang",
+    "w-hen",
+    "w-ganjing"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-017",
+   "hant": "中文不容易，可是很有趣。",
+   "pinyin": "zhōng wén bù róng yì , kě shì hěn yǒu qù .",
+   "en": "Chinese isn't easy, but it's interesting.",
+   "words": [
+    "w-zhongwen",
+    "w-bu",
+    "w-rongyi",
+    "w-keshi",
+    "w-hen",
+    "w-youqu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Chinese is not easy but it is fun."
+   ]
+  },
+  {
+   "id": "s-u24-018",
+   "hant": "做蛋餅很簡單。",
+   "pinyin": "zuò dàn bǐng hěn jiǎn dān .",
+   "en": "Making an egg crepe is simple.",
+   "words": [
+    "w-zuo4",
+    "w-danbing",
+    "w-hen",
+    "w-jiandan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's easy to make dan bing."
+   ]
+  },
+  {
+   "id": "s-u24-019",
+   "hant": "這個袋子很重。",
+   "pinyin": "zhè ge dài zi hěn zhòng .",
+   "en": "This bag is heavy.",
+   "words": [
+    "w-zhege",
+    "w-daizi",
+    "w-hen",
+    "w-zhong4"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This bag is very heavy."
+   ]
+  },
+  {
+   "id": "s-u24-020",
+   "hant": "這件太長，那件太短。",
+   "pinyin": "zhè jiàn tài cháng , nà jiàn tài duǎn .",
+   "en": "This one is too long and that one is too short.",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-tai",
+    "w-chang",
+    "w-na4",
+    "w-duan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-021",
+   "hant": "我最近胖了。",
+   "pinyin": "wǒ zuì jìn pàng le .",
+   "en": "I've put on weight recently.",
+   "words": [
+    "w-wo",
+    "w-zuijin",
+    "w-pang",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I've gained weight lately."
+   ]
+  },
+  {
+   "id": "s-u24-022",
+   "hant": "你比較喜歡台北還是台南？",
+   "pinyin": "nǐ bǐ jiào xǐ huān tái běi hái shì tái nán ?",
+   "en": "Do you prefer Taipei or Tainan?",
+   "words": [
+    "w-ni",
+    "w-bijiao",
+    "w-xihuan",
+    "w-taibei",
+    "w-haishi",
+    "w-tainan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Which do you like more, Taipei or Tainan?"
+   ]
+  },
+  {
+   "id": "s-u24-023",
+   "hant": "台北比台南方便，可是我更喜歡台南。",
+   "pinyin": "tái běi bǐ tái nán fāng biàn , kě shì wǒ gèng xǐ huān tái nán .",
+   "en": "Taipei is more convenient than Tainan, but I like Tainan even more.",
+   "words": [
+    "w-taibei",
+    "w-bi",
+    "w-tainan",
+    "w-fangbian",
+    "w-keshi",
+    "w-wo",
+    "w-geng",
+    "w-xihuan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-024",
+   "hant": "為什麼？",
+   "pinyin": "wèi shén me ?",
+   "en": "Why?",
+   "words": [
+    "w-weishenme"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-025",
+   "hant": "台南比較安靜，東西也比台北便宜。",
+   "pinyin": "tái nán bǐ jiào ān jìng , dōng xi yě bǐ tái běi pián yí .",
+   "en": "Tainan is quieter, and things are cheaper than in Taipei too.",
+   "words": [
+    "w-tainan",
+    "w-bijiao",
+    "w-anjing",
+    "w-dongxi",
+    "w-ye",
+    "w-bi",
+    "w-taibei",
+    "w-pianyi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-026",
+   "hant": "對！可是台南的夏天比台北更熱。",
+   "pinyin": "duì ! kě shì tái nán de xià tiān bǐ tái běi gèng rè .",
+   "en": "True! But summer in Tainan is even hotter than in Taipei.",
+   "words": [
+    "w-dui",
+    "w-keshi",
+    "w-tainan",
+    "w-de",
+    "w-xiatian",
+    "w-bi",
+    "w-taibei",
+    "w-geng",
+    "w-re"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-027",
+   "hant": "真的嗎？台北已經這麼熱了！",
+   "pinyin": "zhēn de ma ? tái běi yǐ jīng zhè me rè le !",
+   "en": "Really? Taipei is already so hot!",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-taibei",
+    "w-yijing",
+    "w-zheme",
+    "w-re",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-028",
+   "hant": "你瘦了！工作很忙嗎？",
+   "pinyin": "nǐ shòu le ! gōng zuò hěn máng ma ?",
+   "en": "You've lost weight! Is work very busy?",
+   "words": [
+    "w-ni",
+    "w-shou",
+    "w-le",
+    "w-gongzuo",
+    "w-hen",
+    "w-mang",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-029",
+   "hant": "沒有，我最近胖了。",
+   "pinyin": "méi yǒu , wǒ zuì jìn pàng le .",
+   "en": "No, I've put on weight recently.",
+   "words": [
+    "w-meiyou",
+    "w-wo",
+    "w-zuijin",
+    "w-pang",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-030",
+   "hant": "你比上次瘦。多吃一點！",
+   "pinyin": "nǐ bǐ shàng cì shòu . duō chī yī diǎn !",
+   "en": "You're thinner than last time. Eat a bit more!",
+   "words": [
+    "w-ni",
+    "w-bi",
+    "w-shang",
+    "w-ci",
+    "w-shou",
+    "w-duo",
+    "w-chi",
+    "w-yidian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-031",
+   "hant": "謝謝伯母。伯母做的菜比餐廳的更好吃。",
+   "pinyin": "xiè xie bó mǔ . bó mǔ zuò de cài bǐ cān tīng de gèng hǎo chī .",
+   "en": "Thank you, Auntie. Your cooking is even better than a restaurant's.",
+   "words": [
+    "w-xiexie",
+    "w-bomu",
+    "w-zuo4",
+    "w-de",
+    "w-cai",
+    "w-bi",
+    "w-canting",
+    "w-geng",
+    "w-haochi"
+   ],
+   "difficulty": 4,
+   "register": "polite",
+   "en_alt": [
+    "Thanks, Auntie. The food you make is even tastier than restaurant food."
+   ]
+  },
+  {
+   "id": "s-u24-032",
+   "hant": "你的中文也比以前好很多！",
+   "pinyin": "nǐ de zhōng wén yě bǐ yǐ qián hǎo hěn duō !",
+   "en": "And your Chinese is much better than before!",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-zhongwen",
+    "w-ye",
+    "w-bi",
+    "w-yiqian",
+    "w-hao",
+    "w-hen",
+    "w-duo"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u24-033",
+   "hant": "謝謝，可是沒有{partner}的英文那麼好。",
+   "pinyin": "xiè xie , kě shì méi yǒu {partner} de yīng wén nà me hǎo .",
+   "en": "Thank you, but it's not as good as {partner}'s English.",
+   "words": [
+    "w-xiexie",
+    "w-keshi",
+    "w-meiyou",
+    "w-de",
+    "w-yingwen",
+    "w-name",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u24-1",
+   "title": "Taipei or Tainan?",
+   "setting": "A friend of {partner}'s asks which city you prefer.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u24-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u24-023"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u24-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u24-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u24-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u24-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which city does the learner like more?",
+     "options": [
+      "Taipei",
+      "Tainan",
+      "He likes them the same"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the friend's warning about Tainan?",
+     "options": [
+      "It is more expensive",
+      "It is less convenient",
+      "Its summers are even hotter"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u24-2",
+   "title": "You've lost weight!",
+   "setting": "{partner}'s mother looks you up and down at the door.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u24-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u24-029"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u24-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u24-031"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u24-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u24-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Auntie say first?",
+     "options": [
+      "He looks tired",
+      "He has lost weight",
+      "He is late"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the learner say about her cooking?",
+     "options": [
+      "It is better than a restaurant's",
+      "It is too spicy",
+      "It is the same as his mother's"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u24-1",
+   "title": "More than, with 比",
+   "pattern": "A + 比 + B + adjective",
+   "explanation": "The bigger, hotter or better thing comes first: 台北比台南大. Do not add 很 before the adjective. To say by how much, add 一點 or 很多 after the adjective: 高一點, 好很多.",
+   "examples": [
+    "s-u24-001",
+    "s-u24-002",
+    "s-u24-003",
+    "s-u24-004",
+    "s-u24-005"
+   ]
+  },
+  {
+   "id": "g-u24-2",
+   "title": "The same as",
+   "pattern": "A + 跟 + B + 一樣 (+ adjective)",
+   "explanation": "跟 … 一樣 says two things are equal. Add an adjective to say equal in what way: 一樣高, 一樣貴.",
+   "examples": [
+    "s-u24-006",
+    "s-u24-007"
+   ]
+  },
+  {
+   "id": "g-u24-3",
+   "title": "Not as … as",
+   "pattern": "A + 沒有 + B + (這麼 / 那麼) + adjective",
+   "explanation": "The negative of a 比 comparison uses 沒有, not 不比: 台南沒有台北這麼熱鬧. 這麼 and 那麼 are optional but very common.",
+   "examples": [
+    "s-u24-009"
+   ]
+  },
+  {
+   "id": "g-u24-4",
+   "title": "Even more with 更",
+   "pattern": "更 + adjective or verb",
+   "explanation": "更 means 'even more' when something is already big, hot or good: 更冷, 更好吃, 更喜歡. It can also follow a 比 phrase: 比台北更熱.",
+   "examples": [
+    "s-u24-010",
+    "s-u24-011"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Comments about weight",
+   "body": "Relatives say 你瘦了 or 你胖了 the moment they see you. It is a greeting that shows they have been paying attention, not a criticism. 你瘦了 is usually followed by more food."
+  },
+  {
+   "title": "North and south",
+   "body": "Taipei is the fast, rainy capital. Tainan and Kaohsiung in the south are sunnier, slower and proud of their food, which is noticeably sweeter. People enjoy comparing the two, so have an opinion ready."
+  },
+  {
+   "title": "Turning down praise",
+   "body": "When someone says your Chinese is good, the modest answer is to compare yourself down: 沒有你的英文那麼好. Accepting a compliment outright can sound proud."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u24-1",
+   "title": "Softer zh, ch and sh",
+   "body": "In Taiwan the tongue curls back less than in Beijing, so 城市, 重 and 瘦 can sound close to 'cén sì', 'zòng' and 'sòu'. Learn to hear both, and aim for a light curl yourself.",
+   "examples": [
+    "w-chengshi",
+    "w-zhong4",
+    "w-shou",
+    "w-chang"
+   ]
+  },
+  {
+   "id": "p-u24-2",
+   "title": "me, not mó",
+   "body": "The 麼 in 這麼, 那麼, 什麼 and 怎麼 is a short, light 'muh' with no tone of its own.",
+   "examples": [
+    "w-zheme",
+    "w-name",
+    "w-shenme",
+    "w-zenme"
+   ]
+  }
+ ],
+ "mission": "Compare {home_country} and Taiwan for {partner}'s family in five sentences: weather, food, prices, cities and transport.",
+ "family_focus": [
+  "mother",
+  "partner"
+ ]
+}

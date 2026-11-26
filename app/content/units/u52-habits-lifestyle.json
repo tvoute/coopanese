@@ -1,0 +1,1033 @@
+{
+ "id": "u52-habits-lifestyle",
+ "level": "level2",
+ "order": 52,
+ "title": "Habits and healthy living",
+ "goal": "I can talk about sleep, diet and exercise, say what is good or bad for you, what I can no longer manage, and what I have given up.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-shui4",
+   "hant": "睡",
+   "pinyin": "shuì",
+   "en": "to sleep",
+   "pos": "verb",
+   "en_alt": [
+    "to go to sleep"
+   ],
+   "example": "s-u52-003"
+  },
+  {
+   "id": "w-aoye",
+   "hant": "熬夜",
+   "pinyin": "áo yè",
+   "en": "to stay up late",
+   "pos": "verb",
+   "en_alt": [
+    "to stay up all night",
+    "to burn the midnight oil"
+   ],
+   "example": "s-u52-001"
+  },
+  {
+   "id": "w-chou",
+   "hant": "抽",
+   "pinyin": "chōu",
+   "en": "to smoke, to draw out",
+   "pos": "verb",
+   "en_alt": [
+    "to smoke",
+    "to draw"
+   ],
+   "example": "s-u52-011"
+  },
+  {
+   "id": "w-yan1",
+   "hant": "菸",
+   "pinyin": "yān",
+   "en": "cigarette, tobacco",
+   "pos": "noun",
+   "en_alt": [
+    "cigarettes",
+    "smoke"
+   ],
+   "note": "Taiwan writes the tobacco word 菸. 抽菸 is 'to smoke'.",
+   "hans": "烟",
+   "example": "s-u52-011"
+  },
+  {
+   "id": "w-jie-quit",
+   "hant": "戒",
+   "pinyin": "jiè",
+   "en": "to give up (a habit)",
+   "pos": "verb",
+   "en_alt": [
+    "to quit",
+    "to give up"
+   ],
+   "example": "s-u52-013"
+  },
+  {
+   "id": "w-jianfei",
+   "hant": "減肥",
+   "pinyin": "jiǎn féi",
+   "en": "to lose weight, to diet",
+   "pos": "verb",
+   "en_alt": [
+    "to be on a diet",
+    "to slim"
+   ],
+   "hans": "减肥",
+   "example": "s-u52-008"
+  },
+  {
+   "id": "w-tizhong",
+   "hant": "體重",
+   "pinyin": "tǐ zhòng",
+   "en": "body weight",
+   "pos": "noun",
+   "en_alt": [
+    "weight"
+   ],
+   "hans": "体重",
+   "example": "s-u52-010"
+  },
+  {
+   "id": "w-gongjin",
+   "hant": "公斤",
+   "pinyin": "gōng jīn",
+   "en": "kilogram",
+   "pos": "measure",
+   "en_alt": [
+    "kilo",
+    "kilos",
+    "kg"
+   ],
+   "example": "s-u52-009"
+  },
+  {
+   "id": "w-yingyang",
+   "hant": "營養",
+   "pinyin": "yíng yǎng",
+   "en": "nutrition, nutritious",
+   "pos": "noun",
+   "en_alt": [
+    "nutritious",
+    "nourishing"
+   ],
+   "hans": "营养",
+   "example": "s-u52-014"
+  },
+  {
+   "id": "w-waishi",
+   "hant": "外食",
+   "pinyin": "wài shí",
+   "en": "to eat out",
+   "pos": "verb",
+   "en_alt": [
+    "eating out",
+    "food bought outside"
+   ],
+   "example": "s-u52-014"
+  },
+  {
+   "id": "w-lingshi",
+   "hant": "零食",
+   "pinyin": "líng shí",
+   "en": "snacks",
+   "pos": "noun",
+   "en_alt": [
+    "snack"
+   ],
+   "example": "s-u52-015"
+  },
+  {
+   "id": "w-tiandian",
+   "hant": "甜點",
+   "pinyin": "tián diǎn",
+   "en": "dessert",
+   "pos": "noun",
+   "en_alt": [
+    "sweets",
+    "pudding"
+   ],
+   "hans": "甜点",
+   "example": "s-u52-008"
+  },
+  {
+   "id": "w-sanbu",
+   "hant": "散步",
+   "pinyin": "sàn bù",
+   "en": "to go for a walk",
+   "pos": "verb",
+   "en_alt": [
+    "to take a walk",
+    "to stroll"
+   ],
+   "example": "s-u52-016"
+  },
+  {
+   "id": "w-gongyuan",
+   "hant": "公園",
+   "pinyin": "gōng yuán",
+   "en": "park",
+   "pos": "noun",
+   "hans": "公园",
+   "example": "s-u52-016"
+  },
+  {
+   "id": "w-jingshen",
+   "hant": "精神",
+   "pinyin": "jīng shén",
+   "en": "energy, spirits",
+   "pos": "noun",
+   "en_alt": [
+    "energy",
+    "vigour"
+   ],
+   "note": "沒有精神 means you feel flat and tired.",
+   "example": "s-u52-002"
+  },
+  {
+   "id": "w-fangsong",
+   "hant": "放鬆",
+   "pinyin": "fàng sōng",
+   "en": "to relax",
+   "pos": "verb",
+   "en_alt": [
+    "to unwind"
+   ],
+   "hans": "放松",
+   "example": "s-u52-017"
+  },
+  {
+   "id": "w-jianchi",
+   "hant": "堅持",
+   "pinyin": "jiān chí",
+   "en": "to keep at it, to persist",
+   "pos": "verb",
+   "en_alt": [
+    "to stick with it",
+    "to insist",
+    "to persevere"
+   ],
+   "hans": "坚持",
+   "example": "s-u52-018"
+  },
+  {
+   "id": "w-gai",
+   "hant": "改",
+   "pinyin": "gǎi",
+   "en": "to change, to correct",
+   "pos": "verb",
+   "en_alt": [
+    "to change",
+    "to fix",
+    "to alter"
+   ],
+   "example": "s-u52-019"
+  },
+  {
+   "id": "w-yangcheng",
+   "hant": "養成",
+   "pinyin": "yǎng chéng",
+   "en": "to form (a habit)",
+   "pos": "verb",
+   "en_alt": [
+    "to develop",
+    "to get into the habit"
+   ],
+   "hans": "养成",
+   "example": "s-u52-020"
+  },
+  {
+   "id": "w-yue-more",
+   "hant": "越",
+   "pinyin": "yuè",
+   "en": "the more",
+   "pos": "adv",
+   "en_alt": [
+    "more and more"
+   ],
+   "example": "s-u52-006"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u52-001",
+   "hant": "熬夜對身體不好。",
+   "pinyin": "áo yè duì shēn tǐ bù hǎo .",
+   "en": "Staying up late is bad for you.",
+   "words": [
+    "w-aoye",
+    "w-dui",
+    "w-shenti",
+    "w-bu",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Staying up late is bad for your health."
+   ]
+  },
+  {
+   "id": "s-u52-002",
+   "hant": "我昨天熬夜，今天沒有精神。",
+   "pinyin": "wǒ zuó tiān áo yè , jīn tiān méi yǒu jīng shén .",
+   "en": "I stayed up late last night and I've got no energy today.",
+   "words": [
+    "w-wo",
+    "w-zuotian",
+    "w-aoye",
+    "w-jintian",
+    "w-meiyou",
+    "w-jingshen"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-003",
+   "hant": "我最近睡不好。",
+   "pinyin": "wǒ zuì jìn shuì bù hǎo .",
+   "en": "I haven't been sleeping well lately.",
+   "words": [
+    "w-wo",
+    "w-zuijin",
+    "w-shui4",
+    "w-bu",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I can't sleep well these days."
+   ]
+  },
+  {
+   "id": "s-u52-004",
+   "hant": "太多了，我吃不完。",
+   "pinyin": "tài duō le , wǒ chī bù wán .",
+   "en": "It's too much, I can't finish it.",
+   "words": [
+    "w-tai",
+    "w-duo",
+    "w-le",
+    "w-wo",
+    "w-chi",
+    "w-bu",
+    "w-wan-finish"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-005",
+   "hant": "我看不出來你胖了。",
+   "pinyin": "wǒ kàn bù chū lái nǐ pàng le .",
+   "en": "I can't tell that you've put on weight.",
+   "words": [
+    "w-wo",
+    "w-kan",
+    "w-bu",
+    "w-chulai",
+    "w-ni",
+    "w-pang",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-006",
+   "hant": "越早睡越好。",
+   "pinyin": "yuè zǎo shuì yuè hǎo .",
+   "en": "The earlier you go to sleep the better.",
+   "words": [
+    "w-yue-more",
+    "w-zao",
+    "w-shui4",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-007",
+   "hant": "我越吃越胖。",
+   "pinyin": "wǒ yuè chī yuè pàng .",
+   "en": "The more I eat, the fatter I get.",
+   "words": [
+    "w-wo",
+    "w-yue-more",
+    "w-chi",
+    "w-pang"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-008",
+   "hant": "我在減肥，不吃甜點。",
+   "pinyin": "wǒ zài jiǎn féi , bù chī tián diǎn .",
+   "en": "I'm on a diet, so no dessert for me.",
+   "words": [
+    "w-wo",
+    "w-zai4",
+    "w-jianfei",
+    "w-bu",
+    "w-chi",
+    "w-tiandian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm trying to lose weight, so I don't eat dessert."
+   ]
+  },
+  {
+   "id": "s-u52-009",
+   "hant": "我胖了三公斤。",
+   "pinyin": "wǒ pàng le sān gōng jīn .",
+   "en": "I've put on three kilos.",
+   "words": [
+    "w-wo",
+    "w-pang",
+    "w-le",
+    "w-san",
+    "w-gongjin"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I've gained three kilograms."
+   ]
+  },
+  {
+   "id": "s-u52-010",
+   "hant": "體重不重要，健康才重要。",
+   "pinyin": "tǐ zhòng bù zhòng yào , jiàn kāng cái zhòng yào .",
+   "en": "Weight doesn't matter. Health is what matters.",
+   "words": [
+    "w-tizhong",
+    "w-bu",
+    "w-zhongyao",
+    "w-jiankang",
+    "w-cai2"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-011",
+   "hant": "他已經不抽菸了。",
+   "pinyin": "tā yǐ jīng bù chōu yān le .",
+   "en": "He doesn't smoke any more.",
+   "words": [
+    "w-ta",
+    "w-yijing",
+    "w-bu",
+    "w-chou",
+    "w-yan1",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "He has stopped smoking."
+   ]
+  },
+  {
+   "id": "s-u52-012",
+   "hant": "我已經不喝酒了。",
+   "pinyin": "wǒ yǐ jīng bù hē jiǔ le .",
+   "en": "I don't drink any more.",
+   "words": [
+    "w-wo",
+    "w-yijing",
+    "w-bu",
+    "w-he",
+    "w-jiu3",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I've stopped drinking."
+   ]
+  },
+  {
+   "id": "s-u52-013",
+   "hant": "爸爸去年戒菸了。",
+   "pinyin": "bà ba qù nián jiè yān le .",
+   "en": "Dad gave up smoking last year.",
+   "words": [
+    "w-baba",
+    "w-qunian",
+    "w-jie-quit",
+    "w-yan1",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Dad quit smoking last year."
+   ]
+  },
+  {
+   "id": "s-u52-014",
+   "hant": "外食很方便，可是不太營養。",
+   "pinyin": "wài shí hěn fāng biàn , kě shì bù tài yíng yǎng .",
+   "en": "Eating out is convenient, but it isn't very nutritious.",
+   "words": [
+    "w-waishi",
+    "w-hen",
+    "w-fangbian",
+    "w-keshi",
+    "w-bu",
+    "w-tai",
+    "w-yingyang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-015",
+   "hant": "少吃一點零食。",
+   "pinyin": "shǎo chī yī diǎn líng shí .",
+   "en": "Eat fewer snacks.",
+   "words": [
+    "w-shao",
+    "w-chi",
+    "w-yidian",
+    "w-lingshi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Cut down on snacks a bit."
+   ]
+  },
+  {
+   "id": "s-u52-016",
+   "hant": "吃完飯我們去公園散步吧。",
+   "pinyin": "chī wán fàn wǒ men qù gōng yuán sàn bù ba .",
+   "en": "Let's go for a walk in the park after we've eaten.",
+   "words": [
+    "w-chi",
+    "w-wan-finish",
+    "w-fan",
+    "w-women",
+    "w-qu",
+    "w-gongyuan",
+    "w-sanbu",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-017",
+   "hant": "週末我想在家放鬆一下。",
+   "pinyin": "zhōu mò wǒ xiǎng zài jiā fàng sōng yī xià .",
+   "en": "I'd like to relax at home at the weekend.",
+   "words": [
+    "w-zhoumo",
+    "w-wo",
+    "w-xiang",
+    "w-zai4",
+    "w-jia",
+    "w-fangsong",
+    "w-yixia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-018",
+   "hant": "每天運動很難堅持。",
+   "pinyin": "měi tiān yùn dòng hěn nán jiān chí .",
+   "en": "Exercising every day is hard to keep up.",
+   "words": [
+    "w-mei",
+    "w-tian",
+    "w-yundong",
+    "w-hen",
+    "w-nan",
+    "w-jianchi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-019",
+   "hant": "這個習慣很難改。",
+   "pinyin": "zhè ge xí guàn hěn nán gǎi .",
+   "en": "This habit is hard to change.",
+   "words": [
+    "w-zhe",
+    "w-ge",
+    "w-xiguan",
+    "w-hen",
+    "w-nan",
+    "w-gai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's a hard habit to break."
+   ]
+  },
+  {
+   "id": "s-u52-020",
+   "hant": "我想養成每天運動的習慣。",
+   "pinyin": "wǒ xiǎng yǎng chéng měi tiān yùn dòng de xí guàn .",
+   "en": "I want to get into the habit of exercising every day.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-yangcheng",
+    "w-mei",
+    "w-tian",
+    "w-yundong",
+    "w-de",
+    "w-xiguan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-021",
+   "hant": "你看起來很累，昨天幾點睡？",
+   "pinyin": "nǐ kàn qǐ lái hěn lèi , zuó tiān jǐ diǎn shuì ?",
+   "en": "You look tired. What time did you go to sleep last night?",
+   "words": [
+    "w-ni",
+    "w-kan",
+    "w-qilai",
+    "w-hen",
+    "w-lei",
+    "w-zuotian",
+    "w-ji",
+    "w-dian",
+    "w-shui4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-022",
+   "hant": "兩點才睡。最近工作很忙，常常熬夜。",
+   "pinyin": "liǎng diǎn cái shuì . zuì jìn gōng zuò hěn máng , cháng cháng áo yè .",
+   "en": "Not until two. Work's been busy lately and I often stay up late.",
+   "words": [
+    "w-liang",
+    "w-dian",
+    "w-cai2",
+    "w-shui4",
+    "w-zuijin",
+    "w-gongzuo",
+    "w-hen",
+    "w-mang",
+    "w-changchang",
+    "w-aoye"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-023",
+   "hant": "熬夜對身體不好，越早睡越好。",
+   "pinyin": "áo yè duì shēn tǐ bù hǎo , yuè zǎo shuì yuè hǎo .",
+   "en": "Staying up late is bad for you. The earlier you sleep the better.",
+   "words": [
+    "w-aoye",
+    "w-dui",
+    "w-shenti",
+    "w-bu",
+    "w-hao",
+    "w-yue-more",
+    "w-zao",
+    "w-shui4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-024",
+   "hant": "我知道，可是這個習慣很難改。",
+   "pinyin": "wǒ zhī dào , kě shì zhè ge xí guàn hěn nán gǎi .",
+   "en": "I know, but it's a hard habit to change.",
+   "words": [
+    "w-wo",
+    "w-zhidao",
+    "w-keshi",
+    "w-zhe",
+    "w-ge",
+    "w-xiguan",
+    "w-hen",
+    "w-nan",
+    "w-gai"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-025",
+   "hant": "你們是不是每天都外食？",
+   "pinyin": "nǐ men shì bù shì měi tiān dōu wài shí ?",
+   "en": "Do the two of you eat out every day?",
+   "words": [
+    "w-nimen",
+    "w-shi",
+    "w-bu",
+    "w-mei",
+    "w-tian",
+    "w-dou",
+    "w-waishi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-026",
+   "hant": "差不多。外食很方便，可是不太營養。",
+   "pinyin": "chà bù duō . wài shí hěn fāng biàn , kě shì bù tài yíng yǎng .",
+   "en": "Pretty much. Eating out is convenient, but it isn't very nutritious.",
+   "words": [
+    "w-chabuduo",
+    "w-waishi",
+    "w-hen",
+    "w-fangbian",
+    "w-keshi",
+    "w-bu",
+    "w-tai",
+    "w-yingyang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-027",
+   "hant": "以後多回來吃飯，我煮給你們吃。",
+   "pinyin": "yǐ hòu duō huí lái chī fàn , wǒ zhǔ gěi nǐ men chī .",
+   "en": "Come home for meals more often from now on. I'll cook for you.",
+   "words": [
+    "w-yihou",
+    "w-duo",
+    "w-huilai",
+    "w-chi",
+    "w-fan",
+    "w-wo",
+    "w-zhu3",
+    "w-gei",
+    "w-nimen"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-028",
+   "hant": "謝謝伯母！",
+   "pinyin": "xiè xie bó mǔ !",
+   "en": "Thank you, Auntie!",
+   "words": [
+    "w-xiexie",
+    "w-bomu"
+   ],
+   "difficulty": 1,
+   "register": "polite"
+  },
+  {
+   "id": "s-u52-029",
+   "hant": "要不要點一個甜點？",
+   "pinyin": "yào bù yào diǎn yī ge tián diǎn ?",
+   "en": "Shall we order a dessert?",
+   "words": [
+    "w-yao",
+    "w-bu",
+    "w-dian",
+    "w-yi",
+    "w-ge",
+    "w-tiandian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-030",
+   "hant": "不要，我在減肥。我胖了三公斤。",
+   "pinyin": "bù yào , wǒ zài jiǎn féi . wǒ pàng le sān gōng jīn .",
+   "en": "No, I'm on a diet. I've put on three kilos.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-wo",
+    "w-zai4",
+    "w-jianfei",
+    "w-pang",
+    "w-le",
+    "w-san",
+    "w-gongjin"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-031",
+   "hant": "真的嗎？我看不出來。",
+   "pinyin": "zhēn de ma ? wǒ kàn bù chū lái .",
+   "en": "Really? I can't tell.",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-wo",
+    "w-kan",
+    "w-bu",
+    "w-chulai"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-032",
+   "hant": "我越吃越胖，零食也要少吃一點。",
+   "pinyin": "wǒ yuè chī yuè pàng , líng shí yě yào shǎo chī yī diǎn .",
+   "en": "The more I eat, the fatter I get. I need to cut down on snacks too.",
+   "words": [
+    "w-wo",
+    "w-yue-more",
+    "w-chi",
+    "w-pang",
+    "w-lingshi",
+    "w-ye",
+    "w-yao",
+    "w-shao",
+    "w-yidian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u52-033",
+   "hant": "好啊！每天散步，我一定可以堅持。",
+   "pinyin": "hǎo a ! měi tiān sàn bù , wǒ yī dìng kě yǐ jiān chí .",
+   "en": "Sure! A walk every day. I can definitely keep that up.",
+   "words": [
+    "w-hao",
+    "w-a",
+    "w-mei",
+    "w-tian",
+    "w-sanbu",
+    "w-wo",
+    "w-yiding",
+    "w-keyi",
+    "w-jianchi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u52-1",
+   "title": "Auntie notices",
+   "setting": "{partner}'s mother takes one look at you over Sunday lunch.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u52-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u52-022"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u52-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u52-024"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u52-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u52-026"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u52-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u52-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time did the learner go to sleep?",
+     "options": [
+      "Midnight",
+      "Two o'clock",
+      "Four o'clock"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Auntie offer?",
+     "options": [
+      "To cook for them",
+      "To buy them snacks",
+      "To go walking with them"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "d-u52-2",
+   "title": "No dessert",
+   "setting": "You and {partner} are finishing dinner at a restaurant.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u52-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u52-030"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u52-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u52-032"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u52-016"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u52-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the learner refuse dessert?",
+     "options": [
+      "He is full",
+      "He is on a diet",
+      "It is too expensive"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do they decide to do after dinner?",
+     "options": [
+      "Go home and sleep",
+      "Walk in the park",
+      "Buy snacks"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u52-1",
+   "title": "Good or bad for you, with 對",
+   "pattern": "thing + 對 + 身體 / person + (很) 好 / 不好",
+   "explanation": "對 points at whoever or whatever is affected: 熬夜對身體不好, 運動對身體很好. The same pattern works for people: 這個對小孩不好.",
+   "examples": [
+    "s-u52-001"
+   ]
+  },
+  {
+   "id": "g-u52-2",
+   "title": "Cannot manage, in daily life",
+   "pattern": "verb + 不 + result",
+   "explanation": "不 between a verb and its result says you try but the result does not come: 睡不好 cannot sleep well, 吃不完 cannot finish, 看不出來 cannot tell by looking. Swap 不 for 得 when you can: 吃得完, 看得出來.",
+   "examples": [
+    "s-u52-003",
+    "s-u52-004",
+    "s-u52-005",
+    "s-u52-031"
+   ]
+  },
+  {
+   "id": "g-u52-3",
+   "title": "The more … the more, with 越 … 越",
+   "pattern": "越 + A + 越 + B",
+   "explanation": "Two 越 link a cause and its growing effect: 越早睡越好, 我越吃越胖. You already know 越來越, which is the same pattern with 來 standing in for 'as time goes on'.",
+   "examples": [
+    "s-u52-006",
+    "s-u52-007",
+    "s-u52-023"
+   ]
+  },
+  {
+   "id": "g-u52-4",
+   "title": "Not any more, with 已經不 … 了",
+   "pattern": "已經 + 不 + verb + 了",
+   "explanation": "不 … 了 says a habit has stopped, and 已經 stresses that the change is settled: 他已經不抽菸了, 我已經不喝酒了.",
+   "examples": [
+    "s-u52-011",
+    "s-u52-012"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "A nation that eats out",
+   "body": "Many flats in the cities have very small kitchens, and breakfast shops, lunchbox shops and night markets make eating out cheaper than cooking for one or two. Parents worry about it all the same, and an invitation to 回來吃飯 is how that care is shown."
+  },
+  {
+   "title": "Remarks about weight",
+   "body": "Relatives may tell you quite directly that you have put on weight or lost it: 你胖了 or 你瘦了. It is a sign of closeness and attention, not an insult. Laugh, agree, and blame her mother's cooking."
+  },
+  {
+   "title": "Parks in the morning and evening",
+   "body": "Parks fill at dawn with older people stretching, dancing and doing tai chi, and families often walk together after dinner. Joining her parents for an evening walk is easy, unhurried speaking practice."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u52-1",
+   "title": "yuè and yè",
+   "body": "越 yuè begins with rounded lips, like ü gliding into 'eh'. 夜 yè in 熬夜 has no rounding. Say 越 and 熬夜 one after the other and feel the lips move.",
+   "examples": [
+    "w-yue-more",
+    "w-aoye"
+   ]
+  },
+  {
+   "id": "p-u52-2",
+   "title": "The ian sound",
+   "body": "After a consonant, ian sounds like 'yen', not 'yan': 減 jiǎn, 堅 jiān, 點 diǎn, 甜 tián.",
+   "examples": [
+    "w-jianfei",
+    "w-jianchi",
+    "w-tiandian"
+   ]
+  }
+ ],
+ "mission": "Every evening for a week, tell {partner} in Chinese one healthy thing and one unhealthy thing you did that day.",
+ "family_focus": [
+  "mother",
+  "partner"
+ ]
+}

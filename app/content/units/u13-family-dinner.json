@@ -1,0 +1,1007 @@
+{
+ "id": "u13-family-dinner",
+ "level": "novice2",
+ "order": 13,
+ "title": "Dinner with her family",
+ "goal": "I can accept and refuse food politely, praise the cooking, join a toast and offer to help.",
+ "situation": "family",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-zaocan",
+   "hant": "早餐",
+   "pinyin": "zǎo cān",
+   "en": "breakfast",
+   "pos": "noun",
+   "example": "s-u13-022"
+  },
+  {
+   "id": "w-wucan",
+   "hant": "午餐",
+   "pinyin": "wǔ cān",
+   "en": "lunch",
+   "pos": "noun",
+   "example": "s-u13-023"
+  },
+  {
+   "id": "w-wancan",
+   "hant": "晚餐",
+   "pinyin": "wǎn cān",
+   "en": "dinner",
+   "pos": "noun",
+   "en_alt": [
+    "supper",
+    "evening meal"
+   ],
+   "example": "s-u13-021"
+  },
+  {
+   "id": "w-zhu3",
+   "hant": "煮",
+   "pinyin": "zhǔ",
+   "en": "to cook",
+   "pos": "verb",
+   "en_alt": [
+    "to boil"
+   ],
+   "example": "s-u13-007"
+  },
+  {
+   "id": "w-xiang1",
+   "hant": "香",
+   "pinyin": "xiāng",
+   "en": "fragrant, smells good",
+   "pos": "adj",
+   "en_alt": [
+    "smells good",
+    "fragrant"
+   ],
+   "example": "s-u13-006"
+  },
+  {
+   "id": "w-zhende",
+   "hant": "真的",
+   "pinyin": "zhēn de",
+   "en": "really",
+   "pos": "adv",
+   "en_alt": [
+    "truly",
+    "real"
+   ],
+   "example": "s-u13-018"
+  },
+  {
+   "id": "w-zui",
+   "hant": "最",
+   "pinyin": "zuì",
+   "en": "most",
+   "pos": "adv",
+   "en_alt": [
+    "the most",
+    "-est"
+   ],
+   "example": "s-u13-007"
+  },
+  {
+   "id": "w-duo",
+   "hant": "多",
+   "pinyin": "duō",
+   "en": "many, much, more",
+   "pos": "adj",
+   "en_alt": [
+    "many",
+    "much",
+    "more",
+    "a lot"
+   ],
+   "example": "s-u13-003"
+  },
+  {
+   "id": "w-gou",
+   "hant": "夠",
+   "pinyin": "gòu",
+   "en": "enough",
+   "pos": "adj",
+   "hans": "够",
+   "example": "s-u13-017"
+  },
+  {
+   "id": "w-manman",
+   "hant": "慢慢",
+   "pinyin": "màn màn",
+   "en": "slowly, take your time",
+   "pos": "adv",
+   "en_alt": [
+    "slowly",
+    "unhurriedly"
+   ],
+   "example": "s-u13-004"
+  },
+  {
+   "id": "w-keqi",
+   "hant": "客氣",
+   "pinyin": "kè qì",
+   "en": "polite, formal",
+   "pos": "adj",
+   "en_alt": [
+    "polite",
+    "courteous"
+   ],
+   "note": "不要客氣 means 'make yourself at home' or 'don't stand on ceremony'.",
+   "hans": "客气",
+   "example": "s-u13-005"
+  },
+  {
+   "id": "w-kaidong",
+   "hant": "開動",
+   "pinyin": "kāi dòng",
+   "en": "to start eating",
+   "pos": "verb",
+   "en_alt": [
+    "to dig in",
+    "let's eat"
+   ],
+   "hans": "开动",
+   "example": "s-u13-002"
+  },
+  {
+   "id": "w-jiu3",
+   "hant": "酒",
+   "pinyin": "jiǔ",
+   "en": "alcohol",
+   "pos": "noun",
+   "en_alt": [
+    "alcoholic drink",
+    "wine",
+    "liquor"
+   ],
+   "example": "s-u13-014"
+  },
+  {
+   "id": "w-pijiu",
+   "hant": "啤酒",
+   "pinyin": "pí jiǔ",
+   "en": "beer",
+   "pos": "noun",
+   "example": "s-u13-032"
+  },
+  {
+   "id": "w-ganbei",
+   "hant": "乾杯",
+   "pinyin": "gān bēi",
+   "en": "cheers, bottoms up",
+   "pos": "phrase",
+   "en_alt": [
+    "cheers"
+   ],
+   "note": "Literally 'dry the glass'. At a banquet it can mean exactly that.",
+   "hans": "干杯",
+   "example": "s-u13-016"
+  },
+  {
+   "id": "w-xinkule",
+   "hant": "辛苦了",
+   "pinyin": "xīn kǔ le",
+   "en": "thank you for your hard work",
+   "pos": "phrase",
+   "en_alt": [
+    "you've worked hard",
+    "thanks for your effort"
+   ],
+   "note": "Said to whoever cooked, drove or worked for you. There is no neat English equivalent.",
+   "example": "s-u13-009"
+  },
+  {
+   "id": "w-bang",
+   "hant": "幫",
+   "pinyin": "bāng",
+   "en": "to help, to do for someone",
+   "pos": "verb",
+   "en_alt": [
+    "to help",
+    "for"
+   ],
+   "hans": "帮",
+   "example": "s-u13-012"
+  },
+  {
+   "id": "w-bangmang",
+   "hant": "幫忙",
+   "pinyin": "bāng máng",
+   "en": "to help out",
+   "pos": "verb",
+   "en_alt": [
+    "to help",
+    "to lend a hand"
+   ],
+   "hans": "帮忙",
+   "example": "s-u13-010"
+  },
+  {
+   "id": "w-xiwan",
+   "hant": "洗碗",
+   "pinyin": "xǐ wǎn",
+   "en": "to wash the dishes",
+   "pos": "verb",
+   "en_alt": [
+    "to do the dishes",
+    "to wash up"
+   ],
+   "example": "s-u13-011"
+  },
+  {
+   "id": "w-ziji",
+   "hant": "自己",
+   "pinyin": "zì jǐ",
+   "en": "oneself",
+   "pos": "pronoun",
+   "en_alt": [
+    "myself",
+    "yourself",
+    "by oneself"
+   ],
+   "example": "s-u13-019"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u13-001",
+   "hant": "請坐，請坐！",
+   "pinyin": "qǐng zuò , qǐng zuò !",
+   "en": "Please sit, please sit!",
+   "words": [
+    "w-qing",
+    "w-zuo"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Sit down, sit down!",
+    "Please have a seat!"
+   ]
+  },
+  {
+   "id": "s-u13-002",
+   "hant": "大家開動吧！",
+   "pinyin": "dà jiā kāi dòng ba !",
+   "en": "Let's eat, everyone!",
+   "words": [
+    "w-dajia",
+    "w-kaidong",
+    "w-ba0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Everyone, dig in!",
+    "Let's all start!"
+   ]
+  },
+  {
+   "id": "s-u13-003",
+   "hant": "多吃一點！",
+   "pinyin": "duō chī yī diǎn !",
+   "en": "Eat some more!",
+   "words": [
+    "w-duo",
+    "w-chi",
+    "w-yidian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Have some more!",
+    "Eat a bit more!"
+   ]
+  },
+  {
+   "id": "s-u13-004",
+   "hant": "慢慢吃。",
+   "pinyin": "màn màn chī .",
+   "en": "Take your time.",
+   "words": [
+    "w-manman",
+    "w-chi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Eat slowly.",
+    "Enjoy your meal, no rush."
+   ]
+  },
+  {
+   "id": "s-u13-005",
+   "hant": "不要客氣。",
+   "pinyin": "bù yào kè qì .",
+   "en": "Make yourself at home.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-keqi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Don't be so polite.",
+    "Help yourself.",
+    "Don't stand on ceremony."
+   ]
+  },
+  {
+   "id": "s-u13-006",
+   "hant": "好香！",
+   "pinyin": "hǎo xiāng !",
+   "en": "That smells so good!",
+   "words": [
+    "w-hao",
+    "w-xiang1"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Smells great!",
+    "It smells delicious!"
+   ]
+  },
+  {
+   "id": "s-u13-007",
+   "hant": "伯母煮的菜最好吃。",
+   "pinyin": "bó mǔ zhǔ de cài zuì hǎo chī .",
+   "en": "Auntie's cooking is the best.",
+   "words": [
+    "w-bomu",
+    "w-zhu3",
+    "w-de",
+    "w-cai",
+    "w-zui",
+    "w-haochi"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "The food Auntie cooks is the most delicious."
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u13-008",
+   "hant": "這是誰煮的？",
+   "pinyin": "zhè shì shéi zhǔ de ?",
+   "en": "Who cooked this?",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-shei",
+    "w-zhu3",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Who made this?"
+   ]
+  },
+  {
+   "id": "s-u13-009",
+   "hant": "伯母，辛苦了！",
+   "pinyin": "bó mǔ , xīn kǔ le !",
+   "en": "Auntie, thank you for all your hard work!",
+   "words": [
+    "w-bomu",
+    "w-xinkule"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Thank you for cooking, Auntie!"
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u13-010",
+   "hant": "我可以幫忙嗎？",
+   "pinyin": "wǒ kě yǐ bāng máng ma ?",
+   "en": "Can I help?",
+   "words": [
+    "w-wo",
+    "w-keyi",
+    "w-bangmang",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "May I help?",
+    "Can I lend a hand?"
+   ]
+  },
+  {
+   "id": "s-u13-011",
+   "hant": "我來洗碗。",
+   "pinyin": "wǒ lái xǐ wǎn .",
+   "en": "I'll do the dishes.",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-xiwan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let me wash the dishes.",
+    "I'll wash up."
+   ]
+  },
+  {
+   "id": "s-u13-012",
+   "hant": "我幫你洗碗。",
+   "pinyin": "wǒ bāng nǐ xǐ wǎn .",
+   "en": "I'll help you wash the dishes.",
+   "words": [
+    "w-wo",
+    "w-bang",
+    "w-ni",
+    "w-xiwan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let me help you with the dishes."
+   ]
+  },
+  {
+   "id": "s-u13-013",
+   "hant": "不用，不用，你坐！",
+   "pinyin": "bù yòng , bù yòng , nǐ zuò !",
+   "en": "No need, no need, you sit down!",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-ni",
+    "w-zuo"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "No, no, you sit!"
+   ]
+  },
+  {
+   "id": "s-u13-014",
+   "hant": "你喝酒嗎？",
+   "pinyin": "nǐ hē jiǔ ma ?",
+   "en": "Do you drink alcohol?",
+   "words": [
+    "w-ni",
+    "w-he",
+    "w-jiu3",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you drink?"
+   ]
+  },
+  {
+   "id": "s-u13-015",
+   "hant": "我喝一點。",
+   "pinyin": "wǒ hē yī diǎn .",
+   "en": "I drink a little.",
+   "words": [
+    "w-wo",
+    "w-he",
+    "w-yidian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'll have a little.",
+    "Just a little."
+   ]
+  },
+  {
+   "id": "s-u13-016",
+   "hant": "乾杯！",
+   "pinyin": "gān bēi !",
+   "en": "Cheers!",
+   "words": [
+    "w-ganbei"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Bottoms up!"
+   ]
+  },
+  {
+   "id": "s-u13-017",
+   "hant": "我夠了，謝謝。",
+   "pinyin": "wǒ gòu le , xiè xie .",
+   "en": "I've had enough, thank you.",
+   "words": [
+    "w-wo",
+    "w-gou",
+    "w-le",
+    "w-xiexie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "That's enough for me, thanks.",
+    "I'm good, thank you."
+   ]
+  },
+  {
+   "id": "s-u13-018",
+   "hant": "真的很好吃！",
+   "pinyin": "zhēn de hěn hǎo chī !",
+   "en": "It's really delicious!",
+   "words": [
+    "w-zhende",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It really is tasty!",
+    "Really good!"
+   ]
+  },
+  {
+   "id": "s-u13-019",
+   "hant": "我自己來。",
+   "pinyin": "wǒ zì jǐ lái .",
+   "en": "I'll help myself.",
+   "words": [
+    "w-wo",
+    "w-ziji",
+    "w-lai"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'll do it myself.",
+    "Let me do it myself."
+   ]
+  },
+  {
+   "id": "s-u13-020",
+   "hant": "你吃吃看。",
+   "pinyin": "nǐ chī chī kàn .",
+   "en": "Have a taste.",
+   "words": [
+    "w-ni",
+    "w-chi",
+    "w-kan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Try some.",
+    "Give it a try."
+   ]
+  },
+  {
+   "id": "s-u13-021",
+   "hant": "今天的晚餐太好吃了。",
+   "pinyin": "jīn tiān de wǎn cān tài hǎo chī le .",
+   "en": "Tonight's dinner was so delicious.",
+   "words": [
+    "w-jintian",
+    "w-de",
+    "w-wancan",
+    "w-tai",
+    "w-haochi",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Today's dinner was too good.",
+    "Dinner tonight was delicious."
+   ]
+  },
+  {
+   "id": "s-u13-022",
+   "hant": "你早餐吃什麼？",
+   "pinyin": "nǐ zǎo cān chī shén me ?",
+   "en": "What do you have for breakfast?",
+   "words": [
+    "w-ni",
+    "w-zaocan",
+    "w-chi",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you eat for breakfast?"
+   ]
+  },
+  {
+   "id": "s-u13-023",
+   "hant": "我們明天一起吃午餐吧。",
+   "pinyin": "wǒ men míng tiān yī qǐ chī wǔ cān ba .",
+   "en": "Let's have lunch together tomorrow.",
+   "words": [
+    "w-women",
+    "w-mingtian",
+    "w-yiqi",
+    "w-chi",
+    "w-wucan",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Shall we have lunch together tomorrow?"
+   ]
+  },
+  {
+   "id": "s-u13-024",
+   "hant": "請坐，請坐！不要客氣。",
+   "pinyin": "qǐng zuò , qǐng zuò ! bù yào kè qì .",
+   "en": "Please sit, please sit! Make yourself at home.",
+   "words": [
+    "w-qing",
+    "w-zuo",
+    "w-bu",
+    "w-yao",
+    "w-keqi"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u13-025",
+   "hant": "好香！伯母，辛苦了！",
+   "pinyin": "hǎo xiāng ! bó mǔ , xīn kǔ le !",
+   "en": "That smells so good! Auntie, thank you for all your hard work!",
+   "words": [
+    "w-hao",
+    "w-xiang1",
+    "w-bomu",
+    "w-xinkule"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u13-026",
+   "hant": "大家開動吧！你喝酒嗎？",
+   "pinyin": "dà jiā kāi dòng ba ! nǐ hē jiǔ ma ?",
+   "en": "Let's eat, everyone! Do you drink alcohol?",
+   "words": [
+    "w-dajia",
+    "w-kaidong",
+    "w-ba0",
+    "w-ni",
+    "w-he",
+    "w-jiu3",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u13-027",
+   "hant": "我喝一點。伯父，乾杯！",
+   "pinyin": "wǒ hē yī diǎn . bó fù , gān bēi !",
+   "en": "I drink a little. Uncle, cheers!",
+   "words": [
+    "w-wo",
+    "w-he",
+    "w-yidian",
+    "w-bofu",
+    "w-ganbei"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u13-028",
+   "hant": "多吃一點！這個魚你吃吃看。",
+   "pinyin": "duō chī yī diǎn ! zhè ge yú nǐ chī chī kàn .",
+   "en": "Eat some more! Have a taste of this fish.",
+   "words": [
+    "w-duo",
+    "w-chi",
+    "w-yidian",
+    "w-zhege",
+    "w-yu",
+    "w-ni",
+    "w-kan"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Have some more! Try this fish."
+   ]
+  },
+  {
+   "id": "s-u13-029",
+   "hant": "真的很好吃！伯母煮的菜最好吃。",
+   "pinyin": "zhēn de hěn hǎo chī ! bó mǔ zhǔ de cài zuì hǎo chī .",
+   "en": "It's really delicious! Auntie's cooking is the best.",
+   "words": [
+    "w-zhende",
+    "w-hen",
+    "w-haochi",
+    "w-bomu",
+    "w-zhu3",
+    "w-de",
+    "w-cai",
+    "w-zui"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u13-030",
+   "hant": "再吃一點吧！",
+   "pinyin": "zài chī yī diǎn ba !",
+   "en": "Have a bit more!",
+   "words": [
+    "w-zai",
+    "w-chi",
+    "w-yidian",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Eat a little more!"
+   ]
+  },
+  {
+   "id": "s-u13-031",
+   "hant": "我夠了，謝謝。我吃飽了。",
+   "pinyin": "wǒ gòu le , xiè xie . wǒ chī bǎo le .",
+   "en": "I've had enough, thank you. I'm full.",
+   "words": [
+    "w-wo",
+    "w-gou",
+    "w-le",
+    "w-xiexie",
+    "w-chi",
+    "w-bao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u13-032",
+   "hant": "再喝一杯啤酒？",
+   "pinyin": "zài hē yī bēi pí jiǔ ?",
+   "en": "Another beer?",
+   "words": [
+    "w-zai",
+    "w-he",
+    "w-yi",
+    "w-bei",
+    "w-pijiu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "One more glass of beer?"
+   ]
+  },
+  {
+   "id": "s-u13-033",
+   "hant": "好，我自己來。我可以幫忙嗎？我來洗碗。",
+   "pinyin": "hǎo , wǒ zì jǐ lái . wǒ kě yǐ bāng máng ma ? wǒ lái xǐ wǎn .",
+   "en": "OK, I'll help myself. Can I help? I'll do the dishes.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-ziji",
+    "w-lai",
+    "w-keyi",
+    "w-bangmang",
+    "w-ma",
+    "w-xiwan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u13-1",
+   "title": "At the family table",
+   "setting": "Her mother has cooked for hours and the whole family is seated.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u13-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u13-025"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u13-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u13-027"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u13-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u13-029"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner say about drinking?",
+     "options": [
+      "He does not drink",
+      "He drinks a little",
+      "He only drinks beer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which dish does her mother ask him to taste?",
+     "options": [
+      "The fish",
+      "The soup",
+      "The dumplings"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother",
+    "father"
+   ]
+  },
+  {
+   "id": "d-u13-2",
+   "title": "After the meal",
+   "setting": "Dinner at a friend's home is winding down.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u13-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u13-031"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u13-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u13-033"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u13-013"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner offer to do?",
+     "options": [
+      "Cook next time",
+      "Wash the dishes",
+      "Buy more beer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does the friend respond to the offer?",
+     "options": [
+      "Accepts happily",
+      "Says there is no need",
+      "Asks him to dry instead"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u13-1",
+   "title": "Do more of something",
+   "pattern": "多 + verb + 一點",
+   "explanation": "多 before a verb with 一點 after it means 'do a bit more': 多吃一點, 多喝一點. Hosts say this constantly. 少 works the same way for 'a bit less'.",
+   "examples": [
+    "s-u13-003"
+   ]
+  },
+  {
+   "id": "g-u13-2",
+   "title": "好 as 'so'",
+   "pattern": "好 + adjective",
+   "explanation": "In exclamations 好 means 'so' or 'really': 好香, 好好吃, 好貴. It is warmer and more spoken than 很, and very typical of Taiwan.",
+   "examples": [
+    "s-u13-006"
+   ]
+  },
+  {
+   "id": "g-u13-3",
+   "title": "Describing a noun with a verb",
+   "pattern": "person + verb + 的 + noun",
+   "explanation": "A short description comes before the noun, linked by 的: 伯母煮的菜 is 'the food that Auntie cooks'. The noun can be dropped when it is obvious, as in 誰煮的.",
+   "examples": [
+    "s-u13-007",
+    "s-u13-008"
+   ]
+  },
+  {
+   "id": "g-u13-4",
+   "title": "Let me, with 來",
+   "pattern": "我來 + verb / 我自己來",
+   "explanation": "我來 before a verb volunteers you for the job: 我來洗碗. 我自己來 means 'I'll do it myself' and is the polite way to stop someone serving you.",
+   "examples": [
+    "s-u13-011",
+    "s-u13-019"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "How a family meal works",
+   "body": "Dishes go in the middle and everyone shares. Wait for the eldest person to start or for someone to say 開動. People will put food in your bowl as a sign of affection, and you can do the same for elders."
+  },
+  {
+   "title": "Toasting",
+   "body": "Raise your glass to elders with both hands and keep it lower than theirs. 乾杯 can mean finishing the glass. If you would rather sip, say 我喝一點 and nobody will mind."
+  },
+  {
+   "title": "Offering to help",
+   "body": "Offer to clear up or wash the dishes even though you will almost certainly be refused. The offer is what counts, and 辛苦了 to the cook is always noticed."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u13-1",
+   "title": "zh, ch and the buzz",
+   "body": "煮 is zhǔ and 吃 is chī. Keep the tongue pulled slightly back for both. In Taiwan they are light, so do not overdo the curl.",
+   "examples": [
+    "w-zhu3",
+    "w-chi",
+    "w-zhende"
+   ]
+  },
+  {
+   "id": "p-u13-2",
+   "title": "Third tones in a row",
+   "body": "我可以 and 我也很好 are runs of third tones. Only the last one stays low. The earlier ones rise, so 我可以 sounds like wó ké yǐ.",
+   "examples": [
+    "w-wo",
+    "w-keyi",
+    "w-hen",
+    "w-hao"
+   ]
+  }
+ ],
+ "mission": "At the next shared meal, praise one dish in Chinese and offer to wash up afterwards.",
+ "family_focus": [
+  "mother",
+  "father",
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "uncle",
+  "aunt"
+ ]
+}

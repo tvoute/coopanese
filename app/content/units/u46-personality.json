@@ -1,0 +1,1000 @@
+{
+ "id": "u46-personality",
+ "level": "level2",
+ "order": 46,
+ "title": "What people are like",
+ "goal": "I can describe someone's character, including good and bad points, and say who takes after whom.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-gexing",
+   "hant": "個性",
+   "pinyin": "gè xìng",
+   "en": "personality",
+   "pos": "noun",
+   "en_alt": [
+    "character",
+    "nature"
+   ],
+   "hans": "个性",
+   "example": "s-u46-001"
+  },
+  {
+   "id": "w-piqi",
+   "hant": "脾氣",
+   "pinyin": "pí qì",
+   "en": "temper",
+   "pos": "noun",
+   "en_alt": [
+    "temperament"
+   ],
+   "note": "Taiwan gives 氣 its full falling tone.",
+   "hans": "脾气",
+   "example": "s-u46-003"
+  },
+  {
+   "id": "w-youdian",
+   "hant": "優點",
+   "pinyin": "yōu diǎn",
+   "en": "good point, strength",
+   "pos": "noun",
+   "en_alt": [
+    "strength",
+    "advantage",
+    "merit"
+   ],
+   "hans": "优点",
+   "example": "s-u46-004"
+  },
+  {
+   "id": "w-quedian",
+   "hant": "缺點",
+   "pinyin": "quē diǎn",
+   "en": "bad point, weakness",
+   "pos": "noun",
+   "en_alt": [
+    "weakness",
+    "fault",
+    "shortcoming"
+   ],
+   "hans": "缺点",
+   "example": "s-u46-005"
+  },
+  {
+   "id": "w-wenrou",
+   "hant": "溫柔",
+   "pinyin": "wēn róu",
+   "en": "gentle, tender",
+   "pos": "adj",
+   "en_alt": [
+    "gentle",
+    "soft",
+    "tender"
+   ],
+   "hans": "温柔",
+   "example": "s-u46-007"
+  },
+  {
+   "id": "w-reqing",
+   "hant": "熱情",
+   "pinyin": "rè qíng",
+   "en": "warm, enthusiastic",
+   "pos": "adj",
+   "en_alt": [
+    "warm-hearted",
+    "enthusiastic",
+    "passionate"
+   ],
+   "hans": "热情",
+   "example": "s-u46-006"
+  },
+  {
+   "id": "w-titie",
+   "hant": "體貼",
+   "pinyin": "tǐ tiē",
+   "en": "considerate, thoughtful",
+   "pos": "adj",
+   "en_alt": [
+    "considerate",
+    "caring",
+    "thoughtful"
+   ],
+   "hans": "体贴",
+   "example": "s-u46-016"
+  },
+  {
+   "id": "w-shanliang",
+   "hant": "善良",
+   "pinyin": "shàn liáng",
+   "en": "kind-hearted",
+   "pos": "adj",
+   "en_alt": [
+    "kind",
+    "good-natured"
+   ],
+   "example": "s-u46-022"
+  },
+  {
+   "id": "w-chengshi22",
+   "hant": "誠實",
+   "pinyin": "chéng shí",
+   "en": "honest",
+   "pos": "adj",
+   "hans": "诚实",
+   "example": "s-u46-013"
+  },
+  {
+   "id": "w-youmo",
+   "hant": "幽默",
+   "pinyin": "yōu mò",
+   "en": "funny, humorous",
+   "pos": "adj",
+   "en_alt": [
+    "humorous",
+    "witty",
+    "having a sense of humour"
+   ],
+   "example": "s-u46-014"
+  },
+  {
+   "id": "w-huopo",
+   "hant": "活潑",
+   "pinyin": "huó pō",
+   "en": "lively, outgoing",
+   "pos": "adj",
+   "en_alt": [
+    "lively",
+    "bubbly",
+    "outgoing"
+   ],
+   "hans": "活泼",
+   "example": "s-u46-002"
+  },
+  {
+   "id": "w-neixiang",
+   "hant": "內向",
+   "pinyin": "nèi xiàng",
+   "en": "introverted",
+   "pos": "adj",
+   "en_alt": [
+    "shy",
+    "reserved"
+   ],
+   "hans": "内向",
+   "example": "s-u46-015"
+  },
+  {
+   "id": "w-renzhen",
+   "hant": "認真",
+   "pinyin": "rèn zhēn",
+   "en": "serious, conscientious",
+   "pos": "adj",
+   "en_alt": [
+    "hard-working",
+    "serious",
+    "earnest",
+    "diligent"
+   ],
+   "hans": "认真",
+   "example": "s-u46-011"
+  },
+  {
+   "id": "w-lan",
+   "hant": "懶",
+   "pinyin": "lǎn",
+   "en": "lazy",
+   "pos": "adj",
+   "hans": "懒",
+   "example": "s-u46-012"
+  },
+  {
+   "id": "w-dafang",
+   "hant": "大方",
+   "pinyin": "dà fāng",
+   "en": "generous",
+   "pos": "adj",
+   "en_alt": [
+    "generous",
+    "easy-going with money"
+   ],
+   "example": "s-u46-008"
+  },
+  {
+   "id": "w-xiaoqi",
+   "hant": "小氣",
+   "pinyin": "xiǎo qì",
+   "en": "stingy",
+   "pos": "adj",
+   "en_alt": [
+    "mean",
+    "tight-fisted",
+    "petty"
+   ],
+   "hans": "小气",
+   "example": "s-u46-009"
+  },
+  {
+   "id": "w-guzhi",
+   "hant": "固執",
+   "pinyin": "gù zhí",
+   "en": "stubborn",
+   "pos": "adj",
+   "hans": "固执",
+   "example": "s-u46-005"
+  },
+  {
+   "id": "w-yange",
+   "hant": "嚴格",
+   "pinyin": "yán gé",
+   "en": "strict",
+   "pos": "adj",
+   "hans": "严格",
+   "example": "s-u46-017"
+  },
+  {
+   "id": "w-xiaoshun",
+   "hant": "孝順",
+   "pinyin": "xiào shùn",
+   "en": "devoted to your parents",
+   "pos": "adj",
+   "en_alt": [
+    "filial",
+    "dutiful",
+    "good to your parents"
+   ],
+   "note": "One of the highest compliments a person can be paid.",
+   "hans": "孝顺",
+   "example": "s-u46-018"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u46-001",
+   "hant": "她的個性怎麼樣？",
+   "pinyin": "tā de gè xìng zěn me yàng ?",
+   "en": "What's her personality like?",
+   "words": [
+    "w-ta-she",
+    "w-de",
+    "w-gexing",
+    "w-zenmeyang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What is she like?"
+   ]
+  },
+  {
+   "id": "s-u46-002",
+   "hant": "她的個性很活潑。",
+   "pinyin": "tā de gè xìng hěn huó pō .",
+   "en": "She has a very lively personality.",
+   "words": [
+    "w-ta-she",
+    "w-de",
+    "w-gexing",
+    "w-hen",
+    "w-huopo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She's very outgoing."
+   ]
+  },
+  {
+   "id": "s-u46-003",
+   "hant": "他的脾氣不太好。",
+   "pinyin": "tā de pí qì bù tài hǎo .",
+   "en": "He's rather bad-tempered.",
+   "words": [
+    "w-ta",
+    "w-de",
+    "w-piqi",
+    "w-bu",
+    "w-tai",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "His temper isn't very good."
+   ]
+  },
+  {
+   "id": "s-u46-004",
+   "hant": "你的優點是什麼？",
+   "pinyin": "nǐ de yōu diǎn shì shén me ?",
+   "en": "What are your good points?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-youdian",
+    "w-shi",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What are your strengths?"
+   ]
+  },
+  {
+   "id": "s-u46-005",
+   "hant": "我最大的缺點是有一點固執。",
+   "pinyin": "wǒ zuì dà de quē diǎn shì yǒu yī diǎn gù zhí .",
+   "en": "My biggest fault is that I'm a bit stubborn.",
+   "words": [
+    "w-wo",
+    "w-zui",
+    "w-da",
+    "w-de",
+    "w-quedian",
+    "w-shi",
+    "w-you",
+    "w-yidian",
+    "w-guzhi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-006",
+   "hant": "她對人很熱情。",
+   "pinyin": "tā duì rén hěn rè qíng .",
+   "en": "She's very warm towards people.",
+   "words": [
+    "w-ta-she",
+    "w-dui",
+    "w-ren",
+    "w-hen",
+    "w-reqing"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She is warm and friendly to everyone."
+   ]
+  },
+  {
+   "id": "s-u46-007",
+   "hant": "她對我很溫柔。",
+   "pinyin": "tā duì wǒ hěn wēn róu .",
+   "en": "She's very gentle with me.",
+   "words": [
+    "w-ta-she",
+    "w-dui",
+    "w-wo",
+    "w-hen",
+    "w-wenrou"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-008",
+   "hant": "他很大方，常常送朋友禮物。",
+   "pinyin": "tā hěn dà fāng , cháng cháng sòng péng yǒu lǐ wù .",
+   "en": "He's very generous and often gives his friends presents.",
+   "words": [
+    "w-ta",
+    "w-hen",
+    "w-dafang",
+    "w-changchang",
+    "w-song",
+    "w-pengyou",
+    "w-liwu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-009",
+   "hant": "他一點也不小氣。",
+   "pinyin": "tā yī diǎn yě bù xiǎo qì .",
+   "en": "He isn't stingy at all.",
+   "words": [
+    "w-ta",
+    "w-yidian",
+    "w-ye",
+    "w-bu",
+    "w-xiaoqi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He's not the least bit mean."
+   ]
+  },
+  {
+   "id": "s-u46-010",
+   "hant": "我一點也不累。",
+   "pinyin": "wǒ yī diǎn yě bù lèi .",
+   "en": "I'm not tired at all.",
+   "words": [
+    "w-wo",
+    "w-yidian",
+    "w-ye",
+    "w-bu",
+    "w-lei"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-011",
+   "hant": "她工作很認真。",
+   "pinyin": "tā gōng zuò hěn rèn zhēn .",
+   "en": "She takes her work very seriously.",
+   "words": [
+    "w-ta-she",
+    "w-gongzuo",
+    "w-hen",
+    "w-renzhen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She's very conscientious at work."
+   ]
+  },
+  {
+   "id": "s-u46-012",
+   "hant": "我週末很懶，不想出門。",
+   "pinyin": "wǒ zhōu mò hěn lǎn , bù xiǎng chū mén .",
+   "en": "I'm lazy at weekends and don't want to leave the house.",
+   "words": [
+    "w-wo",
+    "w-zhoumo",
+    "w-hen",
+    "w-lan",
+    "w-bu",
+    "w-xiang",
+    "w-chumen"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-013",
+   "hant": "他很誠實，我相信他。",
+   "pinyin": "tā hěn chéng shí , wǒ xiāng xìn tā .",
+   "en": "He's very honest, and I trust him.",
+   "words": [
+    "w-ta",
+    "w-hen",
+    "w-chengshi22",
+    "w-wo",
+    "w-xiangxin"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-014",
+   "hant": "你很幽默！",
+   "pinyin": "nǐ hěn yōu mò !",
+   "en": "You're so funny!",
+   "words": [
+    "w-ni",
+    "w-hen",
+    "w-youmo"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "You have a great sense of humour!"
+   ]
+  },
+  {
+   "id": "s-u46-015",
+   "hant": "我小時候很內向。",
+   "pinyin": "wǒ xiǎo shí hòu hěn nèi xiàng .",
+   "en": "I was very introverted as a child.",
+   "words": [
+    "w-wo",
+    "w-xiaoshihou",
+    "w-hen",
+    "w-neixiang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When I was little I was very shy."
+   ]
+  },
+  {
+   "id": "s-u46-016",
+   "hant": "她很體貼，我生病的時候幫我買藥。",
+   "pinyin": "tā hěn tǐ tiē , wǒ shēng bìng de shí hòu bāng wǒ mǎi yào .",
+   "en": "She's very thoughtful. When I was ill she bought medicine for me.",
+   "words": [
+    "w-ta-she",
+    "w-hen",
+    "w-titie",
+    "w-wo",
+    "w-shengbing",
+    "w-de",
+    "w-shihou",
+    "w-bang",
+    "w-mai",
+    "w-yao4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-017",
+   "hant": "他看起來很嚴格，其實很幽默。",
+   "pinyin": "tā kàn qǐ lái hěn yán gé , qí shí hěn yōu mò .",
+   "en": "He looks strict, but actually he's very funny.",
+   "words": [
+    "w-ta",
+    "w-kan",
+    "w-qilai",
+    "w-hen",
+    "w-yange",
+    "w-qishi",
+    "w-youmo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-018",
+   "hant": "她很孝順，每個星期都回家看父母。",
+   "pinyin": "tā hěn xiào shùn , měi ge xīng qí dōu huí jiā kàn fù mǔ .",
+   "en": "She's devoted to her parents and goes home to see them every week.",
+   "words": [
+    "w-ta-she",
+    "w-hen",
+    "w-xiaoshun",
+    "w-mei",
+    "w-ge",
+    "w-xingqi",
+    "w-dou",
+    "w-hui2",
+    "w-jia",
+    "w-kan",
+    "w-fumu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-019",
+   "hant": "她的個性跟她媽媽很像。",
+   "pinyin": "tā de gè xìng gēn tā mā ma hěn xiàng .",
+   "en": "Her personality is very like her mother's.",
+   "words": [
+    "w-ta-she",
+    "w-de",
+    "w-gexing",
+    "w-gen",
+    "w-mama",
+    "w-hen",
+    "w-xiang4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "She takes after her mother."
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u46-020",
+   "hant": "我跟我爸爸一點也不像。",
+   "pinyin": "wǒ gēn wǒ bà ba yī diǎn yě bù xiàng .",
+   "en": "I'm nothing like my father.",
+   "words": [
+    "w-wo",
+    "w-gen",
+    "w-baba",
+    "w-yidian",
+    "w-ye",
+    "w-bu",
+    "w-xiang4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My dad and I are not alike at all."
+   ]
+  },
+  {
+   "id": "s-u46-021",
+   "hant": "你最喜歡{partner}什麼？",
+   "pinyin": "nǐ zuì xǐ huān {partner} shén me ?",
+   "en": "What do you like most about {partner}?",
+   "words": [
+    "w-ni",
+    "w-zui",
+    "w-xihuan",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-022",
+   "hant": "她很善良，也很幽默。她對人很熱情。",
+   "pinyin": "tā hěn shàn liáng , yě hěn yōu mò . tā duì rén hěn rè qíng .",
+   "en": "She's kind-hearted and funny too. She's very warm towards people.",
+   "words": [
+    "w-ta-she",
+    "w-hen",
+    "w-shanliang",
+    "w-ye",
+    "w-youmo",
+    "w-dui",
+    "w-ren",
+    "w-reqing"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-023",
+   "hant": "她有沒有缺點？",
+   "pinyin": "tā yǒu méi yǒu quē diǎn ?",
+   "en": "Does she have any faults?",
+   "words": [
+    "w-ta-she",
+    "w-you",
+    "w-meiyou",
+    "w-quedian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-024",
+   "hant": "有啊！她有一點固執。可是我也一樣。",
+   "pinyin": "yǒu a ! tā yǒu yī diǎn gù zhí . kě shì wǒ yě yī yàng .",
+   "en": "Of course! She's a bit stubborn. But so am I.",
+   "words": [
+    "w-you",
+    "w-a",
+    "w-ta-she",
+    "w-yidian",
+    "w-guzhi",
+    "w-keshi",
+    "w-wo",
+    "w-ye",
+    "w-yiyang"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-025",
+   "hant": "那你的優點是什麼？",
+   "pinyin": "nà nǐ de yōu diǎn shì shén me ?",
+   "en": "So what are your good points?",
+   "words": [
+    "w-na4",
+    "w-ni",
+    "w-de",
+    "w-youdian",
+    "w-shi",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-026",
+   "hant": "我很誠實。可是我週末很懶。",
+   "pinyin": "wǒ hěn chéng shí . kě shì wǒ zhōu mò hěn lǎn .",
+   "en": "I'm honest. But I'm lazy at weekends.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-chengshi22",
+    "w-keshi",
+    "w-zhoumo",
+    "w-lan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-027",
+   "hant": "{partner}小時候很內向，現在活潑多了。",
+   "pinyin": "{partner} xiǎo shí hòu hěn nèi xiàng , xiàn zài huó pō duō le .",
+   "en": "{partner} was very introverted as a child. She's much livelier now.",
+   "words": [
+    "w-xiaoshihou",
+    "w-hen",
+    "w-neixiang",
+    "w-xianzai",
+    "w-huopo",
+    "w-duo",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-028",
+   "hant": "真的嗎？她現在一點也不內向。",
+   "pinyin": "zhēn de ma ? tā xiàn zài yī diǎn yě bù nèi xiàng .",
+   "en": "Really? She isn't introverted at all now.",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-ta-she",
+    "w-xianzai",
+    "w-yidian",
+    "w-ye",
+    "w-bu",
+    "w-neixiang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-029",
+   "hant": "她的脾氣像我，有一點固執。",
+   "pinyin": "tā de pí qì xiàng wǒ , yǒu yī diǎn gù zhí .",
+   "en": "She has my temper. She's a bit stubborn.",
+   "words": [
+    "w-ta-she",
+    "w-de",
+    "w-piqi",
+    "w-xiang4",
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-guzhi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-030",
+   "hant": "可是她很孝順，也很體貼。",
+   "pinyin": "kě shì tā hěn xiào shùn , yě hěn tǐ tiē .",
+   "en": "But she's devoted to her parents, and very thoughtful too.",
+   "words": [
+    "w-keshi",
+    "w-ta-she",
+    "w-hen",
+    "w-xiaoshun",
+    "w-ye",
+    "w-titie"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-031",
+   "hant": "你也是。你對她很好，我們都很放心。",
+   "pinyin": "nǐ yě shì . nǐ duì tā hěn hǎo , wǒ men dōu hěn fàng xīn .",
+   "en": "So are you. You're very good to her, and our minds are at rest.",
+   "words": [
+    "w-ni",
+    "w-ye",
+    "w-shi",
+    "w-dui",
+    "w-ta-she",
+    "w-hen",
+    "w-hao",
+    "w-women",
+    "w-dou",
+    "w-fangxin"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u46-032",
+   "hant": "謝謝伯母。",
+   "pinyin": "xiè xie bó mǔ .",
+   "en": "Thank you, Auntie.",
+   "words": [
+    "w-xiexie",
+    "w-bomu"
+   ],
+   "difficulty": 1,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u46-1",
+   "title": "What do you like about her?",
+   "setting": "A friend of {partner}'s interviews you over coffee.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u46-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u46-022"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u46-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u46-024"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u46-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u46-026"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What fault does the learner say {partner} has?",
+     "options": [
+      "She is stingy",
+      "She is a bit stubborn",
+      "She is lazy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does he say is his own good point?",
+     "options": [
+      "He is honest",
+      "He is generous",
+      "He is funny"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u46-2",
+   "title": "She was a quiet child",
+   "setting": "{partner}'s mother is in a talkative mood.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u46-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u46-028"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u46-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u46-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u46-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u46-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was {partner} like as a child?",
+     "options": [
+      "Lively",
+      "Introverted",
+      "Naughty"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Whose temper does she have?",
+     "options": [
+      "Her mother's",
+      "Her father's",
+      "Her grandmother's"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u46-1",
+   "title": "Alike and not alike",
+   "pattern": "A + 跟 + B + 很像 / 不像",
+   "explanation": "像 means 'to resemble'. 跟 … 很像 says two people or things are alike, in looks or in character: 她的個性跟她媽媽很像. The negative is 不像.",
+   "examples": [
+    "s-u46-019",
+    "s-u46-020"
+   ]
+  },
+  {
+   "id": "g-u46-2",
+   "title": "Not at all",
+   "pattern": "一點也不 / 一點都不 + adjective or verb",
+   "explanation": "一點也不 makes a strong negative: 一點也不小氣 is 'not stingy at all'. 也 and 都 are interchangeable here.",
+   "examples": [
+    "s-u46-009",
+    "s-u46-010",
+    "s-u46-028"
+   ]
+  },
+  {
+   "id": "g-u46-3",
+   "title": "How someone treats people",
+   "pattern": "對 + person + (很) + adjective",
+   "explanation": "對 introduces the person on the receiving end of a quality: 對人很熱情, 對我很溫柔, 對她很好.",
+   "examples": [
+    "s-u46-006",
+    "s-u46-007"
+   ]
+  },
+  {
+   "id": "g-u46-4",
+   "title": "Looks … but actually",
+   "pattern": "看起來 …，其實 …",
+   "explanation": "This pair contrasts a first impression with the truth: 他看起來很嚴格，其實很幽默. It is a kind way to describe someone's father.",
+   "examples": [
+    "s-u46-017"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "孝順",
+   "body": "Being good to your parents, by visiting, calling, helping and listening, is the quality families prize most. Praising {partner} as 孝順 in front of her parents pleases everyone, and they will be watching how you treat your own parents too."
+  },
+  {
+   "title": "Modest about family",
+   "body": "Parents often run their own children down in front of others: she is stubborn, he is lazy. It is modesty. The expected reply is to disagree and offer a compliment, as in the second dialogue."
+  },
+  {
+   "title": "Star signs and blood types",
+   "body": "Small talk about personality often turns to star signs and blood types, which many people half-seriously believe shape character. Knowing your own in Chinese is a handy conversation piece."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u46-1",
+   "title": "Taiwan reading: 脾氣",
+   "body": "Taiwan says pí qì with a full falling 氣. Mainland speakers say píqi. 小氣 keeps its full tones everywhere.",
+   "examples": [
+    "w-piqi",
+    "w-xiaoqi",
+    "w-shengqi"
+   ]
+  },
+  {
+   "id": "p-u46-2",
+   "title": "Rounded vowels: 幽默 and 活潑",
+   "body": "默 mò, 潑 pō and 活 huó all end in a rounded 'aw' sound. After b, p, m and f it is written o. After other letters it is written uo.",
+   "examples": [
+    "w-youmo",
+    "w-huopo",
+    "w-jimo"
+   ]
+  }
+ ],
+ "mission": "Describe {partner} to one of her relatives in five sentences, with three good points and one gentle joke.",
+ "family_focus": [
+  "mother",
+  "father",
+  "partner"
+ ]
+}

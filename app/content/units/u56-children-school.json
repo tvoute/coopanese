@@ -1,0 +1,1042 @@
+{
+ "id": "u56-children-school",
+ "level": "level2",
+ "order": 56,
+ "title": "Babies, children and school",
+ "goal": "I can admire a baby, talk to and about the children in the family, ask what year they are in, and chat about school, homework and exams.",
+ "situation": "family",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-baobao",
+   "hant": "寶寶",
+   "pinyin": "bǎo bao",
+   "en": "baby",
+   "pos": "noun",
+   "en_alt": [
+    "the baby",
+    "little one"
+   ],
+   "hans": "宝宝",
+   "example": "s-u56-003"
+  },
+  {
+   "id": "w-huaiyun",
+   "hant": "懷孕",
+   "pinyin": "huái yùn",
+   "en": "pregnant",
+   "pos": "verb",
+   "en_alt": [
+    "to be pregnant",
+    "expecting"
+   ],
+   "hans": "怀孕",
+   "example": "s-u56-001"
+  },
+  {
+   "id": "w-nansheng",
+   "hant": "男生",
+   "pinyin": "nán shēng",
+   "en": "boy",
+   "pos": "noun",
+   "en_alt": [
+    "boys",
+    "guy",
+    "male"
+   ],
+   "example": "s-u56-002"
+  },
+  {
+   "id": "w-nvsheng",
+   "hant": "女生",
+   "pinyin": "nǚ shēng",
+   "en": "girl",
+   "pos": "noun",
+   "en_alt": [
+    "girls",
+    "female"
+   ],
+   "example": "s-u56-002"
+  },
+  {
+   "id": "w-bao4",
+   "hant": "抱",
+   "pinyin": "bào",
+   "en": "to hold, to hug",
+   "pos": "verb",
+   "en_alt": [
+    "to hold",
+    "to hug",
+    "to cuddle",
+    "to carry in your arms"
+   ],
+   "example": "s-u56-003"
+  },
+  {
+   "id": "w-guai",
+   "hant": "乖",
+   "pinyin": "guāi",
+   "en": "well-behaved, good",
+   "pos": "adj",
+   "en_alt": [
+    "good",
+    "well behaved",
+    "obedient"
+   ],
+   "example": "s-u56-011"
+  },
+  {
+   "id": "w-tiaopi",
+   "hant": "調皮",
+   "pinyin": "tiáo pí",
+   "en": "naughty, cheeky",
+   "pos": "adj",
+   "en_alt": [
+    "naughty",
+    "mischievous"
+   ],
+   "hans": "调皮",
+   "example": "s-u56-012"
+  },
+  {
+   "id": "w-tinghua",
+   "hant": "聽話",
+   "pinyin": "tīng huà",
+   "en": "to do as you are told",
+   "pos": "verb",
+   "en_alt": [
+    "obedient",
+    "to behave",
+    "to listen"
+   ],
+   "hans": "听话",
+   "example": "s-u56-013"
+  },
+  {
+   "id": "w-wanju",
+   "hant": "玩具",
+   "pinyin": "wán jù",
+   "en": "toy",
+   "pos": "noun",
+   "en_alt": [
+    "toys"
+   ],
+   "example": "s-u56-020"
+  },
+  {
+   "id": "w-xuexiao",
+   "hant": "學校",
+   "pinyin": "xué xiào",
+   "en": "school",
+   "pos": "noun",
+   "hans": "学校",
+   "example": "s-u56-018"
+  },
+  {
+   "id": "w-xuesheng",
+   "hant": "學生",
+   "pinyin": "xué shēng",
+   "en": "pupil, student",
+   "pos": "noun",
+   "en_alt": [
+    "student",
+    "pupil"
+   ],
+   "hans": "学生",
+   "example": "s-u56-017"
+  },
+  {
+   "id": "w-youzhiyuan",
+   "hant": "幼稚園",
+   "pinyin": "yòu zhì yuán",
+   "en": "kindergarten",
+   "pos": "noun",
+   "en_alt": [
+    "nursery school",
+    "preschool"
+   ],
+   "note": "The official name is now 幼兒園, but most people still say 幼稚園.",
+   "hans": "幼稚园",
+   "example": "s-u56-008"
+  },
+  {
+   "id": "w-xiaoxue",
+   "hant": "小學",
+   "pinyin": "xiǎo xué",
+   "en": "primary school",
+   "pos": "noun",
+   "en_alt": [
+    "elementary school"
+   ],
+   "hans": "小学",
+   "example": "s-u56-007"
+  },
+  {
+   "id": "w-nianji",
+   "hant": "年級",
+   "pinyin": "nián jí",
+   "en": "year (at school)",
+   "pos": "noun",
+   "en_alt": [
+    "grade",
+    "school year"
+   ],
+   "hans": "年级",
+   "example": "s-u56-006"
+  },
+  {
+   "id": "w-shangke",
+   "hant": "上課",
+   "pinyin": "shàng kè",
+   "en": "to have lessons, to be in class",
+   "pos": "verb",
+   "en_alt": [
+    "to go to class",
+    "to attend class",
+    "class starts"
+   ],
+   "hans": "上课",
+   "example": "s-u56-019"
+  },
+  {
+   "id": "w-fangxue",
+   "hant": "放學",
+   "pinyin": "fàng xué",
+   "en": "to finish school for the day",
+   "pos": "verb",
+   "en_alt": [
+    "school is out",
+    "after school"
+   ],
+   "hans": "放学",
+   "example": "s-u56-016"
+  },
+  {
+   "id": "w-gongke",
+   "hant": "功課",
+   "pinyin": "gōng kè",
+   "en": "homework",
+   "pos": "noun",
+   "en_alt": [
+    "schoolwork"
+   ],
+   "hans": "功课",
+   "example": "s-u56-010"
+  },
+  {
+   "id": "w-kaoshi",
+   "hant": "考試",
+   "pinyin": "kǎo shì",
+   "en": "exam, test",
+   "pos": "noun",
+   "en_alt": [
+    "test",
+    "to take an exam"
+   ],
+   "hans": "考试",
+   "example": "s-u56-014"
+  },
+  {
+   "id": "w-chengji",
+   "hant": "成績",
+   "pinyin": "chéng jī",
+   "en": "marks, results",
+   "pos": "noun",
+   "en_alt": [
+    "grades",
+    "results"
+   ],
+   "note": "Taiwan says chéng jī with a high, level second syllable.",
+   "hans": "成绩",
+   "example": "s-u56-015"
+  },
+  {
+   "id": "w-buxiban",
+   "hant": "補習班",
+   "pinyin": "bǔ xí bān",
+   "en": "cram school",
+   "pos": "noun",
+   "en_alt": [
+    "after-school classes",
+    "tutoring school"
+   ],
+   "hans": "补习班",
+   "example": "s-u56-016"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u56-001",
+   "hant": "她姊姊懷孕了，明年生。",
+   "pinyin": "tā jiě jie huái yùn le , míng nián shēng .",
+   "en": "Her older sister is pregnant and the baby is due next year.",
+   "words": [
+    "w-ta-she",
+    "w-jiejie",
+    "w-huaiyun",
+    "w-le",
+    "w-mingnian",
+    "w-sheng"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-002",
+   "hant": "是男生還是女生？",
+   "pinyin": "shì nán shēng hái shì nǚ shēng ?",
+   "en": "Is it a boy or a girl?",
+   "words": [
+    "w-shi",
+    "w-nansheng",
+    "w-haishi",
+    "w-nvsheng"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-003",
+   "hant": "寶寶好可愛！我可以抱嗎？",
+   "pinyin": "bǎo bao hǎo kě ài ! wǒ kě yǐ bào ma ?",
+   "en": "The baby is so cute! May I hold her?",
+   "words": [
+    "w-baobao",
+    "w-hao",
+    "w-keai",
+    "w-wo",
+    "w-keyi",
+    "w-bao4",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "What a cute baby! Can I hold him?"
+   ]
+  },
+  {
+   "id": "s-u56-004",
+   "hant": "他長得像爸爸還是像媽媽？",
+   "pinyin": "tā zhǎng de xiàng bà ba hái shì xiàng mā ma ?",
+   "en": "Does he look like his dad or his mum?",
+   "words": [
+    "w-ta",
+    "w-zhangde",
+    "w-xiang4",
+    "w-baba",
+    "w-haishi",
+    "w-mama"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-005",
+   "hant": "她的眼睛跟媽媽一樣。",
+   "pinyin": "tā de yǎn jīng gēn mā ma yī yàng .",
+   "en": "Her eyes are just like her mum's.",
+   "words": [
+    "w-ta-she",
+    "w-de",
+    "w-yanjing",
+    "w-gen",
+    "w-mama",
+    "w-yiyang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-006",
+   "hant": "他幾年級？",
+   "pinyin": "tā jǐ nián jí ?",
+   "en": "What year is he in?",
+   "words": [
+    "w-ta",
+    "w-ji",
+    "w-nianji"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Which grade is he in?"
+   ]
+  },
+  {
+   "id": "s-u56-007",
+   "hant": "他現在小學三年級。",
+   "pinyin": "tā xiàn zài xiǎo xué sān nián jí .",
+   "en": "He's in the third year of primary school now.",
+   "words": [
+    "w-ta",
+    "w-xianzai",
+    "w-xiaoxue",
+    "w-san",
+    "w-nianji"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He's in third grade."
+   ]
+  },
+  {
+   "id": "s-u56-008",
+   "hant": "妹妹明年要上幼稚園了。",
+   "pinyin": "mèi mei míng nián yào shàng yòu zhì yuán le .",
+   "en": "My little sister starts kindergarten next year.",
+   "words": [
+    "w-meimei",
+    "w-mingnian",
+    "w-yao",
+    "w-shang",
+    "w-youzhiyuan",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-009",
+   "hant": "快叫叔叔！",
+   "pinyin": "kuài jiào shú shu !",
+   "en": "Quick, say hello to Uncle!",
+   "words": [
+    "w-kuai",
+    "w-jiao",
+    "w-shushu"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-010",
+   "hant": "媽媽叫他先寫功課。",
+   "pinyin": "mā ma jiào tā xiān xiě gōng kè .",
+   "en": "Mum told him to do his homework first.",
+   "words": [
+    "w-mama",
+    "w-jiao",
+    "w-ta",
+    "w-xian",
+    "w-xie",
+    "w-gongke"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-011",
+   "hant": "你今天很乖。",
+   "pinyin": "nǐ jīn tiān hěn guāi .",
+   "en": "You've been very good today.",
+   "words": [
+    "w-ni",
+    "w-jintian",
+    "w-hen",
+    "w-guai"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-012",
+   "hant": "這個小孩很調皮，可是很聰明。",
+   "pinyin": "zhè ge xiǎo hái hěn tiáo pí , kě shì hěn cōng míng .",
+   "en": "This child is very naughty, but very bright.",
+   "words": [
+    "w-zhe",
+    "w-ge",
+    "w-xiaohai",
+    "w-hen",
+    "w-tiaopi",
+    "w-keshi",
+    "w-congming"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-013",
+   "hant": "他很聽話，老師都很喜歡他。",
+   "pinyin": "tā hěn tīng huà , lǎo shī dōu hěn xǐ huān tā .",
+   "en": "He does as he's told, and all the teachers like him.",
+   "words": [
+    "w-ta",
+    "w-hen",
+    "w-tinghua",
+    "w-laoshi",
+    "w-dou",
+    "w-xihuan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-014",
+   "hant": "明天有考試，今天不能玩。",
+   "pinyin": "míng tiān yǒu kǎo shì , jīn tiān bù néng wán .",
+   "en": "There's an exam tomorrow, so no playing today.",
+   "words": [
+    "w-mingtian",
+    "w-you",
+    "w-kaoshi",
+    "w-jintian",
+    "w-bu",
+    "w-neng",
+    "w-wan2"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-015",
+   "hant": "他的成績越來越好。",
+   "pinyin": "tā de chéng jī yuè lái yuè hǎo .",
+   "en": "His marks are getting better and better.",
+   "words": [
+    "w-ta",
+    "w-de",
+    "w-chengji",
+    "w-yuelaiyue",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-016",
+   "hant": "放學以後他還要去補習班。",
+   "pinyin": "fàng xué yǐ hòu tā hái yào qù bǔ xí bān .",
+   "en": "After school he still has to go to cram school.",
+   "words": [
+    "w-fangxue",
+    "w-yihou",
+    "w-ta",
+    "w-hai",
+    "w-yao",
+    "w-qu",
+    "w-buxiban"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-017",
+   "hant": "台灣的學生壓力很大。",
+   "pinyin": "tái wān de xué shēng yā lì hěn dà .",
+   "en": "Pupils in Taiwan are under a lot of pressure.",
+   "words": [
+    "w-taiwan",
+    "w-de",
+    "w-xuesheng",
+    "w-yali",
+    "w-hen",
+    "w-da"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-018",
+   "hant": "我去學校接小孩。",
+   "pinyin": "wǒ qù xué xiào jiē xiǎo hái .",
+   "en": "I'm going to the school to pick up the children.",
+   "words": [
+    "w-wo",
+    "w-qu",
+    "w-xuexiao",
+    "w-jie",
+    "w-xiaohai"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-019",
+   "hant": "上課不可以遲到。",
+   "pinyin": "shàng kè bù kě yǐ chí dào .",
+   "en": "You mustn't be late for class.",
+   "words": [
+    "w-shangke",
+    "w-bu",
+    "w-keyi",
+    "w-chidao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-020",
+   "hant": "我買了一個玩具送給他。",
+   "pinyin": "wǒ mǎi le yī ge wán jù sòng gěi tā .",
+   "en": "I've bought a toy to give him.",
+   "words": [
+    "w-wo",
+    "w-mai",
+    "w-le",
+    "w-yi",
+    "w-ge",
+    "w-wanju",
+    "w-song",
+    "w-gei",
+    "w-ta"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-021",
+   "hant": "等他長大就懂了。",
+   "pinyin": "děng tā zhǎng dà jiù dǒng le .",
+   "en": "He'll understand when he grows up.",
+   "words": [
+    "w-deng",
+    "w-ta",
+    "w-zhangda",
+    "w-jiu4",
+    "w-dong",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-022",
+   "hant": "等你寫完功課，我們就去公園。",
+   "pinyin": "děng nǐ xiě wán gōng kè , wǒ men jiù qù gōng yuán .",
+   "en": "Once you've finished your homework, we'll go to the park.",
+   "words": [
+    "w-deng",
+    "w-ni",
+    "w-xie",
+    "w-wan-finish",
+    "w-gongke",
+    "w-women",
+    "w-jiu4",
+    "w-qu",
+    "w-gongyuan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-023",
+   "hant": "寶寶好可愛！是男生還是女生？",
+   "pinyin": "bǎo bao hǎo kě ài ! shì nán shēng hái shì nǚ shēng ?",
+   "en": "The baby is so cute! Is it a boy or a girl?",
+   "words": [
+    "w-baobao",
+    "w-hao",
+    "w-keai",
+    "w-shi",
+    "w-nansheng",
+    "w-haishi",
+    "w-nvsheng"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-024",
+   "hant": "女生，三個月了。",
+   "pinyin": "nǚ shēng , sān ge yuè le .",
+   "en": "A girl. She's three months old.",
+   "words": [
+    "w-nvsheng",
+    "w-san",
+    "w-ge",
+    "w-yue",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-025",
+   "hant": "她長得像你，眼睛好大。我可以抱嗎？",
+   "pinyin": "tā zhǎng de xiàng nǐ , yǎn jīng hǎo dà . wǒ kě yǐ bào ma ?",
+   "en": "She looks like you, with such big eyes. May I hold her?",
+   "words": [
+    "w-ta-she",
+    "w-zhangde",
+    "w-xiang4",
+    "w-ni",
+    "w-yanjing",
+    "w-hao",
+    "w-da",
+    "w-wo",
+    "w-keyi",
+    "w-bao4",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-026",
+   "hant": "可以啊。小心她的頭。",
+   "pinyin": "kě yǐ a . xiǎo xīn tā de tóu .",
+   "en": "Of course. Mind her head.",
+   "words": [
+    "w-keyi",
+    "w-a",
+    "w-xiaoxin",
+    "w-ta-she",
+    "w-de",
+    "w-tou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-027",
+   "hant": "她好乖，都不哭。",
+   "pinyin": "tā hǎo guāi , dōu bù kū .",
+   "en": "She's so good. She doesn't cry at all.",
+   "words": [
+    "w-ta-she",
+    "w-hao",
+    "w-guai",
+    "w-dou",
+    "w-bu",
+    "w-ku"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-028",
+   "hant": "現在很乖，半夜就不一樣了！我每天都睡不好。",
+   "pinyin": "xiàn zài hěn guāi , bàn yè jiù bù yī yàng le ! wǒ měi tiān dōu shuì bù hǎo .",
+   "en": "She's good now. The middle of the night is another story! I don't sleep well any night.",
+   "words": [
+    "w-xianzai",
+    "w-hen",
+    "w-guai",
+    "w-banye",
+    "w-jiu4",
+    "w-bu",
+    "w-yiyang",
+    "w-le",
+    "w-wo",
+    "w-mei",
+    "w-tian",
+    "w-dou",
+    "w-shui4",
+    "w-hao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-029",
+   "hant": "你好！你幾年級？",
+   "pinyin": "nǐ hǎo ! nǐ jǐ nián jí ?",
+   "en": "Hello! What year are you in?",
+   "words": [
+    "w-ni",
+    "w-hao",
+    "w-ji",
+    "w-nianji"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-030",
+   "hant": "他很害羞。他現在小學三年級。",
+   "pinyin": "tā hěn hài xiū . tā xiàn zài xiǎo xué sān nián jí .",
+   "en": "He's very shy. He's in the third year of primary school now.",
+   "words": [
+    "w-ta",
+    "w-hen",
+    "w-haixiu",
+    "w-xianzai",
+    "w-xiaoxue",
+    "w-san",
+    "w-nianji"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-031",
+   "hant": "三年級！功課多不多？",
+   "pinyin": "sān nián jí ! gōng kè duō bù duō ?",
+   "en": "Third year! Is there a lot of homework?",
+   "words": [
+    "w-san",
+    "w-nianji",
+    "w-gongke",
+    "w-duo",
+    "w-bu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-032",
+   "hant": "很多。放學以後他還要去補習班。",
+   "pinyin": "hěn duō . fàng xué yǐ hòu tā hái yào qù bǔ xí bān .",
+   "en": "A lot. After school he still has to go to cram school.",
+   "words": [
+    "w-hen",
+    "w-duo",
+    "w-fangxue",
+    "w-yihou",
+    "w-ta",
+    "w-hai",
+    "w-yao",
+    "w-qu",
+    "w-buxiban"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-033",
+   "hant": "哇，台灣的學生壓力很大。這個玩具送給他。",
+   "pinyin": "wā , tái wān de xué shēng yā lì hěn dà . zhè ge wán jù sòng gěi tā .",
+   "en": "Wow, pupils in Taiwan are under a lot of pressure. This toy is for him.",
+   "words": [
+    "w-wa",
+    "w-taiwan",
+    "w-de",
+    "w-xuesheng",
+    "w-yali",
+    "w-hen",
+    "w-da",
+    "w-zhe",
+    "w-ge",
+    "w-wanju",
+    "w-song",
+    "w-gei",
+    "w-ta"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u56-034",
+   "hant": "謝謝！等他寫完功課才可以玩。",
+   "pinyin": "xiè xie ! děng tā xiě wán gōng kè cái kě yǐ wán .",
+   "en": "Thank you! He can play with it once he's finished his homework.",
+   "words": [
+    "w-xiexie",
+    "w-deng",
+    "w-ta",
+    "w-xie",
+    "w-wan-finish",
+    "w-gongke",
+    "w-cai2",
+    "w-keyi",
+    "w-wan2"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u56-1",
+   "title": "Meeting the baby",
+   "setting": "A friend has brought her new baby along to lunch.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u56-023"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u56-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u56-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u56-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u56-027"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u56-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How old is the baby?",
+     "options": [
+      "Three weeks",
+      "Three months",
+      "Three years"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the baby like at night?",
+     "options": [
+      "Just as quiet",
+      "Not so well behaved",
+      "She sleeps all night"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u56-2",
+   "title": "Homework first",
+   "setting": "{partner}'s brother arrives with his young son.",
+   "lines": [
+    {
+     "speaker": "Brother",
+     "sentence": "s-u56-009"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u56-029"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u56-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u56-031"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u56-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u56-033"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u56-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What year is the boy in?",
+     "options": [
+      "First",
+      "Third",
+      "Sixth"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When may he play with the toy?",
+     "options": [
+      "Straight away",
+      "After his homework",
+      "At the weekend"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "niece_or_nephew"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u56-1",
+   "title": "Who a child takes after",
+   "pattern": "長得像 + person ・ A + 跟 + person + 一樣",
+   "explanation": "長得像 says who someone looks like: 她長得像你. To pick out one feature, name it and compare with 跟 … 一樣: 她的眼睛跟媽媽一樣. Asking 像爸爸還是像媽媽？ is the standard thing to say about any baby.",
+   "examples": [
+    "s-u56-004",
+    "s-u56-005",
+    "s-u56-025"
+   ]
+  },
+  {
+   "id": "g-u56-2",
+   "title": "Years at school",
+   "pattern": "school + number + 年級 ・ 上 + school",
+   "explanation": "The year comes after the kind of school, with no verb needed: 小學三年級. Ask with 幾年級？ Starting or attending a school is 上: 上幼稚園, 上小學, 上大學.",
+   "examples": [
+    "s-u56-006",
+    "s-u56-007",
+    "s-u56-008"
+   ]
+  },
+  {
+   "id": "g-u56-3",
+   "title": "Telling someone to do something, with 叫",
+   "pattern": "叫 + person + verb ・ 叫 + title",
+   "explanation": "叫 followed by a person and a verb means to tell them to do it: 媽媽叫他先寫功課. Followed by a title, it means to greet someone by that title: 叫叔叔, 叫阿姨.",
+   "examples": [
+    "s-u56-009",
+    "s-u56-010"
+   ]
+  },
+  {
+   "id": "g-u56-4",
+   "title": "Once …, with 等 … 就 / 才",
+   "pattern": "等 + event + 就 / 才 + result",
+   "explanation": "等 at the start of a sentence means 'once' or 'when the time comes that': 等他長大就懂了. Use 才 instead of 就 when the result is not allowed any earlier: 等他寫完功課才可以玩.",
+   "examples": [
+    "s-u56-021",
+    "s-u56-022",
+    "s-u56-034"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Say hello to Uncle",
+   "body": "Children are told to greet every adult by title as soon as they arrive, and an adult who is greeted answers warmly and often praises the child as 好乖. Until the wedding you are simply 叔叔. Afterwards you get a proper family title, which {partner} can teach you."
+  },
+  {
+   "title": "Cram schools",
+   "body": "Many children go from school straight to a 補習班 for English, maths or music and get home after dinner. Exam results matter a great deal to families, and asking a child about school is welcome while asking about marks is best left to the parents."
+  },
+  {
+   "title": "When are you having children?",
+   "body": "Newly married couples are asked this constantly, by relatives and by people they hardly know. It is small talk and not an intrusion. A smile and 還沒打算 or 慢慢來 is all the answer anyone expects."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u56-1",
+   "title": "The ü in 女生",
+   "body": "女 nǚ has the rounded ü vowel: say 'ee' and round your lips. 男 nán is an open 'ah'. 男生 and 女生 differ in the vowel as well as the tone.",
+   "examples": [
+    "w-nvsheng",
+    "w-nver",
+    "w-nansheng"
+   ]
+  },
+  {
+   "id": "p-u56-2",
+   "title": "jī and jí",
+   "body": "成績 ends on a high, level jī. 年級 ends on a rising jí. Both come up whenever school is discussed.",
+   "examples": [
+    "w-chengji",
+    "w-nianji",
+    "w-xuexiao"
+   ]
+  }
+ ],
+ "mission": "Ask a child in {partner}'s family, or a parent, what year they are in and what they like best at school.",
+ "family_focus": [
+  "niece_or_nephew",
+  "older_sister",
+  "older_brother",
+  "child",
+  "cousin"
+ ]
+}

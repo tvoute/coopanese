@@ -1,0 +1,879 @@
+{
+ "id": "u15-dates",
+ "level": "novice2",
+ "order": 15,
+ "title": "Dates, birthdays and holidays",
+ "goal": "I can say dates, wish someone well, give a gift and answer the question about the wedding.",
+ "situation": "smalltalk",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-nian",
+   "hant": "年",
+   "pinyin": "nián",
+   "en": "year",
+   "pos": "noun",
+   "example": "s-u15-021"
+  },
+  {
+   "id": "w-yue",
+   "hant": "月",
+   "pinyin": "yuè",
+   "en": "month",
+   "pos": "noun",
+   "example": "s-u15-001"
+  },
+  {
+   "id": "w-qunian",
+   "hant": "去年",
+   "pinyin": "qù nián",
+   "en": "last year",
+   "pos": "noun",
+   "example": "s-u15-013"
+  },
+  {
+   "id": "w-mingnian",
+   "hant": "明年",
+   "pinyin": "míng nián",
+   "en": "next year",
+   "pos": "noun",
+   "example": "s-u15-010"
+  },
+  {
+   "id": "w-shang",
+   "hant": "上",
+   "pinyin": "shàng",
+   "en": "last, previous (week, month)",
+   "pos": "adj",
+   "en_alt": [
+    "last",
+    "previous",
+    "up",
+    "on"
+   ],
+   "example": "s-u15-019"
+  },
+  {
+   "id": "w-xia",
+   "hant": "下",
+   "pinyin": "xià",
+   "en": "next (week, month)",
+   "pos": "adj",
+   "en_alt": [
+    "next",
+    "down",
+    "under"
+   ],
+   "example": "s-u15-018"
+  },
+  {
+   "id": "w-mei",
+   "hant": "每",
+   "pinyin": "měi",
+   "en": "every",
+   "pos": "pronoun",
+   "en_alt": [
+    "each"
+   ],
+   "example": "s-u15-020"
+  },
+  {
+   "id": "w-shengri",
+   "hant": "生日",
+   "pinyin": "shēng rì",
+   "en": "birthday",
+   "pos": "noun",
+   "example": "s-u15-003"
+  },
+  {
+   "id": "w-kuaile",
+   "hant": "快樂",
+   "pinyin": "kuài lè",
+   "en": "happy",
+   "pos": "adj",
+   "en_alt": [
+    "joyful"
+   ],
+   "note": "Used in good wishes: 生日快樂, 新年快樂. To say you feel happy in the moment, 開心 or 高興 is more natural.",
+   "hans": "快乐",
+   "example": "s-u15-005"
+  },
+  {
+   "id": "w-zhu4",
+   "hant": "祝",
+   "pinyin": "zhù",
+   "en": "to wish",
+   "pos": "verb",
+   "example": "s-u15-006"
+  },
+  {
+   "id": "w-gongxi",
+   "hant": "恭喜",
+   "pinyin": "gōng xǐ",
+   "en": "congratulations",
+   "pos": "phrase",
+   "example": "s-u15-008"
+  },
+  {
+   "id": "w-xinnian",
+   "hant": "新年",
+   "pinyin": "xīn nián",
+   "en": "New Year",
+   "pos": "noun",
+   "example": "s-u15-007"
+  },
+  {
+   "id": "w-guonian",
+   "hant": "過年",
+   "pinyin": "guò nián",
+   "en": "to celebrate Lunar New Year",
+   "pos": "verb",
+   "en_alt": [
+    "Lunar New Year",
+    "Chinese New Year"
+   ],
+   "note": "The biggest family holiday of the year, in late January or February.",
+   "hans": "过年",
+   "example": "s-u15-012"
+  },
+  {
+   "id": "w-hongbao",
+   "hant": "紅包",
+   "pinyin": "hóng bāo",
+   "en": "red envelope",
+   "pos": "noun",
+   "en_alt": [
+    "red packet",
+    "lucky money"
+   ],
+   "hans": "红包",
+   "example": "s-u15-017"
+  },
+  {
+   "id": "w-liwu",
+   "hant": "禮物",
+   "pinyin": "lǐ wù",
+   "en": "gift",
+   "pos": "noun",
+   "en_alt": [
+    "present"
+   ],
+   "hans": "礼物",
+   "example": "s-u15-014"
+  },
+  {
+   "id": "w-song",
+   "hant": "送",
+   "pinyin": "sòng",
+   "en": "to give (as a gift)",
+   "pos": "verb",
+   "en_alt": [
+    "to give",
+    "to send",
+    "to see someone off"
+   ],
+   "example": "s-u15-015"
+  },
+  {
+   "id": "w-jiehun",
+   "hant": "結婚",
+   "pinyin": "jié hūn",
+   "en": "to get married",
+   "pos": "verb",
+   "en_alt": [
+    "to marry"
+   ],
+   "hans": "结婚",
+   "example": "s-u15-009"
+  },
+  {
+   "id": "w-hunli",
+   "hant": "婚禮",
+   "pinyin": "hūn lǐ",
+   "en": "wedding",
+   "pos": "noun",
+   "hans": "婚礼",
+   "example": "s-u15-011"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u15-001",
+   "hant": "今天幾月幾號？",
+   "pinyin": "jīn tiān jǐ yuè jǐ hào ?",
+   "en": "What is the date today?",
+   "words": [
+    "w-jintian",
+    "w-ji",
+    "w-yue",
+    "w-hao4"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What's today's date?"
+   ]
+  },
+  {
+   "id": "s-u15-002",
+   "hant": "今天十一月二十六號。",
+   "pinyin": "jīn tiān shí yī yuè èr shí liù hào .",
+   "en": "Today is the twenty-sixth of November.",
+   "words": [
+    "w-jintian",
+    "w-shi2",
+    "w-yi",
+    "w-yue",
+    "w-er",
+    "w-liu",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Today is November 26.",
+    "It's 26 November today."
+   ]
+  },
+  {
+   "id": "s-u15-003",
+   "hant": "你的生日是幾月幾號？",
+   "pinyin": "nǐ de shēng rì shì jǐ yuè jǐ hào ?",
+   "en": "When is your birthday?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-shengri",
+    "w-shi",
+    "w-ji",
+    "w-yue",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "What date is your birthday?"
+   ]
+  },
+  {
+   "id": "s-u15-004",
+   "hant": "我的生日是五月十號。",
+   "pinyin": "wǒ de shēng rì shì wǔ yuè shí hào .",
+   "en": "My birthday is the tenth of May.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-shengri",
+    "w-shi",
+    "w-wu",
+    "w-yue",
+    "w-shi2",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My birthday is May 10.",
+    "My birthday is on 10 May."
+   ]
+  },
+  {
+   "id": "s-u15-005",
+   "hant": "生日快樂！",
+   "pinyin": "shēng rì kuài lè !",
+   "en": "Happy birthday!",
+   "words": [
+    "w-shengri",
+    "w-kuaile"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u15-006",
+   "hant": "祝你生日快樂！",
+   "pinyin": "zhù nǐ shēng rì kuài lè !",
+   "en": "Wishing you a happy birthday!",
+   "words": [
+    "w-zhu4",
+    "w-ni",
+    "w-shengri",
+    "w-kuaile"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Happy birthday to you!",
+    "I wish you a happy birthday!"
+   ]
+  },
+  {
+   "id": "s-u15-007",
+   "hant": "新年快樂！",
+   "pinyin": "xīn nián kuài lè !",
+   "en": "Happy New Year!",
+   "words": [
+    "w-xinnian",
+    "w-kuaile"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u15-008",
+   "hant": "恭喜，恭喜！",
+   "pinyin": "gōng xǐ , gōng xǐ !",
+   "en": "Congratulations!",
+   "words": [
+    "w-gongxi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Congratulations, congratulations!"
+   ]
+  },
+  {
+   "id": "s-u15-009",
+   "hant": "你們什麼時候結婚？",
+   "pinyin": "nǐ men shén me shí hòu jié hūn ?",
+   "en": "When are you two getting married?",
+   "words": [
+    "w-nimen",
+    "w-shenme",
+    "w-shihou",
+    "w-jiehun"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When are you getting married?",
+    "When will you get married?"
+   ]
+  },
+  {
+   "id": "s-u15-010",
+   "hant": "我們明年結婚。",
+   "pinyin": "wǒ men míng nián jié hūn .",
+   "en": "We're getting married next year.",
+   "words": [
+    "w-women",
+    "w-mingnian",
+    "w-jiehun"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "We will get married next year."
+   ]
+  },
+  {
+   "id": "s-u15-011",
+   "hant": "我們的婚禮在台灣。",
+   "pinyin": "wǒ men de hūn lǐ zài tái wān .",
+   "en": "Our wedding is in Taiwan.",
+   "words": [
+    "w-women",
+    "w-de",
+    "w-hunli",
+    "w-zai4",
+    "w-taiwan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Our wedding will be in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u15-012",
+   "hant": "過年你們回台灣嗎？",
+   "pinyin": "guò nián nǐ men huí tái wān ma ?",
+   "en": "Are you coming back to Taiwan for Lunar New Year?",
+   "words": [
+    "w-guonian",
+    "w-nimen",
+    "w-hui2",
+    "w-taiwan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Will you return to Taiwan for New Year?"
+   ]
+  },
+  {
+   "id": "s-u15-013",
+   "hant": "我去年在台灣過年。",
+   "pinyin": "wǒ qù nián zài tái wān guò nián .",
+   "en": "I spent Lunar New Year in Taiwan last year.",
+   "words": [
+    "w-wo",
+    "w-qunian",
+    "w-zai4",
+    "w-taiwan",
+    "w-guonian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Last year I celebrated New Year in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u15-014",
+   "hant": "這是給您的禮物。",
+   "pinyin": "zhè shì gěi nín de lǐ wù .",
+   "en": "This is a gift for you.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-gei",
+    "w-nin",
+    "w-de",
+    "w-liwu"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "This is a present for you.",
+    "Here is a gift for you."
+   ]
+  },
+  {
+   "id": "s-u15-015",
+   "hant": "我想送她一個禮物。",
+   "pinyin": "wǒ xiǎng sòng tā yī ge lǐ wù .",
+   "en": "I want to give her a gift.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-song",
+    "w-ta-she",
+    "w-yi",
+    "w-ge",
+    "w-liwu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'd like to give her a present."
+   ]
+  },
+  {
+   "id": "s-u15-016",
+   "hant": "謝謝你的禮物！",
+   "pinyin": "xiè xie nǐ de lǐ wù !",
+   "en": "Thank you for the gift!",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-de",
+    "w-liwu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Thanks for your present!"
+   ]
+  },
+  {
+   "id": "s-u15-017",
+   "hant": "阿嬤給我一個紅包。",
+   "pinyin": "ā mà gěi wǒ yī ge hóng bāo .",
+   "en": "Grandma gave me a red envelope.",
+   "words": [
+    "w-ama",
+    "w-gei",
+    "w-wo",
+    "w-yi",
+    "w-ge",
+    "w-hongbao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Grandma gives me a red envelope."
+   ]
+  },
+  {
+   "id": "s-u15-018",
+   "hant": "下個星期是伯母的生日。",
+   "pinyin": "xià ge xīng qí shì bó mǔ de shēng rì .",
+   "en": "Next week is Auntie's birthday.",
+   "words": [
+    "w-xia",
+    "w-ge",
+    "w-xingqi",
+    "w-shi",
+    "w-bomu",
+    "w-de",
+    "w-shengri"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Auntie's birthday is next week."
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u15-019",
+   "hant": "上個月我很忙。",
+   "pinyin": "shàng ge yuè wǒ hěn máng .",
+   "en": "I was very busy last month.",
+   "words": [
+    "w-shang",
+    "w-ge",
+    "w-yue",
+    "w-wo",
+    "w-hen",
+    "w-mang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Last month I was very busy."
+   ]
+  },
+  {
+   "id": "s-u15-020",
+   "hant": "我每天學中文。",
+   "pinyin": "wǒ měi tiān xué zhōng wén .",
+   "en": "I study Chinese every day.",
+   "words": [
+    "w-wo",
+    "w-mei",
+    "w-tian",
+    "w-xue",
+    "w-zhongwen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I learn Chinese every day."
+   ]
+  },
+  {
+   "id": "s-u15-021",
+   "hant": "我們每年都去台灣。",
+   "pinyin": "wǒ men měi nián dōu qù tái wān .",
+   "en": "We go to Taiwan every year.",
+   "words": [
+    "w-women",
+    "w-mei",
+    "w-nian",
+    "w-dou",
+    "w-qu",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Every year we go to Taiwan."
+   ]
+  },
+  {
+   "id": "s-u15-022",
+   "hant": "太好了！幾月？",
+   "pinyin": "tài hǎo le ! jǐ yuè ?",
+   "en": "Wonderful! Which month?",
+   "words": [
+    "w-tai",
+    "w-hao",
+    "w-le",
+    "w-ji",
+    "w-yue"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Great! What month?"
+   ]
+  },
+  {
+   "id": "s-u15-023",
+   "hant": "明年五月。我們的婚禮在台灣。",
+   "pinyin": "míng nián wǔ yuè . wǒ men de hūn lǐ zài tái wān .",
+   "en": "Next May. Our wedding is in Taiwan.",
+   "words": [
+    "w-mingnian",
+    "w-wu",
+    "w-yue",
+    "w-women",
+    "w-de",
+    "w-hunli",
+    "w-zai4",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "May next year. Our wedding will be in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u15-024",
+   "hant": "生日快樂！這是給你的禮物。",
+   "pinyin": "shēng rì kuài lè ! zhè shì gěi nǐ de lǐ wù .",
+   "en": "Happy birthday! This is a gift for you.",
+   "words": [
+    "w-shengri",
+    "w-kuaile",
+    "w-zhe",
+    "w-shi",
+    "w-gei",
+    "w-ni",
+    "w-de",
+    "w-liwu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u15-025",
+   "hant": "謝謝你的禮物！你太客氣了。",
+   "pinyin": "xiè xie nǐ de lǐ wù ! nǐ tài kè qì le .",
+   "en": "Thank you for the gift! You are too kind.",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-de",
+    "w-liwu",
+    "w-tai",
+    "w-keqi",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Thanks for the present! You shouldn't have."
+   ]
+  },
+  {
+   "id": "s-u15-026",
+   "hant": "你今年幾歲？",
+   "pinyin": "nǐ jīn nián jǐ suì ?",
+   "en": "How old are you this year?",
+   "words": [
+    "w-ni",
+    "w-jinnian",
+    "w-ji",
+    "w-sui"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u15-027",
+   "hant": "我不想說！你的生日是幾月幾號？",
+   "pinyin": "wǒ bù xiǎng shuō ! nǐ de shēng rì shì jǐ yuè jǐ hào ?",
+   "en": "I don't want to say! When is your birthday?",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-xiang",
+    "w-shuo",
+    "w-ni",
+    "w-de",
+    "w-shengri",
+    "w-shi",
+    "w-ji",
+    "w-yue",
+    "w-hao4"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u15-1",
+   "title": "The wedding question",
+   "setting": "Sooner or later every relative asks it.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u15-009"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u15-010"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u15-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u15-023"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u15-008"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When is the wedding?",
+     "options": [
+      "This May",
+      "Next May",
+      "Next November"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where will the wedding be?",
+     "options": [
+      "In Taiwan",
+      "In {home_country}",
+      "They have not decided"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother",
+    "aunt"
+   ]
+  },
+  {
+   "id": "d-u15-2",
+   "title": "A birthday",
+   "setting": "You arrive at a friend's birthday dinner with a present.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u15-024"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u15-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u15-026"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u15-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u15-004"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner bring?",
+     "options": [
+      "A cake",
+      "A gift",
+      "A red envelope"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Does the friend say how old she is?",
+     "options": [
+      "Yes, thirty",
+      "Yes, forty",
+      "No, she does not want to say"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u15-1",
+   "title": "Dates run from big to small",
+   "pattern": "(年) + 月 + 號",
+   "explanation": "Dates go year, then month, then day. Months are just the numbers one to twelve plus 月, and the day is a number plus 號. To ask, replace each number with 幾.",
+   "examples": [
+    "s-u15-001",
+    "s-u15-002",
+    "s-u15-004"
+   ]
+  },
+  {
+   "id": "g-u15-2",
+   "title": "For someone, with 給",
+   "pattern": "給 + person + 的 + thing",
+   "explanation": "給 before a person means 'for' or 'to'. 給您的禮物 is 'a gift for you'. Hand it over with both hands when the person is older than you.",
+   "examples": [
+    "s-u15-014"
+   ]
+  },
+  {
+   "id": "g-u15-3",
+   "title": "Giving: two objects",
+   "pattern": "給 / 送 + person + thing",
+   "explanation": "給 and 送 take the person first and the thing second, with nothing in between: 送她一個禮物.",
+   "examples": [
+    "s-u15-015",
+    "s-u15-017"
+   ]
+  },
+  {
+   "id": "g-u15-4",
+   "title": "Last and next",
+   "pattern": "上個 / 下個 + 星期 / 月",
+   "explanation": "上個 means 'last' and 下個 means 'next' for weeks and months. Years are different: 去年, 今年, 明年. Days are 昨天, 今天, 明天.",
+   "examples": [
+    "s-u15-018",
+    "s-u15-019"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Lunar New Year",
+   "body": "過年 is when the whole family comes home. There is a big dinner on New Year's Eve, visits to relatives for days afterwards and red envelopes for children and elders. The greeting is 新年快樂."
+  },
+  {
+   "title": "Red envelopes",
+   "body": "Money is given in a 紅包 at New Year and at weddings. Amounts should be even numbers and never contain a four. Once you are married and working, you are expected to give them to her parents and to the children in the family."
+  },
+  {
+   "title": "Gifts to avoid",
+   "body": "Never give a clock, an umbrella or anything in a set of four. Each sounds like a word for parting or death. Fruit, tea, and something from your home country are always safe. A gift is often refused once or twice before being accepted."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u15-1",
+   "title": "The ü in 月",
+   "body": "月 is yuè, which starts with the rounded ü and opens into 'eh'. It appears in every date, so it is worth getting right.",
+   "examples": [
+    "w-yue",
+    "w-yinyue",
+    "w-xue"
+   ]
+  },
+  {
+   "id": "p-u15-2",
+   "title": "The rising second tone",
+   "body": "年, 紅 and 結 are second tone. The pitch rises from the middle to the top of your voice, like the end of an English question.",
+   "examples": [
+    "w-nian",
+    "w-hongbao",
+    "w-jiehun",
+    "w-mingnian"
+   ]
+  }
+ ],
+ "mission": "Find out the birthdays of {partner}'s parents and say each date in Chinese.",
+ "family_focus": [
+  "mother",
+  "father",
+  "grandmother_paternal",
+  "grandmother_maternal"
+ ]
+}

@@ -1,0 +1,984 @@
+{
+ "id": "u09-places",
+ "level": "novice1",
+ "order": 9,
+ "title": "Where is it?",
+ "goal": "I can ask where something is, say where I am going and say where I live.",
+ "situation": "travel",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-zai4",
+   "hant": "在",
+   "pinyin": "zài",
+   "en": "to be at, in",
+   "pos": "verb",
+   "en_alt": [
+    "at",
+    "in",
+    "to be in"
+   ],
+   "example": "s-u09-001"
+  },
+  {
+   "id": "w-zheli",
+   "hant": "這裡",
+   "pinyin": "zhè lǐ",
+   "en": "here",
+   "pos": "pronoun",
+   "note": "Taiwan says 這裡 and 那裡. The northern mainland forms 這兒 and 那兒 are not used.",
+   "hans": "这里",
+   "example": "s-u09-004"
+  },
+  {
+   "id": "w-nali43",
+   "hant": "那裡",
+   "pinyin": "nà lǐ",
+   "en": "there",
+   "pos": "pronoun",
+   "hans": "那里",
+   "example": "s-u09-003"
+  },
+  {
+   "id": "w-qu",
+   "hant": "去",
+   "pinyin": "qù",
+   "en": "to go",
+   "pos": "verb",
+   "example": "s-u09-010"
+  },
+  {
+   "id": "w-lai",
+   "hant": "來",
+   "pinyin": "lái",
+   "en": "to come",
+   "pos": "verb",
+   "hans": "来",
+   "example": "s-u09-020"
+  },
+  {
+   "id": "w-hui2",
+   "hant": "回",
+   "pinyin": "huí",
+   "en": "to return",
+   "pos": "verb",
+   "en_alt": [
+    "to go back",
+    "to come back"
+   ],
+   "example": "s-u09-014"
+  },
+  {
+   "id": "w-zou",
+   "hant": "走",
+   "pinyin": "zǒu",
+   "en": "to walk, to leave",
+   "pos": "verb",
+   "en_alt": [
+    "to walk",
+    "to leave",
+    "to go"
+   ],
+   "example": "s-u09-013"
+  },
+  {
+   "id": "w-zuo",
+   "hant": "坐",
+   "pinyin": "zuò",
+   "en": "to sit, to take (transport)",
+   "pos": "verb",
+   "en_alt": [
+    "to sit",
+    "to take",
+    "to ride"
+   ],
+   "example": "s-u09-015"
+  },
+  {
+   "id": "w-zhu",
+   "hant": "住",
+   "pinyin": "zhù",
+   "en": "to live (somewhere)",
+   "pos": "verb",
+   "en_alt": [
+    "to live",
+    "to stay"
+   ],
+   "example": "s-u09-007"
+  },
+  {
+   "id": "w-taibei",
+   "hant": "台北",
+   "pinyin": "tái běi",
+   "en": "Taipei",
+   "pos": "noun",
+   "example": "s-u09-022"
+  },
+  {
+   "id": "w-cesuo",
+   "hant": "廁所",
+   "pinyin": "cè suǒ",
+   "en": "toilet",
+   "pos": "noun",
+   "en_alt": [
+    "bathroom",
+    "restroom"
+   ],
+   "hans": "厕所",
+   "example": "s-u09-001"
+  },
+  {
+   "id": "w-xishoujian",
+   "hant": "洗手間",
+   "pinyin": "xǐ shǒu jiān",
+   "en": "restroom (polite)",
+   "pos": "noun",
+   "en_alt": [
+    "restroom",
+    "bathroom",
+    "toilet"
+   ],
+   "note": "The polite word to use in a restaurant or someone's home.",
+   "hans": "洗手间",
+   "example": "s-u09-002"
+  },
+  {
+   "id": "w-canting",
+   "hant": "餐廳",
+   "pinyin": "cān tīng",
+   "en": "restaurant",
+   "pos": "noun",
+   "hans": "餐厅",
+   "example": "s-u09-017"
+  },
+  {
+   "id": "w-yeshi",
+   "hant": "夜市",
+   "pinyin": "yè shì",
+   "en": "night market",
+   "pos": "noun",
+   "example": "s-u09-011"
+  },
+  {
+   "id": "w-jieyun",
+   "hant": "捷運",
+   "pinyin": "jié yùn",
+   "en": "MRT, metro",
+   "pos": "noun",
+   "en_alt": [
+    "MRT",
+    "metro",
+    "subway"
+   ],
+   "note": "The metro in Taipei, Taoyuan, Taichung and Kaohsiung. The mainland word 地鐵 is not used.",
+   "hans": "捷运",
+   "example": "s-u09-006"
+  },
+  {
+   "id": "w-zhan",
+   "hant": "站",
+   "pinyin": "zhàn",
+   "en": "station, stop",
+   "pos": "noun",
+   "en_alt": [
+    "station",
+    "stop"
+   ],
+   "example": "s-u09-006"
+  },
+  {
+   "id": "w-jichengche",
+   "hant": "計程車",
+   "pinyin": "jì chéng chē",
+   "en": "taxi",
+   "pos": "noun",
+   "en_alt": [
+    "cab"
+   ],
+   "note": "The Taiwan word for taxi. The mainland word is 出租車.",
+   "hans": "计程车",
+   "example": "s-u09-016"
+  },
+  {
+   "id": "w-yuan",
+   "hant": "遠",
+   "pinyin": "yuǎn",
+   "en": "far",
+   "pos": "adj",
+   "hans": "远",
+   "example": "s-u09-018"
+  },
+  {
+   "id": "w-jin",
+   "hant": "近",
+   "pinyin": "jìn",
+   "en": "near",
+   "pos": "adj",
+   "en_alt": [
+    "close"
+   ],
+   "example": "s-u09-017"
+  },
+  {
+   "id": "w-ba0",
+   "hant": "吧",
+   "pinyin": "ba",
+   "en": "(makes a suggestion: let's...)",
+   "pos": "particle",
+   "example": "s-u09-012"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u09-001",
+   "hant": "廁所在哪裡？",
+   "pinyin": "cè suǒ zài nǎ lǐ ?",
+   "en": "Where is the toilet?",
+   "words": [
+    "w-cesuo",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Where's the bathroom?",
+    "Where is the restroom?"
+   ]
+  },
+  {
+   "id": "s-u09-002",
+   "hant": "請問，洗手間在哪裡？",
+   "pinyin": "qǐng wèn , xǐ shǒu jiān zài nǎ lǐ ?",
+   "en": "Excuse me, where is the restroom?",
+   "words": [
+    "w-qingwen",
+    "w-xishoujian",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me, where is the bathroom?",
+    "May I ask where the restroom is?"
+   ]
+  },
+  {
+   "id": "s-u09-003",
+   "hant": "在那裡。",
+   "pinyin": "zài nà lǐ .",
+   "en": "It's over there.",
+   "words": [
+    "w-zai4",
+    "w-nali43"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Over there.",
+    "It's there."
+   ]
+  },
+  {
+   "id": "s-u09-004",
+   "hant": "在這裡。",
+   "pinyin": "zài zhè lǐ .",
+   "en": "It's here.",
+   "words": [
+    "w-zai4",
+    "w-zheli"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Here.",
+    "It's right here."
+   ]
+  },
+  {
+   "id": "s-u09-005",
+   "hant": "你在哪裡？",
+   "pinyin": "nǐ zài nǎ lǐ ?",
+   "en": "Where are you?",
+   "words": [
+    "w-ni",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u09-006",
+   "hant": "我在捷運站。",
+   "pinyin": "wǒ zài jié yùn zhàn .",
+   "en": "I'm at the MRT station.",
+   "words": [
+    "w-wo",
+    "w-zai4",
+    "w-jieyun",
+    "w-zhan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I am at the metro station."
+   ]
+  },
+  {
+   "id": "s-u09-007",
+   "hant": "你住在哪裡？",
+   "pinyin": "nǐ zhù zài nǎ lǐ ?",
+   "en": "Where do you live?",
+   "words": [
+    "w-ni",
+    "w-zhu",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "hant_alt": [
+    "你住哪裡？"
+   ]
+  },
+  {
+   "id": "s-u09-008",
+   "hant": "我住在{home_country}。",
+   "pinyin": "wǒ zhù zài {home_country} .",
+   "en": "I live in {home_country}.",
+   "words": [
+    "w-wo",
+    "w-zhu",
+    "w-zai4"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u09-009",
+   "hant": "{partner}的家人住在台灣。",
+   "pinyin": "{partner} de jiā rén zhù zài tái wān .",
+   "en": "{partner}'s family lives in Taiwan.",
+   "words": [
+    "w-de",
+    "w-jia",
+    "w-ren",
+    "w-zhu",
+    "w-zai4",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "{partner}'s family live in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u09-010",
+   "hant": "你要去哪裡？",
+   "pinyin": "nǐ yào qù nǎ lǐ ?",
+   "en": "Where are you going?",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-qu",
+    "w-nali"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Where do you want to go?"
+   ]
+  },
+  {
+   "id": "s-u09-011",
+   "hant": "我要去夜市。",
+   "pinyin": "wǒ yào qù yè shì .",
+   "en": "I'm going to the night market.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-qu",
+    "w-yeshi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want to go to the night market."
+   ]
+  },
+  {
+   "id": "s-u09-012",
+   "hant": "我們去夜市吧！",
+   "pinyin": "wǒ men qù yè shì ba !",
+   "en": "Let's go to the night market!",
+   "words": [
+    "w-women",
+    "w-qu",
+    "w-yeshi",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u09-013",
+   "hant": "我們走吧！",
+   "pinyin": "wǒ men zǒu ba !",
+   "en": "Let's go!",
+   "words": [
+    "w-women",
+    "w-zou",
+    "w-ba0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let's leave!",
+    "Shall we go?"
+   ]
+  },
+  {
+   "id": "s-u09-014",
+   "hant": "我想回家。",
+   "pinyin": "wǒ xiǎng huí jiā .",
+   "en": "I want to go home.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-hui2",
+    "w-jia"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like to go home."
+   ]
+  },
+  {
+   "id": "s-u09-015",
+   "hant": "我們坐捷運去。",
+   "pinyin": "wǒ men zuò jié yùn qù .",
+   "en": "Let's go by MRT.",
+   "words": [
+    "w-women",
+    "w-zuo",
+    "w-jieyun",
+    "w-qu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We'll take the MRT.",
+    "We're going by metro.",
+    "Let's take the MRT there."
+   ]
+  },
+  {
+   "id": "s-u09-016",
+   "hant": "我們坐計程車還是坐捷運？",
+   "pinyin": "wǒ men zuò jì chéng chē hái shì zuò jié yùn ?",
+   "en": "Shall we take a taxi or the MRT?",
+   "words": [
+    "w-women",
+    "w-zuo",
+    "w-jichengche",
+    "w-haishi",
+    "w-jieyun"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Do we take a taxi or the MRT?",
+    "Taxi or MRT?"
+   ]
+  },
+  {
+   "id": "s-u09-017",
+   "hant": "餐廳很近。",
+   "pinyin": "cān tīng hěn jìn .",
+   "en": "The restaurant is very close.",
+   "words": [
+    "w-canting",
+    "w-hen",
+    "w-jin"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "The restaurant is near.",
+    "The restaurant is nearby."
+   ]
+  },
+  {
+   "id": "s-u09-018",
+   "hant": "夜市遠嗎？",
+   "pinyin": "yè shì yuǎn ma ?",
+   "en": "Is the night market far?",
+   "words": [
+    "w-yeshi",
+    "w-yuan",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Is the night market far away?"
+   ]
+  },
+  {
+   "id": "s-u09-019",
+   "hant": "不遠，很近。",
+   "pinyin": "bù yuǎn , hěn jìn .",
+   "en": "It's not far, it's very close.",
+   "words": [
+    "w-bu",
+    "w-yuan",
+    "w-hen",
+    "w-jin"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Not far, very near."
+   ]
+  },
+  {
+   "id": "s-u09-020",
+   "hant": "你什麼時候來台灣？",
+   "pinyin": "nǐ shén me shí hòu lái tái wān ?",
+   "en": "When are you coming to Taiwan?",
+   "words": [
+    "w-ni",
+    "w-shenme",
+    "w-shihou",
+    "w-lai",
+    "w-taiwan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When will you come to Taiwan?"
+   ]
+  },
+  {
+   "id": "s-u09-021",
+   "hant": "請來我家吃飯。",
+   "pinyin": "qǐng lái wǒ jiā chī fàn .",
+   "en": "Please come to my home for a meal.",
+   "words": [
+    "w-qing",
+    "w-lai",
+    "w-wo",
+    "w-jia",
+    "w-chi",
+    "w-fan"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Please come to my place to eat.",
+    "Please come over for dinner."
+   ]
+  },
+  {
+   "id": "s-u09-022",
+   "hant": "我明天去台北。",
+   "pinyin": "wǒ míng tiān qù tái běi .",
+   "en": "I'm going to Taipei tomorrow.",
+   "words": [
+    "w-wo",
+    "w-mingtian",
+    "w-qu",
+    "w-taibei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Tomorrow I'm going to Taipei.",
+    "I go to Taipei tomorrow."
+   ]
+  },
+  {
+   "id": "s-u09-023",
+   "hant": "坐計程車太貴了。",
+   "pinyin": "zuò jì chéng chē tài guì le .",
+   "en": "Taking a taxi is too expensive.",
+   "words": [
+    "w-zuo",
+    "w-jichengche",
+    "w-tai",
+    "w-gui",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "A taxi is too expensive."
+   ]
+  },
+  {
+   "id": "s-u09-024",
+   "hant": "你幾點回家？",
+   "pinyin": "nǐ jǐ diǎn huí jiā ?",
+   "en": "What time are you going home?",
+   "words": [
+    "w-ni",
+    "w-ji",
+    "w-dian",
+    "w-hui2",
+    "w-jia"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What time do you go home?",
+    "What time will you get home?"
+   ]
+  },
+  {
+   "id": "s-u09-025",
+   "hant": "那個餐廳很好吃。",
+   "pinyin": "nà ge cān tīng hěn hǎo chī .",
+   "en": "That restaurant is really good.",
+   "words": [
+    "w-nage",
+    "w-canting",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The food at that restaurant is delicious.",
+    "That restaurant is very tasty."
+   ]
+  },
+  {
+   "id": "s-u09-026",
+   "hant": "不好意思，請問捷運站在哪裡？",
+   "pinyin": "bù hǎo yì si , qǐng wèn jié yùn zhàn zài nǎ lǐ ?",
+   "en": "Excuse me, where is the MRT station?",
+   "words": [
+    "w-buhaoyisi",
+    "w-qingwen",
+    "w-jieyun",
+    "w-zhan",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me, may I ask where the MRT station is?"
+   ]
+  },
+  {
+   "id": "s-u09-027",
+   "hant": "捷運站在那裡，很近。你要去哪裡？",
+   "pinyin": "jié yùn zhàn zài nà lǐ , hěn jìn . nǐ yào qù nǎ lǐ ?",
+   "en": "The MRT station is over there, very close. Where are you going?",
+   "words": [
+    "w-jieyun",
+    "w-zhan",
+    "w-zai4",
+    "w-nali43",
+    "w-hen",
+    "w-jin",
+    "w-ni",
+    "w-yao",
+    "w-qu",
+    "w-nali"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u09-028",
+   "hant": "夜市很遠，你坐計程車去吧。",
+   "pinyin": "yè shì hěn yuǎn , nǐ zuò jì chéng chē qù ba .",
+   "en": "The night market is far. You should take a taxi.",
+   "words": [
+    "w-yeshi",
+    "w-hen",
+    "w-yuan",
+    "w-ni",
+    "w-zuo",
+    "w-jichengche",
+    "w-qu",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The night market is far away, take a taxi."
+   ]
+  },
+  {
+   "id": "s-u09-029",
+   "hant": "好，謝謝你！",
+   "pinyin": "hǎo , xiè xie nǐ !",
+   "en": "OK, thank you!",
+   "words": [
+    "w-hao",
+    "w-xiexie",
+    "w-ni"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "OK, thanks!"
+   ]
+  },
+  {
+   "id": "s-u09-030",
+   "hant": "伯父，不好意思，請問洗手間在哪裡？",
+   "pinyin": "bó fù , bù hǎo yì si , qǐng wèn xǐ shǒu jiān zài nǎ lǐ ?",
+   "en": "Uncle, excuse me, where is the restroom?",
+   "words": [
+    "w-bofu",
+    "w-buhaoyisi",
+    "w-qingwen",
+    "w-xishoujian",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u09-031",
+   "hant": "謝謝伯父。",
+   "pinyin": "xiè xie bó fù .",
+   "en": "Thank you, Uncle.",
+   "words": [
+    "w-xiexie",
+    "w-bofu"
+   ],
+   "difficulty": 1,
+   "register": "polite"
+  },
+  {
+   "id": "s-u09-032",
+   "hant": "你們今天晚上要去哪裡？",
+   "pinyin": "nǐ men jīn tiān wǎn shàng yào qù nǎ lǐ ?",
+   "en": "Where are you two going tonight?",
+   "words": [
+    "w-nimen",
+    "w-jintian",
+    "w-wanshang",
+    "w-yao",
+    "w-qu",
+    "w-nali"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Where are you going this evening?"
+   ]
+  },
+  {
+   "id": "s-u09-033",
+   "hant": "我們要去夜市。我們坐捷運去。",
+   "pinyin": "wǒ men yào qù yè shì . wǒ men zuò jié yùn qù .",
+   "en": "We're going to the night market. We're going by MRT.",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-qu",
+    "w-yeshi",
+    "w-zuo",
+    "w-jieyun"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "We're going to the night market. We'll take the MRT."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u09-1",
+   "title": "Finding the way",
+   "setting": "You stop someone outside a station.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u09-026"
+    },
+    {
+     "speaker": "Passer-by",
+     "sentence": "s-u09-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u09-011"
+    },
+    {
+     "speaker": "Passer-by",
+     "sentence": "s-u09-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u09-029"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does the learner want to go?",
+     "options": [
+      "The MRT station",
+      "The night market",
+      "A restaurant"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the passer-by suggest?",
+     "options": [
+      "Walking",
+      "Taking the MRT",
+      "Taking a taxi"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u09-2",
+   "title": "At her parents' home",
+   "setting": "You need the bathroom during dinner.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u09-030"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u09-003"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u09-031"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u09-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u09-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner ask her father?",
+     "options": [
+      "Where the restroom is",
+      "Where the night market is",
+      "What time dinner is"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How will they get to the night market?",
+     "options": [
+      "By taxi",
+      "On foot",
+      "By MRT"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u09-1",
+   "title": "在 for location",
+   "pattern": "thing or person + 在 + place",
+   "explanation": "在 is the verb for being somewhere. Use it, not 是, to say where something is. After 住 it works like 'in' or 'at': 住在台北.",
+   "examples": [
+    "s-u09-001",
+    "s-u09-002",
+    "s-u09-006"
+   ]
+  },
+  {
+   "id": "g-u09-2",
+   "title": "Going somewhere",
+   "pattern": "去 + place",
+   "explanation": "The place comes straight after 去 with no word for 'to'. 要去 means you are about to go or intend to go.",
+   "examples": [
+    "s-u09-010",
+    "s-u09-011"
+   ]
+  },
+  {
+   "id": "g-u09-3",
+   "title": "Suggestions with 吧",
+   "pattern": "sentence + 吧",
+   "explanation": "吧 at the end of a sentence turns it into a friendly suggestion, like 'let's' or 'why don't you'.",
+   "examples": [
+    "s-u09-012",
+    "s-u09-013"
+   ]
+  },
+  {
+   "id": "g-u09-4",
+   "title": "How you travel comes first",
+   "pattern": "坐 + transport + 去 + place",
+   "explanation": "Say the transport before the going: 坐捷運去夜市 is literally 'sit MRT go night market'. 坐 is used for anything you ride in as a passenger.",
+   "examples": [
+    "s-u09-015",
+    "s-u09-016"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Getting around",
+   "body": "The MRT is clean, cheap and signed in English. Taxis are yellow, metered and inexpensive by Western standards. Outside the big cities most families drive or ride scooters."
+  },
+  {
+   "title": "廁所 or 洗手間",
+   "body": "廁所 is the plain word and is fine with friends. In a restaurant or at her parents' home, 洗手間 sounds more polite."
+  },
+  {
+   "title": "Night markets",
+   "body": "Every town has a 夜市, a street of food stalls and games that opens in the evening. Going to one together is a classic family or date outing."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u09-1",
+   "title": "q, j and x",
+   "body": "q in 去 is a sharp 'ch' made with the tip of the tongue down behind the lower teeth, and the u after it is really ü. j in 近 and 計 and x in 洗 are made in the same flat-tongue position.",
+   "examples": [
+    "w-qu",
+    "w-jin",
+    "w-jichengche",
+    "w-xishoujian"
+   ]
+  },
+  {
+   "id": "p-u09-2",
+   "title": "z and zh",
+   "body": "坐 and 走 start with z, like the 'ds' in 'beds'. 站 and 住 start with zh. In Taiwan the two are close, but keeping zh a little further back is clearer.",
+   "examples": [
+    "w-zuo",
+    "w-zou",
+    "w-zhan",
+    "w-zhu"
+   ]
+  }
+ ],
+ "mission": "Tell {partner} in Chinese where you are right now and where you are going next."
+}

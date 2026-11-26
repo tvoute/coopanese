@@ -1,0 +1,1030 @@
+{
+ "id": "u41-seeing-a-doctor",
+ "level": "level2",
+ "order": 41,
+ "title": "Seeing a doctor",
+ "goal": "I can register at a clinic, describe my symptoms and when they started, and understand the doctor's advice.",
+ "situation": "other",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-kanbing",
+   "hant": "看病",
+   "pinyin": "kàn bìng",
+   "en": "to see a doctor",
+   "pos": "verb",
+   "en_alt": [
+    "to go to the doctor",
+    "to get treated"
+   ],
+   "example": "s-u41-012"
+  },
+  {
+   "id": "w-guahao",
+   "hant": "掛號",
+   "pinyin": "guà hào",
+   "en": "to register (at a clinic or hospital)",
+   "pos": "verb",
+   "en_alt": [
+    "to register",
+    "to check in",
+    "registration"
+   ],
+   "hans": "挂号",
+   "example": "s-u41-001"
+  },
+  {
+   "id": "w-jianbaoka",
+   "hant": "健保卡",
+   "pinyin": "jiàn bǎo kǎ",
+   "en": "national health insurance card",
+   "pos": "noun",
+   "en_alt": [
+    "health insurance card",
+    "NHI card"
+   ],
+   "example": "s-u41-002"
+  },
+  {
+   "id": "w-zhengzhuang",
+   "hant": "症狀",
+   "pinyin": "zhèng zhuàng",
+   "en": "symptom",
+   "pos": "noun",
+   "en_alt": [
+    "symptoms"
+   ],
+   "hans": "症状",
+   "example": "s-u41-003"
+  },
+  {
+   "id": "w-jiancha",
+   "hant": "檢查",
+   "pinyin": "jiǎn chá",
+   "en": "to examine, check-up",
+   "pos": "verb",
+   "en_alt": [
+    "to check",
+    "examination",
+    "to inspect"
+   ],
+   "hans": "检查",
+   "example": "s-u41-009"
+  },
+  {
+   "id": "w-dazhen",
+   "hant": "打針",
+   "pinyin": "dǎ zhēn",
+   "en": "to have an injection",
+   "pos": "verb",
+   "en_alt": [
+    "to get a shot",
+    "injection",
+    "to give an injection"
+   ],
+   "hans": "打针",
+   "example": "s-u41-010"
+  },
+  {
+   "id": "w-yanzhong",
+   "hant": "嚴重",
+   "pinyin": "yán zhòng",
+   "en": "serious",
+   "pos": "adj",
+   "en_alt": [
+    "severe",
+    "bad"
+   ],
+   "hans": "严重",
+   "example": "s-u41-008"
+  },
+  {
+   "id": "w-zuihao",
+   "hant": "最好",
+   "pinyin": "zuì hǎo",
+   "en": "had better, best",
+   "pos": "adv",
+   "en_alt": [
+    "had better",
+    "it would be best to",
+    "the best"
+   ],
+   "example": "s-u41-012"
+  },
+  {
+   "id": "w-laduzi",
+   "hant": "拉肚子",
+   "pinyin": "lā dù zi",
+   "en": "to have diarrhoea",
+   "pos": "verb",
+   "en_alt": [
+    "diarrhea",
+    "an upset stomach",
+    "the runs"
+   ],
+   "example": "s-u41-028"
+  },
+  {
+   "id": "w-liubishui",
+   "hant": "流鼻水",
+   "pinyin": "liú bí shuǐ",
+   "en": "to have a runny nose",
+   "pos": "verb",
+   "en_alt": [
+    "runny nose"
+   ],
+   "example": "s-u41-006"
+  },
+  {
+   "id": "w-tu",
+   "hant": "吐",
+   "pinyin": "tù",
+   "en": "to be sick, to vomit",
+   "pos": "verb",
+   "en_alt": [
+    "to vomit",
+    "to throw up"
+   ],
+   "example": "s-u41-007"
+  },
+  {
+   "id": "w-touyun",
+   "hant": "頭暈",
+   "pinyin": "tóu yūn",
+   "en": "dizzy",
+   "pos": "adj",
+   "en_alt": [
+    "to feel dizzy",
+    "light-headed"
+   ],
+   "hans": "头晕",
+   "example": "s-u41-028"
+  },
+  {
+   "id": "w-shoushang",
+   "hant": "受傷",
+   "pinyin": "shòu shāng",
+   "en": "to be injured",
+   "pos": "verb",
+   "en_alt": [
+    "to get hurt",
+    "injured",
+    "hurt"
+   ],
+   "hans": "受伤",
+   "example": "s-u41-014"
+  },
+  {
+   "id": "w-shou3",
+   "hant": "手",
+   "pinyin": "shǒu",
+   "en": "hand",
+   "pos": "noun",
+   "en_alt": [
+    "arm"
+   ],
+   "example": "s-u41-015"
+  },
+  {
+   "id": "w-jiao3",
+   "hant": "腳",
+   "pinyin": "jiǎo",
+   "en": "foot, leg",
+   "pos": "noun",
+   "en_alt": [
+    "foot",
+    "leg"
+   ],
+   "note": "In everyday Taiwan speech 腳 covers the whole leg as well as the foot.",
+   "hans": "脚",
+   "example": "s-u41-014"
+  },
+  {
+   "id": "w-yanjing",
+   "hant": "眼睛",
+   "pinyin": "yǎn jīng",
+   "en": "eye",
+   "pos": "noun",
+   "en_alt": [
+    "eyes"
+   ],
+   "note": "Taiwan gives 睛 its full first tone.",
+   "example": "s-u41-016"
+  },
+  {
+   "id": "w-yachi",
+   "hant": "牙齒",
+   "pinyin": "yá chǐ",
+   "en": "tooth",
+   "pos": "noun",
+   "en_alt": [
+    "teeth"
+   ],
+   "hans": "牙齿",
+   "example": "s-u41-017"
+  },
+  {
+   "id": "w-yayi",
+   "hant": "牙醫",
+   "pinyin": "yá yī",
+   "en": "dentist",
+   "pos": "noun",
+   "hans": "牙医",
+   "example": "s-u41-017"
+  },
+  {
+   "id": "w-jizhen",
+   "hant": "急診",
+   "pinyin": "jí zhěn",
+   "en": "accident and emergency",
+   "pos": "noun",
+   "en_alt": [
+    "emergency room",
+    "ER",
+    "A&E"
+   ],
+   "hans": "急诊",
+   "example": "s-u41-018"
+  },
+  {
+   "id": "w-fanhou",
+   "hant": "飯後",
+   "pinyin": "fàn hòu",
+   "en": "after meals",
+   "pos": "noun",
+   "en_alt": [
+    "after eating",
+    "after a meal"
+   ],
+   "hans": "饭后",
+   "example": "s-u41-025"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u41-001",
+   "hant": "我想掛號。",
+   "pinyin": "wǒ xiǎng guà hào .",
+   "en": "I'd like to register.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-guahao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I want to register to see a doctor."
+   ]
+  },
+  {
+   "id": "s-u41-002",
+   "hant": "你有健保卡嗎？",
+   "pinyin": "nǐ yǒu jiàn bǎo kǎ ma ?",
+   "en": "Do you have a health insurance card?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-jianbaoka",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-003",
+   "hant": "你有什麼症狀？",
+   "pinyin": "nǐ yǒu shén me zhèng zhuàng ?",
+   "en": "What symptoms do you have?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-zhengzhuang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What are your symptoms?"
+   ]
+  },
+  {
+   "id": "s-u41-004",
+   "hant": "我從昨天開始發燒。",
+   "pinyin": "wǒ cóng zuó tiān kāi shǐ fā shāo .",
+   "en": "I've had a fever since yesterday.",
+   "words": [
+    "w-wo",
+    "w-cong",
+    "w-zuotian",
+    "w-kaishi",
+    "w-fashao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My fever started yesterday."
+   ]
+  },
+  {
+   "id": "s-u41-005",
+   "hant": "我已經咳嗽三天了。",
+   "pinyin": "wǒ yǐ jīng ké sòu sān tiān le .",
+   "en": "I've been coughing for three days now.",
+   "words": [
+    "w-wo",
+    "w-yijing",
+    "w-kesou",
+    "w-san",
+    "w-tian",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have had a cough for three days already."
+   ]
+  },
+  {
+   "id": "s-u41-006",
+   "hant": "我一直流鼻水。",
+   "pinyin": "wǒ yī zhí liú bí shuǐ .",
+   "en": "My nose won't stop running.",
+   "words": [
+    "w-wo",
+    "w-yizhi",
+    "w-liubishui"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I keep having a runny nose."
+   ]
+  },
+  {
+   "id": "s-u41-007",
+   "hant": "我想吐。",
+   "pinyin": "wǒ xiǎng tù .",
+   "en": "I feel sick.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-tu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I think I'm going to throw up.",
+    "I feel like vomiting."
+   ]
+  },
+  {
+   "id": "s-u41-008",
+   "hant": "很嚴重嗎？",
+   "pinyin": "hěn yán zhòng ma ?",
+   "en": "Is it serious?",
+   "words": [
+    "w-hen",
+    "w-yanzhong",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-009",
+   "hant": "醫生要幫你檢查一下。",
+   "pinyin": "yī shēng yào bāng nǐ jiǎn chá yī xià .",
+   "en": "The doctor needs to examine you.",
+   "words": [
+    "w-yisheng",
+    "w-yao",
+    "w-bang",
+    "w-ni",
+    "w-jiancha",
+    "w-yixia"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The doctor is going to check you over."
+   ]
+  },
+  {
+   "id": "s-u41-010",
+   "hant": "需要打針嗎？",
+   "pinyin": "xū yào dǎ zhēn ma ?",
+   "en": "Do I need an injection?",
+   "words": [
+    "w-xuyao",
+    "w-dazhen",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Is a shot necessary?"
+   ]
+  },
+  {
+   "id": "s-u41-011",
+   "hant": "我怕打針。",
+   "pinyin": "wǒ pà dǎ zhēn .",
+   "en": "I'm afraid of injections.",
+   "words": [
+    "w-wo",
+    "w-pa",
+    "w-dazhen"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm scared of needles."
+   ]
+  },
+  {
+   "id": "s-u41-012",
+   "hant": "你最好去看病。",
+   "pinyin": "nǐ zuì hǎo qù kàn bìng .",
+   "en": "You'd better go and see a doctor.",
+   "words": [
+    "w-ni",
+    "w-zuihao",
+    "w-qu",
+    "w-kanbing"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You should really see a doctor."
+   ]
+  },
+  {
+   "id": "s-u41-013",
+   "hant": "你最好不要喝酒。",
+   "pinyin": "nǐ zuì hǎo bù yào hē jiǔ .",
+   "en": "You'd better not drink alcohol.",
+   "words": [
+    "w-ni",
+    "w-zuihao",
+    "w-bu",
+    "w-yao",
+    "w-he",
+    "w-jiu3"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It would be best not to drink."
+   ]
+  },
+  {
+   "id": "s-u41-014",
+   "hant": "我的腳受傷了。",
+   "pinyin": "wǒ de jiǎo shòu shāng le .",
+   "en": "I've hurt my foot.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-jiao3",
+    "w-shoushang",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My leg is injured."
+   ]
+  },
+  {
+   "id": "s-u41-015",
+   "hant": "他的手受傷了，不能打球。",
+   "pinyin": "tā de shǒu shòu shāng le , bù néng dǎ qiú .",
+   "en": "He's hurt his hand and can't play ball games.",
+   "words": [
+    "w-ta",
+    "w-de",
+    "w-shou3",
+    "w-shoushang",
+    "w-le",
+    "w-bu",
+    "w-neng",
+    "w-daqiu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-016",
+   "hant": "我的眼睛很痛。",
+   "pinyin": "wǒ de yǎn jīng hěn tòng .",
+   "en": "My eyes really hurt.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-yanjing",
+    "w-hen",
+    "w-tong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My eye hurts a lot."
+   ]
+  },
+  {
+   "id": "s-u41-017",
+   "hant": "我牙齒痛，要去看牙醫。",
+   "pinyin": "wǒ yá chǐ tòng , yào qù kàn yá yī .",
+   "en": "I've got toothache and need to see a dentist.",
+   "words": [
+    "w-wo",
+    "w-yachi",
+    "w-tong",
+    "w-yao",
+    "w-qu",
+    "w-kan",
+    "w-yayi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My tooth hurts. I have to go to the dentist."
+   ]
+  },
+  {
+   "id": "s-u41-018",
+   "hant": "如果很嚴重，要馬上去急診。",
+   "pinyin": "rú guǒ hěn yán zhòng , yào mǎ shàng qù jí zhěn .",
+   "en": "If it's serious, you must go to A&E right away.",
+   "words": [
+    "w-ruguo",
+    "w-hen",
+    "w-yanzhong",
+    "w-yao",
+    "w-mashang",
+    "w-qu",
+    "w-jizhen"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "If it is severe, go to the emergency room immediately."
+   ]
+  },
+  {
+   "id": "s-u41-019",
+   "hant": "我休息一下就好了。",
+   "pinyin": "wǒ xiū xí yī xià jiù hǎo le .",
+   "en": "I'll be fine after a little rest.",
+   "words": [
+    "w-wo",
+    "w-xiuxi",
+    "w-yixia",
+    "w-jiu4",
+    "w-hao",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I just need to rest for a bit."
+   ]
+  },
+  {
+   "id": "s-u41-020",
+   "hant": "你好，要掛號嗎？有沒有健保卡？",
+   "pinyin": "nǐ hǎo , yào guà hào ma ? yǒu méi yǒu jiàn bǎo kǎ ?",
+   "en": "Hello, would you like to register? Do you have a health insurance card?",
+   "words": [
+    "w-nihao",
+    "w-yao",
+    "w-guahao",
+    "w-ma",
+    "w-you",
+    "w-meiyou",
+    "w-jianbaoka"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-021",
+   "hant": "我沒有健保卡，可以用現金嗎？",
+   "pinyin": "wǒ méi yǒu jiàn bǎo kǎ , kě yǐ yòng xiàn jīn ma ?",
+   "en": "I don't have a health insurance card. Can I pay cash?",
+   "words": [
+    "w-wo",
+    "w-meiyou",
+    "w-jianbaoka",
+    "w-keyi",
+    "w-yong",
+    "w-xianjin",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-022",
+   "hant": "可以。你有什麼症狀？",
+   "pinyin": "kě yǐ . nǐ yǒu shén me zhèng zhuàng ?",
+   "en": "Yes. What symptoms do you have?",
+   "words": [
+    "w-keyi",
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-zhengzhuang"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-023",
+   "hant": "我從昨天開始發燒，也一直流鼻水。",
+   "pinyin": "wǒ cóng zuó tiān kāi shǐ fā shāo , yě yī zhí liú bí shuǐ .",
+   "en": "I've had a fever since yesterday, and my nose won't stop running either.",
+   "words": [
+    "w-wo",
+    "w-cong",
+    "w-zuotian",
+    "w-kaishi",
+    "w-fashao",
+    "w-ye",
+    "w-yizhi",
+    "w-liubishui"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-024",
+   "hant": "好，請坐一下。你是五號。",
+   "pinyin": "hǎo , qǐng zuò yī xià . nǐ shì wǔ hào .",
+   "en": "OK, please take a seat for a moment. You're number five.",
+   "words": [
+    "w-hao",
+    "w-qing",
+    "w-zuo",
+    "w-yixia",
+    "w-ni",
+    "w-shi",
+    "w-wu",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u41-025",
+   "hant": "不嚴重，是感冒。這個藥飯後吃，多休息就好了。",
+   "pinyin": "bù yán zhòng , shì gǎn mào . zhè ge yào fàn hòu chī , duō xiū xí jiù hǎo le .",
+   "en": "It's not serious, it's a cold. Take this medicine after meals and get plenty of rest, and you'll be fine.",
+   "words": [
+    "w-bu",
+    "w-yanzhong",
+    "w-shi",
+    "w-ganmao",
+    "w-zhege",
+    "w-yao4",
+    "w-fanhou",
+    "w-chi",
+    "w-duo",
+    "w-xiuxi",
+    "w-jiu4",
+    "w-hao",
+    "w-le"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-026",
+   "hant": "不用。",
+   "pinyin": "bù yòng .",
+   "en": "No need.",
+   "words": [
+    "w-bu",
+    "w-yong"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-027",
+   "hant": "你怎麼了？怎麼都沒有吃？",
+   "pinyin": "nǐ zěn me le ? zěn me dōu méi yǒu chī ?",
+   "en": "What's wrong? How come you haven't eaten anything?",
+   "words": [
+    "w-ni",
+    "w-zenme",
+    "w-le",
+    "w-dou",
+    "w-meiyou",
+    "w-chi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-028",
+   "hant": "伯母，不好意思。我從早上開始拉肚子，也有一點頭暈。",
+   "pinyin": "bó mǔ , bù hǎo yì si . wǒ cóng zǎo shàng kāi shǐ lā dù zi , yě yǒu yī diǎn tóu yūn .",
+   "en": "I'm sorry, Auntie. I've had diarrhoea since this morning, and I'm a little dizzy too.",
+   "words": [
+    "w-bomu",
+    "w-buhaoyisi",
+    "w-wo",
+    "w-cong",
+    "w-zaoshang",
+    "w-kaishi",
+    "w-laduzi",
+    "w-ye",
+    "w-you",
+    "w-yidian",
+    "w-touyun"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u41-029",
+   "hant": "是不是昨天在夜市吃太多了？",
+   "pinyin": "shì bù shì zuó tiān zài yè shì chī tài duō le ?",
+   "en": "Did you eat too much at the night market yesterday?",
+   "words": [
+    "w-shi",
+    "w-bu",
+    "w-zuotian",
+    "w-zai4",
+    "w-yeshi",
+    "w-chi",
+    "w-tai",
+    "w-duo",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-030",
+   "hant": "可能是。我吃了很多海鮮。",
+   "pinyin": "kě néng shì . wǒ chī le hěn duō hǎi xiān .",
+   "en": "Maybe. I ate a lot of seafood.",
+   "words": [
+    "w-keneng",
+    "w-shi",
+    "w-wo",
+    "w-chi",
+    "w-le",
+    "w-hen",
+    "w-duo",
+    "w-haixian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-031",
+   "hant": "你最好去看病。我先幫你倒一杯熱水。",
+   "pinyin": "nǐ zuì hǎo qù kàn bìng . wǒ xiān bāng nǐ dào yī bēi rè shuǐ .",
+   "en": "You'd better go and see a doctor. I'll pour you a glass of hot water first.",
+   "words": [
+    "w-ni",
+    "w-zuihao",
+    "w-qu",
+    "w-kanbing",
+    "w-wo",
+    "w-xian",
+    "w-bang",
+    "w-dao-pour",
+    "w-yi",
+    "w-bei",
+    "w-re",
+    "w-shui"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u41-032",
+   "hant": "謝謝伯母，我休息一下就好了。",
+   "pinyin": "xiè xie bó mǔ , wǒ xiū xí yī xià jiù hǎo le .",
+   "en": "Thank you, Auntie. I'll be fine after a little rest.",
+   "words": [
+    "w-xiexie",
+    "w-bomu",
+    "w-wo",
+    "w-xiuxi",
+    "w-yixia",
+    "w-jiu4",
+    "w-hao",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u41-1",
+   "title": "At the clinic",
+   "setting": "You walk into a neighbourhood clinic with a temperature.",
+   "lines": [
+    {
+     "speaker": "Staff",
+     "sentence": "s-u41-020"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u41-021"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u41-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u41-023"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u41-024"
+    },
+    {
+     "speaker": "Doctor",
+     "sentence": "s-u41-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u41-010"
+    },
+    {
+     "speaker": "Doctor",
+     "sentence": "s-u41-026"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the learner pay?",
+     "options": [
+      "With a health insurance card",
+      "In cash",
+      "He does not pay"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the doctor say?",
+     "options": [
+      "It is a cold and not serious",
+      "He needs an injection",
+      "He must go to hospital"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u41-2",
+   "title": "Too much night market",
+   "setting": "You have not touched your breakfast and {partner}'s mother has noticed.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u41-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u41-028"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u41-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u41-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u41-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u41-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is wrong with the learner?",
+     "options": [
+      "A cold",
+      "Diarrhoea and dizziness",
+      "A toothache"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Auntie think caused it?",
+     "options": [
+      "The heat",
+      "Too much food at the night market",
+      "Not enough sleep"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u41-1",
+   "title": "Since when",
+   "pattern": "從 + time + 開始 + verb",
+   "explanation": "從 … 開始 gives the starting point of something that is still going on: 從昨天開始發燒, 從早上開始拉肚子.",
+   "examples": [
+    "s-u41-004",
+    "s-u41-023",
+    "s-u41-028"
+   ]
+  },
+  {
+   "id": "g-u41-2",
+   "title": "You had better",
+   "pattern": "最好 + verb / 最好不要 + verb",
+   "explanation": "最好 before a verb is firm but caring advice: 你最好去看病. The negative is 最好不要: 你最好不要喝酒.",
+   "examples": [
+    "s-u41-012",
+    "s-u41-013"
+   ]
+  },
+  {
+   "id": "g-u41-3",
+   "title": "For how long now",
+   "pattern": "已經 + verb + length of time + 了",
+   "explanation": "To say how long a symptom has lasted so far, put the length of time after the verb and end with 了: 已經咳嗽三天了.",
+   "examples": [
+    "s-u41-005"
+   ]
+  },
+  {
+   "id": "g-u41-4",
+   "title": "Which part is hurt",
+   "pattern": "(person) + 的 + body part + 受傷了 / 很痛",
+   "explanation": "Name the body part and then say what is wrong with it: 我的腳受傷了, 我的眼睛很痛. With 痛 the 的 is often dropped: 我牙齒痛.",
+   "examples": [
+    "s-u41-014",
+    "s-u41-015"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "How a clinic visit works",
+   "body": "You register at the counter, receive a number and wait for it to appear on the screen. The consultation is brief. Medicine is usually handed over at the clinic or the pharmacy next door, sorted into small packets for each dose. The whole visit often takes under half an hour."
+  },
+  {
+   "title": "Hot water",
+   "body": "The universal home remedy is hot or warm water. Expect to be handed a cup for a cold, a stomach ache or tiredness, and to be told not to drink anything iced. Accept it gratefully."
+  },
+  {
+   "title": "Chinese medicine",
+   "body": "Traditional Chinese medicine clinics, marked 中醫, sit alongside Western ones and are covered by the same insurance. Older relatives may suggest herbal remedies or particular foods for whatever is wrong with you."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u41-1",
+   "title": "Taiwan reading: 眼睛",
+   "body": "Taiwan says yǎn jīng, with a full high tone on 睛. Mainland speakers say yǎnjing.",
+   "examples": [
+    "w-yanjing",
+    "w-yachi",
+    "w-yayi"
+   ]
+  },
+  {
+   "id": "p-u41-2",
+   "title": "zh in clinic words",
+   "body": "症狀, 嚴重, 急診 and 打針 all contain zh. Keep it light and unpuffed. 檢查 ends in ch, which has a puff of air.",
+   "examples": [
+    "w-zhengzhuang",
+    "w-yanzhong",
+    "w-jizhen",
+    "w-dazhen",
+    "w-jiancha"
+   ]
+  }
+ ],
+ "mission": "Rehearse a clinic visit with {partner}: she plays the doctor and you describe three symptoms and when each one started.",
+ "family_focus": [
+  "mother",
+  "partner"
+ ]
+}

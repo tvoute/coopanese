@@ -1,0 +1,846 @@
+{
+ "id": "u04-numbers",
+ "level": "novice1",
+ "order": 4,
+ "title": "Numbers and ages",
+ "goal": "I can count to 99, say how old someone is and give a phone number.",
+ "situation": "smalltalk",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-ling",
+   "hant": "零",
+   "pinyin": "líng",
+   "en": "zero",
+   "pos": "number",
+   "example": "s-u04-014"
+  },
+  {
+   "id": "w-yi",
+   "hant": "一",
+   "pinyin": "yī",
+   "en": "one",
+   "pos": "number",
+   "example": "s-u04-010"
+  },
+  {
+   "id": "w-er",
+   "hant": "二",
+   "pinyin": "èr",
+   "en": "two",
+   "pos": "number",
+   "example": "s-u04-003"
+  },
+  {
+   "id": "w-san",
+   "hant": "三",
+   "pinyin": "sān",
+   "en": "three",
+   "pos": "number",
+   "example": "s-u04-002"
+  },
+  {
+   "id": "w-si",
+   "hant": "四",
+   "pinyin": "sì",
+   "en": "four",
+   "pos": "number",
+   "example": "s-u04-014"
+  },
+  {
+   "id": "w-wu",
+   "hant": "五",
+   "pinyin": "wǔ",
+   "en": "five",
+   "pos": "number",
+   "example": "s-u04-003"
+  },
+  {
+   "id": "w-liu",
+   "hant": "六",
+   "pinyin": "liù",
+   "en": "six",
+   "pos": "number",
+   "example": "s-u04-004"
+  },
+  {
+   "id": "w-qi",
+   "hant": "七",
+   "pinyin": "qī",
+   "en": "seven",
+   "pos": "number",
+   "example": "s-u04-014"
+  },
+  {
+   "id": "w-ba",
+   "hant": "八",
+   "pinyin": "bā",
+   "en": "eight",
+   "pos": "number",
+   "example": "s-u04-004"
+  },
+  {
+   "id": "w-jiu",
+   "hant": "九",
+   "pinyin": "jiǔ",
+   "en": "nine",
+   "pos": "number",
+   "example": "s-u04-005"
+  },
+  {
+   "id": "w-shi2",
+   "hant": "十",
+   "pinyin": "shí",
+   "en": "ten",
+   "pos": "number",
+   "example": "s-u04-002"
+  },
+  {
+   "id": "w-liang",
+   "hant": "兩",
+   "pinyin": "liǎng",
+   "en": "two (of something)",
+   "pos": "number",
+   "en_alt": [
+    "two",
+    "a couple of"
+   ],
+   "hans": "两",
+   "example": "s-u04-009"
+  },
+  {
+   "id": "w-ji",
+   "hant": "幾",
+   "pinyin": "jǐ",
+   "en": "how many",
+   "pos": "pronoun",
+   "en_alt": [
+    "which number"
+   ],
+   "hans": "几",
+   "example": "s-u04-001"
+  },
+  {
+   "id": "w-ge",
+   "hant": "個",
+   "pinyin": "ge",
+   "en": "(general counting word)",
+   "pos": "measure",
+   "note": "The all-purpose counting word. It goes between a number and a noun.",
+   "hans": "个",
+   "example": "s-u04-007"
+  },
+  {
+   "id": "w-sui",
+   "hant": "歲",
+   "pinyin": "suì",
+   "en": "years old",
+   "pos": "measure",
+   "en_alt": [
+    "years of age"
+   ],
+   "hans": "岁",
+   "example": "s-u04-001"
+  },
+  {
+   "id": "w-jinnian",
+   "hant": "今年",
+   "pinyin": "jīn nián",
+   "en": "this year",
+   "pos": "noun",
+   "example": "s-u04-002"
+  },
+  {
+   "id": "w-dianhua",
+   "hant": "電話",
+   "pinyin": "diàn huà",
+   "en": "phone, phone number",
+   "pos": "noun",
+   "en_alt": [
+    "phone",
+    "telephone",
+    "phone number"
+   ],
+   "hans": "电话",
+   "example": "s-u04-013"
+  },
+  {
+   "id": "w-hao4",
+   "hant": "號",
+   "pinyin": "hào",
+   "en": "number",
+   "pos": "noun",
+   "en_alt": [
+    "date (day of the month)"
+   ],
+   "hans": "号",
+   "example": "s-u04-013"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u04-001",
+   "hant": "你幾歲？",
+   "pinyin": "nǐ jǐ suì ?",
+   "en": "How old are you?",
+   "words": [
+    "w-ni",
+    "w-ji",
+    "w-sui"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "hant_alt": [
+    "你今年幾歲？"
+   ]
+  },
+  {
+   "id": "s-u04-002",
+   "hant": "我今年三十歲。",
+   "pinyin": "wǒ jīn nián sān shí suì .",
+   "en": "I'm thirty this year.",
+   "words": [
+    "w-wo",
+    "w-jinnian",
+    "w-san",
+    "w-shi2",
+    "w-sui"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I am thirty years old this year.",
+    "I'm 30 this year."
+   ]
+  },
+  {
+   "id": "s-u04-003",
+   "hant": "我妹妹二十五歲。",
+   "pinyin": "wǒ mèi mei èr shí wǔ suì .",
+   "en": "My younger sister is twenty-five.",
+   "words": [
+    "w-wo",
+    "w-meimei",
+    "w-er",
+    "w-shi2",
+    "w-wu",
+    "w-sui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My little sister is 25.",
+    "My younger sister is 25 years old."
+   ]
+  },
+  {
+   "id": "s-u04-004",
+   "hant": "我爸爸今年六十八歲。",
+   "pinyin": "wǒ bà ba jīn nián liù shí bā suì .",
+   "en": "My dad is sixty-eight this year.",
+   "words": [
+    "w-wo",
+    "w-baba",
+    "w-jinnian",
+    "w-liu",
+    "w-shi2",
+    "w-ba",
+    "w-sui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My father is 68 this year."
+   ]
+  },
+  {
+   "id": "s-u04-005",
+   "hant": "阿嬤今年九十歲！",
+   "pinyin": "ā mà jīn nián jiǔ shí suì !",
+   "en": "Grandma is ninety this year!",
+   "words": [
+    "w-ama",
+    "w-jinnian",
+    "w-jiu",
+    "w-shi2",
+    "w-sui"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Grandma is 90 this year!"
+   ]
+  },
+  {
+   "id": "s-u04-006",
+   "hant": "她今年也三十歲。",
+   "pinyin": "tā jīn nián yě sān shí suì .",
+   "en": "She is also thirty this year.",
+   "words": [
+    "w-ta-she",
+    "w-jinnian",
+    "w-ye",
+    "w-san",
+    "w-shi2",
+    "w-sui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "She's thirty this year too.",
+    "She is 30 this year too."
+   ]
+  },
+  {
+   "id": "s-u04-007",
+   "hant": "你家有幾個人？",
+   "pinyin": "nǐ jiā yǒu jǐ ge rén ?",
+   "en": "How many people are in your family?",
+   "words": [
+    "w-ni",
+    "w-jia",
+    "w-you",
+    "w-ji",
+    "w-ge",
+    "w-ren"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "How many people are there in your family?"
+   ]
+  },
+  {
+   "id": "s-u04-008",
+   "hant": "我家有五個人。",
+   "pinyin": "wǒ jiā yǒu wǔ ge rén .",
+   "en": "There are five people in my family.",
+   "words": [
+    "w-wo",
+    "w-jia",
+    "w-you",
+    "w-wu",
+    "w-ge",
+    "w-ren"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My family has five people."
+   ]
+  },
+  {
+   "id": "s-u04-009",
+   "hant": "我有兩個哥哥。",
+   "pinyin": "wǒ yǒu liǎng ge gē ge .",
+   "en": "I have two older brothers.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-liang",
+    "w-ge",
+    "w-gege"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have two big brothers."
+   ]
+  },
+  {
+   "id": "s-u04-010",
+   "hant": "她有一個弟弟。",
+   "pinyin": "tā yǒu yī ge dì di .",
+   "en": "She has one younger brother.",
+   "words": [
+    "w-ta-she",
+    "w-you",
+    "w-yi",
+    "w-ge",
+    "w-didi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She has a younger brother.",
+    "She has a little brother."
+   ]
+  },
+  {
+   "id": "s-u04-011",
+   "hant": "我有一個姊姊跟兩個妹妹。",
+   "pinyin": "wǒ yǒu yī ge jiě jie gēn liǎng ge mèi mei .",
+   "en": "I have one older sister and two younger sisters.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-yi",
+    "w-ge",
+    "w-jiejie",
+    "w-gen",
+    "w-liang",
+    "w-meimei"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I have an older sister and two younger sisters."
+   ]
+  },
+  {
+   "id": "s-u04-012",
+   "hant": "你有幾個哥哥？",
+   "pinyin": "nǐ yǒu jǐ ge gē ge ?",
+   "en": "How many older brothers do you have?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-ji",
+    "w-ge",
+    "w-gege"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u04-013",
+   "hant": "你的電話是幾號？",
+   "pinyin": "nǐ de diàn huà shì jǐ hào ?",
+   "en": "What is your phone number?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-dianhua",
+    "w-shi",
+    "w-ji",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "What's your phone number?",
+    "What's your number?"
+   ]
+  },
+  {
+   "id": "s-u04-014",
+   "hant": "我的電話是零九一二，三四五，六七八。",
+   "pinyin": "wǒ de diàn huà shì líng jiǔ yī èr , sān sì wǔ , liù qī bā .",
+   "en": "My phone number is 0912 345 678.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-dianhua",
+    "w-shi",
+    "w-ling",
+    "w-jiu",
+    "w-yi",
+    "w-er",
+    "w-san",
+    "w-si",
+    "w-wu",
+    "w-liu",
+    "w-qi",
+    "w-ba"
+   ],
+   "difficulty": 5,
+   "register": "casual",
+   "en_alt": [
+    "My number is 0912-345-678.",
+    "My phone number is 0912345678."
+   ]
+  },
+  {
+   "id": "s-u04-015",
+   "hant": "這是我的電話。",
+   "pinyin": "zhè shì wǒ de diàn huà .",
+   "en": "This is my phone number.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-de",
+    "w-dianhua"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is my number.",
+    "Here's my number."
+   ]
+  },
+  {
+   "id": "s-u04-016",
+   "hant": "一、二、三！",
+   "pinyin": "yī , èr , sān !",
+   "en": "One, two, three!",
+   "words": [
+    "w-yi",
+    "w-er",
+    "w-san"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "1, 2, 3!"
+   ]
+  },
+  {
+   "id": "s-u04-017",
+   "hant": "我們有四個人。",
+   "pinyin": "wǒ men yǒu sì ge rén .",
+   "en": "There are four of us.",
+   "words": [
+    "w-women",
+    "w-you",
+    "w-si",
+    "w-ge",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We have four people.",
+    "We are four people."
+   ]
+  },
+  {
+   "id": "s-u04-018",
+   "hant": "他幾歲？",
+   "pinyin": "tā jǐ suì ?",
+   "en": "How old is he?",
+   "words": [
+    "w-ta",
+    "w-ji",
+    "w-sui"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "hant_alt": [
+    "她幾歲？",
+    "他今年幾歲？"
+   ]
+  },
+  {
+   "id": "s-u04-019",
+   "hant": "他四十七歲。",
+   "pinyin": "tā sì shí qī suì .",
+   "en": "He is forty-seven.",
+   "words": [
+    "w-ta",
+    "w-si",
+    "w-shi2",
+    "w-qi",
+    "w-sui"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He's 47.",
+    "He is 47 years old."
+   ],
+   "hant_alt": [
+    "她四十七歲。"
+   ]
+  },
+  {
+   "id": "s-u04-020",
+   "hant": "幾個人？",
+   "pinyin": "jǐ ge rén ?",
+   "en": "How many people?",
+   "words": [
+    "w-ji",
+    "w-ge",
+    "w-ren"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u04-021",
+   "hant": "兩個人。",
+   "pinyin": "liǎng ge rén .",
+   "en": "Two people.",
+   "words": [
+    "w-liang",
+    "w-ge",
+    "w-ren"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Two of us."
+   ]
+  },
+  {
+   "id": "s-u04-022",
+   "hant": "你今年幾歲？",
+   "pinyin": "nǐ jīn nián jǐ suì ?",
+   "en": "How old are you this year?",
+   "words": [
+    "w-ni",
+    "w-jinnian",
+    "w-ji",
+    "w-sui"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How old are you?"
+   ]
+  },
+  {
+   "id": "s-u04-023",
+   "hant": "我家有五個人。我有一個哥哥跟一個妹妹。",
+   "pinyin": "wǒ jiā yǒu wǔ ge rén . wǒ yǒu yī ge gē ge gēn yī ge mèi mei .",
+   "en": "There are five people in my family. I have one older brother and one younger sister.",
+   "words": [
+    "w-wo",
+    "w-jia",
+    "w-you",
+    "w-wu",
+    "w-ge",
+    "w-ren",
+    "w-yi",
+    "w-gege",
+    "w-gen",
+    "w-meimei"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u04-024",
+   "hant": "很好，很好！",
+   "pinyin": "hěn hǎo , hěn hǎo !",
+   "en": "Good, good!",
+   "words": [
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Very good, very good!"
+   ]
+  },
+  {
+   "id": "s-u04-025",
+   "hant": "你好！幾個人？",
+   "pinyin": "nǐ hǎo ! jǐ ge rén ?",
+   "en": "Hello! How many people?",
+   "words": [
+    "w-nihao",
+    "w-ji",
+    "w-ge",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u04-026",
+   "hant": "請問，你的電話是幾號？",
+   "pinyin": "qǐng wèn , nǐ de diàn huà shì jǐ hào ?",
+   "en": "May I ask, what is your phone number?",
+   "words": [
+    "w-qingwen",
+    "w-ni",
+    "w-de",
+    "w-dianhua",
+    "w-shi",
+    "w-ji",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me, what's your phone number?"
+   ]
+  },
+  {
+   "id": "s-u04-027",
+   "hant": "好，謝謝！",
+   "pinyin": "hǎo , xiè xie !",
+   "en": "OK, thank you!",
+   "words": [
+    "w-hao",
+    "w-xiexie"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "OK, thanks!"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u04-1",
+   "title": "Grandma's questions",
+   "setting": "Her grandmother wants to know all about you.",
+   "lines": [
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u04-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u04-002"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u04-007"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u04-023"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u04-024"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many people are in the learner's family?",
+     "options": [
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How old does he say he is?",
+     "options": [
+      "Twenty",
+      "Thirty",
+      "Forty"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  },
+  {
+   "id": "d-u04-2",
+   "title": "A table for two",
+   "setting": "You arrive at a small restaurant with {partner}.",
+   "lines": [
+    {
+     "speaker": "Staff",
+     "sentence": "s-u04-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u04-021"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u04-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u04-014"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u04-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many people is the table for?",
+     "options": [
+      "One",
+      "Two",
+      "Four"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the staff member ask for?",
+     "options": [
+      "His name",
+      "His phone number",
+      "His age"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u04-1",
+   "title": "Saying an age",
+   "pattern": "person + number + 歲",
+   "explanation": "Ages need no verb: 我三十歲 is literally 'I thirty years'. Do not add 是. Numbers from 11 to 99 are built from the pieces: 二十五 is two-ten-five.",
+   "examples": [
+    "s-u04-002",
+    "s-u04-003"
+   ]
+  },
+  {
+   "id": "g-u04-2",
+   "title": "Counting things with 個",
+   "pattern": "number + 個 + noun",
+   "explanation": "A number cannot sit directly in front of a noun. A counting word goes between them, and 個 is the general one that works for people and most objects. 幾 asks 'how many' and takes the same pattern.",
+   "examples": [
+    "s-u04-007",
+    "s-u04-008"
+   ]
+  },
+  {
+   "id": "g-u04-3",
+   "title": "二 or 兩",
+   "pattern": "兩 + 個 + noun",
+   "explanation": "Use 兩 for 'two of something', before a counting word: 兩個人. Use 二 when counting, in phone numbers and inside bigger numbers such as 十二 and 二十.",
+   "examples": [
+    "s-u04-009",
+    "s-u04-011"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Asking someone's age",
+   "body": "Older relatives ask your age early and without embarrassment. It helps them place you in the family and work out who is senior. Answering easily is a good first impression."
+  },
+  {
+   "title": "Lucky and unlucky numbers",
+   "body": "四 sounds close to the word for death, so many buildings have no fourth floor and gifts never come in fours. 八 sounds like the word for getting rich and 六 suggests things going smoothly, so both are lucky."
+  },
+  {
+   "title": "Phone numbers",
+   "body": "Taiwan mobile numbers have ten digits and start with 09. People read them out digit by digit in groups of four, three and three."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u04-1",
+   "title": "一 changes tone",
+   "body": "一 is first tone, yī, when counting or at the end of a number. Before a fourth tone it rises to yí, as in 一個, and before any other tone it falls to yì. The app writes yī and plays the real sound.",
+   "examples": [
+    "w-yi",
+    "w-ge",
+    "w-qi"
+   ]
+  },
+  {
+   "id": "p-u04-2",
+   "title": "四 and 十",
+   "body": "四 (sì) and 十 (shí) are easy to mix up because Taiwan speakers say sh very lightly. Listen for the tone: 四 falls and 十 rises.",
+   "examples": [
+    "w-si",
+    "w-shi2"
+   ]
+  }
+ ],
+ "mission": "Say your phone number and the ages of three people in your family out loud to {partner}."
+}

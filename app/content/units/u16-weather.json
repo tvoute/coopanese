@@ -1,0 +1,958 @@
+{
+ "id": "u16-weather",
+ "level": "novice2",
+ "order": 16,
+ "title": "Weather and how you have been",
+ "goal": "I can make small talk about the weather and say how things have been lately.",
+ "situation": "smalltalk",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-tianqi",
+   "hant": "天氣",
+   "pinyin": "tiān qì",
+   "en": "weather",
+   "pos": "noun",
+   "hans": "天气",
+   "example": "s-u16-001"
+  },
+  {
+   "id": "w-leng",
+   "hant": "冷",
+   "pinyin": "lěng",
+   "en": "cold",
+   "pos": "adj",
+   "example": "s-u16-009"
+  },
+  {
+   "id": "w-xiayu",
+   "hant": "下雨",
+   "pinyin": "xià yǔ",
+   "en": "to rain",
+   "pos": "verb",
+   "en_alt": [
+    "raining",
+    "rain"
+   ],
+   "example": "s-u16-004"
+  },
+  {
+   "id": "w-taiyang",
+   "hant": "太陽",
+   "pinyin": "tài yáng",
+   "en": "sun",
+   "pos": "noun",
+   "en_alt": [
+    "sunshine"
+   ],
+   "hans": "太阳",
+   "example": "s-u16-008"
+  },
+  {
+   "id": "w-taifeng",
+   "hant": "颱風",
+   "pinyin": "tái fēng",
+   "en": "typhoon",
+   "pos": "noun",
+   "hans": "台风",
+   "example": "s-u16-012"
+  },
+  {
+   "id": "w-xiatian",
+   "hant": "夏天",
+   "pinyin": "xià tiān",
+   "en": "summer",
+   "pos": "noun",
+   "example": "s-u16-003"
+  },
+  {
+   "id": "w-dongtian",
+   "hant": "冬天",
+   "pinyin": "dōng tiān",
+   "en": "winter",
+   "pos": "noun",
+   "example": "s-u16-009"
+  },
+  {
+   "id": "w-shufu",
+   "hant": "舒服",
+   "pinyin": "shū fú",
+   "en": "comfortable, pleasant",
+   "pos": "adj",
+   "en_alt": [
+    "comfortable",
+    "pleasant",
+    "feeling well"
+   ],
+   "note": "Taiwan keeps the full second tone on 服. 不舒服 also means feeling unwell.",
+   "example": "s-u16-010"
+  },
+  {
+   "id": "w-yusan",
+   "hant": "雨傘",
+   "pinyin": "yǔ sǎn",
+   "en": "umbrella",
+   "pos": "noun",
+   "hans": "雨伞",
+   "example": "s-u16-005"
+  },
+  {
+   "id": "w-waitao",
+   "hant": "外套",
+   "pinyin": "wài tào",
+   "en": "jacket, coat",
+   "pos": "noun",
+   "en_alt": [
+    "jacket",
+    "coat"
+   ],
+   "example": "s-u16-011"
+  },
+  {
+   "id": "w-dai",
+   "hant": "帶",
+   "pinyin": "dài",
+   "en": "to bring, to take along",
+   "pos": "verb",
+   "en_alt": [
+    "to bring",
+    "to carry",
+    "to take"
+   ],
+   "hans": "带",
+   "example": "s-u16-005"
+  },
+  {
+   "id": "w-chuan",
+   "hant": "穿",
+   "pinyin": "chuān",
+   "en": "to wear",
+   "pos": "verb",
+   "en_alt": [
+    "to put on"
+   ],
+   "example": "s-u16-011"
+  },
+  {
+   "id": "w-keneng",
+   "hant": "可能",
+   "pinyin": "kě néng",
+   "en": "maybe, possibly",
+   "pos": "adv",
+   "en_alt": [
+    "maybe",
+    "might",
+    "possibly",
+    "probably"
+   ],
+   "example": "s-u16-004"
+  },
+  {
+   "id": "w-feichang",
+   "hant": "非常",
+   "pinyin": "fēi cháng",
+   "en": "extremely",
+   "pos": "adv",
+   "en_alt": [
+    "very",
+    "really"
+   ],
+   "example": "s-u16-003"
+  },
+  {
+   "id": "w-bijiao",
+   "hant": "比較",
+   "pinyin": "bǐ jiào",
+   "en": "rather, comparatively",
+   "pos": "adv",
+   "en_alt": [
+    "rather",
+    "more",
+    "relatively"
+   ],
+   "hans": "比较",
+   "example": "s-u16-009"
+  },
+  {
+   "id": "w-keshi",
+   "hant": "可是",
+   "pinyin": "kě shì",
+   "en": "but",
+   "pos": "other",
+   "en_alt": [
+    "however"
+   ],
+   "example": "s-u16-020"
+  },
+  {
+   "id": "w-zuijin",
+   "hant": "最近",
+   "pinyin": "zuì jìn",
+   "en": "recently, lately",
+   "pos": "adv",
+   "en_alt": [
+    "recently",
+    "lately",
+    "these days"
+   ],
+   "example": "s-u16-015"
+  },
+  {
+   "id": "w-zenmeyang",
+   "hant": "怎麼樣",
+   "pinyin": "zěn me yàng",
+   "en": "how is it, how about",
+   "pos": "pronoun",
+   "en_alt": [
+    "how",
+    "how about",
+    "what is it like"
+   ],
+   "hans": "怎么样",
+   "example": "s-u16-001"
+  },
+  {
+   "id": "w-haihao",
+   "hant": "還好",
+   "pinyin": "hái hǎo",
+   "en": "so-so, not bad",
+   "pos": "phrase",
+   "en_alt": [
+    "OK",
+    "all right",
+    "not bad"
+   ],
+   "hans": "还好",
+   "example": "s-u16-016"
+  },
+  {
+   "id": "w-bucuo",
+   "hant": "不錯",
+   "pinyin": "bù cuò",
+   "en": "pretty good",
+   "pos": "adj",
+   "en_alt": [
+    "not bad",
+    "good"
+   ],
+   "hans": "不错",
+   "example": "s-u16-017"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u16-001",
+   "hant": "今天天氣怎麼樣？",
+   "pinyin": "jīn tiān tiān qì zěn me yàng ?",
+   "en": "What's the weather like today?",
+   "words": [
+    "w-jintian",
+    "w-tianqi",
+    "w-zenmeyang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "How is the weather today?"
+   ]
+  },
+  {
+   "id": "s-u16-002",
+   "hant": "今天天氣很好。",
+   "pinyin": "jīn tiān tiān qì hěn hǎo .",
+   "en": "The weather is nice today.",
+   "words": [
+    "w-jintian",
+    "w-tianqi",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Today's weather is very good.",
+    "It's nice out today."
+   ]
+  },
+  {
+   "id": "s-u16-003",
+   "hant": "台灣的夏天非常熱。",
+   "pinyin": "tái wān de xià tiān fēi cháng rè .",
+   "en": "Summer in Taiwan is extremely hot.",
+   "words": [
+    "w-taiwan",
+    "w-de",
+    "w-xiatian",
+    "w-feichang",
+    "w-re"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Taiwan's summers are very hot."
+   ]
+  },
+  {
+   "id": "s-u16-004",
+   "hant": "明天可能下雨。",
+   "pinyin": "míng tiān kě néng xià yǔ .",
+   "en": "It might rain tomorrow.",
+   "words": [
+    "w-mingtian",
+    "w-keneng",
+    "w-xiayu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It may rain tomorrow.",
+    "Tomorrow it will probably rain."
+   ]
+  },
+  {
+   "id": "s-u16-005",
+   "hant": "你有帶雨傘嗎？",
+   "pinyin": "nǐ yǒu dài yǔ sǎn ma ?",
+   "en": "Did you bring an umbrella?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-dai",
+    "w-yusan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Have you got an umbrella with you?"
+   ]
+  },
+  {
+   "id": "s-u16-006",
+   "hant": "我沒有帶雨傘。",
+   "pinyin": "wǒ méi yǒu dài yǔ sǎn .",
+   "en": "I didn't bring an umbrella.",
+   "words": [
+    "w-wo",
+    "w-meiyou",
+    "w-dai",
+    "w-yusan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't have an umbrella with me."
+   ]
+  },
+  {
+   "id": "s-u16-007",
+   "hant": "下雨了！",
+   "pinyin": "xià yǔ le !",
+   "en": "It's raining!",
+   "words": [
+    "w-xiayu",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It's started raining!"
+   ]
+  },
+  {
+   "id": "s-u16-008",
+   "hant": "今天太陽很大。",
+   "pinyin": "jīn tiān tài yáng hěn dà .",
+   "en": "The sun is strong today.",
+   "words": [
+    "w-jintian",
+    "w-taiyang",
+    "w-hen",
+    "w-da"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's very sunny today.",
+    "The sun is really out today."
+   ]
+  },
+  {
+   "id": "s-u16-009",
+   "hant": "冬天台北比較冷。",
+   "pinyin": "dōng tiān tái běi bǐ jiào lěng .",
+   "en": "Taipei is rather cold in winter.",
+   "words": [
+    "w-dongtian",
+    "w-taibei",
+    "w-bijiao",
+    "w-leng"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "In winter Taipei is colder.",
+    "Taipei is quite cold in winter."
+   ]
+  },
+  {
+   "id": "s-u16-010",
+   "hant": "我覺得今天很舒服。",
+   "pinyin": "wǒ jué de jīn tiān hěn shū fú .",
+   "en": "I think today is very pleasant.",
+   "words": [
+    "w-wo",
+    "w-juede",
+    "w-jintian",
+    "w-hen",
+    "w-shufu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I find today's weather comfortable.",
+    "Today feels nice."
+   ]
+  },
+  {
+   "id": "s-u16-011",
+   "hant": "今天很冷，你要穿外套。",
+   "pinyin": "jīn tiān hěn lěng , nǐ yào chuān wài tào .",
+   "en": "It's cold today, you need to wear a jacket.",
+   "words": [
+    "w-jintian",
+    "w-hen",
+    "w-leng",
+    "w-ni",
+    "w-yao",
+    "w-chuan",
+    "w-waitao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's cold today. Wear a coat."
+   ]
+  },
+  {
+   "id": "s-u16-012",
+   "hant": "颱風要來了。",
+   "pinyin": "tái fēng yào lái le .",
+   "en": "A typhoon is coming.",
+   "words": [
+    "w-taifeng",
+    "w-yao",
+    "w-lai",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "There's a typhoon on the way."
+   ]
+  },
+  {
+   "id": "s-u16-013",
+   "hant": "明天有颱風，不用上班。",
+   "pinyin": "míng tiān yǒu tái fēng , bù yòng shàng bān .",
+   "en": "There's a typhoon tomorrow, so no work.",
+   "words": [
+    "w-mingtian",
+    "w-you",
+    "w-taifeng",
+    "w-bu",
+    "w-yong",
+    "w-shangban"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "A typhoon is coming tomorrow, so we don't have to go to work."
+   ]
+  },
+  {
+   "id": "s-u16-014",
+   "hant": "你喜歡夏天還是冬天？",
+   "pinyin": "nǐ xǐ huān xià tiān hái shì dōng tiān ?",
+   "en": "Do you prefer summer or winter?",
+   "words": [
+    "w-ni",
+    "w-xihuan",
+    "w-xiatian",
+    "w-haishi",
+    "w-dongtian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you like summer or winter?"
+   ]
+  },
+  {
+   "id": "s-u16-015",
+   "hant": "你最近怎麼樣？",
+   "pinyin": "nǐ zuì jìn zěn me yàng ?",
+   "en": "How have you been lately?",
+   "words": [
+    "w-ni",
+    "w-zuijin",
+    "w-zenmeyang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "How are things recently?",
+    "How are you doing these days?"
+   ]
+  },
+  {
+   "id": "s-u16-016",
+   "hant": "還好。",
+   "pinyin": "hái hǎo .",
+   "en": "Not bad.",
+   "words": [
+    "w-haihao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "OK.",
+    "So-so.",
+    "All right."
+   ]
+  },
+  {
+   "id": "s-u16-017",
+   "hant": "不錯！",
+   "pinyin": "bù cuò !",
+   "en": "Pretty good!",
+   "words": [
+    "w-bucuo"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Not bad!",
+    "Good!"
+   ]
+  },
+  {
+   "id": "s-u16-018",
+   "hant": "最近工作比較忙。",
+   "pinyin": "zuì jìn gōng zuò bǐ jiào máng .",
+   "en": "Work has been rather busy lately.",
+   "words": [
+    "w-zuijin",
+    "w-gongzuo",
+    "w-bijiao",
+    "w-mang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I've been quite busy at work recently."
+   ]
+  },
+  {
+   "id": "s-u16-019",
+   "hant": "{home_country}的冬天怎麼樣？",
+   "pinyin": "{home_country} de dōng tiān zěn me yàng ?",
+   "en": "What is winter like in {home_country}?",
+   "words": [
+    "w-de",
+    "w-dongtian",
+    "w-zenmeyang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How is the winter in {home_country}?"
+   ]
+  },
+  {
+   "id": "s-u16-020",
+   "hant": "今天很熱，可是我覺得很舒服。",
+   "pinyin": "jīn tiān hěn rè , kě shì wǒ jué de hěn shū fú .",
+   "en": "It's hot today, but I find it pleasant.",
+   "words": [
+    "w-jintian",
+    "w-hen",
+    "w-re",
+    "w-keshi",
+    "w-wo",
+    "w-juede",
+    "w-shufu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Today is hot, but I think it's comfortable."
+   ]
+  },
+  {
+   "id": "s-u16-021",
+   "hant": "這個餐廳不錯，也不貴。",
+   "pinyin": "zhè ge cān tīng bù cuò , yě bù guì .",
+   "en": "This restaurant is pretty good and not expensive either.",
+   "words": [
+    "w-zhege",
+    "w-canting",
+    "w-bucuo",
+    "w-ye",
+    "w-bu",
+    "w-gui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This restaurant is good and it isn't expensive."
+   ]
+  },
+  {
+   "id": "s-u16-022",
+   "hant": "今天好熱！",
+   "pinyin": "jīn tiān hǎo rè !",
+   "en": "It's so hot today!",
+   "words": [
+    "w-jintian",
+    "w-hao",
+    "w-re"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "So hot today!"
+   ]
+  },
+  {
+   "id": "s-u16-023",
+   "hant": "對，非常熱。台灣的夏天真的很熱。",
+   "pinyin": "duì , fēi cháng rè . tái wān de xià tiān zhēn de hěn rè .",
+   "en": "Yes, extremely hot. Summer in Taiwan is really hot.",
+   "words": [
+    "w-dui",
+    "w-feichang",
+    "w-re",
+    "w-taiwan",
+    "w-de",
+    "w-xiatian",
+    "w-zhende",
+    "w-hen"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Right, very hot. Taiwan's summer is really hot."
+   ]
+  },
+  {
+   "id": "s-u16-024",
+   "hant": "明天可能下雨，颱風要來了。",
+   "pinyin": "míng tiān kě néng xià yǔ , tái fēng yào lái le .",
+   "en": "It might rain tomorrow. A typhoon is coming.",
+   "words": [
+    "w-mingtian",
+    "w-keneng",
+    "w-xiayu",
+    "w-taifeng",
+    "w-yao",
+    "w-lai",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u16-025",
+   "hant": "真的嗎？我沒有帶雨傘。",
+   "pinyin": "zhēn de ma ? wǒ méi yǒu dài yǔ sǎn .",
+   "en": "Really? I didn't bring an umbrella.",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-wo",
+    "w-meiyou",
+    "w-dai",
+    "w-yusan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u16-026",
+   "hant": "沒關係，明天可能不用上班！",
+   "pinyin": "méi guān xi , míng tiān kě néng bù yòng shàng bān !",
+   "en": "Never mind, we might not have to work tomorrow!",
+   "words": [
+    "w-meiguanxi",
+    "w-mingtian",
+    "w-keneng",
+    "w-bu",
+    "w-yong",
+    "w-shangban"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's OK, maybe there will be no work tomorrow!"
+   ]
+  },
+  {
+   "id": "s-u16-027",
+   "hant": "你最近怎麼樣？工作忙嗎？",
+   "pinyin": "nǐ zuì jìn zěn me yàng ? gōng zuò máng ma ?",
+   "en": "How have you been lately? Is work busy?",
+   "words": [
+    "w-ni",
+    "w-zuijin",
+    "w-zenmeyang",
+    "w-gongzuo",
+    "w-mang",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u16-028",
+   "hant": "還好，最近比較忙。",
+   "pinyin": "hái hǎo , zuì jìn bǐ jiào máng .",
+   "en": "Not bad, it has been rather busy lately.",
+   "words": [
+    "w-haihao",
+    "w-zuijin",
+    "w-bijiao",
+    "w-mang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "OK, rather busy recently."
+   ]
+  },
+  {
+   "id": "s-u16-029",
+   "hant": "好，謝謝伯母。您也要多穿一點。",
+   "pinyin": "hǎo , xiè xie bó mǔ . nín yě yào duō chuān yī diǎn .",
+   "en": "OK, thank you, Auntie. You should dress warmly too.",
+   "words": [
+    "w-hao",
+    "w-xiexie",
+    "w-bomu",
+    "w-nin",
+    "w-ye",
+    "w-yao",
+    "w-duo",
+    "w-chuan",
+    "w-yidian"
+   ],
+   "difficulty": 4,
+   "register": "polite",
+   "en_alt": [
+    "OK, thanks, Auntie. You should wear more too."
+   ]
+  },
+  {
+   "id": "s-u16-030",
+   "hant": "你有帶雨傘嗎？下午可能下雨。",
+   "pinyin": "nǐ yǒu dài yǔ sǎn ma ? xià wǔ kě néng xià yǔ .",
+   "en": "Did you bring an umbrella? It might rain this afternoon.",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-dai",
+    "w-yusan",
+    "w-ma",
+    "w-xiawu",
+    "w-keneng",
+    "w-xiayu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u16-1",
+   "title": "In the lift",
+   "setting": "You meet one of her parents' neighbours on the way up.",
+   "lines": [
+    {
+     "speaker": "Neighbour",
+     "sentence": "s-u16-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u16-023"
+    },
+    {
+     "speaker": "Neighbour",
+     "sentence": "s-u16-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u16-025"
+    },
+    {
+     "speaker": "Neighbour",
+     "sentence": "s-u16-026"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the weather like today?",
+     "options": [
+      "Cold",
+      "Rainy",
+      "Very hot"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why might there be no work tomorrow?",
+     "options": [
+      "It is a holiday",
+      "A typhoon is coming",
+      "It is the weekend"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u16-2",
+   "title": "Wear a jacket",
+   "setting": "Her mother catches you at the door on a winter morning.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u16-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u16-028"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u16-011"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u16-029"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u16-030"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does her mother tell the learner to do?",
+     "options": [
+      "Wear a jacket",
+      "Eat breakfast",
+      "Take a taxi"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What might happen in the afternoon?",
+     "options": [
+      "A typhoon",
+      "Rain",
+      "Strong sun"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u16-1",
+   "title": "Asking how something is",
+   "pattern": "topic + 怎麼樣？",
+   "explanation": "怎麼樣 after a topic asks what it is like or how it is going: the weather, your work, a restaurant, life lately. The answer is usually an adjective or a short phrase like 還好 or 不錯.",
+   "examples": [
+    "s-u16-001",
+    "s-u16-015"
+   ]
+  },
+  {
+   "id": "g-u16-2",
+   "title": "Maybe, with 可能",
+   "pattern": "可能 + verb",
+   "explanation": "可能 goes before the verb, after any time word: 明天可能下雨. It covers 'maybe', 'might' and 'probably'.",
+   "examples": [
+    "s-u16-004"
+   ]
+  },
+  {
+   "id": "g-u16-3",
+   "title": "有 before a verb",
+   "pattern": "有 + verb / 沒有 + verb",
+   "explanation": "In Taiwan people put 有 before a verb to say or ask whether something happened: 你有帶雨傘嗎. The negative 沒有 plus verb is standard everywhere. Textbooks from the mainland teach 了 here, but 有 is what you will hear at her family's table.",
+   "examples": [
+    "s-u16-005",
+    "s-u16-006"
+   ]
+  },
+  {
+   "id": "g-u16-4",
+   "title": "Rather, with 比較",
+   "pattern": "比較 + adjective",
+   "explanation": "比較 before an adjective means 'rather' or 'more than the other': 台北比較冷. In Taiwan it also softens a statement, so 比較忙 can simply mean 'quite busy'.",
+   "examples": [
+    "s-u16-009",
+    "s-u16-018"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Weather is the safe topic",
+   "body": "Commenting on the heat, the rain or an approaching typhoon is how conversations start with neighbours, taxi drivers and relatives alike. Agreeing warmly is all that is required."
+  },
+  {
+   "title": "Typhoon days",
+   "body": "When a typhoon is serious, the local government cancels work and school for the day, which everyone secretly hopes for. Summer and early autumn are typhoon season."
+  },
+  {
+   "title": "Caring by nagging",
+   "body": "Being told to wear a jacket, carry an umbrella or eat more is how older relatives show they care. Thank them, and return the concern as in the second dialogue."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u16-1",
+   "title": "Taiwan reading: 颱風 and 舒服",
+   "body": "Both words are said with full tones in Taiwan: tái fēng and shū fú. Keep the second syllable strong.",
+   "examples": [
+    "w-taifeng",
+    "w-shufu",
+    "w-tianqi"
+   ]
+  },
+  {
+   "id": "p-u16-2",
+   "title": "Third tone stays low",
+   "body": "In 冷, 雨傘 and 比較 the third tone is mostly a low, slightly creaky pitch. In 雨傘 two third tones meet, so the first rises: yú sǎn.",
+   "examples": [
+    "w-leng",
+    "w-yusan",
+    "w-bijiao",
+    "w-keneng"
+   ]
+  }
+ ],
+ "mission": "Each morning this week, tell {partner} what the weather is like where you are, in Chinese.",
+ "family_focus": [
+  "mother",
+  "uncle",
+  "aunt"
+ ]
+}

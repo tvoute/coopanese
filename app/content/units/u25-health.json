@@ -1,0 +1,1030 @@
+{
+ "id": "u25-health",
+ "level": "level1",
+ "order": 25,
+ "title": "Feeling ill",
+ "goal": "I can say what hurts, buy medicine, explain an allergy and understand simple advice.",
+ "situation": "other",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-shengbing",
+   "hant": "生病",
+   "pinyin": "shēng bìng",
+   "en": "to be ill",
+   "pos": "verb",
+   "en_alt": [
+    "to get sick",
+    "to fall ill",
+    "sick"
+   ],
+   "example": "s-u25-003"
+  },
+  {
+   "id": "w-ganmao",
+   "hant": "感冒",
+   "pinyin": "gǎn mào",
+   "en": "a cold, to have a cold",
+   "pos": "verb",
+   "en_alt": [
+    "to catch a cold",
+    "cold",
+    "flu"
+   ],
+   "example": "s-u25-004"
+  },
+  {
+   "id": "w-fashao",
+   "hant": "發燒",
+   "pinyin": "fā shāo",
+   "en": "to have a fever",
+   "pos": "verb",
+   "en_alt": [
+    "fever",
+    "to have a temperature"
+   ],
+   "hans": "发烧",
+   "example": "s-u25-008"
+  },
+  {
+   "id": "w-kesou",
+   "hant": "咳嗽",
+   "pinyin": "ké sòu",
+   "en": "to cough",
+   "pos": "verb",
+   "en_alt": [
+    "cough"
+   ],
+   "example": "s-u25-007"
+  },
+  {
+   "id": "w-tong",
+   "hant": "痛",
+   "pinyin": "tòng",
+   "en": "to hurt, painful",
+   "pos": "adj",
+   "en_alt": [
+    "to hurt",
+    "sore",
+    "pain",
+    "ache"
+   ],
+   "example": "s-u25-005"
+  },
+  {
+   "id": "w-tou",
+   "hant": "頭",
+   "pinyin": "tóu",
+   "en": "head",
+   "pos": "noun",
+   "hans": "头",
+   "example": "s-u25-005"
+  },
+  {
+   "id": "w-duzi",
+   "hant": "肚子",
+   "pinyin": "dù zi",
+   "en": "stomach, belly",
+   "pos": "noun",
+   "en_alt": [
+    "stomach",
+    "tummy",
+    "belly"
+   ],
+   "example": "s-u25-006"
+  },
+  {
+   "id": "w-houlong",
+   "hant": "喉嚨",
+   "pinyin": "hóu lóng",
+   "en": "throat",
+   "pos": "noun",
+   "hans": "喉咙",
+   "example": "s-u25-007"
+  },
+  {
+   "id": "w-shenti",
+   "hant": "身體",
+   "pinyin": "shēn tǐ",
+   "en": "body, health",
+   "pos": "noun",
+   "en_alt": [
+    "body",
+    "health"
+   ],
+   "hans": "身体",
+   "example": "s-u25-018"
+  },
+  {
+   "id": "w-yao4",
+   "hant": "藥",
+   "pinyin": "yào",
+   "en": "medicine",
+   "pos": "noun",
+   "en_alt": [
+    "medication",
+    "drug",
+    "pills"
+   ],
+   "hans": "药",
+   "example": "s-u25-012"
+  },
+  {
+   "id": "w-yaoju",
+   "hant": "藥局",
+   "pinyin": "yào jú",
+   "en": "pharmacy",
+   "pos": "noun",
+   "en_alt": [
+    "chemist",
+    "drugstore"
+   ],
+   "note": "The Taiwan word. The mainland says 藥店.",
+   "hans": "药局",
+   "example": "s-u25-011"
+  },
+  {
+   "id": "w-yisheng",
+   "hant": "醫生",
+   "pinyin": "yī shēng",
+   "en": "doctor",
+   "pos": "noun",
+   "hans": "医生",
+   "example": "s-u25-010"
+  },
+  {
+   "id": "w-yiyuan",
+   "hant": "醫院",
+   "pinyin": "yī yuàn",
+   "en": "hospital",
+   "pos": "noun",
+   "hans": "医院",
+   "example": "s-u25-019"
+  },
+  {
+   "id": "w-zhensuo",
+   "hant": "診所",
+   "pinyin": "zhěn suǒ",
+   "en": "clinic",
+   "pos": "noun",
+   "en_alt": [
+    "doctor's surgery"
+   ],
+   "hans": "诊所",
+   "example": "s-u25-019"
+  },
+  {
+   "id": "w-guomin",
+   "hant": "過敏",
+   "pinyin": "guò mǐn",
+   "en": "to be allergic, allergy",
+   "pos": "verb",
+   "en_alt": [
+    "allergic",
+    "allergy"
+   ],
+   "hans": "过敏",
+   "example": "s-u25-014"
+  },
+  {
+   "id": "w-huasheng",
+   "hant": "花生",
+   "pinyin": "huā shēng",
+   "en": "peanut",
+   "pos": "noun",
+   "en_alt": [
+    "peanuts"
+   ],
+   "example": "s-u25-014"
+  },
+  {
+   "id": "w-haixian",
+   "hant": "海鮮",
+   "pinyin": "hǎi xiān",
+   "en": "seafood",
+   "pos": "noun",
+   "hans": "海鲜",
+   "example": "s-u25-015"
+  },
+  {
+   "id": "w-xiaoxin",
+   "hant": "小心",
+   "pinyin": "xiǎo xīn",
+   "en": "careful, watch out",
+   "pos": "adj",
+   "en_alt": [
+    "be careful",
+    "watch out",
+    "careful"
+   ],
+   "example": "s-u25-016"
+  },
+  {
+   "id": "w-kouzhao",
+   "hant": "口罩",
+   "pinyin": "kǒu zhào",
+   "en": "face mask",
+   "pos": "noun",
+   "en_alt": [
+    "mask"
+   ],
+   "example": "s-u25-017"
+  },
+  {
+   "id": "w-dai4",
+   "hant": "戴",
+   "pinyin": "dài",
+   "en": "to wear (a mask, glasses, a hat)",
+   "pos": "verb",
+   "en_alt": [
+    "to wear",
+    "to put on"
+   ],
+   "note": "戴 is for things you put on your head, face, hands or neck. Clothes and shoes take 穿.",
+   "example": "s-u25-017"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u25-001",
+   "hant": "你怎麼了？",
+   "pinyin": "nǐ zěn me le ?",
+   "en": "What's wrong?",
+   "words": [
+    "w-ni",
+    "w-zenme",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What's the matter?",
+    "What happened to you?"
+   ]
+  },
+  {
+   "id": "s-u25-002",
+   "hant": "你哪裡不舒服？",
+   "pinyin": "nǐ nǎ lǐ bù shū fú ?",
+   "en": "Where don't you feel well?",
+   "words": [
+    "w-ni",
+    "w-nali",
+    "w-bu",
+    "w-shufu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What's bothering you?",
+    "Where does it hurt?"
+   ]
+  },
+  {
+   "id": "s-u25-003",
+   "hant": "我生病了。",
+   "pinyin": "wǒ shēng bìng le .",
+   "en": "I'm ill.",
+   "words": [
+    "w-wo",
+    "w-shengbing",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm sick.",
+    "I've fallen ill."
+   ]
+  },
+  {
+   "id": "s-u25-004",
+   "hant": "我感冒了。",
+   "pinyin": "wǒ gǎn mào le .",
+   "en": "I've got a cold.",
+   "words": [
+    "w-wo",
+    "w-ganmao",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I caught a cold.",
+    "I have a cold."
+   ]
+  },
+  {
+   "id": "s-u25-005",
+   "hant": "我頭很痛。",
+   "pinyin": "wǒ tóu hěn tòng .",
+   "en": "I've got a bad headache.",
+   "words": [
+    "w-wo",
+    "w-tou",
+    "w-hen",
+    "w-tong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My head really hurts."
+   ]
+  },
+  {
+   "id": "s-u25-006",
+   "hant": "我肚子痛。",
+   "pinyin": "wǒ dù zi tòng .",
+   "en": "My stomach hurts.",
+   "words": [
+    "w-wo",
+    "w-duzi",
+    "w-tong"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I have a stomach ache."
+   ]
+  },
+  {
+   "id": "s-u25-007",
+   "hant": "我喉嚨痛，也有一點咳嗽。",
+   "pinyin": "wǒ hóu lóng tòng , yě yǒu yī diǎn ké sòu .",
+   "en": "I've got a sore throat and a bit of a cough too.",
+   "words": [
+    "w-wo",
+    "w-houlong",
+    "w-tong",
+    "w-ye",
+    "w-you",
+    "w-yidian",
+    "w-kesou"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My throat hurts and I'm also coughing a little."
+   ]
+  },
+  {
+   "id": "s-u25-008",
+   "hant": "我有一點發燒。",
+   "pinyin": "wǒ yǒu yī diǎn fā shāo .",
+   "en": "I've got a slight fever.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-fashao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have a bit of a temperature."
+   ]
+  },
+  {
+   "id": "s-u25-009",
+   "hant": "你要多喝水，多休息。",
+   "pinyin": "nǐ yào duō hē shuǐ , duō xiū xí .",
+   "en": "You should drink plenty of water and get lots of rest.",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-duo",
+    "w-he",
+    "w-shui",
+    "w-xiuxi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "You need to drink more water and rest more."
+   ]
+  },
+  {
+   "id": "s-u25-010",
+   "hant": "你要不要去看醫生？",
+   "pinyin": "nǐ yào bù yào qù kàn yī shēng ?",
+   "en": "Do you want to go and see a doctor?",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-bu",
+    "w-qu",
+    "w-kan",
+    "w-yisheng"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Should you go to the doctor?"
+   ]
+  },
+  {
+   "id": "s-u25-011",
+   "hant": "這裡有藥局嗎？",
+   "pinyin": "zhè lǐ yǒu yào jú ma ?",
+   "en": "Is there a pharmacy here?",
+   "words": [
+    "w-zheli",
+    "w-you",
+    "w-yaoju",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is there a chemist around here?"
+   ]
+  },
+  {
+   "id": "s-u25-012",
+   "hant": "我想買感冒藥。",
+   "pinyin": "wǒ xiǎng mǎi gǎn mào yào .",
+   "en": "I'd like to buy some cold medicine.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-mai",
+    "w-ganmao",
+    "w-yao4"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want to buy medicine for a cold."
+   ]
+  },
+  {
+   "id": "s-u25-013",
+   "hant": "這個藥一天吃三次。",
+   "pinyin": "zhè ge yào yī tiān chī sān cì .",
+   "en": "Take this medicine three times a day.",
+   "words": [
+    "w-zhege",
+    "w-yao4",
+    "w-yi",
+    "w-tian",
+    "w-chi",
+    "w-san",
+    "w-ci"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This medicine is taken three times a day."
+   ]
+  },
+  {
+   "id": "s-u25-014",
+   "hant": "我對花生過敏。",
+   "pinyin": "wǒ duì huā shēng guò mǐn .",
+   "en": "I'm allergic to peanuts.",
+   "words": [
+    "w-wo",
+    "w-dui",
+    "w-huasheng",
+    "w-guomin"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have a peanut allergy."
+   ]
+  },
+  {
+   "id": "s-u25-015",
+   "hant": "我不能吃海鮮。",
+   "pinyin": "wǒ bù néng chī hǎi xiān .",
+   "en": "I can't eat seafood.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-neng",
+    "w-chi",
+    "w-haixian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-016",
+   "hant": "小心，很熱！",
+   "pinyin": "xiǎo xīn , hěn rè !",
+   "en": "Careful, it's hot!",
+   "words": [
+    "w-xiaoxin",
+    "w-hen",
+    "w-re"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Watch out, it's very hot!"
+   ]
+  },
+  {
+   "id": "s-u25-017",
+   "hant": "我忘記戴口罩了。",
+   "pinyin": "wǒ wàng jì dài kǒu zhào le .",
+   "en": "I forgot to wear a mask.",
+   "words": [
+    "w-wo",
+    "w-wangji",
+    "w-dai4",
+    "w-kouzhao",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I forgot to put my mask on."
+   ]
+  },
+  {
+   "id": "s-u25-018",
+   "hant": "你身體還好嗎？",
+   "pinyin": "nǐ shēn tǐ hái hǎo ma ?",
+   "en": "Are you feeling all right?",
+   "words": [
+    "w-ni",
+    "w-shenti",
+    "w-haihao",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is your health OK?",
+    "How are you feeling?"
+   ]
+  },
+  {
+   "id": "s-u25-019",
+   "hant": "醫院很遠，診所比較近。",
+   "pinyin": "yī yuàn hěn yuǎn , zhěn suǒ bǐ jiào jìn .",
+   "en": "The hospital is far away. The clinic is nearer.",
+   "words": [
+    "w-yiyuan",
+    "w-hen",
+    "w-yuan",
+    "w-zhensuo",
+    "w-bijiao",
+    "w-jin"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The hospital is far, the clinic is closer."
+   ]
+  },
+  {
+   "id": "s-u25-020",
+   "hant": "我好一點了。",
+   "pinyin": "wǒ hǎo yī diǎn le .",
+   "en": "I'm feeling a bit better.",
+   "words": [
+    "w-wo",
+    "w-hao",
+    "w-yidian",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm a little better now."
+   ]
+  },
+  {
+   "id": "s-u25-021",
+   "hant": "你好，你哪裡不舒服？",
+   "pinyin": "nǐ hǎo , nǐ nǎ lǐ bù shū fú ?",
+   "en": "Hello, where don't you feel well?",
+   "words": [
+    "w-nihao",
+    "w-ni",
+    "w-nali",
+    "w-bu",
+    "w-shufu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-022",
+   "hant": "我感冒了。喉嚨很痛，也有一點咳嗽。",
+   "pinyin": "wǒ gǎn mào le . hóu lóng hěn tòng , yě yǒu yī diǎn ké sòu .",
+   "en": "I've got a cold. My throat really hurts and I've got a bit of a cough too.",
+   "words": [
+    "w-wo",
+    "w-ganmao",
+    "w-le",
+    "w-houlong",
+    "w-hen",
+    "w-tong",
+    "w-ye",
+    "w-you",
+    "w-yidian",
+    "w-kesou"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-023",
+   "hant": "有沒有發燒？",
+   "pinyin": "yǒu méi yǒu fā shāo ?",
+   "en": "Do you have a fever?",
+   "words": [
+    "w-you",
+    "w-meiyou",
+    "w-fashao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Any fever?"
+   ]
+  },
+  {
+   "id": "s-u25-024",
+   "hant": "沒有。",
+   "pinyin": "méi yǒu .",
+   "en": "No.",
+   "words": [
+    "w-meiyou"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-025",
+   "hant": "這個藥一天吃三次。你對藥過敏嗎？",
+   "pinyin": "zhè ge yào yī tiān chī sān cì . nǐ duì yào guò mǐn ma ?",
+   "en": "Take this medicine three times a day. Are you allergic to any medicine?",
+   "words": [
+    "w-zhege",
+    "w-yao4",
+    "w-yi",
+    "w-tian",
+    "w-chi",
+    "w-san",
+    "w-ci",
+    "w-ni",
+    "w-dui",
+    "w-guomin",
+    "w-ma"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-026",
+   "hant": "沒有。多少錢？",
+   "pinyin": "méi yǒu . duō shǎo qián ?",
+   "en": "No. How much is it?",
+   "words": [
+    "w-meiyou",
+    "w-duoshao",
+    "w-qian"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-027",
+   "hant": "兩百塊。你要多喝水，多休息。",
+   "pinyin": "liǎng bǎi kuài . nǐ yào duō hē shuǐ , duō xiū xí .",
+   "en": "Two hundred dollars. You should drink plenty of water and get lots of rest.",
+   "words": [
+    "w-liang",
+    "w-bai",
+    "w-kuai4",
+    "w-ni",
+    "w-yao",
+    "w-duo",
+    "w-he",
+    "w-shui",
+    "w-xiuxi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-028",
+   "hant": "來，你吃吃看這個。",
+   "pinyin": "lái , nǐ chī chī kàn zhè ge .",
+   "en": "Here, have a taste of this.",
+   "words": [
+    "w-lai",
+    "w-ni",
+    "w-chi",
+    "w-kan",
+    "w-zhege"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-029",
+   "hant": "伯母，不好意思，這個有花生嗎？",
+   "pinyin": "bó mǔ , bù hǎo yì si , zhè ge yǒu huā shēng ma ?",
+   "en": "Sorry, Auntie, does this have peanuts in it?",
+   "words": [
+    "w-bomu",
+    "w-buhaoyisi",
+    "w-zhege",
+    "w-you",
+    "w-huasheng",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u25-030",
+   "hant": "有一點。怎麼了？",
+   "pinyin": "yǒu yī diǎn . zěn me le ?",
+   "en": "A little. What's wrong?",
+   "words": [
+    "w-you",
+    "w-yidian",
+    "w-zenme",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-031",
+   "hant": "我對花生過敏，不能吃。",
+   "pinyin": "wǒ duì huā shēng guò mǐn , bù néng chī .",
+   "en": "I'm allergic to peanuts, so I can't eat it.",
+   "words": [
+    "w-wo",
+    "w-dui",
+    "w-huasheng",
+    "w-guomin",
+    "w-bu",
+    "w-neng",
+    "w-chi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have a peanut allergy and can't eat them."
+   ]
+  },
+  {
+   "id": "s-u25-032",
+   "hant": "真的嗎？我不知道！那海鮮呢？",
+   "pinyin": "zhēn de ma ? wǒ bù zhī dào ! nà hǎi xiān ne ?",
+   "en": "Really? I didn't know! What about seafood, then?",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-wo",
+    "w-bu",
+    "w-zhidao",
+    "w-na4",
+    "w-haixian",
+    "w-ne"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-033",
+   "hant": "海鮮沒問題，我很喜歡。",
+   "pinyin": "hǎi xiān méi wèn tí , wǒ hěn xǐ huān .",
+   "en": "Seafood is no problem, I like it a lot.",
+   "words": [
+    "w-haixian",
+    "w-meiwenti",
+    "w-wo",
+    "w-hen",
+    "w-xihuan"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u25-034",
+   "hant": "好，那你多吃一點魚。",
+   "pinyin": "hǎo , nà nǐ duō chī yī diǎn yú .",
+   "en": "Good, then have some more fish.",
+   "words": [
+    "w-hao",
+    "w-na4",
+    "w-ni",
+    "w-duo",
+    "w-chi",
+    "w-yidian",
+    "w-yu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u25-1",
+   "title": "At the pharmacy",
+   "setting": "You have woken up with a cold and found a pharmacy on the corner.",
+   "lines": [
+    {
+     "speaker": "Pharmacist",
+     "sentence": "s-u25-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u25-022"
+    },
+    {
+     "speaker": "Pharmacist",
+     "sentence": "s-u25-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u25-024"
+    },
+    {
+     "speaker": "Pharmacist",
+     "sentence": "s-u25-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u25-026"
+    },
+    {
+     "speaker": "Pharmacist",
+     "sentence": "s-u25-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is wrong with the learner?",
+     "options": [
+      "A stomach ache",
+      "A sore throat and a cough",
+      "A fever"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How often should he take the medicine?",
+     "options": [
+      "Once a day",
+      "Twice a day",
+      "Three times a day"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u25-2",
+   "title": "No peanuts, please",
+   "setting": "{partner}'s mother is putting food in your bowl.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u25-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u25-029"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u25-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u25-031"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u25-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u25-033"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u25-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the learner allergic to?",
+     "options": [
+      "Seafood",
+      "Peanuts",
+      "Eggs"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Auntie offer instead?",
+     "options": [
+      "More fish",
+      "More rice",
+      "Soup"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u25-1",
+   "title": "Saying what hurts",
+   "pattern": "body part + (很) 痛",
+   "explanation": "Name the part and add 痛: 頭痛, 肚子痛, 喉嚨痛. The person comes first, with no 的: 我頭很痛 is 'my head really hurts'.",
+   "examples": [
+    "s-u25-005",
+    "s-u25-006",
+    "s-u25-007"
+   ]
+  },
+  {
+   "id": "g-u25-2",
+   "title": "Allergic to something",
+   "pattern": "對 + thing + 過敏",
+   "explanation": "The same frame as 對 … 有興趣. The thing you react to goes between 對 and 過敏: 對花生過敏, 對海鮮過敏.",
+   "examples": [
+    "s-u25-014"
+   ]
+  },
+  {
+   "id": "g-u25-3",
+   "title": "Do more of it, with 多",
+   "pattern": "多 + verb",
+   "explanation": "多 before a verb is friendly advice to do more of something: 多喝水, 多休息, 多吃一點. Its opposite is 少: 少喝酒.",
+   "examples": [
+    "s-u25-009"
+   ]
+  },
+  {
+   "id": "g-u25-4",
+   "title": "Something has changed, with 了",
+   "pattern": "sentence + 了",
+   "explanation": "了 at the end of a sentence marks a new situation. 我生病了 means I was well and now I am not. 我好一點了 means things have improved.",
+   "examples": [
+    "s-u25-003",
+    "s-u25-004",
+    "s-u25-020"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Clinics on every street",
+   "body": "For a cold or a stomach bug people walk into a small neighbourhood 診所 without an appointment, see a doctor within minutes and leave with medicine. Visitors without the national health card pay the full fee, which is still modest."
+  },
+  {
+   "title": "Masks",
+   "body": "Wearing a 口罩 when you have a cold or a cough was normal long before 2020. On the metro or around older relatives it is simply polite."
+  },
+  {
+   "title": "Say it early",
+   "body": "Hosts show affection by filling your bowl, so an allergy has to be stated clearly and early. 我對…過敏 is taken seriously. Saying you merely dislike something is not."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u25-1",
+   "title": "Taiwan readings: 喉嚨 and 咳嗽",
+   "body": "Taiwan gives both syllables their full tone: hóu lóng and ké sòu. Mainland speakers usually let the second syllable go light.",
+   "examples": [
+    "w-houlong",
+    "w-kesou"
+   ]
+  },
+  {
+   "id": "p-u25-2",
+   "title": "sh in health words",
+   "body": "生病, 發燒, 身體 and 醫生 all have sh. In Taiwan it is a light sh with the tongue only slightly curled.",
+   "examples": [
+    "w-shengbing",
+    "w-fashao",
+    "w-shenti",
+    "w-yisheng"
+   ]
+  }
+ ],
+ "mission": "Teach {partner}'s family what you cannot or do not eat, using 對…過敏 or 不能吃, before the next shared meal.",
+ "family_focus": [
+  "mother",
+  "partner"
+ ]
+}

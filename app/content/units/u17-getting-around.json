@@ -1,0 +1,979 @@
+{
+ "id": "u17-getting-around",
+ "level": "novice2",
+ "order": 17,
+ "title": "Getting around",
+ "goal": "I can give a taxi driver directions, ask how to get somewhere and buy a train ticket.",
+ "situation": "travel",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-zuobian",
+   "hant": "左邊",
+   "pinyin": "zuǒ biān",
+   "en": "left side",
+   "pos": "noun",
+   "en_alt": [
+    "left",
+    "on the left"
+   ],
+   "hans": "左边",
+   "example": "s-u17-007"
+  },
+  {
+   "id": "w-youbian",
+   "hant": "右邊",
+   "pinyin": "yòu biān",
+   "en": "right side",
+   "pos": "noun",
+   "en_alt": [
+    "right",
+    "on the right"
+   ],
+   "hans": "右边",
+   "example": "s-u17-008"
+  },
+  {
+   "id": "w-qianmian",
+   "hant": "前面",
+   "pinyin": "qián miàn",
+   "en": "in front, ahead",
+   "pos": "noun",
+   "en_alt": [
+    "front",
+    "ahead",
+    "in front"
+   ],
+   "example": "s-u17-002"
+  },
+  {
+   "id": "w-houmian",
+   "hant": "後面",
+   "pinyin": "hòu miàn",
+   "en": "behind, at the back",
+   "pos": "noun",
+   "en_alt": [
+    "behind",
+    "back",
+    "at the back"
+   ],
+   "hans": "后面",
+   "example": "s-u17-006"
+  },
+  {
+   "id": "w-pangbian",
+   "hant": "旁邊",
+   "pinyin": "páng biān",
+   "en": "beside, next to",
+   "pos": "noun",
+   "en_alt": [
+    "next to",
+    "beside",
+    "side"
+   ],
+   "hans": "旁边",
+   "example": "s-u17-005"
+  },
+  {
+   "id": "w-zhizou",
+   "hant": "直走",
+   "pinyin": "zhí zǒu",
+   "en": "to go straight",
+   "pos": "verb",
+   "en_alt": [
+    "go straight ahead",
+    "straight on"
+   ],
+   "example": "s-u17-001"
+  },
+  {
+   "id": "w-zuozhuan",
+   "hant": "左轉",
+   "pinyin": "zuǒ zhuǎn",
+   "en": "to turn left",
+   "pos": "verb",
+   "en_alt": [
+    "turn left"
+   ],
+   "hans": "左转",
+   "example": "s-u17-003"
+  },
+  {
+   "id": "w-youzhuan",
+   "hant": "右轉",
+   "pinyin": "yòu zhuǎn",
+   "en": "to turn right",
+   "pos": "verb",
+   "en_alt": [
+    "turn right"
+   ],
+   "hans": "右转",
+   "example": "s-u17-002"
+  },
+  {
+   "id": "w-lukou",
+   "hant": "路口",
+   "pinyin": "lù kǒu",
+   "en": "intersection",
+   "pos": "noun",
+   "en_alt": [
+    "junction",
+    "crossroads"
+   ],
+   "example": "s-u17-002"
+  },
+  {
+   "id": "w-honglvdeng",
+   "hant": "紅綠燈",
+   "pinyin": "hóng lǜ dēng",
+   "en": "traffic light",
+   "pos": "noun",
+   "en_alt": [
+    "traffic lights"
+   ],
+   "hans": "红绿灯",
+   "example": "s-u17-003"
+  },
+  {
+   "id": "w-gongche",
+   "hant": "公車",
+   "pinyin": "gōng chē",
+   "en": "bus",
+   "pos": "noun",
+   "note": "The Taiwan word for a city bus. The mainland says 公交車.",
+   "hans": "公车",
+   "example": "s-u17-013"
+  },
+  {
+   "id": "w-huoche",
+   "hant": "火車",
+   "pinyin": "huǒ chē",
+   "en": "train",
+   "pos": "noun",
+   "hans": "火车",
+   "example": "s-u17-014"
+  },
+  {
+   "id": "w-gaotie",
+   "hant": "高鐵",
+   "pinyin": "gāo tiě",
+   "en": "high-speed rail",
+   "pos": "noun",
+   "en_alt": [
+    "HSR",
+    "bullet train"
+   ],
+   "note": "Runs down the west coast from Taipei to Kaohsiung in about two hours.",
+   "hans": "高铁",
+   "example": "s-u17-009"
+  },
+  {
+   "id": "w-piao",
+   "hant": "票",
+   "pinyin": "piào",
+   "en": "ticket",
+   "pos": "noun",
+   "example": "s-u17-009"
+  },
+  {
+   "id": "w-zhang",
+   "hant": "張",
+   "pinyin": "zhāng",
+   "en": "(counting word for tickets and flat things)",
+   "pos": "measure",
+   "hans": "张",
+   "example": "s-u17-009"
+  },
+  {
+   "id": "w-dao",
+   "hant": "到",
+   "pinyin": "dào",
+   "en": "to arrive, to",
+   "pos": "verb",
+   "en_alt": [
+    "to arrive",
+    "to reach",
+    "to",
+    "until"
+   ],
+   "example": "s-u17-009"
+  },
+  {
+   "id": "w-cong",
+   "hant": "從",
+   "pinyin": "cóng",
+   "en": "from",
+   "pos": "other",
+   "hans": "从",
+   "example": "s-u17-010"
+  },
+  {
+   "id": "w-fenzhong",
+   "hant": "分鐘",
+   "pinyin": "fēn zhōng",
+   "en": "minute (length of time)",
+   "pos": "measure",
+   "en_alt": [
+    "minute",
+    "minutes"
+   ],
+   "hans": "分钟",
+   "example": "s-u17-011"
+  },
+  {
+   "id": "w-duojiu",
+   "hant": "多久",
+   "pinyin": "duō jiǔ",
+   "en": "how long",
+   "pos": "pronoun",
+   "example": "s-u17-010"
+  },
+  {
+   "id": "w-xiache",
+   "hant": "下車",
+   "pinyin": "xià chē",
+   "en": "to get off (a vehicle)",
+   "pos": "verb",
+   "en_alt": [
+    "to get off",
+    "to get out"
+   ],
+   "hans": "下车",
+   "example": "s-u17-004"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u17-001",
+   "hant": "請直走。",
+   "pinyin": "qǐng zhí zǒu .",
+   "en": "Please go straight.",
+   "words": [
+    "w-qing",
+    "w-zhizou"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Go straight ahead, please.",
+    "Straight on, please."
+   ]
+  },
+  {
+   "id": "s-u17-002",
+   "hant": "前面路口右轉。",
+   "pinyin": "qián miàn lù kǒu yòu zhuǎn .",
+   "en": "Turn right at the next intersection.",
+   "words": [
+    "w-qianmian",
+    "w-lukou",
+    "w-youzhuan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Turn right at the intersection ahead."
+   ]
+  },
+  {
+   "id": "s-u17-003",
+   "hant": "紅綠燈左轉。",
+   "pinyin": "hóng lǜ dēng zuǒ zhuǎn .",
+   "en": "Turn left at the traffic light.",
+   "words": [
+    "w-honglvdeng",
+    "w-zuozhuan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Left at the lights."
+   ]
+  },
+  {
+   "id": "s-u17-004",
+   "hant": "我要在這裡下車。",
+   "pinyin": "wǒ yào zài zhè lǐ xià chē .",
+   "en": "I want to get off here.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-zai4",
+    "w-zheli",
+    "w-xiache"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like to get out here.",
+    "I'll get off here."
+   ]
+  },
+  {
+   "id": "s-u17-005",
+   "hant": "捷運站在餐廳旁邊。",
+   "pinyin": "jié yùn zhàn zài cān tīng páng biān .",
+   "en": "The MRT station is next to the restaurant.",
+   "words": [
+    "w-jieyun",
+    "w-zhan",
+    "w-zai4",
+    "w-canting",
+    "w-pangbian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The metro station is beside the restaurant."
+   ]
+  },
+  {
+   "id": "s-u17-006",
+   "hant": "洗手間在後面。",
+   "pinyin": "xǐ shǒu jiān zài hòu miàn .",
+   "en": "The restroom is at the back.",
+   "words": [
+    "w-xishoujian",
+    "w-zai4",
+    "w-houmian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "The bathroom is in the back.",
+    "The restroom is behind."
+   ]
+  },
+  {
+   "id": "s-u17-007",
+   "hant": "便利商店在你的左邊。",
+   "pinyin": "biàn lì shāng diàn zài nǐ de zuǒ biān .",
+   "en": "The convenience store is on your left.",
+   "words": [
+    "w-bianlishangdian",
+    "w-zai4",
+    "w-ni",
+    "w-de",
+    "w-zuobian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The convenience store is to your left."
+   ]
+  },
+  {
+   "id": "s-u17-008",
+   "hant": "夜市在右邊。",
+   "pinyin": "yè shì zài yòu biān .",
+   "en": "The night market is on the right.",
+   "words": [
+    "w-yeshi",
+    "w-zai4",
+    "w-youbian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "The night market is on the right side."
+   ]
+  },
+  {
+   "id": "s-u17-009",
+   "hant": "我要兩張到台北的高鐵票。",
+   "pinyin": "wǒ yào liǎng zhāng dào tái běi de gāo tiě piào .",
+   "en": "I'd like two high-speed rail tickets to Taipei.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-liang",
+    "w-zhang",
+    "w-dao",
+    "w-taibei",
+    "w-de",
+    "w-gaotie",
+    "w-piao"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Two HSR tickets to Taipei, please."
+   ]
+  },
+  {
+   "id": "s-u17-010",
+   "hant": "從這裡到夜市要多久？",
+   "pinyin": "cóng zhè lǐ dào yè shì yào duō jiǔ ?",
+   "en": "How long does it take from here to the night market?",
+   "words": [
+    "w-cong",
+    "w-zheli",
+    "w-dao",
+    "w-yeshi",
+    "w-yao",
+    "w-duojiu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "How long is it from here to the night market?"
+   ]
+  },
+  {
+   "id": "s-u17-011",
+   "hant": "坐捷運要二十分鐘。",
+   "pinyin": "zuò jié yùn yào èr shí fēn zhōng .",
+   "en": "It takes twenty minutes by MRT.",
+   "words": [
+    "w-zuo",
+    "w-jieyun",
+    "w-yao",
+    "w-er",
+    "w-shi2",
+    "w-fenzhong"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's twenty minutes on the MRT."
+   ]
+  },
+  {
+   "id": "s-u17-012",
+   "hant": "很近，走五分鐘。",
+   "pinyin": "hěn jìn , zǒu wǔ fēn zhōng .",
+   "en": "It's very close, a five-minute walk.",
+   "words": [
+    "w-hen",
+    "w-jin",
+    "w-zou",
+    "w-wu",
+    "w-fenzhong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Very near, five minutes on foot."
+   ]
+  },
+  {
+   "id": "s-u17-013",
+   "hant": "公車幾點來？",
+   "pinyin": "gōng chē jǐ diǎn lái ?",
+   "en": "What time does the bus come?",
+   "words": [
+    "w-gongche",
+    "w-ji",
+    "w-dian",
+    "w-lai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When does the bus come?"
+   ]
+  },
+  {
+   "id": "s-u17-014",
+   "hant": "我們坐公車還是坐火車？",
+   "pinyin": "wǒ men zuò gōng chē hái shì zuò huǒ chē ?",
+   "en": "Shall we take the bus or the train?",
+   "words": [
+    "w-women",
+    "w-zuo",
+    "w-gongche",
+    "w-haishi",
+    "w-huoche"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Do we take the bus or the train?"
+   ]
+  },
+  {
+   "id": "s-u17-015",
+   "hant": "高鐵很快，可是比較貴。",
+   "pinyin": "gāo tiě hěn kuài , kě shì bǐ jiào guì .",
+   "en": "The high-speed rail is fast but rather expensive.",
+   "words": [
+    "w-gaotie",
+    "w-hen",
+    "w-kuai",
+    "w-keshi",
+    "w-bijiao",
+    "w-gui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "HSR is very fast, but it costs more."
+   ]
+  },
+  {
+   "id": "s-u17-016",
+   "hant": "到了！",
+   "pinyin": "dào le !",
+   "en": "We're here!",
+   "words": [
+    "w-dao",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Here we are!",
+    "We've arrived!"
+   ]
+  },
+  {
+   "id": "s-u17-017",
+   "hant": "我到了。",
+   "pinyin": "wǒ dào le .",
+   "en": "I've arrived.",
+   "words": [
+    "w-wo",
+    "w-dao",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm here.",
+    "I'm there."
+   ]
+  },
+  {
+   "id": "s-u17-018",
+   "hant": "請問，到火車站怎麼走？",
+   "pinyin": "qǐng wèn , dào huǒ chē zhàn zěn me zǒu ?",
+   "en": "Excuse me, how do I get to the train station?",
+   "words": [
+    "w-qingwen",
+    "w-dao",
+    "w-huoche",
+    "w-zhan",
+    "w-zenme",
+    "w-zou"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me, what's the way to the train station?"
+   ]
+  },
+  {
+   "id": "s-u17-019",
+   "hant": "還要多久？",
+   "pinyin": "hái yào duō jiǔ ?",
+   "en": "How much longer?",
+   "words": [
+    "w-hai",
+    "w-yao",
+    "w-duojiu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "How long is left?",
+    "How much longer will it take?"
+   ]
+  },
+  {
+   "id": "s-u17-020",
+   "hant": "你從哪裡來？",
+   "pinyin": "nǐ cóng nǎ lǐ lái ?",
+   "en": "Where have you come from?",
+   "words": [
+    "w-ni",
+    "w-cong",
+    "w-nali",
+    "w-lai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Where are you coming from?",
+    "Where are you from?"
+   ]
+  },
+  {
+   "id": "s-u17-021",
+   "hant": "你好，要去哪裡？",
+   "pinyin": "nǐ hǎo , yào qù nǎ lǐ ?",
+   "en": "Hello, where to?",
+   "words": [
+    "w-nihao",
+    "w-yao",
+    "w-qu",
+    "w-nali"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Hello, where are you going?"
+   ]
+  },
+  {
+   "id": "s-u17-022",
+   "hant": "我要去夜市旁邊的捷運站。",
+   "pinyin": "wǒ yào qù yè shì páng biān de jié yùn zhàn .",
+   "en": "I'm going to the MRT station next to the night market.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-qu",
+    "w-yeshi",
+    "w-pangbian",
+    "w-de",
+    "w-jieyun",
+    "w-zhan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u17-023",
+   "hant": "好。二十分鐘到。",
+   "pinyin": "hǎo . èr shí fēn zhōng dào .",
+   "en": "OK. We'll be there in twenty minutes.",
+   "words": [
+    "w-hao",
+    "w-er",
+    "w-shi2",
+    "w-fenzhong",
+    "w-dao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "OK. Twenty minutes."
+   ]
+  },
+  {
+   "id": "s-u17-024",
+   "hant": "請直走，前面路口右轉。",
+   "pinyin": "qǐng zhí zǒu , qián miàn lù kǒu yòu zhuǎn .",
+   "en": "Please go straight and turn right at the next intersection.",
+   "words": [
+    "w-qing",
+    "w-zhizou",
+    "w-qianmian",
+    "w-lukou",
+    "w-youzhuan"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u17-025",
+   "hant": "紅綠燈左轉還是右轉？",
+   "pinyin": "hóng lǜ dēng zuǒ zhuǎn hái shì yòu zhuǎn ?",
+   "en": "Left or right at the traffic light?",
+   "words": [
+    "w-honglvdeng",
+    "w-zuozhuan",
+    "w-haishi",
+    "w-youzhuan"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u17-026",
+   "hant": "左轉。到了！我要在這裡下車。",
+   "pinyin": "zuǒ zhuǎn . dào le ! wǒ yào zài zhè lǐ xià chē .",
+   "en": "Turn left. We're here! I want to get off here.",
+   "words": [
+    "w-zuozhuan",
+    "w-dao",
+    "w-le",
+    "w-wo",
+    "w-yao",
+    "w-zai4",
+    "w-zheli",
+    "w-xiache"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u17-027",
+   "hant": "你好，我要兩張到台北的高鐵票。",
+   "pinyin": "nǐ hǎo , wǒ yào liǎng zhāng dào tái běi de gāo tiě piào .",
+   "en": "Hello, I'd like two high-speed rail tickets to Taipei.",
+   "words": [
+    "w-nihao",
+    "w-wo",
+    "w-yao",
+    "w-liang",
+    "w-zhang",
+    "w-dao",
+    "w-taibei",
+    "w-de",
+    "w-gaotie",
+    "w-piao"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u17-028",
+   "hant": "今天的嗎？幾點？",
+   "pinyin": "jīn tiān de ma ? jǐ diǎn ?",
+   "en": "For today? What time?",
+   "words": [
+    "w-jintian",
+    "w-de",
+    "w-ma",
+    "w-ji",
+    "w-dian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is that for today? What time?"
+   ]
+  },
+  {
+   "id": "s-u17-029",
+   "hant": "明天早上九點。到台北要多久？",
+   "pinyin": "míng tiān zǎo shàng jiǔ diǎn . dào tái běi yào duō jiǔ ?",
+   "en": "Tomorrow morning at nine. How long does it take to get to Taipei?",
+   "words": [
+    "w-mingtian",
+    "w-zaoshang",
+    "w-jiu",
+    "w-dian",
+    "w-dao",
+    "w-taibei",
+    "w-yao",
+    "w-duojiu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u17-030",
+   "hant": "九十分鐘。一共三千塊。",
+   "pinyin": "jiǔ shí fēn zhōng . yī gòng sān qiān kuài .",
+   "en": "Ninety minutes. Three thousand dollars altogether.",
+   "words": [
+    "w-jiu",
+    "w-shi2",
+    "w-fenzhong",
+    "w-yigong",
+    "w-san",
+    "w-qian1",
+    "w-kuai4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u17-031",
+   "hant": "可以刷卡嗎？",
+   "pinyin": "kě yǐ shuā kǎ ma ?",
+   "en": "Can I pay by card?",
+   "words": [
+    "w-keyi",
+    "w-shuaka",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u17-032",
+   "hant": "可以。",
+   "pinyin": "kě yǐ .",
+   "en": "Yes.",
+   "words": [
+    "w-keyi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "You can.",
+    "Sure."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u17-1",
+   "title": "In a taxi",
+   "setting": "You are directing the driver to her parents' street.",
+   "lines": [
+    {
+     "speaker": "Driver",
+     "sentence": "s-u17-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u17-022"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u17-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u17-024"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u17-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u17-026"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the learner going?",
+     "options": [
+      "The train station",
+      "The MRT station next to the night market",
+      "A restaurant"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which way do they turn at the traffic light?",
+     "options": [
+      "Left",
+      "Right",
+      "Straight on"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u17-2",
+   "title": "At the ticket window",
+   "setting": "Buying high-speed rail tickets for the weekend.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u17-027"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u17-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u17-029"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u17-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u17-031"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u17-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does the learner want to travel?",
+     "options": [
+      "Today at nine",
+      "Tomorrow morning at nine",
+      "Tomorrow evening"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long is the journey?",
+     "options": [
+      "Nineteen minutes",
+      "Ninety minutes",
+      "Nine hours"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u17-1",
+   "title": "Taxi directions",
+   "pattern": "place + 左轉 / 右轉",
+   "explanation": "Name the landmark first and the turn second: 前面路口右轉, 紅綠燈左轉. No word for 'at' is needed. 直走 keeps the driver going straight.",
+   "examples": [
+    "s-u17-002",
+    "s-u17-003"
+   ]
+  },
+  {
+   "id": "g-u17-2",
+   "title": "Where things are",
+   "pattern": "A 在 B (的) + position",
+   "explanation": "Position words follow the thing they relate to: 餐廳旁邊 is 'next to the restaurant' and 你的左邊 is 'your left'. The 的 is often dropped after a place.",
+   "examples": [
+    "s-u17-005",
+    "s-u17-006",
+    "s-u17-007"
+   ]
+  },
+  {
+   "id": "g-u17-3",
+   "title": "From, to and how long",
+   "pattern": "從 A 到 B 要 + time",
+   "explanation": "從 marks the start and 到 the end. 要 followed by a length of time says how long it takes, and 多久 asks. Lengths of time use 分鐘, while clock times use 分.",
+   "examples": [
+    "s-u17-010",
+    "s-u17-011"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Taxis",
+   "body": "Drivers rarely speak English, so showing the address in Chinese on your phone is normal. Giving the last few turns yourself, as in the first dialogue, is very common and appreciated."
+  },
+  {
+   "title": "The high-speed rail",
+   "body": "The 高鐵 links Taipei with Taichung, Tainan and Kaohsiung. Tickets can be bought at the station, online or at convenience stores, and seats sell out around Lunar New Year."
+  },
+  {
+   "title": "我到了",
+   "body": "Text 我到了 when you arrive anywhere. Her family will expect it after any journey, as a small sign that you got there safely."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u17-1",
+   "title": "zuǒ and yòu",
+   "body": "左 is a low third tone and 右 is a sharp falling fourth tone. Under pressure in a taxi the tone is what the driver hears, so practise them as a pair.",
+   "examples": [
+    "w-zuobian",
+    "w-youbian",
+    "w-zuozhuan",
+    "w-youzhuan"
+   ]
+  },
+  {
+   "id": "p-u17-2",
+   "title": "zh in 直, 轉, 張 and 站",
+   "body": "All four start with zh. Keep the tongue tip pulled slightly back. In 直 the vowel is just a buzz.",
+   "examples": [
+    "w-zhizou",
+    "w-zuozhuan",
+    "w-zhang",
+    "w-zhan"
+   ]
+  }
+ ],
+ "mission": "Pick two places near where {partner}'s family lives and explain in Chinese how to get from one to the other."
+}

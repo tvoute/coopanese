@@ -1,0 +1,984 @@
+{
+ "id": "u20-experience",
+ "level": "novice2",
+ "order": 20,
+ "title": "What I have done",
+ "goal": "I can say what I have and have not done, how often I do things and what I dare to try.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-guo4",
+   "hant": "過",
+   "pinyin": "guò",
+   "en": "(after a verb: have done before)",
+   "pos": "particle",
+   "en_alt": [
+    "have ever",
+    "to pass"
+   ],
+   "hans": "过",
+   "example": "s-u20-001"
+  },
+  {
+   "id": "w-yijing",
+   "hant": "已經",
+   "pinyin": "yǐ jīng",
+   "en": "already",
+   "pos": "adv",
+   "hans": "已经",
+   "example": "s-u20-008"
+  },
+  {
+   "id": "w-haimei",
+   "hant": "還沒",
+   "pinyin": "hái méi",
+   "en": "not yet",
+   "pos": "adv",
+   "en_alt": [
+    "still not",
+    "haven't yet"
+   ],
+   "hans": "还没",
+   "example": "s-u20-005"
+  },
+  {
+   "id": "w-yiqian",
+   "hant": "以前",
+   "pinyin": "yǐ qián",
+   "en": "before, in the past",
+   "pos": "noun",
+   "en_alt": [
+    "before",
+    "previously",
+    "ago"
+   ],
+   "example": "s-u20-012"
+  },
+  {
+   "id": "w-yihou",
+   "hant": "以後",
+   "pinyin": "yǐ hòu",
+   "en": "later, in the future",
+   "pos": "noun",
+   "en_alt": [
+    "afterwards",
+    "in the future",
+    "after"
+   ],
+   "hans": "以后",
+   "example": "s-u20-013"
+  },
+  {
+   "id": "w-changchang",
+   "hant": "常常",
+   "pinyin": "cháng cháng",
+   "en": "often",
+   "pos": "adv",
+   "en_alt": [
+    "frequently"
+   ],
+   "example": "s-u20-014"
+  },
+  {
+   "id": "w-youshihou",
+   "hant": "有時候",
+   "pinyin": "yǒu shí hòu",
+   "en": "sometimes",
+   "pos": "adv",
+   "hans": "有时候",
+   "example": "s-u20-015"
+  },
+  {
+   "id": "w-di",
+   "hant": "第",
+   "pinyin": "dì",
+   "en": "(makes ordinal numbers: first, second)",
+   "pos": "other",
+   "en_alt": [
+    "number",
+    "-th"
+   ],
+   "example": "s-u20-003"
+  },
+  {
+   "id": "w-ci",
+   "hant": "次",
+   "pinyin": "cì",
+   "en": "time, occasion",
+   "pos": "measure",
+   "en_alt": [
+    "time",
+    "times"
+   ],
+   "example": "s-u20-002"
+  },
+  {
+   "id": "w-neng",
+   "hant": "能",
+   "pinyin": "néng",
+   "en": "can, to be able to",
+   "pos": "verb",
+   "en_alt": [
+    "can",
+    "able to"
+   ],
+   "example": "s-u20-021"
+  },
+  {
+   "id": "w-gan",
+   "hant": "敢",
+   "pinyin": "gǎn",
+   "en": "to dare",
+   "pos": "verb",
+   "en_alt": [
+    "to dare to"
+   ],
+   "note": "In Taiwan 敢吃 often just means you are able to stomach something, such as spicy or unusual food.",
+   "example": "s-u20-006"
+  },
+  {
+   "id": "w-shi4",
+   "hant": "試",
+   "pinyin": "shì",
+   "en": "to try",
+   "pos": "verb",
+   "en_alt": [
+    "to test",
+    "to attempt"
+   ],
+   "hans": "试",
+   "example": "s-u20-018"
+  },
+  {
+   "id": "w-xiguan",
+   "hant": "習慣",
+   "pinyin": "xí guàn",
+   "en": "to be used to, habit",
+   "pos": "verb",
+   "en_alt": [
+    "to get used to",
+    "habit",
+    "accustomed"
+   ],
+   "hans": "习惯",
+   "example": "s-u20-016"
+  },
+  {
+   "id": "w-wan2",
+   "hant": "玩",
+   "pinyin": "wán",
+   "en": "to have fun, to visit for pleasure",
+   "pos": "verb",
+   "en_alt": [
+    "to play",
+    "to hang out",
+    "to visit"
+   ],
+   "example": "s-u20-019"
+  },
+  {
+   "id": "w-haowan",
+   "hant": "好玩",
+   "pinyin": "hǎo wán",
+   "en": "fun",
+   "pos": "adj",
+   "en_alt": [
+    "enjoyable",
+    "entertaining"
+   ],
+   "example": "s-u20-011"
+  },
+  {
+   "id": "w-lvxing",
+   "hant": "旅行",
+   "pinyin": "lǚ xíng",
+   "en": "to travel",
+   "pos": "verb",
+   "en_alt": [
+    "trip",
+    "travel"
+   ],
+   "example": "s-u20-014"
+  },
+  {
+   "id": "w-difang",
+   "hant": "地方",
+   "pinyin": "dì fāng",
+   "en": "place",
+   "pos": "noun",
+   "note": "Taiwan keeps the full first tone on 方.",
+   "example": "s-u20-009"
+  },
+  {
+   "id": "w-tainan",
+   "hant": "台南",
+   "pinyin": "tái nán",
+   "en": "Tainan",
+   "pos": "noun",
+   "note": "Taiwan's oldest city, in the south, famous for its food.",
+   "example": "s-u20-010"
+  },
+  {
+   "id": "w-gaoxiong",
+   "hant": "高雄",
+   "pinyin": "gāo xióng",
+   "en": "Kaohsiung",
+   "pos": "noun",
+   "note": "The big port city in the south.",
+   "example": "s-u20-010"
+  },
+  {
+   "id": "w-choudoufu",
+   "hant": "臭豆腐",
+   "pinyin": "chòu dòu fǔ",
+   "en": "stinky tofu",
+   "pos": "noun",
+   "note": "Fermented tofu with a famously strong smell, sold at every night market.",
+   "example": "s-u20-004"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u20-001",
+   "hant": "你來過台灣嗎？",
+   "pinyin": "nǐ lái guò tái wān ma ?",
+   "en": "Have you been to Taiwan before?",
+   "words": [
+    "w-ni",
+    "w-lai",
+    "w-guo4",
+    "w-taiwan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Have you ever come to Taiwan?",
+    "Have you visited Taiwan before?"
+   ]
+  },
+  {
+   "id": "s-u20-002",
+   "hant": "我來過兩次。",
+   "pinyin": "wǒ lái guò liǎng cì .",
+   "en": "I've been here twice.",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-guo4",
+    "w-liang",
+    "w-ci"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have come twice.",
+    "I've visited two times."
+   ]
+  },
+  {
+   "id": "s-u20-003",
+   "hant": "這是我第一次來台灣。",
+   "pinyin": "zhè shì wǒ dì yī cì lái tái wān .",
+   "en": "This is my first time in Taiwan.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-di",
+    "w-yici",
+    "w-lai",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's my first time coming to Taiwan."
+   ]
+  },
+  {
+   "id": "s-u20-004",
+   "hant": "你吃過臭豆腐嗎？",
+   "pinyin": "nǐ chī guò chòu dòu fǔ ma ?",
+   "en": "Have you ever eaten stinky tofu?",
+   "words": [
+    "w-ni",
+    "w-chi",
+    "w-guo4",
+    "w-choudoufu",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Have you tried stinky tofu?"
+   ]
+  },
+  {
+   "id": "s-u20-005",
+   "hant": "我還沒吃過。",
+   "pinyin": "wǒ hái méi chī guò .",
+   "en": "I haven't tried it yet.",
+   "words": [
+    "w-wo",
+    "w-haimei",
+    "w-chi",
+    "w-guo4"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I haven't eaten it yet.",
+    "Not yet."
+   ]
+  },
+  {
+   "id": "s-u20-006",
+   "hant": "我不敢吃臭豆腐。",
+   "pinyin": "wǒ bù gǎn chī chòu dòu fǔ .",
+   "en": "I don't dare eat stinky tofu.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-gan",
+    "w-chi",
+    "w-choudoufu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I can't bring myself to eat stinky tofu.",
+    "I'm too scared to eat stinky tofu."
+   ]
+  },
+  {
+   "id": "s-u20-007",
+   "hant": "你敢吃辣嗎？",
+   "pinyin": "nǐ gǎn chī là ma ?",
+   "en": "Can you handle spicy food?",
+   "words": [
+    "w-ni",
+    "w-gan",
+    "w-chi",
+    "w-la",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you dare to eat spicy food?",
+    "Can you eat spicy food?"
+   ]
+  },
+  {
+   "id": "s-u20-008",
+   "hant": "我已經吃飽了。",
+   "pinyin": "wǒ yǐ jīng chī bǎo le .",
+   "en": "I'm already full.",
+   "words": [
+    "w-wo",
+    "w-yijing",
+    "w-chi",
+    "w-bao",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I've already eaten enough."
+   ]
+  },
+  {
+   "id": "s-u20-009",
+   "hant": "你去過什麼地方？",
+   "pinyin": "nǐ qù guò shén me dì fāng ?",
+   "en": "Where have you been?",
+   "words": [
+    "w-ni",
+    "w-qu",
+    "w-guo4",
+    "w-shenme",
+    "w-difang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What places have you been to?",
+    "Which places have you visited?"
+   ]
+  },
+  {
+   "id": "s-u20-010",
+   "hant": "我去過台北跟台南，還沒去過高雄。",
+   "pinyin": "wǒ qù guò tái běi gēn tái nán , hái méi qù guò gāo xióng .",
+   "en": "I've been to Taipei and Tainan but not to Kaohsiung yet.",
+   "words": [
+    "w-wo",
+    "w-qu",
+    "w-guo4",
+    "w-taibei",
+    "w-gen",
+    "w-tainan",
+    "w-haimei",
+    "w-gaoxiong"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I have been to Taipei and Tainan. I haven't been to Kaohsiung yet."
+   ]
+  },
+  {
+   "id": "s-u20-011",
+   "hant": "台南很好玩。",
+   "pinyin": "tái nán hěn hǎo wán .",
+   "en": "Tainan is a lot of fun.",
+   "words": [
+    "w-tainan",
+    "w-hen",
+    "w-haowan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Tainan is really fun.",
+    "Tainan is a fun place."
+   ]
+  },
+  {
+   "id": "s-u20-012",
+   "hant": "我以前不會說中文。",
+   "pinyin": "wǒ yǐ qián bù huì shuō zhōng wén .",
+   "en": "I couldn't speak Chinese before.",
+   "words": [
+    "w-wo",
+    "w-yiqian",
+    "w-bu",
+    "w-hui",
+    "w-shuo",
+    "w-zhongwen"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "In the past I couldn't speak Chinese.",
+    "I didn't use to speak Chinese."
+   ]
+  },
+  {
+   "id": "s-u20-013",
+   "hant": "以後我想住在台灣。",
+   "pinyin": "yǐ hòu wǒ xiǎng zhù zài tái wān .",
+   "en": "I'd like to live in Taiwan in the future.",
+   "words": [
+    "w-yihou",
+    "w-wo",
+    "w-xiang",
+    "w-zhu",
+    "w-zai4",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Later on I want to live in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u20-014",
+   "hant": "我們常常一起旅行。",
+   "pinyin": "wǒ men cháng cháng yī qǐ lǚ xíng .",
+   "en": "We often travel together.",
+   "words": [
+    "w-women",
+    "w-changchang",
+    "w-yiqi",
+    "w-lvxing"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We travel together a lot."
+   ]
+  },
+  {
+   "id": "s-u20-015",
+   "hant": "有時候我們去夜市。",
+   "pinyin": "yǒu shí hòu wǒ men qù yè shì .",
+   "en": "Sometimes we go to the night market.",
+   "words": [
+    "w-youshihou",
+    "w-women",
+    "w-qu",
+    "w-yeshi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We sometimes go to the night market."
+   ]
+  },
+  {
+   "id": "s-u20-016",
+   "hant": "你習慣台灣的天氣嗎？",
+   "pinyin": "nǐ xí guàn tái wān de tiān qì ma ?",
+   "en": "Are you used to the weather in Taiwan?",
+   "words": [
+    "w-ni",
+    "w-xiguan",
+    "w-taiwan",
+    "w-de",
+    "w-tianqi",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Have you got used to Taiwan's weather?"
+   ]
+  },
+  {
+   "id": "s-u20-017",
+   "hant": "我還不習慣。",
+   "pinyin": "wǒ hái bù xí guàn .",
+   "en": "I'm not used to it yet.",
+   "words": [
+    "w-wo",
+    "w-hai",
+    "w-bu",
+    "w-xiguan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm still not used to it."
+   ]
+  },
+  {
+   "id": "s-u20-018",
+   "hant": "我想試試看。",
+   "pinyin": "wǒ xiǎng shì shì kàn .",
+   "en": "I'd like to give it a try.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-shi4",
+    "w-kan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want to try it.",
+    "Let me try."
+   ]
+  },
+  {
+   "id": "s-u20-019",
+   "hant": "你想去哪裡玩？",
+   "pinyin": "nǐ xiǎng qù nǎ lǐ wán ?",
+   "en": "Where would you like to go?",
+   "words": [
+    "w-ni",
+    "w-xiang",
+    "w-qu",
+    "w-nali",
+    "w-wan2"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Where do you want to go for fun?",
+    "Where would you like to visit?"
+   ]
+  },
+  {
+   "id": "s-u20-020",
+   "hant": "我已經學中文一年了。",
+   "pinyin": "wǒ yǐ jīng xué zhōng wén yī nián le .",
+   "en": "I've already been learning Chinese for a year.",
+   "words": [
+    "w-wo",
+    "w-yijing",
+    "w-xue",
+    "w-zhongwen",
+    "w-yi",
+    "w-nian",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have studied Chinese for one year already."
+   ]
+  },
+  {
+   "id": "s-u20-021",
+   "hant": "我明天不能去。",
+   "pinyin": "wǒ míng tiān bù néng qù .",
+   "en": "I can't go tomorrow.",
+   "words": [
+    "w-wo",
+    "w-mingtian",
+    "w-bu",
+    "w-neng",
+    "w-qu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm not able to go tomorrow."
+   ]
+  },
+  {
+   "id": "s-u20-022",
+   "hant": "你第一次來台灣嗎？",
+   "pinyin": "nǐ dì yī cì lái tái wān ma ?",
+   "en": "Is this your first time in Taiwan?",
+   "words": [
+    "w-ni",
+    "w-di",
+    "w-yici",
+    "w-lai",
+    "w-taiwan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u20-023",
+   "hant": "不是，我來過兩次。",
+   "pinyin": "bù shì , wǒ lái guò liǎng cì .",
+   "en": "No, I've been here twice.",
+   "words": [
+    "w-bu",
+    "w-shi",
+    "w-wo",
+    "w-lai",
+    "w-guo4",
+    "w-liang",
+    "w-ci"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "No, I have come twice."
+   ]
+  },
+  {
+   "id": "s-u20-024",
+   "hant": "高雄很好玩！你習慣台灣的天氣嗎？",
+   "pinyin": "gāo xióng hěn hǎo wán ! nǐ xí guàn tái wān de tiān qì ma ?",
+   "en": "Kaohsiung is a lot of fun! Are you used to the weather in Taiwan?",
+   "words": [
+    "w-gaoxiong",
+    "w-hen",
+    "w-haowan",
+    "w-ni",
+    "w-xiguan",
+    "w-taiwan",
+    "w-de",
+    "w-tianqi",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u20-025",
+   "hant": "還不習慣，太熱了！",
+   "pinyin": "hái bù xí guàn , tài rè le !",
+   "en": "Not yet, it's too hot!",
+   "words": [
+    "w-hai",
+    "w-bu",
+    "w-xiguan",
+    "w-tai",
+    "w-re",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm still not used to it. It's too hot!"
+   ]
+  },
+  {
+   "id": "s-u20-026",
+   "hant": "你敢吃嗎？",
+   "pinyin": "nǐ gǎn chī ma ?",
+   "en": "Do you dare to eat it?",
+   "words": [
+    "w-ni",
+    "w-gan",
+    "w-chi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you brave enough to eat it?"
+   ]
+  },
+  {
+   "id": "s-u20-027",
+   "hant": "我有一點緊張，可是我想試試看。",
+   "pinyin": "wǒ yǒu yī diǎn jǐn zhāng , kě shì wǒ xiǎng shì shì kàn .",
+   "en": "I'm a little nervous, but I'd like to give it a try.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-jinzhang",
+    "w-keshi",
+    "w-xiang",
+    "w-shi4",
+    "w-kan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u20-028",
+   "hant": "好！你吃吃看。",
+   "pinyin": "hǎo ! nǐ chī chī kàn .",
+   "en": "Good! Have a taste.",
+   "words": [
+    "w-hao",
+    "w-ni",
+    "w-chi",
+    "w-kan"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u20-029",
+   "hant": "真的很好吃！",
+   "pinyin": "zhēn de hěn hǎo chī !",
+   "en": "It's really delicious!",
+   "words": [
+    "w-zhende",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u20-030",
+   "hant": "太好了！你已經是台灣人了！",
+   "pinyin": "tài hǎo le ! nǐ yǐ jīng shì tái wān rén le !",
+   "en": "Wonderful! You're Taiwanese already!",
+   "words": [
+    "w-tai",
+    "w-hao",
+    "w-le",
+    "w-ni",
+    "w-yijing",
+    "w-shi",
+    "w-taiwan",
+    "w-ren"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u20-1",
+   "title": "First time in Taiwan?",
+   "setting": "A chatty taxi driver on the way from the airport.",
+   "lines": [
+    {
+     "speaker": "Driver",
+     "sentence": "s-u20-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u20-023"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u20-009"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u20-010"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u20-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u20-025"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many times has the learner been to Taiwan?",
+     "options": [
+      "This is the first time",
+      "Twice",
+      "Many times"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which city has he not visited yet?",
+     "options": [
+      "Taipei",
+      "Tainan",
+      "Kaohsiung"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u20-2",
+   "title": "The stinky tofu test",
+   "setting": "Her father has ordered something special at the night market.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u20-004"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u20-005"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u20-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u20-027"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u20-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u20-029"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u20-030"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Has the learner eaten stinky tofu before?",
+     "options": [
+      "Yes, often",
+      "Yes, once",
+      "No, not yet"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does he think of it?",
+     "options": [
+      "It is delicious",
+      "It is too spicy",
+      "He cannot eat it"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "father",
+    "uncle"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u20-1",
+   "title": "Experience with 過",
+   "pattern": "verb + 過",
+   "explanation": "過 after a verb says that you have done something at least once in your life: 去過, 吃過, 來過. It is about experience, not about when. The question adds 嗎 and the negative is 沒 or 還沒 before the verb.",
+   "examples": [
+    "s-u20-001",
+    "s-u20-002",
+    "s-u20-004"
+   ]
+  },
+  {
+   "id": "g-u20-2",
+   "title": "Already and not yet",
+   "pattern": "已經 … 了 / 還沒 + verb",
+   "explanation": "已經 pairs with 了 at the end of the sentence for 'already'. Its opposite is 還沒 before the verb, with no 了.",
+   "examples": [
+    "s-u20-005",
+    "s-u20-008",
+    "s-u20-010"
+   ]
+  },
+  {
+   "id": "g-u20-3",
+   "title": "First, second, third",
+   "pattern": "第 + number (+ 次)",
+   "explanation": "第 in front of a number makes it an ordinal: 第一 is 'first'. With 次 it counts occasions, so 第一次 is 'the first time' and 兩次 is 'twice'.",
+   "examples": [
+    "s-u20-003"
+   ]
+  },
+  {
+   "id": "g-u20-4",
+   "title": "Giving it a go",
+   "pattern": "verb + verb + 看",
+   "explanation": "Doubling a one-syllable verb and adding 看 means 'try doing it and see': 試試看, 吃吃看, 喝喝看. It sounds light and encouraging.",
+   "examples": [
+    "s-u20-018"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "The food dare",
+   "body": "Asking a foreigner whether he dares to eat stinky tofu, pig's blood cake or century egg is a favourite game. Trying a bite, whatever your verdict, earns real affection."
+  },
+  {
+   "title": "玩 for adults",
+   "body": "玩 means to play, but adults use it for any trip or outing. 去台南玩 is 'to visit Tainan for fun' and 好玩 describes a place worth going to."
+  },
+  {
+   "title": "How long have you been here?",
+   "body": "Taxi drivers and relatives will ask whether it is your first time in Taiwan, where you have been and whether you are used to the heat and the food. This unit's first dialogue covers the whole routine."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u20-1",
+   "title": "guò, gòu and gǒu",
+   "body": "過 is guò, with a 'w' glide before the o. 夠 from the dinner unit is gòu, which rhymes with 'go'. Keep them apart.",
+   "examples": [
+    "w-guo4",
+    "w-gou"
+   ]
+  },
+  {
+   "id": "p-u20-2",
+   "title": "Taiwan reading: 地方",
+   "body": "地方 is dì fāng with a full first tone on the second syllable. 習慣 is xí guàn, rising then falling.",
+   "examples": [
+    "w-difang",
+    "w-xiguan",
+    "w-yijing"
+   ]
+  }
+ ],
+ "mission": "Tell {partner} three things you have done in Taiwan or with Taiwanese food and three you have not done yet.",
+ "family_focus": [
+  "father",
+  "uncle",
+  "aunt"
+ ]
+}

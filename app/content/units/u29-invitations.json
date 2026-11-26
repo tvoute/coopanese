@@ -1,0 +1,1056 @@
+{
+ "id": "u29-invitations",
+ "level": "level1",
+ "order": 29,
+ "title": "Invitations and plans",
+ "goal": "I can invite people, accept, turn an invitation down politely, apologise for being late and offer to help.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-yaoqing",
+   "hant": "邀請",
+   "pinyin": "yāo qǐng",
+   "en": "to invite",
+   "pos": "verb",
+   "en_alt": [
+    "invitation"
+   ],
+   "hans": "邀请",
+   "example": "s-u29-001"
+  },
+  {
+   "id": "w-canjia",
+   "hant": "參加",
+   "pinyin": "cān jiā",
+   "en": "to take part in, to attend",
+   "pos": "verb",
+   "en_alt": [
+    "to attend",
+    "to join",
+    "to take part in"
+   ],
+   "hans": "参加",
+   "example": "s-u29-005"
+  },
+  {
+   "id": "w-jucan",
+   "hant": "聚餐",
+   "pinyin": "jù cān",
+   "en": "group meal, get-together dinner",
+   "pos": "noun",
+   "en_alt": [
+    "get-together",
+    "dinner party",
+    "to eat together"
+   ],
+   "example": "s-u29-005"
+  },
+  {
+   "id": "w-kaorou",
+   "hant": "烤肉",
+   "pinyin": "kǎo ròu",
+   "en": "barbecue",
+   "pos": "noun",
+   "en_alt": [
+    "to barbecue",
+    "grilled meat",
+    "BBQ"
+   ],
+   "example": "s-u29-003"
+  },
+  {
+   "id": "w-yue1",
+   "hant": "約",
+   "pinyin": "yuē",
+   "en": "to arrange to meet",
+   "pos": "verb",
+   "en_alt": [
+    "to make a date",
+    "to make an appointment",
+    "to arrange"
+   ],
+   "hans": "约",
+   "example": "s-u29-008"
+  },
+  {
+   "id": "w-gaitian",
+   "hant": "改天",
+   "pinyin": "gǎi tiān",
+   "en": "another day",
+   "pos": "adv",
+   "en_alt": [
+    "some other day",
+    "another time"
+   ],
+   "example": "s-u29-008"
+  },
+  {
+   "id": "w-shi-matter",
+   "hant": "事",
+   "pinyin": "shì",
+   "en": "matter, thing to do",
+   "pos": "noun",
+   "en_alt": [
+    "thing",
+    "matter",
+    "something on",
+    "business"
+   ],
+   "note": "有事 means you are busy with something. Nobody will ask what.",
+   "example": "s-u29-007"
+  },
+  {
+   "id": "w-kexi",
+   "hant": "可惜",
+   "pinyin": "kě xí",
+   "en": "what a pity",
+   "pos": "adj",
+   "en_alt": [
+    "a pity",
+    "a shame",
+    "unfortunately"
+   ],
+   "note": "Taiwan says kě xí with a rising second syllable.",
+   "example": "s-u29-006"
+  },
+  {
+   "id": "w-dangran",
+   "hant": "當然",
+   "pinyin": "dāng rán",
+   "en": "of course",
+   "pos": "adv",
+   "en_alt": [
+    "certainly",
+    "naturally"
+   ],
+   "hans": "当然",
+   "example": "s-u29-004"
+  },
+  {
+   "id": "w-yinggai",
+   "hant": "應該",
+   "pinyin": "yīng gāi",
+   "en": "should",
+   "pos": "verb",
+   "en_alt": [
+    "ought to",
+    "probably"
+   ],
+   "hans": "应该",
+   "example": "s-u29-010"
+  },
+  {
+   "id": "w-zhunshi",
+   "hant": "準時",
+   "pinyin": "zhǔn shí",
+   "en": "on time",
+   "pos": "adj",
+   "en_alt": [
+    "punctual",
+    "punctually"
+   ],
+   "hans": "准时",
+   "example": "s-u29-012"
+  },
+  {
+   "id": "w-chidao",
+   "hant": "遲到",
+   "pinyin": "chí dào",
+   "en": "to be late",
+   "pos": "verb",
+   "en_alt": [
+    "to arrive late",
+    "late"
+   ],
+   "hans": "迟到",
+   "example": "s-u29-013"
+  },
+  {
+   "id": "w-baoqian",
+   "hant": "抱歉",
+   "pinyin": "bào qiàn",
+   "en": "sorry",
+   "pos": "adj",
+   "en_alt": [
+    "I'm sorry",
+    "to apologise",
+    "apologies"
+   ],
+   "example": "s-u29-013"
+  },
+  {
+   "id": "w-rang",
+   "hant": "讓",
+   "pinyin": "ràng",
+   "en": "to let, to make (someone do)",
+   "pos": "verb",
+   "en_alt": [
+    "to let",
+    "to allow",
+    "to make"
+   ],
+   "hans": "让",
+   "example": "s-u29-014"
+  },
+  {
+   "id": "w-jueding",
+   "hant": "決定",
+   "pinyin": "jué dìng",
+   "en": "to decide",
+   "pos": "verb",
+   "en_alt": [
+    "decision"
+   ],
+   "hans": "决定",
+   "example": "s-u29-017"
+  },
+  {
+   "id": "w-gaosu",
+   "hant": "告訴",
+   "pinyin": "gào sù",
+   "en": "to tell",
+   "pos": "verb",
+   "note": "Taiwan gives 訴 its full falling tone.",
+   "hans": "告诉",
+   "example": "s-u29-019"
+  },
+  {
+   "id": "w-wen",
+   "hant": "問",
+   "pinyin": "wèn",
+   "en": "to ask",
+   "pos": "verb",
+   "hans": "问",
+   "example": "s-u29-020"
+  },
+  {
+   "id": "w-fang",
+   "hant": "放",
+   "pinyin": "fàng",
+   "en": "to put, to set off",
+   "pos": "verb",
+   "en_alt": [
+    "to put",
+    "to place",
+    "to set off",
+    "to let go"
+   ],
+   "example": "s-u29-018"
+  },
+  {
+   "id": "w-xiwang",
+   "hant": "希望",
+   "pinyin": "xī wàng",
+   "en": "to hope",
+   "pos": "verb",
+   "en_alt": [
+    "hope",
+    "to wish"
+   ],
+   "example": "s-u29-022"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u29-001",
+   "hant": "我想邀請你們來我家吃飯。",
+   "pinyin": "wǒ xiǎng yāo qǐng nǐ men lái wǒ jiā chī fàn .",
+   "en": "I'd like to invite you to my place for a meal.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-yaoqing",
+    "w-nimen",
+    "w-lai",
+    "w-jia",
+    "w-chi",
+    "w-fan"
+   ],
+   "difficulty": 4,
+   "register": "polite",
+   "en_alt": [
+    "I want to invite you all to eat at my home."
+   ]
+  },
+  {
+   "id": "s-u29-002",
+   "hant": "這個週末你有空嗎？",
+   "pinyin": "zhè ge zhōu mò nǐ yǒu kòng ma ?",
+   "en": "Are you free this weekend?",
+   "words": [
+    "w-zhege",
+    "w-zhoumo",
+    "w-ni",
+    "w-you",
+    "w-kong",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Do you have time this weekend?"
+   ]
+  },
+  {
+   "id": "s-u29-003",
+   "hant": "星期六我們要烤肉，你要不要來？",
+   "pinyin": "xīng qí liù wǒ men yào kǎo ròu , nǐ yào bù yào lái ?",
+   "en": "We're having a barbecue on Saturday. Do you want to come?",
+   "words": [
+    "w-xingqi",
+    "w-liu",
+    "w-women",
+    "w-yao",
+    "w-kaorou",
+    "w-ni",
+    "w-bu",
+    "w-lai"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "We're going to barbecue on Saturday, would you like to come?"
+   ]
+  },
+  {
+   "id": "s-u29-004",
+   "hant": "當然！我一定去。",
+   "pinyin": "dāng rán ! wǒ yī dìng qù .",
+   "en": "Of course! I'll definitely be there.",
+   "words": [
+    "w-dangran",
+    "w-wo",
+    "w-yiding",
+    "w-qu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Of course! I will certainly go."
+   ]
+  },
+  {
+   "id": "s-u29-005",
+   "hant": "你可以參加我們的聚餐嗎？",
+   "pinyin": "nǐ kě yǐ cān jiā wǒ men de jù cān ma ?",
+   "en": "Can you come to our get-together dinner?",
+   "words": [
+    "w-ni",
+    "w-keyi",
+    "w-canjia",
+    "w-women",
+    "w-de",
+    "w-jucan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can you join our group meal?"
+   ]
+  },
+  {
+   "id": "s-u29-006",
+   "hant": "太可惜了！",
+   "pinyin": "tài kě xí le !",
+   "en": "What a pity!",
+   "words": [
+    "w-tai",
+    "w-kexi",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "That's such a shame!",
+    "Too bad!"
+   ]
+  },
+  {
+   "id": "s-u29-007",
+   "hant": "不好意思，我那天有事。",
+   "pinyin": "bù hǎo yì si , wǒ nà tiān yǒu shì .",
+   "en": "I'm sorry, I've got something on that day.",
+   "words": [
+    "w-buhaoyisi",
+    "w-wo",
+    "w-na4",
+    "w-tian",
+    "w-you",
+    "w-shi-matter"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Sorry, I'm busy that day."
+   ]
+  },
+  {
+   "id": "s-u29-008",
+   "hant": "我們改天再約吧。",
+   "pinyin": "wǒ men gǎi tiān zài yuē ba .",
+   "en": "Let's arrange it for another day.",
+   "words": [
+    "w-women",
+    "w-gaitian",
+    "w-zai",
+    "w-yue1",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's meet up some other time."
+   ]
+  },
+  {
+   "id": "s-u29-009",
+   "hant": "我跟朋友約了七點。",
+   "pinyin": "wǒ gēn péng yǒu yuē le qī diǎn .",
+   "en": "I've arranged to meet a friend at seven.",
+   "words": [
+    "w-wo",
+    "w-gen",
+    "w-pengyou",
+    "w-yue1",
+    "w-le",
+    "w-qi",
+    "w-dian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm meeting a friend at seven."
+   ]
+  },
+  {
+   "id": "s-u29-010",
+   "hant": "你應該早一點出門。",
+   "pinyin": "nǐ yīng gāi zǎo yī diǎn chū mén .",
+   "en": "You should leave the house a bit earlier.",
+   "words": [
+    "w-ni",
+    "w-yinggai",
+    "w-zao",
+    "w-yidian",
+    "w-chumen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You ought to set off a little earlier."
+   ]
+  },
+  {
+   "id": "s-u29-011",
+   "hant": "我應該帶什麼？",
+   "pinyin": "wǒ yīng gāi dài shén me ?",
+   "en": "What should I bring?",
+   "words": [
+    "w-wo",
+    "w-yinggai",
+    "w-dai",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-012",
+   "hant": "我們六點開始，請準時。",
+   "pinyin": "wǒ men liù diǎn kāi shǐ , qǐng zhǔn shí .",
+   "en": "We start at six, so please be on time.",
+   "words": [
+    "w-women",
+    "w-liu",
+    "w-dian",
+    "w-kaishi",
+    "w-qing",
+    "w-zhunshi"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "We begin at six. Please be punctual."
+   ]
+  },
+  {
+   "id": "s-u29-013",
+   "hant": "抱歉，我遲到了。",
+   "pinyin": "bào qiàn , wǒ chí dào le .",
+   "en": "Sorry I'm late.",
+   "words": [
+    "w-baoqian",
+    "w-wo",
+    "w-chidao",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm sorry, I'm late.",
+    "Apologies for being late."
+   ]
+  },
+  {
+   "id": "s-u29-014",
+   "hant": "讓我來！",
+   "pinyin": "ràng wǒ lái !",
+   "en": "Let me do it!",
+   "words": [
+    "w-rang",
+    "w-wo",
+    "w-lai"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Allow me!",
+    "Let me!"
+   ]
+  },
+  {
+   "id": "s-u29-015",
+   "hant": "讓我看看。",
+   "pinyin": "ràng wǒ kàn kàn .",
+   "en": "Let me have a look.",
+   "words": [
+    "w-rang",
+    "w-wo",
+    "w-kan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let me see."
+   ]
+  },
+  {
+   "id": "s-u29-016",
+   "hant": "伯母不讓我洗碗。",
+   "pinyin": "bó mǔ bù ràng wǒ xǐ wǎn .",
+   "en": "Auntie won't let me wash the dishes.",
+   "words": [
+    "w-bomu",
+    "w-bu",
+    "w-rang",
+    "w-wo",
+    "w-xiwan"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Auntie doesn't let me do the dishes."
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u29-017",
+   "hant": "你決定吧。",
+   "pinyin": "nǐ jué dìng ba .",
+   "en": "You decide.",
+   "words": [
+    "w-ni",
+    "w-jueding",
+    "w-ba0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It's up to you.",
+    "Your choice."
+   ]
+  },
+  {
+   "id": "s-u29-018",
+   "hant": "我的東西可以放這裡嗎？",
+   "pinyin": "wǒ de dōng xi kě yǐ fàng zhè lǐ ma ?",
+   "en": "Can I put my things here?",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-dongxi",
+    "w-keyi",
+    "w-fang",
+    "w-zheli",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Is it OK to leave my stuff here?"
+   ]
+  },
+  {
+   "id": "s-u29-019",
+   "hant": "請告訴我時間跟地方。",
+   "pinyin": "qǐng gào sù wǒ shí jiān gēn dì fāng .",
+   "en": "Please tell me the time and place.",
+   "words": [
+    "w-qing",
+    "w-gaosu",
+    "w-wo",
+    "w-shijian",
+    "w-gen",
+    "w-difang"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Please let me know when and where."
+   ]
+  },
+  {
+   "id": "s-u29-020",
+   "hant": "我等一下問她。",
+   "pinyin": "wǒ děng yī xià wèn tā .",
+   "en": "I'll ask her in a moment.",
+   "words": [
+    "w-wo",
+    "w-dengyixia",
+    "w-wen",
+    "w-ta-she"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll ask her shortly."
+   ]
+  },
+  {
+   "id": "s-u29-021",
+   "hant": "我想問你一件事。",
+   "pinyin": "wǒ xiǎng wèn nǐ yī jiàn shì .",
+   "en": "I'd like to ask you something.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-wen",
+    "w-ni",
+    "w-yi",
+    "w-jian4",
+    "w-shi-matter"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want to ask you about something."
+   ]
+  },
+  {
+   "id": "s-u29-022",
+   "hant": "希望你能來。",
+   "pinyin": "xī wàng nǐ néng lái .",
+   "en": "I hope you can come.",
+   "words": [
+    "w-xiwang",
+    "w-ni",
+    "w-neng",
+    "w-lai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Hope you can make it."
+   ]
+  },
+  {
+   "id": "s-u29-023",
+   "hant": "這個週末你有空嗎？星期六我們要烤肉，你要不要來？",
+   "pinyin": "zhè ge zhōu mò nǐ yǒu kòng ma ? xīng qí liù wǒ men yào kǎo ròu , nǐ yào bù yào lái ?",
+   "en": "Are you free this weekend? We're having a barbecue on Saturday. Do you want to come?",
+   "words": [
+    "w-zhege",
+    "w-zhoumo",
+    "w-ni",
+    "w-you",
+    "w-kong",
+    "w-ma",
+    "w-xingqi",
+    "w-liu",
+    "w-women",
+    "w-yao",
+    "w-kaorou",
+    "w-bu",
+    "w-lai"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-024",
+   "hant": "太可惜了！不好意思，我那天有事。",
+   "pinyin": "tài kě xí le ! bù hǎo yì si , wǒ nà tiān yǒu shì .",
+   "en": "What a pity! I'm sorry, I've got something on that day.",
+   "words": [
+    "w-tai",
+    "w-kexi",
+    "w-le",
+    "w-buhaoyisi",
+    "w-wo",
+    "w-na4",
+    "w-tian",
+    "w-you",
+    "w-shi-matter"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u29-025",
+   "hant": "那星期天呢？",
+   "pinyin": "nà xīng qí tiān ne ?",
+   "en": "What about Sunday, then?",
+   "words": [
+    "w-na4",
+    "w-xingqi",
+    "w-tian",
+    "w-ne"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-026",
+   "hant": "星期天可以。我應該帶什麼？",
+   "pinyin": "xīng qí tiān kě yǐ . wǒ yīng gāi dài shén me ?",
+   "en": "Sunday works. What should I bring?",
+   "words": [
+    "w-xingqi",
+    "w-tian",
+    "w-keyi",
+    "w-wo",
+    "w-yinggai",
+    "w-dai",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-027",
+   "hant": "你帶一點飲料吧。",
+   "pinyin": "nǐ dài yī diǎn yǐn liào ba .",
+   "en": "Bring a few drinks.",
+   "words": [
+    "w-ni",
+    "w-dai",
+    "w-yidian",
+    "w-yinliao",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Why don't you bring some drinks."
+   ]
+  },
+  {
+   "id": "s-u29-028",
+   "hant": "沒問題。請告訴我時間跟地方。",
+   "pinyin": "méi wèn tí . qǐng gào sù wǒ shí jiān gēn dì fāng .",
+   "en": "No problem. Please tell me the time and place.",
+   "words": [
+    "w-meiwenti",
+    "w-qing",
+    "w-gaosu",
+    "w-wo",
+    "w-shijian",
+    "w-gen",
+    "w-difang"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u29-029",
+   "hant": "伯母，抱歉，我遲到了。",
+   "pinyin": "bó mǔ , bào qiàn , wǒ chí dào le .",
+   "en": "Auntie, sorry I'm late.",
+   "words": [
+    "w-bomu",
+    "w-baoqian",
+    "w-wo",
+    "w-chidao",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u29-030",
+   "hant": "沒關係，我們還沒開始。快進來！",
+   "pinyin": "méi guān xi , wǒ men hái méi kāi shǐ . kuài jìn lái !",
+   "en": "It doesn't matter, we haven't started yet. Come in, come in!",
+   "words": [
+    "w-meiguanxi",
+    "w-women",
+    "w-haimei",
+    "w-kaishi",
+    "w-kuai",
+    "w-jinlai"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-031",
+   "hant": "今天的聚餐有幾個人參加？",
+   "pinyin": "jīn tiān de jù cān yǒu jǐ ge rén cān jiā ?",
+   "en": "How many people are coming to the meal today?",
+   "words": [
+    "w-jintian",
+    "w-de",
+    "w-jucan",
+    "w-you",
+    "w-ji",
+    "w-ge",
+    "w-ren",
+    "w-canjia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-032",
+   "hant": "十二個。大家都很想認識你。",
+   "pinyin": "shí èr ge . dà jiā dōu hěn xiǎng rèn shì nǐ .",
+   "en": "Twelve. Everyone would love to meet you.",
+   "words": [
+    "w-shi2",
+    "w-er",
+    "w-ge",
+    "w-dajia",
+    "w-dou",
+    "w-hen",
+    "w-xiang",
+    "w-renshi",
+    "w-ni"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-033",
+   "hant": "我有一點緊張。讓我幫忙吧。",
+   "pinyin": "wǒ yǒu yī diǎn jǐn zhāng . ràng wǒ bāng máng ba .",
+   "en": "I'm a little nervous. Let me help.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-jinzhang",
+    "w-rang",
+    "w-bangmang",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u29-034",
+   "hant": "不用不用，你是客人。你去坐吧。",
+   "pinyin": "bù yòng bù yòng , nǐ shì kè rén . nǐ qù zuò ba .",
+   "en": "No need, no need, you're the guest. Go and sit down.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-ni",
+    "w-shi",
+    "w-keren",
+    "w-qu",
+    "w-zuo",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u29-1",
+   "title": "Barbecue on Saturday",
+   "setting": "A friend of {partner}'s calls to invite you both.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u29-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u29-024"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u29-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u29-026"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u29-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u29-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why can the learner not come on Saturday?",
+     "options": [
+      "He is ill",
+      "He has something on",
+      "He does not like barbecues"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will he bring?",
+     "options": [
+      "Meat",
+      "Fruit",
+      "Drinks"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "d-u29-2",
+   "title": "Late for the family meal",
+   "setting": "The traffic was terrible and the whole family is already there.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u29-029"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u29-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u29-031"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u29-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u29-033"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u29-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Has the meal already started?",
+     "options": [
+      "Yes, an hour ago",
+      "No, not yet",
+      "It has been cancelled"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many people are at the meal?",
+     "options": [
+      "Two",
+      "Ten",
+      "Twelve"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u29-1",
+   "title": "Should, with 應該",
+   "pattern": "應該 + verb",
+   "explanation": "應該 before a verb gives advice or asks for it: 你應該早一點出門, 我應該帶什麼？ The negative is 不應該.",
+   "examples": [
+    "s-u29-010",
+    "s-u29-011"
+   ]
+  },
+  {
+   "id": "g-u29-2",
+   "title": "Let me, with 讓",
+   "pattern": "讓 + person + verb",
+   "explanation": "讓 means to let or allow someone to do something: 讓我來 is 'let me do it' and 不讓我洗碗 is 'won't let me wash up'. 讓我來 is the phrase for reaching for the bill or the heavy bag.",
+   "examples": [
+    "s-u29-014",
+    "s-u29-015",
+    "s-u29-016"
+   ]
+  },
+  {
+   "id": "g-u29-3",
+   "title": "Telling and asking someone",
+   "pattern": "告訴 / 問 + person + thing",
+   "explanation": "The person comes straight after 告訴 and 問, with no 給 or 跟: 告訴我時間, 問她, 問你一件事.",
+   "examples": [
+    "s-u29-019",
+    "s-u29-020",
+    "s-u29-021"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "A soft no",
+   "body": "A flat refusal is rare. 我那天有事 and 改天再約 are the standard gentle ways to decline, and nobody will press you for the reason. Equally, 改天 from someone else is not always a firm plan."
+  },
+  {
+   "title": "Barbecue at the Moon Festival",
+   "body": "At the Mid-Autumn Festival in September or October, families and neighbours barbecue on the pavement outside their homes. If you are invited, bring drinks or something to grill."
+  },
+  {
+   "title": "Fighting over the bill",
+   "body": "At the end of a restaurant meal people compete to pay, and 讓我來 is the phrase to use. As the younger guest you will usually lose, so offer sincerely and then thank your host."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u29-1",
+   "title": "Taiwan readings: 可惜 and 告訴",
+   "body": "Taiwan says kě xí with a rising 惜, and gào sù with a full falling 訴. Mainland speakers say kěxī and gàosu.",
+   "examples": [
+    "w-kexi",
+    "w-gaosu"
+   ]
+  },
+  {
+   "id": "p-u29-2",
+   "title": "yuē and jué",
+   "body": "約 and 決 both have the rounded üe sound, written ue after y and j. Round the lips for ü, then open to 'eh'.",
+   "examples": [
+    "w-yue1",
+    "w-jueding",
+    "w-juede",
+    "w-yinyue"
+   ]
+  }
+ ],
+ "mission": "Invite one of {partner}'s relatives or friends to a meal in Chinese, and agree a day, a time and a place.",
+ "family_focus": [
+  "mother",
+  "father",
+  "partner"
+ ]
+}

@@ -1,0 +1,1012 @@
+{
+ "id": "u48-renting-a-home",
+ "level": "level2",
+ "order": 48,
+ "title": "Finding a place to live",
+ "goal": "I can ask about a flat, understand the rent and what it includes, say how far it is from things and talk about big numbers.",
+ "situation": "other",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-zu",
+   "hant": "租",
+   "pinyin": "zū",
+   "en": "to rent",
+   "pos": "verb",
+   "en_alt": [
+    "to hire",
+    "rent"
+   ],
+   "example": "s-u48-001"
+  },
+  {
+   "id": "w-fangdong",
+   "hant": "房東",
+   "pinyin": "fáng dōng",
+   "en": "landlord",
+   "pos": "noun",
+   "en_alt": [
+    "landlady"
+   ],
+   "hans": "房东",
+   "example": "s-u48-008"
+  },
+  {
+   "id": "w-fangzu",
+   "hant": "房租",
+   "pinyin": "fáng zū",
+   "en": "rent",
+   "pos": "noun",
+   "example": "s-u48-002"
+  },
+  {
+   "id": "w-yajin",
+   "hant": "押金",
+   "pinyin": "yā jīn",
+   "en": "deposit",
+   "pos": "noun",
+   "example": "s-u48-005"
+  },
+  {
+   "id": "w-shuidianfei",
+   "hant": "水電費",
+   "pinyin": "shuǐ diàn fèi",
+   "en": "water and electricity bills",
+   "pos": "noun",
+   "en_alt": [
+    "utilities",
+    "utility bills"
+   ],
+   "hans": "水电费",
+   "example": "s-u48-006"
+  },
+  {
+   "id": "w-heyue",
+   "hant": "合約",
+   "pinyin": "hé yuē",
+   "en": "contract",
+   "pos": "noun",
+   "en_alt": [
+    "lease",
+    "agreement"
+   ],
+   "note": "The usual Taiwan word. The mainland says 合同.",
+   "hans": "合约",
+   "example": "s-u48-008"
+  },
+  {
+   "id": "w-qian-sign",
+   "hant": "簽",
+   "pinyin": "qiān",
+   "en": "to sign",
+   "pos": "verb",
+   "hans": "签",
+   "example": "s-u48-008"
+  },
+  {
+   "id": "w-wan4",
+   "hant": "萬",
+   "pinyin": "wàn",
+   "en": "ten thousand",
+   "pos": "number",
+   "en_alt": [
+    "10,000"
+   ],
+   "hans": "万",
+   "example": "s-u48-003"
+  },
+  {
+   "id": "w-ping",
+   "hant": "坪",
+   "pinyin": "píng",
+   "en": "ping (a unit of floor area)",
+   "pos": "measure",
+   "en_alt": [
+    "ping"
+   ],
+   "note": "Homes in Taiwan are measured in 坪. One ping is about 3.3 square metres.",
+   "example": "s-u48-010"
+  },
+  {
+   "id": "w-gongyu",
+   "hant": "公寓",
+   "pinyin": "gōng yù",
+   "en": "flat, block of flats",
+   "pos": "noun",
+   "en_alt": [
+    "apartment",
+    "apartment building"
+   ],
+   "example": "s-u48-011"
+  },
+  {
+   "id": "w-taofang",
+   "hant": "套房",
+   "pinyin": "tào fáng",
+   "en": "studio with its own bathroom",
+   "pos": "noun",
+   "en_alt": [
+    "studio",
+    "studio flat",
+    "en-suite room"
+   ],
+   "example": "s-u48-010"
+  },
+  {
+   "id": "w-yushi",
+   "hant": "浴室",
+   "pinyin": "yù shì",
+   "en": "bathroom",
+   "pos": "noun",
+   "example": "s-u48-011"
+  },
+  {
+   "id": "w-yangtai",
+   "hant": "陽台",
+   "pinyin": "yáng tái",
+   "en": "balcony",
+   "pos": "noun",
+   "hans": "阳台",
+   "example": "s-u48-013"
+  },
+  {
+   "id": "w-jiaju",
+   "hant": "家具",
+   "pinyin": "jiā jù",
+   "en": "furniture",
+   "pos": "noun",
+   "example": "s-u48-012"
+  },
+  {
+   "id": "w-xiyiji",
+   "hant": "洗衣機",
+   "pinyin": "xǐ yī jī",
+   "en": "washing machine",
+   "pos": "noun",
+   "hans": "洗衣机",
+   "example": "s-u48-012"
+  },
+  {
+   "id": "w-linju",
+   "hant": "鄰居",
+   "pinyin": "lín jū",
+   "en": "neighbour",
+   "pos": "noun",
+   "en_alt": [
+    "neighbours"
+   ],
+   "hans": "邻居",
+   "example": "s-u48-019"
+  },
+  {
+   "id": "w-chao-noisy",
+   "hant": "吵",
+   "pinyin": "chǎo",
+   "en": "noisy",
+   "pos": "adj",
+   "en_alt": [
+    "loud",
+    "to make noise",
+    "to disturb"
+   ],
+   "example": "s-u48-020"
+  },
+  {
+   "id": "w-jiaotong",
+   "hant": "交通",
+   "pinyin": "jiāo tōng",
+   "en": "transport, traffic",
+   "pos": "noun",
+   "en_alt": [
+    "transport",
+    "traffic",
+    "getting around"
+   ],
+   "example": "s-u48-016"
+  },
+  {
+   "id": "w-fujin",
+   "hant": "附近",
+   "pinyin": "fù jìn",
+   "en": "nearby, the area around",
+   "pos": "noun",
+   "en_alt": [
+    "nearby",
+    "near",
+    "the neighbourhood"
+   ],
+   "example": "s-u48-017"
+  },
+  {
+   "id": "w-li",
+   "hant": "離",
+   "pinyin": "lí",
+   "en": "from (in distance)",
+   "pos": "other",
+   "en_alt": [
+    "away from",
+    "distant from"
+   ],
+   "hans": "离",
+   "example": "s-u48-014"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u48-001",
+   "hant": "我們想租房子。",
+   "pinyin": "wǒ men xiǎng zū fáng zi .",
+   "en": "We'd like to rent a place.",
+   "words": [
+    "w-women",
+    "w-xiang",
+    "w-zu",
+    "w-fangzi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We want to rent a flat."
+   ]
+  },
+  {
+   "id": "s-u48-002",
+   "hant": "房租一個月多少錢？",
+   "pinyin": "fáng zū yī ge yuè duō shǎo qián ?",
+   "en": "How much is the rent per month?",
+   "words": [
+    "w-fangzu",
+    "w-yi",
+    "w-ge",
+    "w-yue",
+    "w-duoshao",
+    "w-qian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "What's the monthly rent?"
+   ]
+  },
+  {
+   "id": "s-u48-003",
+   "hant": "房租一個月兩萬塊。",
+   "pinyin": "fáng zū yī ge yuè liǎng wàn kuài .",
+   "en": "The rent is twenty thousand dollars a month.",
+   "words": [
+    "w-fangzu",
+    "w-yi",
+    "w-ge",
+    "w-yue",
+    "w-liang",
+    "w-wan4",
+    "w-kuai4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-004",
+   "hant": "一萬五太貴了，可以便宜一點嗎？",
+   "pinyin": "yī wàn wǔ tài guì le , kě yǐ pián yí yī diǎn ma ?",
+   "en": "Fifteen thousand is too expensive. Could it be a little cheaper?",
+   "words": [
+    "w-yi",
+    "w-wan4",
+    "w-wu",
+    "w-tai",
+    "w-gui",
+    "w-le",
+    "w-keyi",
+    "w-pianyi",
+    "w-yidian",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-005",
+   "hant": "押金是兩個月的房租。",
+   "pinyin": "yā jīn shì liǎng ge yuè de fáng zū .",
+   "en": "The deposit is two months' rent.",
+   "words": [
+    "w-yajin",
+    "w-shi",
+    "w-liang",
+    "w-ge",
+    "w-yue",
+    "w-de",
+    "w-fangzu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-006",
+   "hant": "房租包水電費嗎？",
+   "pinyin": "fáng zū bāo shuǐ diàn fèi ma ?",
+   "en": "Does the rent include water and electricity?",
+   "words": [
+    "w-fangzu",
+    "w-bao1",
+    "w-shuidianfei",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are utilities included in the rent?"
+   ]
+  },
+  {
+   "id": "s-u48-007",
+   "hant": "房租不包水電費。",
+   "pinyin": "fáng zū bù bāo shuǐ diàn fèi .",
+   "en": "The rent doesn't include water and electricity.",
+   "words": [
+    "w-fangzu",
+    "w-bu",
+    "w-bao1",
+    "w-shuidianfei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Utilities are not included."
+   ]
+  },
+  {
+   "id": "s-u48-008",
+   "hant": "我們明天跟房東簽合約。",
+   "pinyin": "wǒ men míng tiān gēn fáng dōng qiān hé yuē .",
+   "en": "We're signing the contract with the landlord tomorrow.",
+   "words": [
+    "w-women",
+    "w-mingtian",
+    "w-gen",
+    "w-fangdong",
+    "w-qian-sign",
+    "w-heyue"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-009",
+   "hant": "房東人很好。",
+   "pinyin": "fáng dōng rén hěn hǎo .",
+   "en": "The landlord is a really nice person.",
+   "words": [
+    "w-fangdong",
+    "w-ren",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-010",
+   "hant": "這間套房有幾坪？",
+   "pinyin": "zhè jiān tào fáng yǒu jǐ píng ?",
+   "en": "How many ping is this studio?",
+   "words": [
+    "w-zhe",
+    "w-jian1",
+    "w-taofang",
+    "w-you",
+    "w-ji",
+    "w-ping"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "How big is this studio?"
+   ]
+  },
+  {
+   "id": "s-u48-011",
+   "hant": "這間公寓有兩間房間跟一間浴室。",
+   "pinyin": "zhè jiān gōng yù yǒu liǎng jiān fáng jiān gēn yī jiān yù shì .",
+   "en": "This flat has two bedrooms and one bathroom.",
+   "words": [
+    "w-zhe",
+    "w-jian1",
+    "w-gongyu",
+    "w-you",
+    "w-liang",
+    "w-fangjian",
+    "w-gen",
+    "w-yi",
+    "w-yushi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-012",
+   "hant": "有家具跟洗衣機嗎？",
+   "pinyin": "yǒu jiā jù gēn xǐ yī jī ma ?",
+   "en": "Does it come with furniture and a washing machine?",
+   "words": [
+    "w-you",
+    "w-jiaju",
+    "w-gen",
+    "w-xiyiji",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is there furniture and a washer?"
+   ]
+  },
+  {
+   "id": "s-u48-013",
+   "hant": "我想要有陽台的房子。",
+   "pinyin": "wǒ xiǎng yào yǒu yáng tái de fáng zi .",
+   "en": "I'd like a place with a balcony.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-yao",
+    "w-you",
+    "w-yangtai",
+    "w-de",
+    "w-fangzi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-014",
+   "hant": "這裡離捷運站很近。",
+   "pinyin": "zhè lǐ lí jié yùn zhàn hěn jìn .",
+   "en": "It's very close to the metro station here.",
+   "words": [
+    "w-zheli",
+    "w-li",
+    "w-jieyun",
+    "w-zhan",
+    "w-hen",
+    "w-jin"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This place is near the MRT station."
+   ]
+  },
+  {
+   "id": "s-u48-015",
+   "hant": "我家離公司很遠。",
+   "pinyin": "wǒ jiā lí gōng sī hěn yuǎn .",
+   "en": "My home is a long way from the office.",
+   "words": [
+    "w-wo",
+    "w-jia",
+    "w-li",
+    "w-gongsi",
+    "w-hen",
+    "w-yuan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I live far from work."
+   ]
+  },
+  {
+   "id": "s-u48-016",
+   "hant": "這裡交通很方便。",
+   "pinyin": "zhè lǐ jiāo tōng hěn fāng biàn .",
+   "en": "Transport is very convenient here.",
+   "words": [
+    "w-zheli",
+    "w-jiaotong",
+    "w-hen",
+    "w-fangbian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's easy to get around from here."
+   ]
+  },
+  {
+   "id": "s-u48-017",
+   "hant": "附近有便利商店嗎？",
+   "pinyin": "fù jìn yǒu biàn lì shāng diàn ma ?",
+   "en": "Is there a convenience store nearby?",
+   "words": [
+    "w-fujin",
+    "w-you",
+    "w-bianlishangdian",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-018",
+   "hant": "我家附近有一個夜市。",
+   "pinyin": "wǒ jiā fù jìn yǒu yī ge yè shì .",
+   "en": "There's a night market near my home.",
+   "words": [
+    "w-wo",
+    "w-jia",
+    "w-fujin",
+    "w-you",
+    "w-yi",
+    "w-ge",
+    "w-yeshi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-019",
+   "hant": "鄰居很親切。",
+   "pinyin": "lín jū hěn qīn qiè .",
+   "en": "The neighbours are very friendly.",
+   "words": [
+    "w-linju",
+    "w-hen",
+    "w-qinqie"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-020",
+   "hant": "樓上的鄰居很吵。",
+   "pinyin": "lóu shàng de lín jū hěn chǎo .",
+   "en": "The neighbours upstairs are very noisy.",
+   "words": [
+    "w-loushang",
+    "w-de",
+    "w-linju",
+    "w-hen",
+    "w-chao-noisy"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-021",
+   "hant": "這間公寓有兩間房間，差不多二十坪。",
+   "pinyin": "zhè jiān gōng yù yǒu liǎng jiān fáng jiān , chà bù duō èr shí píng .",
+   "en": "This flat has two bedrooms and is about twenty ping.",
+   "words": [
+    "w-zhe",
+    "w-jian1",
+    "w-gongyu",
+    "w-you",
+    "w-liang",
+    "w-fangjian",
+    "w-chabuduo",
+    "w-er",
+    "w-shi2",
+    "w-ping"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-022",
+   "hant": "看起來不錯。房租一個月多少錢？",
+   "pinyin": "kàn qǐ lái bù cuò . fáng zū yī ge yuè duō shǎo qián ?",
+   "en": "It looks pretty good. How much is the rent per month?",
+   "words": [
+    "w-kan",
+    "w-qilai",
+    "w-bucuo",
+    "w-fangzu",
+    "w-yi",
+    "w-ge",
+    "w-yue",
+    "w-duoshao",
+    "w-qian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-023",
+   "hant": "兩萬五，不包水電費。押金是兩個月的房租。",
+   "pinyin": "liǎng wàn wǔ , bù bāo shuǐ diàn fèi . yā jīn shì liǎng ge yuè de fáng zū .",
+   "en": "Twenty-five thousand, not including water and electricity. The deposit is two months' rent.",
+   "words": [
+    "w-liang",
+    "w-wan4",
+    "w-wu",
+    "w-bu",
+    "w-bao1",
+    "w-shuidianfei",
+    "w-yajin",
+    "w-shi",
+    "w-ge",
+    "w-yue",
+    "w-de",
+    "w-fangzu"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-024",
+   "hant": "都有。這裡離捷運站很近，走五分鐘就到了。",
+   "pinyin": "dōu yǒu . zhè lǐ lí jié yùn zhàn hěn jìn , zǒu wǔ fēn zhōng jiù dào le .",
+   "en": "It has both. It's very close to the metro station here, just five minutes on foot.",
+   "words": [
+    "w-dou",
+    "w-you",
+    "w-zheli",
+    "w-li",
+    "w-jieyun",
+    "w-zhan",
+    "w-hen",
+    "w-jin",
+    "w-zou",
+    "w-wu",
+    "w-fenzhong",
+    "w-jiu4",
+    "w-dao",
+    "w-le"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-025",
+   "hant": "附近會不會很吵？",
+   "pinyin": "fù jìn huì bù huì hěn chǎo ?",
+   "en": "Is it noisy round here?",
+   "words": [
+    "w-fujin",
+    "w-hui",
+    "w-bu",
+    "w-hen",
+    "w-chao-noisy"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-026",
+   "hant": "不會，晚上很安靜。",
+   "pinyin": "bù huì , wǎn shàng hěn ān jìng .",
+   "en": "No, it's very quiet at night.",
+   "words": [
+    "w-bu",
+    "w-hui",
+    "w-wanshang",
+    "w-hen",
+    "w-anjing"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-027",
+   "hant": "好，我們考慮一下。",
+   "pinyin": "hǎo , wǒ men kǎo lǜ yī xià .",
+   "en": "OK, we'll think it over.",
+   "words": [
+    "w-hao",
+    "w-women",
+    "w-kaolv",
+    "w-yixia"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-028",
+   "hant": "你們找到房子了嗎？",
+   "pinyin": "nǐ men zhǎo dào fáng zi le ma ?",
+   "en": "Have you found a place?",
+   "words": [
+    "w-nimen",
+    "w-zhaodao",
+    "w-fangzi",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-029",
+   "hant": "找到了。在捷運站附近，房租一個月兩萬五。",
+   "pinyin": "zhǎo dào le . zài jié yùn zhàn fù jìn , fáng zū yī ge yuè liǎng wàn wǔ .",
+   "en": "We have. It's near a metro station, and the rent is twenty-five thousand a month.",
+   "words": [
+    "w-zhaodao",
+    "w-le",
+    "w-zai4",
+    "w-jieyun",
+    "w-zhan",
+    "w-fujin",
+    "w-fangzu",
+    "w-yi",
+    "w-ge",
+    "w-yue",
+    "w-liang",
+    "w-wan4",
+    "w-wu"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-030",
+   "hant": "不便宜喔。離我們家遠不遠？",
+   "pinyin": "bù pián yí o . lí wǒ men jiā yuǎn bù yuǎn ?",
+   "en": "That's not cheap. Is it far from our home?",
+   "words": [
+    "w-bu",
+    "w-pianyi",
+    "w-o",
+    "w-li",
+    "w-women",
+    "w-jia",
+    "w-yuan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-031",
+   "hant": "不遠，坐捷運二十分鐘。",
+   "pinyin": "bù yuǎn , zuò jié yùn èr shí fēn zhōng .",
+   "en": "Not far, twenty minutes by metro.",
+   "words": [
+    "w-bu",
+    "w-yuan",
+    "w-zuo",
+    "w-jieyun",
+    "w-er",
+    "w-shi2",
+    "w-fenzhong"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-032",
+   "hant": "簽合約以前，我跟你們去看一下。",
+   "pinyin": "qiān hé yuē yǐ qián , wǒ gēn nǐ men qù kàn yī xià .",
+   "en": "Before you sign the contract, I'll go and have a look with you.",
+   "words": [
+    "w-qian-sign",
+    "w-heyue",
+    "w-yiqian",
+    "w-wo",
+    "w-gen",
+    "w-nimen",
+    "w-qu",
+    "w-kan",
+    "w-yixia"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u48-033",
+   "hant": "太好了，謝謝伯父！",
+   "pinyin": "tài hǎo le , xiè xie bó fù !",
+   "en": "Wonderful, thank you, Uncle!",
+   "words": [
+    "w-tai",
+    "w-hao",
+    "w-le",
+    "w-xiexie",
+    "w-bofu"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u48-1",
+   "title": "Viewing a flat",
+   "setting": "A landlord shows you and {partner} round a flat in Taipei.",
+   "lines": [
+    {
+     "speaker": "Landlord",
+     "sentence": "s-u48-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u48-022"
+    },
+    {
+     "speaker": "Landlord",
+     "sentence": "s-u48-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u48-012"
+    },
+    {
+     "speaker": "Landlord",
+     "sentence": "s-u48-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u48-025"
+    },
+    {
+     "speaker": "Landlord",
+     "sentence": "s-u48-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u48-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much is the rent?",
+     "options": [
+      "15,000 a month",
+      "20,000 a month",
+      "25,000 a month"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How far is the metro station?",
+     "options": [
+      "Five minutes on foot",
+      "Twenty minutes on foot",
+      "A bus ride away"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u48-2",
+   "title": "Her father's inspection",
+   "setting": "{partner}'s father has heard that you found a flat.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u48-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u48-029"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u48-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u48-031"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u48-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u48-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long does it take to reach her parents' home?",
+     "options": [
+      "Five minutes",
+      "Twenty minutes by metro",
+      "An hour by bus"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does her father want to do before they sign?",
+     "options": [
+      "Pay the deposit",
+      "Meet the neighbours",
+      "See the flat himself"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u48-1",
+   "title": "Tens of thousands",
+   "pattern": "number + 萬",
+   "explanation": "Chinese counts large numbers in units of ten thousand. 一萬 is 10,000, 兩萬 is 20,000 and 十萬 is 100,000. In prices the next digit can follow on its own: 兩萬五 is 25,000 and 一萬五 is 15,000.",
+   "examples": [
+    "s-u48-003",
+    "s-u48-004"
+   ]
+  },
+  {
+   "id": "g-u48-2",
+   "title": "What is included, with 包",
+   "pattern": "包 / 不包 + thing",
+   "explanation": "包 means 'to include' when talking about prices: 房租包水電費嗎？ The short answers are 有包 and 不包.",
+   "examples": [
+    "s-u48-006",
+    "s-u48-007"
+   ]
+  },
+  {
+   "id": "g-u48-3",
+   "title": "Distance with 離",
+   "pattern": "A + 離 + B + 很近 / 很遠",
+   "explanation": "離 measures the gap between two places: 這裡離捷運站很近. Do not use 從 for this. To ask, say 離 … 遠不遠？",
+   "examples": [
+    "s-u48-014",
+    "s-u48-015",
+    "s-u48-030"
+   ]
+  },
+  {
+   "id": "g-u48-4",
+   "title": "Nearby",
+   "pattern": "(place) + 附近 + 有 + thing",
+   "explanation": "附近 can stand alone or follow a place: 附近有便利商店嗎？, 我家附近有一個夜市. It is also how you describe a location: 在捷運站附近.",
+   "examples": [
+    "s-u48-017",
+    "s-u48-018"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Ping",
+   "body": "Floor area is given in 坪, a unit from the Japanese period, about the size of two tatami mats. A studio is often under ten ping and a family flat twenty-five to thirty-five. Quoted sizes usually include a share of the stairwell and lobby."
+  },
+  {
+   "title": "How renting works",
+   "body": "Most landlords are private individuals. Two months' deposit is standard, flats usually come furnished, and water, electricity and the building management fee are often extra. A 套房 has its own bathroom. A cheaper 雅房 shares one."
+  },
+  {
+   "title": "Parents and housing",
+   "body": "Parents often help choose, inspect and sometimes pay towards a home, and they care a great deal about how far it is from them. Inviting her father to see the flat before you sign is both polite and wise."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u48-1",
+   "title": "z and zh: 租 and 住",
+   "body": "租 zū starts with z, a 'ds' with the tongue tip forward. 住 zhù curls the tongue back. Renting, 租, and living, 住, often appear in the same sentence.",
+   "examples": [
+    "w-zu",
+    "w-fangzu",
+    "w-zhu"
+   ]
+  },
+  {
+   "id": "p-u48-2",
+   "title": "n and l",
+   "body": "鄰居 lín jū and 離 lí start with l. 你 and 年 start with n. Some speakers in Taiwan blur the two, so listen for the word as a whole.",
+   "examples": [
+    "w-linju",
+    "w-li",
+    "w-nian"
+   ]
+  }
+ ],
+ "mission": "Look at three rental listings online with {partner} and say the rent, the size and what is nearby for each one in Chinese.",
+ "family_focus": [
+  "father",
+  "partner"
+ ]
+}

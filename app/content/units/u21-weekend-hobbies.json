@@ -1,0 +1,991 @@
+{
+ "id": "u21-weekend-hobbies",
+ "level": "level1",
+ "order": 21,
+ "title": "Weekends and hobbies",
+ "goal": "I can talk about what I do in my free time and make or accept a plan for the weekend.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-yundong",
+   "hant": "運動",
+   "pinyin": "yùn dòng",
+   "en": "exercise, sport",
+   "pos": "noun",
+   "en_alt": [
+    "to exercise",
+    "sport",
+    "sports",
+    "to work out"
+   ],
+   "hans": "运动",
+   "example": "s-u21-003"
+  },
+  {
+   "id": "w-paobu",
+   "hant": "跑步",
+   "pinyin": "pǎo bù",
+   "en": "to go running",
+   "pos": "verb",
+   "en_alt": [
+    "to run",
+    "to jog",
+    "running"
+   ],
+   "example": "s-u21-004"
+  },
+  {
+   "id": "w-youyong",
+   "hant": "游泳",
+   "pinyin": "yóu yǒng",
+   "en": "to swim",
+   "pos": "verb",
+   "en_alt": [
+    "swimming"
+   ],
+   "example": "s-u21-004"
+  },
+  {
+   "id": "w-pashan",
+   "hant": "爬山",
+   "pinyin": "pá shān",
+   "en": "to go hiking",
+   "pos": "verb",
+   "en_alt": [
+    "to hike",
+    "to climb a mountain",
+    "hiking"
+   ],
+   "example": "s-u21-002"
+  },
+  {
+   "id": "w-daqiu",
+   "hant": "打球",
+   "pinyin": "dǎ qiú",
+   "en": "to play ball games",
+   "pos": "verb",
+   "en_alt": [
+    "to play ball",
+    "to play sports"
+   ],
+   "example": "s-u21-018"
+  },
+  {
+   "id": "w-changge",
+   "hant": "唱歌",
+   "pinyin": "chàng gē",
+   "en": "to sing",
+   "pos": "verb",
+   "en_alt": [
+    "to sing songs",
+    "to do karaoke"
+   ],
+   "example": "s-u21-010"
+  },
+  {
+   "id": "w-guangjie",
+   "hant": "逛街",
+   "pinyin": "guàng jiē",
+   "en": "to go window shopping",
+   "pos": "verb",
+   "en_alt": [
+    "to go shopping",
+    "to stroll around the shops"
+   ],
+   "example": "s-u21-015"
+  },
+  {
+   "id": "w-shuijiao44",
+   "hant": "睡覺",
+   "pinyin": "shuì jiào",
+   "en": "to sleep",
+   "pos": "verb",
+   "en_alt": [
+    "to go to bed"
+   ],
+   "hans": "睡觉",
+   "example": "s-u21-014"
+  },
+  {
+   "id": "w-xiuxi",
+   "hant": "休息",
+   "pinyin": "xiū xí",
+   "en": "to rest",
+   "pos": "verb",
+   "en_alt": [
+    "to take a break",
+    "rest"
+   ],
+   "note": "Taiwan says xiū xí with a rising second syllable.",
+   "example": "s-u21-013"
+  },
+  {
+   "id": "w-chuqu",
+   "hant": "出去",
+   "pinyin": "chū qù",
+   "en": "to go out",
+   "pos": "verb",
+   "example": "s-u21-012"
+  },
+  {
+   "id": "w-fangjia",
+   "hant": "放假",
+   "pinyin": "fàng jià",
+   "en": "to have time off",
+   "pos": "verb",
+   "en_alt": [
+    "to be on holiday",
+    "to have a day off"
+   ],
+   "example": "s-u21-012"
+  },
+  {
+   "id": "w-dasuan",
+   "hant": "打算",
+   "pinyin": "dǎ suàn",
+   "en": "to plan to",
+   "pos": "verb",
+   "en_alt": [
+    "to intend to",
+    "plan"
+   ],
+   "example": "s-u21-001"
+  },
+  {
+   "id": "w-pingchang",
+   "hant": "平常",
+   "pinyin": "píng cháng",
+   "en": "usually, normally",
+   "pos": "adv",
+   "en_alt": [
+    "usually",
+    "normally",
+    "ordinarily"
+   ],
+   "example": "s-u21-003"
+  },
+  {
+   "id": "w-xingqu",
+   "hant": "興趣",
+   "pinyin": "xìng qù",
+   "en": "hobby, interest",
+   "pos": "noun",
+   "en_alt": [
+    "interest",
+    "hobby"
+   ],
+   "hans": "兴趣",
+   "example": "s-u21-006"
+  },
+  {
+   "id": "w-shu",
+   "hant": "書",
+   "pinyin": "shū",
+   "en": "book",
+   "pos": "noun",
+   "hans": "书",
+   "example": "s-u21-007"
+  },
+  {
+   "id": "w-jianshenfang",
+   "hant": "健身房",
+   "pinyin": "jiàn shēn fáng",
+   "en": "gym",
+   "pos": "noun",
+   "example": "s-u21-005"
+  },
+  {
+   "id": "w-shan",
+   "hant": "山",
+   "pinyin": "shān",
+   "en": "mountain",
+   "pos": "noun",
+   "en_alt": [
+    "hill"
+   ],
+   "example": "s-u21-017"
+  },
+  {
+   "id": "w-haibian",
+   "hant": "海邊",
+   "pinyin": "hǎi biān",
+   "en": "seaside, beach",
+   "pos": "noun",
+   "en_alt": [
+    "beach",
+    "seaside",
+    "coast"
+   ],
+   "hans": "海边",
+   "example": "s-u21-016"
+  },
+  {
+   "id": "w-jiankang",
+   "hant": "健康",
+   "pinyin": "jiàn kāng",
+   "en": "healthy, health",
+   "pos": "adj",
+   "en_alt": [
+    "healthy",
+    "health"
+   ],
+   "example": "s-u21-031"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u21-001",
+   "hant": "你週末打算做什麼？",
+   "pinyin": "nǐ zhōu mò dǎ suàn zuò shén me ?",
+   "en": "What are you planning to do at the weekend?",
+   "words": [
+    "w-ni",
+    "w-zhoumo",
+    "w-dasuan",
+    "w-zuo4",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you plan to do this weekend?"
+   ]
+  },
+  {
+   "id": "s-u21-002",
+   "hant": "我打算跟朋友去爬山。",
+   "pinyin": "wǒ dǎ suàn gēn péng yǒu qù pá shān .",
+   "en": "I'm planning to go hiking with friends.",
+   "words": [
+    "w-wo",
+    "w-dasuan",
+    "w-gen",
+    "w-pengyou",
+    "w-qu",
+    "w-pashan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I plan to go hiking with a friend."
+   ]
+  },
+  {
+   "id": "s-u21-003",
+   "hant": "你平常喜歡做什麼運動？",
+   "pinyin": "nǐ píng cháng xǐ huān zuò shén me yùn dòng ?",
+   "en": "What exercise do you usually like doing?",
+   "words": [
+    "w-ni",
+    "w-pingchang",
+    "w-xihuan",
+    "w-zuo4",
+    "w-shenme",
+    "w-yundong"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "What sports do you normally like?"
+   ]
+  },
+  {
+   "id": "s-u21-004",
+   "hant": "我喜歡跑步跟游泳。",
+   "pinyin": "wǒ xǐ huān pǎo bù gēn yóu yǒng .",
+   "en": "I like running and swimming.",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-paobu",
+    "w-gen",
+    "w-youyong"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-005",
+   "hant": "我每天早上去健身房運動。",
+   "pinyin": "wǒ měi tiān zǎo shàng qù jiàn shēn fáng yùn dòng .",
+   "en": "I go to the gym to exercise every morning.",
+   "words": [
+    "w-wo",
+    "w-mei",
+    "w-tian",
+    "w-zaoshang",
+    "w-qu",
+    "w-jianshenfang",
+    "w-yundong"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Every morning I work out at the gym."
+   ]
+  },
+  {
+   "id": "s-u21-006",
+   "hant": "你有什麼興趣？",
+   "pinyin": "nǐ yǒu shén me xìng qù ?",
+   "en": "What are your hobbies?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-xingqu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What hobbies do you have?",
+    "What are you interested in?"
+   ]
+  },
+  {
+   "id": "s-u21-007",
+   "hant": "我的興趣是看書跟聽音樂。",
+   "pinyin": "wǒ de xìng qù shì kàn shū gēn tīng yīn yuè .",
+   "en": "My hobbies are reading and listening to music.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-xingqu",
+    "w-shi",
+    "w-kan",
+    "w-shu",
+    "w-gen",
+    "w-ting",
+    "w-yinyue"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-008",
+   "hant": "我對中文很有興趣。",
+   "pinyin": "wǒ duì zhōng wén hěn yǒu xìng qù .",
+   "en": "I'm very interested in Chinese.",
+   "words": [
+    "w-wo",
+    "w-dui",
+    "w-zhongwen",
+    "w-hen",
+    "w-you",
+    "w-xingqu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have a strong interest in Chinese."
+   ]
+  },
+  {
+   "id": "s-u21-009",
+   "hant": "你會不會游泳？",
+   "pinyin": "nǐ huì bù huì yóu yǒng ?",
+   "en": "Can you swim?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-bu",
+    "w-youyong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you know how to swim?"
+   ],
+   "hant_alt": [
+    "你會游泳嗎？"
+   ]
+  },
+  {
+   "id": "s-u21-010",
+   "hant": "我不太會唱歌。",
+   "pinyin": "wǒ bù tài huì chàng gē .",
+   "en": "I'm not very good at singing.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-tai",
+    "w-hui",
+    "w-changge"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I can't really sing.",
+    "I don't sing very well."
+   ]
+  },
+  {
+   "id": "s-u21-011",
+   "hant": "我們去唱歌吧！",
+   "pinyin": "wǒ men qù chàng gē ba !",
+   "en": "Let's go and sing!",
+   "words": [
+    "w-women",
+    "w-qu",
+    "w-changge",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's go to karaoke!"
+   ]
+  },
+  {
+   "id": "s-u21-012",
+   "hant": "放假的時候，我喜歡出去玩。",
+   "pinyin": "fàng jià de shí hòu , wǒ xǐ huān chū qù wán .",
+   "en": "When I have time off, I like going out and having fun.",
+   "words": [
+    "w-fangjia",
+    "w-de",
+    "w-shihou",
+    "w-wo",
+    "w-xihuan",
+    "w-chuqu",
+    "w-wan2"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "On my days off I like to go out."
+   ]
+  },
+  {
+   "id": "s-u21-013",
+   "hant": "我週末想在家休息。",
+   "pinyin": "wǒ zhōu mò xiǎng zài jiā xiū xí .",
+   "en": "I'd like to rest at home at the weekend.",
+   "words": [
+    "w-wo",
+    "w-zhoumo",
+    "w-xiang",
+    "w-zai4",
+    "w-jia",
+    "w-xiuxi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This weekend I want to stay home and rest."
+   ]
+  },
+  {
+   "id": "s-u21-014",
+   "hant": "我很累，想睡覺。",
+   "pinyin": "wǒ hěn lèi , xiǎng shuì jiào .",
+   "en": "I'm tired and want to sleep.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-lei",
+    "w-xiang",
+    "w-shuijiao44"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm very tired. I want to go to bed."
+   ]
+  },
+  {
+   "id": "s-u21-015",
+   "hant": "她喜歡逛街，我喜歡看電影。",
+   "pinyin": "tā xǐ huān guàng jiē , wǒ xǐ huān kàn diàn yǐng .",
+   "en": "She likes window shopping and I like watching films.",
+   "words": [
+    "w-ta-she",
+    "w-xihuan",
+    "w-guangjie",
+    "w-wo",
+    "w-kan",
+    "w-dianying"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "She likes shopping, I like movies."
+   ]
+  },
+  {
+   "id": "s-u21-016",
+   "hant": "我們常常去海邊。",
+   "pinyin": "wǒ men cháng cháng qù hǎi biān .",
+   "en": "We often go to the seaside.",
+   "words": [
+    "w-women",
+    "w-changchang",
+    "w-qu",
+    "w-haibian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We go to the beach a lot."
+   ]
+  },
+  {
+   "id": "s-u21-017",
+   "hant": "台灣有很多山。",
+   "pinyin": "tái wān yǒu hěn duō shān .",
+   "en": "Taiwan has a lot of mountains.",
+   "words": [
+    "w-taiwan",
+    "w-you",
+    "w-hen",
+    "w-duo",
+    "w-shan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "There are many mountains in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u21-018",
+   "hant": "我以前常常打球，現在太忙了。",
+   "pinyin": "wǒ yǐ qián cháng cháng dǎ qiú , xiàn zài tài máng le .",
+   "en": "I used to play ball games a lot, but now I'm too busy.",
+   "words": [
+    "w-wo",
+    "w-yiqian",
+    "w-changchang",
+    "w-daqiu",
+    "w-xianzai",
+    "w-tai",
+    "w-mang",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I often played sports before. Now I'm too busy."
+   ]
+  },
+  {
+   "id": "s-u21-019",
+   "hant": "你要不要一起去？",
+   "pinyin": "nǐ yào bù yào yī qǐ qù ?",
+   "en": "Do you want to come along?",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-bu",
+    "w-yiqi",
+    "w-qu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Would you like to go together?",
+    "Do you want to go with us?"
+   ]
+  },
+  {
+   "id": "s-u21-020",
+   "hant": "這是誰的書？",
+   "pinyin": "zhè shì shéi de shū ?",
+   "en": "Whose book is this?",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-shei",
+    "w-de",
+    "w-shu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-021",
+   "hant": "我喜歡跑步跟游泳。你呢？",
+   "pinyin": "wǒ xǐ huān pǎo bù gēn yóu yǒng . nǐ ne ?",
+   "en": "I like running and swimming. And you?",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-paobu",
+    "w-gen",
+    "w-youyong",
+    "w-ni",
+    "w-ne"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-022",
+   "hant": "我喜歡爬山。我們週末打算去爬山，你要不要一起去？",
+   "pinyin": "wǒ xǐ huān pá shān . wǒ men zhōu mò dǎ suàn qù pá shān , nǐ yào bù yào yī qǐ qù ?",
+   "en": "I like hiking. We're planning to go hiking at the weekend. Do you want to come along?",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-pashan",
+    "w-women",
+    "w-zhoumo",
+    "w-dasuan",
+    "w-qu",
+    "w-ni",
+    "w-yao",
+    "w-bu",
+    "w-yiqi"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-023",
+   "hant": "好！我很想去。幾點？",
+   "pinyin": "hǎo ! wǒ hěn xiǎng qù . jǐ diǎn ?",
+   "en": "Sure! I'd love to go. What time?",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-hen",
+    "w-xiang",
+    "w-qu",
+    "w-ji",
+    "w-dian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "OK! I really want to go. What time?"
+   ]
+  },
+  {
+   "id": "s-u21-024",
+   "hant": "星期六早上五點半見。",
+   "pinyin": "xīng qí liù zǎo shàng wǔ diǎn bàn jiàn .",
+   "en": "See you at half past five on Saturday morning.",
+   "words": [
+    "w-xingqi",
+    "w-liu",
+    "w-zaoshang",
+    "w-wu",
+    "w-dian",
+    "w-ban",
+    "w-jian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-025",
+   "hant": "五點半？我想睡覺！",
+   "pinyin": "wǔ diǎn bàn ? wǒ xiǎng shuì jiào !",
+   "en": "Half past five? I want to sleep!",
+   "words": [
+    "w-wu",
+    "w-dian",
+    "w-ban",
+    "w-wo",
+    "w-xiang",
+    "w-shuijiao44"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-026",
+   "hant": "放假你打算做什麼？",
+   "pinyin": "fàng jià nǐ dǎ suàn zuò shén me ?",
+   "en": "What are you planning to do on your day off?",
+   "words": [
+    "w-fangjia",
+    "w-ni",
+    "w-dasuan",
+    "w-zuo4",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-027",
+   "hant": "我想在家休息。",
+   "pinyin": "wǒ xiǎng zài jiā xiū xí .",
+   "en": "I'd like to rest at home.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-zai4",
+    "w-jia",
+    "w-xiuxi"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-028",
+   "hant": "我們要去唱歌，你要不要一起去？",
+   "pinyin": "wǒ men yào qù chàng gē , nǐ yào bù yào yī qǐ qù ?",
+   "en": "We're going to sing. Do you want to come along?",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-qu",
+    "w-changge",
+    "w-ni",
+    "w-bu",
+    "w-yiqi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u21-029",
+   "hant": "沒關係！大家都不太會。",
+   "pinyin": "méi guān xi ! dà jiā dōu bù tài huì .",
+   "en": "It doesn't matter! None of us are very good.",
+   "words": [
+    "w-meiguanxi",
+    "w-dajia",
+    "w-dou",
+    "w-bu",
+    "w-tai",
+    "w-hui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Never mind! Nobody is really good at it."
+   ]
+  },
+  {
+   "id": "s-u21-030",
+   "hant": "好，我去！",
+   "pinyin": "hǎo , wǒ qù !",
+   "en": "OK, I'll go!",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-qu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "All right, I'm coming!"
+   ]
+  },
+  {
+   "id": "s-u21-031",
+   "hant": "我想要健康一點，所以每天運動。",
+   "pinyin": "wǒ xiǎng yào jiàn kāng yī diǎn , suǒ yǐ měi tiān yùn dòng .",
+   "en": "I want to be a bit healthier, so I exercise every day.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-yao",
+    "w-jiankang",
+    "w-yidian",
+    "w-suoyi",
+    "w-mei",
+    "w-tian",
+    "w-yundong"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I'd like to be healthier, so I work out daily."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u21-1",
+   "title": "An early start",
+   "setting": "Her brother is making weekend plans.",
+   "lines": [
+    {
+     "speaker": "Brother",
+     "sentence": "s-u21-003"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u21-021"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u21-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u21-023"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u21-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u21-025"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does her brother like doing?",
+     "options": [
+      "Swimming",
+      "Hiking",
+      "Running"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What time are they meeting?",
+     "options": [
+      "5:30 on Saturday morning",
+      "6:30 on Saturday morning",
+      "5:30 on Sunday morning"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "older_brother",
+    "younger_brother"
+   ]
+  },
+  {
+   "id": "d-u21-2",
+   "title": "Karaoke night",
+   "setting": "A friend calls on a holiday.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u21-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u21-027"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u21-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u21-010"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u21-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u21-030"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the learner first plan to do?",
+     "options": [
+      "Go hiking",
+      "Rest at home",
+      "Go shopping"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does he hesitate?",
+     "options": [
+      "He is busy",
+      "He cannot sing well",
+      "He has no money"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u21-1",
+   "title": "Plans with 打算",
+   "pattern": "打算 + verb",
+   "explanation": "打算 before a verb says what you intend to do. It is a little more definite than 想 and less fixed than 要.",
+   "examples": [
+    "s-u21-001",
+    "s-u21-002"
+   ]
+  },
+  {
+   "id": "g-u21-2",
+   "title": "Interested in something",
+   "pattern": "對 + topic + (很) 有興趣",
+   "explanation": "The thing you are interested in comes first, after 對, and 有興趣 comes last. The negative is 對 … 沒有興趣.",
+   "examples": [
+    "s-u21-008"
+   ]
+  },
+  {
+   "id": "g-u21-3",
+   "title": "Yes-or-not questions",
+   "pattern": "verb + 不 + verb",
+   "explanation": "Repeating the verb with 不 in the middle makes a yes/no question without 嗎: 要不要, 會不會, 是不是, 好不好. With 有 the form is 有沒有. It is very common in speech.",
+   "examples": [
+    "s-u21-009",
+    "s-u21-019"
+   ]
+  },
+  {
+   "id": "g-u21-4",
+   "title": "Not very, with 不太",
+   "pattern": "不太 + verb or adjective",
+   "explanation": "不太 softens a negative: 不太會 is 'not very good at' and 不太好 is 'not so good'. It is the polite way to say no about your own abilities.",
+   "examples": [
+    "s-u21-010"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "KTV",
+   "body": "Karaoke in a private room, called KTV, is a standard night out for friends, colleagues and families of all ages. Nobody minds how you sing. Learning one Mandarin song is a superb party trick."
+  },
+  {
+   "title": "Hiking",
+   "body": "Two thirds of Taiwan is mountains, and hiking is close to a national hobby. Early starts are normal, and older relatives are often the fittest people on the trail."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u21-1",
+   "title": "Taiwan reading: 休息",
+   "body": "休息 is xiū xí in Taiwan, with a rising second syllable. Mainland speakers say xiūxi.",
+   "examples": [
+    "w-xiuxi",
+    "w-xingqu",
+    "w-yundong"
+   ]
+  },
+  {
+   "id": "p-u21-2",
+   "title": "Two fourth tones",
+   "body": "運動, 睡覺 and 放假 are two falling tones in a row. Let each one fall fully. The first usually starts higher and the second a little lower.",
+   "examples": [
+    "w-yundong",
+    "w-shuijiao44",
+    "w-fangjia"
+   ]
+  }
+ ],
+ "mission": "Ask {partner} in Chinese what each person in her family likes doing at weekends.",
+ "family_focus": [
+  "older_brother",
+  "younger_brother",
+  "older_sister",
+  "younger_sister",
+  "cousin"
+ ]
+}

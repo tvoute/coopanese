@@ -1,0 +1,1071 @@
+{
+ "id": "u32-opinions-plans",
+ "level": "level1",
+ "order": 32,
+ "title": "Opinions and future plans",
+ "goal": "I can talk about plans for the future, give an opinion, agree or disagree politely and say what happens if.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-jihua",
+   "hant": "計畫",
+   "pinyin": "jì huà",
+   "en": "plan",
+   "pos": "noun",
+   "en_alt": [
+    "to plan",
+    "plans"
+   ],
+   "hans": "计划",
+   "example": "s-u32-001"
+  },
+  {
+   "id": "w-weilai",
+   "hant": "未來",
+   "pinyin": "wèi lái",
+   "en": "the future",
+   "pos": "noun",
+   "en_alt": [
+    "future",
+    "in the future"
+   ],
+   "hans": "未来",
+   "example": "s-u32-001"
+  },
+  {
+   "id": "w-ruguo",
+   "hant": "如果",
+   "pinyin": "rú guǒ",
+   "en": "if",
+   "pos": "other",
+   "example": "s-u32-006"
+  },
+  {
+   "id": "w-danshi",
+   "hant": "但是",
+   "pinyin": "dàn shì",
+   "en": "but",
+   "pos": "other",
+   "en_alt": [
+    "however"
+   ],
+   "note": "Means the same as 可是 and is slightly more formal.",
+   "example": "s-u32-020"
+  },
+  {
+   "id": "w-huoshi",
+   "hant": "或是",
+   "pinyin": "huò shì",
+   "en": "or (in statements)",
+   "pos": "other",
+   "en_alt": [
+    "or"
+   ],
+   "example": "s-u32-018"
+  },
+  {
+   "id": "w-qishi",
+   "hant": "其實",
+   "pinyin": "qí shí",
+   "en": "actually",
+   "pos": "adv",
+   "en_alt": [
+    "in fact",
+    "to be honest"
+   ],
+   "hans": "其实",
+   "example": "s-u32-014"
+  },
+  {
+   "id": "w-de-complement",
+   "hant": "得",
+   "pinyin": "de",
+   "en": "(links a verb to how well it is done)",
+   "pos": "particle",
+   "example": "s-u32-008"
+  },
+  {
+   "id": "w-tongyi",
+   "hant": "同意",
+   "pinyin": "tóng yì",
+   "en": "to agree",
+   "pos": "verb",
+   "example": "s-u32-010"
+  },
+  {
+   "id": "w-yijian",
+   "hant": "意見",
+   "pinyin": "yì jiàn",
+   "en": "opinion, suggestion",
+   "pos": "noun",
+   "en_alt": [
+    "opinion",
+    "view",
+    "objection"
+   ],
+   "hans": "意见",
+   "example": "s-u32-011"
+  },
+  {
+   "id": "w-zhongyao",
+   "hant": "重要",
+   "pinyin": "zhòng yào",
+   "en": "important",
+   "pos": "adj",
+   "example": "s-u32-012"
+  },
+  {
+   "id": "w-wenti",
+   "hant": "問題",
+   "pinyin": "wèn tí",
+   "en": "question, problem",
+   "pos": "noun",
+   "en_alt": [
+    "question",
+    "problem",
+    "issue"
+   ],
+   "hans": "问题",
+   "example": "s-u32-019"
+  },
+  {
+   "id": "w-banfa",
+   "hant": "辦法",
+   "pinyin": "bàn fǎ",
+   "en": "way, solution",
+   "pos": "noun",
+   "en_alt": [
+    "way",
+    "solution",
+    "method"
+   ],
+   "hans": "办法",
+   "example": "s-u32-013"
+  },
+  {
+   "id": "w-xiangxin",
+   "hant": "相信",
+   "pinyin": "xiāng xìn",
+   "en": "to believe, to trust",
+   "pos": "verb",
+   "en_alt": [
+    "to believe",
+    "to trust",
+    "to believe in"
+   ],
+   "example": "s-u32-015"
+  },
+  {
+   "id": "w-liaojie",
+   "hant": "了解",
+   "pinyin": "liǎo jiě",
+   "en": "to understand, to get to know",
+   "pos": "verb",
+   "en_alt": [
+    "to understand",
+    "to know well",
+    "to find out about"
+   ],
+   "example": "s-u32-016"
+  },
+  {
+   "id": "w-yixie",
+   "hant": "一些",
+   "pinyin": "yī xiē",
+   "en": "some, a few",
+   "pos": "other",
+   "en_alt": [
+    "some",
+    "a few",
+    "several"
+   ],
+   "example": "s-u32-019"
+  },
+  {
+   "id": "w-cunqian",
+   "hant": "存錢",
+   "pinyin": "cún qián",
+   "en": "to save money",
+   "pos": "verb",
+   "en_alt": [
+    "to save up"
+   ],
+   "hans": "存钱",
+   "example": "s-u32-004"
+  },
+  {
+   "id": "w-fangzi",
+   "hant": "房子",
+   "pinyin": "fáng zi",
+   "en": "house, flat",
+   "pos": "noun",
+   "en_alt": [
+    "house",
+    "apartment",
+    "home",
+    "property"
+   ],
+   "example": "s-u32-004"
+  },
+  {
+   "id": "w-sheng",
+   "hant": "生",
+   "pinyin": "shēng",
+   "en": "to have (a baby), to give birth",
+   "pos": "verb",
+   "en_alt": [
+    "to give birth",
+    "to have a baby",
+    "to be born"
+   ],
+   "example": "s-u32-005"
+  },
+  {
+   "id": "w-yali",
+   "hant": "壓力",
+   "pinyin": "yā lì",
+   "en": "pressure, stress",
+   "pos": "noun",
+   "en_alt": [
+    "stress",
+    "pressure"
+   ],
+   "hans": "压力",
+   "example": "s-u32-017"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u32-001",
+   "hant": "你未來有什麼計畫？",
+   "pinyin": "nǐ wèi lái yǒu shén me jì huà ?",
+   "en": "What are your plans for the future?",
+   "words": [
+    "w-ni",
+    "w-weilai",
+    "w-you",
+    "w-shenme",
+    "w-jihua"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What plans do you have for the future?"
+   ]
+  },
+  {
+   "id": "s-u32-002",
+   "hant": "我們打算明年結婚。",
+   "pinyin": "wǒ men dǎ suàn míng nián jié hūn .",
+   "en": "We're planning to get married next year.",
+   "words": [
+    "w-women",
+    "w-dasuan",
+    "w-mingnian",
+    "w-jiehun"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We plan to marry next year."
+   ]
+  },
+  {
+   "id": "s-u32-003",
+   "hant": "結婚以後，我們想住在台灣。",
+   "pinyin": "jié hūn yǐ hòu , wǒ men xiǎng zhù zài tái wān .",
+   "en": "After we get married, we'd like to live in Taiwan.",
+   "words": [
+    "w-jiehun",
+    "w-yihou",
+    "w-women",
+    "w-xiang",
+    "w-zhu",
+    "w-zai4",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "After the wedding we want to live in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u32-004",
+   "hant": "我們想先存錢，然後買房子。",
+   "pinyin": "wǒ men xiǎng xiān cún qián , rán hòu mǎi fáng zi .",
+   "en": "We'd like to save money first and then buy a home.",
+   "words": [
+    "w-women",
+    "w-xiang",
+    "w-xian",
+    "w-cunqian",
+    "w-ranhou",
+    "w-mai",
+    "w-fangzi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "We want to save up first, then buy a house."
+   ]
+  },
+  {
+   "id": "s-u32-005",
+   "hant": "你們打算生小孩嗎？",
+   "pinyin": "nǐ men dǎ suàn shēng xiǎo hái ma ?",
+   "en": "Are you planning to have children?",
+   "words": [
+    "w-nimen",
+    "w-dasuan",
+    "w-sheng",
+    "w-xiaohai",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you plan to have kids?"
+   ]
+  },
+  {
+   "id": "s-u32-006",
+   "hant": "如果有時間，我就去。",
+   "pinyin": "rú guǒ yǒu shí jiān , wǒ jiù qù .",
+   "en": "If I have time, I'll go.",
+   "words": [
+    "w-ruguo",
+    "w-you",
+    "w-shijian",
+    "w-wo",
+    "w-jiu4",
+    "w-qu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'll go if I have time."
+   ]
+  },
+  {
+   "id": "s-u32-007",
+   "hant": "如果明天下雨，我們就在家休息。",
+   "pinyin": "rú guǒ míng tiān xià yǔ , wǒ men jiù zài jiā xiū xí .",
+   "en": "If it rains tomorrow, we'll rest at home.",
+   "words": [
+    "w-ruguo",
+    "w-mingtian",
+    "w-xiayu",
+    "w-women",
+    "w-jiu4",
+    "w-zai4",
+    "w-jia",
+    "w-xiuxi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "If it rains tomorrow we will stay home and rest."
+   ]
+  },
+  {
+   "id": "s-u32-008",
+   "hant": "你中文說得很好。",
+   "pinyin": "nǐ zhōng wén shuō de hěn hǎo .",
+   "en": "You speak Chinese very well.",
+   "words": [
+    "w-ni",
+    "w-zhongwen",
+    "w-shuo",
+    "w-de-complement",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Your spoken Chinese is very good."
+   ]
+  },
+  {
+   "id": "s-u32-009",
+   "hant": "你說得對。",
+   "pinyin": "nǐ shuō de duì .",
+   "en": "You're right.",
+   "words": [
+    "w-ni",
+    "w-shuo",
+    "w-de-complement",
+    "w-dui"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What you say is right.",
+    "That's true."
+   ]
+  },
+  {
+   "id": "s-u32-010",
+   "hant": "我不太同意。",
+   "pinyin": "wǒ bù tài tóng yì .",
+   "en": "I don't really agree.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-tai",
+    "w-tongyi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't quite agree."
+   ]
+  },
+  {
+   "id": "s-u32-011",
+   "hant": "你有什麼意見？",
+   "pinyin": "nǐ yǒu shén me yì jiàn ?",
+   "en": "What's your opinion?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-yijian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you think?",
+    "Do you have any suggestions?"
+   ]
+  },
+  {
+   "id": "s-u32-012",
+   "hant": "我覺得家人最重要。",
+   "pinyin": "wǒ jué de jiā rén zuì zhòng yào .",
+   "en": "I think family is the most important thing.",
+   "words": [
+    "w-wo",
+    "w-juede",
+    "w-jia",
+    "w-ren",
+    "w-zui",
+    "w-zhongyao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I feel that family matters most."
+   ]
+  },
+  {
+   "id": "s-u32-013",
+   "hant": "我們一起想辦法吧。",
+   "pinyin": "wǒ men yī qǐ xiǎng bàn fǎ ba .",
+   "en": "Let's work something out together.",
+   "words": [
+    "w-women",
+    "w-yiqi",
+    "w-xiang",
+    "w-banfa",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's think of a solution together."
+   ]
+  },
+  {
+   "id": "s-u32-014",
+   "hant": "其實我有一點擔心。",
+   "pinyin": "qí shí wǒ yǒu yī diǎn dān xīn .",
+   "en": "Actually, I'm a little worried.",
+   "words": [
+    "w-qishi",
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-danxin"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "To be honest I'm a bit worried."
+   ]
+  },
+  {
+   "id": "s-u32-015",
+   "hant": "我相信你。",
+   "pinyin": "wǒ xiāng xìn nǐ .",
+   "en": "I believe you.",
+   "words": [
+    "w-wo",
+    "w-xiangxin",
+    "w-ni"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I trust you.",
+    "I believe in you."
+   ]
+  },
+  {
+   "id": "s-u32-016",
+   "hant": "我想多了解台灣的文化。",
+   "pinyin": "wǒ xiǎng duō liǎo jiě tái wān de wén huà .",
+   "en": "I'd like to understand Taiwanese culture better.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-duo",
+    "w-liaojie",
+    "w-taiwan",
+    "w-de",
+    "w-wenhua"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want to learn more about Taiwan's culture."
+   ]
+  },
+  {
+   "id": "s-u32-017",
+   "hant": "我最近工作壓力很大。",
+   "pinyin": "wǒ zuì jìn gōng zuò yā lì hěn dà .",
+   "en": "I've been under a lot of pressure at work recently.",
+   "words": [
+    "w-wo",
+    "w-zuijin",
+    "w-gongzuo",
+    "w-yali",
+    "w-hen",
+    "w-da"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Work has been very stressful lately."
+   ]
+  },
+  {
+   "id": "s-u32-018",
+   "hant": "週末我們去爬山或是去海邊。",
+   "pinyin": "zhōu mò wǒ men qù pá shān huò shì qù hǎi biān .",
+   "en": "At the weekend we'll go hiking or go to the seaside.",
+   "words": [
+    "w-zhoumo",
+    "w-women",
+    "w-qu",
+    "w-pashan",
+    "w-huoshi",
+    "w-haibian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This weekend we'll either hike or go to the beach."
+   ]
+  },
+  {
+   "id": "s-u32-019",
+   "hant": "我想問你一些問題。",
+   "pinyin": "wǒ xiǎng wèn nǐ yī xiē wèn tí .",
+   "en": "I'd like to ask you a few questions.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-wen",
+    "w-ni",
+    "w-yixie",
+    "w-wenti"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want to ask you some questions."
+   ]
+  },
+  {
+   "id": "s-u32-020",
+   "hant": "中文很難，但是我很喜歡。",
+   "pinyin": "zhōng wén hěn nán , dàn shì wǒ hěn xǐ huān .",
+   "en": "Chinese is hard, but I like it a lot.",
+   "words": [
+    "w-zhongwen",
+    "w-hen",
+    "w-nan",
+    "w-danshi",
+    "w-wo",
+    "w-xihuan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Chinese is difficult but I really like it."
+   ]
+  },
+  {
+   "id": "s-u32-021",
+   "hant": "你們未來有什麼計畫？",
+   "pinyin": "nǐ men wèi lái yǒu shén me jì huà ?",
+   "en": "What are your plans for the future?",
+   "words": [
+    "w-nimen",
+    "w-weilai",
+    "w-you",
+    "w-shenme",
+    "w-jihua"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-022",
+   "hant": "我們打算明年結婚。結婚以後，我們想住在台灣。",
+   "pinyin": "wǒ men dǎ suàn míng nián jié hūn . jié hūn yǐ hòu , wǒ men xiǎng zhù zài tái wān .",
+   "en": "We're planning to get married next year. After we get married, we'd like to live in Taiwan.",
+   "words": [
+    "w-women",
+    "w-dasuan",
+    "w-mingnian",
+    "w-jiehun",
+    "w-yihou",
+    "w-xiang",
+    "w-zhu",
+    "w-zai4",
+    "w-taiwan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-023",
+   "hant": "很好。可是台北的房子非常貴。",
+   "pinyin": "hěn hǎo . kě shì tái běi de fáng zi fēi cháng guì .",
+   "en": "Very good. But property in Taipei is extremely expensive.",
+   "words": [
+    "w-hen",
+    "w-hao",
+    "w-keshi",
+    "w-taibei",
+    "w-de",
+    "w-fangzi",
+    "w-feichang",
+    "w-gui"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-024",
+   "hant": "我知道。我們想先存錢，然後買房子。",
+   "pinyin": "wǒ zhī dào . wǒ men xiǎng xiān cún qián , rán hòu mǎi fáng zi .",
+   "en": "I know. We'd like to save money first and then buy a home.",
+   "words": [
+    "w-wo",
+    "w-zhidao",
+    "w-women",
+    "w-xiang",
+    "w-xian",
+    "w-cunqian",
+    "w-ranhou",
+    "w-mai",
+    "w-fangzi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-025",
+   "hant": "你的工作呢？",
+   "pinyin": "nǐ de gōng zuò ne ?",
+   "en": "And your work?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-gongzuo",
+    "w-ne"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What about your job?"
+   ]
+  },
+  {
+   "id": "s-u32-026",
+   "hant": "如果我的中文更好，就可以在台灣找工作。",
+   "pinyin": "rú guǒ wǒ de zhōng wén gèng hǎo , jiù kě yǐ zài tái wān zhǎo gōng zuò .",
+   "en": "If my Chinese gets better, I can look for work in Taiwan.",
+   "words": [
+    "w-ruguo",
+    "w-wo",
+    "w-de",
+    "w-zhongwen",
+    "w-geng",
+    "w-hao",
+    "w-jiu4",
+    "w-keyi",
+    "w-zai4",
+    "w-taiwan",
+    "w-zhao",
+    "w-gongzuo"
+   ],
+   "difficulty": 5,
+   "register": "casual",
+   "en_alt": [
+    "If my Chinese were better, I could find a job in Taiwan."
+   ]
+  },
+  {
+   "id": "s-u32-027",
+   "hant": "你說得對。你已經說得很好了。",
+   "pinyin": "nǐ shuō de duì . nǐ yǐ jīng shuō de hěn hǎo le .",
+   "en": "You're right. You already speak very well.",
+   "words": [
+    "w-ni",
+    "w-shuo",
+    "w-de-complement",
+    "w-dui",
+    "w-yijing",
+    "w-hen",
+    "w-hao",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-028",
+   "hant": "你怎麼了？最近工作壓力很大嗎？",
+   "pinyin": "nǐ zěn me le ? zuì jìn gōng zuò yā lì hěn dà ma ?",
+   "en": "What's wrong? Have you been under a lot of pressure at work recently?",
+   "words": [
+    "w-ni",
+    "w-zenme",
+    "w-le",
+    "w-zuijin",
+    "w-gongzuo",
+    "w-yali",
+    "w-hen",
+    "w-da",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-029",
+   "hant": "其實我有一點擔心。大家問我很多問題。",
+   "pinyin": "qí shí wǒ yǒu yī diǎn dān xīn . dà jiā wèn wǒ hěn duō wèn tí .",
+   "en": "Actually, I'm a little worried. Everyone asks me so many questions.",
+   "words": [
+    "w-qishi",
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-danxin",
+    "w-dajia",
+    "w-wen",
+    "w-hen",
+    "w-duo",
+    "w-wenti"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-030",
+   "hant": "他們問什麼？",
+   "pinyin": "tā men wèn shén me ?",
+   "en": "What do they ask?",
+   "words": [
+    "w-tamen",
+    "w-wen",
+    "w-shenme"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-031",
+   "hant": "他們問我們打算什麼時候生小孩。",
+   "pinyin": "tā men wèn wǒ men dǎ suàn shén me shí hòu shēng xiǎo hái .",
+   "en": "They ask when we're planning to have children.",
+   "words": [
+    "w-tamen",
+    "w-wen",
+    "w-women",
+    "w-dasuan",
+    "w-shenme",
+    "w-shihou",
+    "w-sheng",
+    "w-xiaohai"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-032",
+   "hant": "不用擔心，他們很喜歡你。我們慢慢決定。",
+   "pinyin": "bù yòng dān xīn , tā men hěn xǐ huān nǐ . wǒ men màn màn jué dìng .",
+   "en": "Don't worry, they like you a lot. We'll decide in our own time.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-danxin",
+    "w-tamen",
+    "w-hen",
+    "w-xihuan",
+    "w-ni",
+    "w-women",
+    "w-manman",
+    "w-jueding"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "No need to worry. They really like you. We'll decide slowly."
+   ]
+  },
+  {
+   "id": "s-u32-033",
+   "hant": "你說得對。如果有問題，我們一起想辦法。",
+   "pinyin": "nǐ shuō de duì . rú guǒ yǒu wèn tí , wǒ men yī qǐ xiǎng bàn fǎ .",
+   "en": "You're right. If there's a problem, we'll work it out together.",
+   "words": [
+    "w-ni",
+    "w-shuo",
+    "w-de-complement",
+    "w-dui",
+    "w-ruguo",
+    "w-you",
+    "w-wenti",
+    "w-women",
+    "w-yiqi",
+    "w-xiang",
+    "w-banfa"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u32-034",
+   "hant": "我同意！",
+   "pinyin": "wǒ tóng yì !",
+   "en": "I agree!",
+   "words": [
+    "w-wo",
+    "w-tongyi"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u32-1",
+   "title": "The serious talk",
+   "setting": "After dinner {partner}'s father pours two cups of tea.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u32-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u32-022"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u32-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u32-024"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u32-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u32-026"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u32-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When do they plan to marry?",
+     "options": [
+      "This year",
+      "Next year",
+      "In two years"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do they want to do before buying a home?",
+     "options": [
+      "Save money",
+      "Move abroad",
+      "Change jobs"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "d-u32-2",
+   "title": "A lot of questions",
+   "setting": "On the way home {partner} notices that you are quiet.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u32-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u32-029"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u32-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u32-031"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u32-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u32-033"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u32-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the learner worried about?",
+     "options": [
+      "His Chinese",
+      "Money",
+      "All the questions from her family"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do they decide?",
+     "options": [
+      "To decide in their own time",
+      "To move abroad",
+      "To stop visiting"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u32-1",
+   "title": "If … then, with 如果 … 就",
+   "pattern": "如果 + condition, (subject) + 就 + result",
+   "explanation": "如果 opens the condition and 就 sits before the verb in the result, after the subject: 如果有時間，我就去. The 就 is often dropped in short sentences, and 如果 can be too.",
+   "examples": [
+    "s-u32-006",
+    "s-u32-007",
+    "s-u32-026"
+   ]
+  },
+  {
+   "id": "g-u32-2",
+   "title": "How well, with 得",
+   "pattern": "verb + 得 + (很) + adjective",
+   "explanation": "得 links a verb to a comment on how it is done: 說得很好, 說得太快, 說得對. If there is an object, it goes before the verb: 你中文說得很好. In Pinyin this 得 is de, the same sound as 的.",
+   "examples": [
+    "s-u32-008",
+    "s-u32-009"
+   ]
+  },
+  {
+   "id": "g-u32-3",
+   "title": "Two words for 'or'",
+   "pattern": "A + 或是 + B / A + 還是 + B？",
+   "explanation": "In a statement, 'or' is 或是: 去爬山或是去海邊. In a question that asks someone to choose, it is 還是: 你要茶還是咖啡？",
+   "examples": [
+    "s-u32-018"
+   ]
+  },
+  {
+   "id": "g-u32-4",
+   "title": "Agreeing and disagreeing gently",
+   "pattern": "我覺得 … / 我同意 / 我不太同意",
+   "explanation": "Start an opinion with 我覺得. To disagree without bluntness, use 不太: 我不太同意. Even softer is to agree first: 你說得對，但是 …",
+   "examples": [
+    "s-u32-010",
+    "s-u32-012"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "The big questions",
+   "body": "Once you are engaged, relatives will ask when the wedding is, where you will live, whether you will buy a home and when the children are coming. It is their way of showing that they see you as part of the family's future. A cheerful 我們還在計畫 keeps everyone happy."
+  },
+  {
+   "title": "Buying a home",
+   "body": "Owning a flat is widely seen as the foundation of a marriage, and prices in Taipei are among the highest in the world relative to income. Saying that you are saving up, 我們在存錢, is a reassuring answer for parents."
+  },
+  {
+   "title": "Disagreeing with elders",
+   "body": "Open disagreement with someone older is avoided at the table. People nod, say 你說得對 and raise the other view later or in private. It is tact, not dishonesty."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u32-1",
+   "title": "Three words that sound like de",
+   "body": "的, 得 and 地 are all a short, light 'duh' in everyday speech. You can only tell them apart from the grammar around them and from the characters.",
+   "examples": [
+    "w-de-complement",
+    "w-de",
+    "w-juede"
+   ]
+  },
+  {
+   "id": "p-u32-2",
+   "title": "The r in 如果",
+   "body": "如 is rú: start with the tongue curled back as for sh, add voice, and round the lips for u. It should not sound like an English 'roo' or like 'lu'.",
+   "examples": [
+    "w-ruguo",
+    "w-turan",
+    "w-ranhou",
+    "w-renao"
+   ]
+  }
+ ],
+ "mission": "Tell {partner}'s parents your plans for the next two years in four sentences, with at least one 如果…就.",
+ "family_focus": [
+  "father",
+  "mother",
+  "partner"
+ ]
+}

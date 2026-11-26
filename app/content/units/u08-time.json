@@ -1,0 +1,971 @@
+{
+ "id": "u08-time",
+ "level": "novice1",
+ "order": 8,
+ "title": "When shall we meet?",
+ "goal": "I can tell the time, name the days of the week and agree when to meet.",
+ "situation": "smalltalk",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-jintian",
+   "hant": "今天",
+   "pinyin": "jīn tiān",
+   "en": "today",
+   "pos": "noun",
+   "example": "s-u08-004"
+  },
+  {
+   "id": "w-mingtian",
+   "hant": "明天",
+   "pinyin": "míng tiān",
+   "en": "tomorrow",
+   "pos": "noun",
+   "example": "s-u08-006"
+  },
+  {
+   "id": "w-zuotian",
+   "hant": "昨天",
+   "pinyin": "zuó tiān",
+   "en": "yesterday",
+   "pos": "noun",
+   "example": "s-u08-017"
+  },
+  {
+   "id": "w-xianzai",
+   "hant": "現在",
+   "pinyin": "xiàn zài",
+   "en": "now",
+   "pos": "noun",
+   "en_alt": [
+    "right now"
+   ],
+   "hans": "现在",
+   "example": "s-u08-001"
+  },
+  {
+   "id": "w-shihou",
+   "hant": "時候",
+   "pinyin": "shí hòu",
+   "en": "time, moment",
+   "pos": "noun",
+   "en_alt": [
+    "time",
+    "when"
+   ],
+   "note": "什麼時候 means 'when'. Taiwan keeps the full fourth tone on 候.",
+   "hans": "时候",
+   "example": "s-u08-010"
+  },
+  {
+   "id": "w-dian",
+   "hant": "點",
+   "pinyin": "diǎn",
+   "en": "o'clock",
+   "pos": "measure",
+   "hans": "点",
+   "example": "s-u08-001"
+  },
+  {
+   "id": "w-ban",
+   "hant": "半",
+   "pinyin": "bàn",
+   "en": "half",
+   "pos": "number",
+   "en_alt": [
+    "half past"
+   ],
+   "example": "s-u08-002"
+  },
+  {
+   "id": "w-fen",
+   "hant": "分",
+   "pinyin": "fēn",
+   "en": "minute",
+   "pos": "measure",
+   "example": "s-u08-003"
+  },
+  {
+   "id": "w-xingqi",
+   "hant": "星期",
+   "pinyin": "xīng qí",
+   "en": "week",
+   "pos": "noun",
+   "note": "Taiwan says xīng qí with a rising second syllable. Add a number for the day: 星期一 is Monday.",
+   "example": "s-u08-004"
+  },
+  {
+   "id": "w-libai",
+   "hant": "禮拜",
+   "pinyin": "lǐ bài",
+   "en": "week (everyday word)",
+   "pos": "noun",
+   "en_alt": [
+    "week"
+   ],
+   "note": "Used exactly like 星期 and heard even more often in conversation.",
+   "hans": "礼拜",
+   "example": "s-u08-006"
+  },
+  {
+   "id": "w-tian",
+   "hant": "天",
+   "pinyin": "tiān",
+   "en": "day",
+   "pos": "noun",
+   "en_alt": [
+    "sky"
+   ],
+   "example": "s-u08-006"
+  },
+  {
+   "id": "w-zhoumo",
+   "hant": "週末",
+   "pinyin": "zhōu mò",
+   "en": "weekend",
+   "pos": "noun",
+   "hans": "周末",
+   "example": "s-u08-015"
+  },
+  {
+   "id": "w-zaoshang",
+   "hant": "早上",
+   "pinyin": "zǎo shàng",
+   "en": "morning",
+   "pos": "noun",
+   "example": "s-u08-018"
+  },
+  {
+   "id": "w-zhongwu",
+   "hant": "中午",
+   "pinyin": "zhōng wǔ",
+   "en": "noon",
+   "pos": "noun",
+   "en_alt": [
+    "midday",
+    "lunchtime"
+   ],
+   "example": "s-u08-016"
+  },
+  {
+   "id": "w-xiawu",
+   "hant": "下午",
+   "pinyin": "xià wǔ",
+   "en": "afternoon",
+   "pos": "noun",
+   "example": "s-u08-018"
+  },
+  {
+   "id": "w-wanshang",
+   "hant": "晚上",
+   "pinyin": "wǎn shàng",
+   "en": "evening, night",
+   "pos": "noun",
+   "en_alt": [
+    "evening",
+    "night"
+   ],
+   "example": "s-u08-011"
+  },
+  {
+   "id": "w-jian",
+   "hant": "見",
+   "pinyin": "jiàn",
+   "en": "to meet, to see",
+   "pos": "verb",
+   "en_alt": [
+    "to meet",
+    "to see"
+   ],
+   "hans": "见",
+   "example": "s-u08-009"
+  },
+  {
+   "id": "w-kong",
+   "hant": "空",
+   "pinyin": "kòng",
+   "en": "free time",
+   "pos": "noun",
+   "note": "有空 means 'to be free'. This character is kōng when it means empty.",
+   "example": "s-u08-010"
+  },
+  {
+   "id": "w-zaoan",
+   "hant": "早安",
+   "pinyin": "zǎo ān",
+   "en": "good morning",
+   "pos": "phrase",
+   "note": "The standard morning greeting in Taiwan. Just 早 is the casual version.",
+   "example": "s-u08-007"
+  },
+  {
+   "id": "w-wanan",
+   "hant": "晚安",
+   "pinyin": "wǎn ān",
+   "en": "good night",
+   "pos": "phrase",
+   "example": "s-u08-008"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u08-001",
+   "hant": "現在幾點？",
+   "pinyin": "xiàn zài jǐ diǎn ?",
+   "en": "What time is it now?",
+   "words": [
+    "w-xianzai",
+    "w-ji",
+    "w-dian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What time is it?",
+    "What's the time now?"
+   ]
+  },
+  {
+   "id": "s-u08-002",
+   "hant": "現在三點半。",
+   "pinyin": "xiàn zài sān diǎn bàn .",
+   "en": "It's half past three now.",
+   "words": [
+    "w-xianzai",
+    "w-san",
+    "w-dian",
+    "w-ban"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's three thirty.",
+    "It is 3:30 now."
+   ]
+  },
+  {
+   "id": "s-u08-003",
+   "hant": "現在十點二十分。",
+   "pinyin": "xiàn zài shí diǎn èr shí fēn .",
+   "en": "It's ten twenty now.",
+   "words": [
+    "w-xianzai",
+    "w-shi2",
+    "w-dian",
+    "w-er",
+    "w-fen"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's twenty past ten.",
+    "It is 10:20 now."
+   ]
+  },
+  {
+   "id": "s-u08-004",
+   "hant": "今天星期幾？",
+   "pinyin": "jīn tiān xīng qí jǐ ?",
+   "en": "What day is it today?",
+   "words": [
+    "w-jintian",
+    "w-xingqi",
+    "w-ji"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What day of the week is it today?"
+   ],
+   "hant_alt": [
+    "今天禮拜幾？"
+   ]
+  },
+  {
+   "id": "s-u08-005",
+   "hant": "今天星期五。",
+   "pinyin": "jīn tiān xīng qí wǔ .",
+   "en": "Today is Friday.",
+   "words": [
+    "w-jintian",
+    "w-xingqi",
+    "w-wu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It's Friday today."
+   ],
+   "hant_alt": [
+    "今天禮拜五。"
+   ]
+  },
+  {
+   "id": "s-u08-006",
+   "hant": "明天是禮拜天。",
+   "pinyin": "míng tiān shì lǐ bài tiān .",
+   "en": "Tomorrow is Sunday.",
+   "words": [
+    "w-mingtian",
+    "w-shi",
+    "w-libai",
+    "w-tian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's Sunday tomorrow."
+   ],
+   "hant_alt": [
+    "明天是星期天。"
+   ]
+  },
+  {
+   "id": "s-u08-007",
+   "hant": "早安！",
+   "pinyin": "zǎo ān !",
+   "en": "Good morning!",
+   "words": [
+    "w-zaoan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Morning!"
+   ]
+  },
+  {
+   "id": "s-u08-008",
+   "hant": "晚安！",
+   "pinyin": "wǎn ān !",
+   "en": "Good night!",
+   "words": [
+    "w-wanan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Night!"
+   ]
+  },
+  {
+   "id": "s-u08-009",
+   "hant": "明天見！",
+   "pinyin": "míng tiān jiàn !",
+   "en": "See you tomorrow!",
+   "words": [
+    "w-mingtian",
+    "w-jian"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u08-010",
+   "hant": "你什麼時候有空？",
+   "pinyin": "nǐ shén me shí hòu yǒu kòng ?",
+   "en": "When are you free?",
+   "words": [
+    "w-ni",
+    "w-shenme",
+    "w-shihou",
+    "w-you",
+    "w-kong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When do you have time?"
+   ]
+  },
+  {
+   "id": "s-u08-011",
+   "hant": "我明天晚上有空。",
+   "pinyin": "wǒ míng tiān wǎn shàng yǒu kòng .",
+   "en": "I'm free tomorrow evening.",
+   "words": [
+    "w-wo",
+    "w-mingtian",
+    "w-wanshang",
+    "w-you",
+    "w-kong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm free tomorrow night.",
+    "I have time tomorrow evening."
+   ]
+  },
+  {
+   "id": "s-u08-012",
+   "hant": "我今天沒有空。",
+   "pinyin": "wǒ jīn tiān méi yǒu kòng .",
+   "en": "I'm not free today.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-meiyou",
+    "w-kong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't have time today.",
+    "I'm busy today."
+   ],
+   "hant_alt": [
+    "我今天沒空。"
+   ]
+  },
+  {
+   "id": "s-u08-013",
+   "hant": "我們幾點見？",
+   "pinyin": "wǒ men jǐ diǎn jiàn ?",
+   "en": "What time shall we meet?",
+   "words": [
+    "w-women",
+    "w-ji",
+    "w-dian",
+    "w-jian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What time are we meeting?",
+    "What time do we meet?"
+   ]
+  },
+  {
+   "id": "s-u08-014",
+   "hant": "我們晚上七點見。",
+   "pinyin": "wǒ men wǎn shàng qī diǎn jiàn .",
+   "en": "Let's meet at seven in the evening.",
+   "words": [
+    "w-women",
+    "w-wanshang",
+    "w-qi",
+    "w-dian",
+    "w-jian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We'll meet at 7 pm.",
+    "See you at seven tonight."
+   ]
+  },
+  {
+   "id": "s-u08-015",
+   "hant": "你週末有空嗎？",
+   "pinyin": "nǐ zhōu mò yǒu kòng ma ?",
+   "en": "Are you free at the weekend?",
+   "words": [
+    "w-ni",
+    "w-zhoumo",
+    "w-you",
+    "w-kong",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you free this weekend?",
+    "Do you have time on the weekend?"
+   ]
+  },
+  {
+   "id": "s-u08-016",
+   "hant": "我們星期六中午吃飯，好嗎？",
+   "pinyin": "wǒ men xīng qí liù zhōng wǔ chī fàn , hǎo ma ?",
+   "en": "Let's have lunch on Saturday, OK?",
+   "words": [
+    "w-women",
+    "w-xingqi",
+    "w-liu",
+    "w-zhongwu",
+    "w-chi",
+    "w-fan",
+    "w-hao",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Shall we have lunch on Saturday?",
+    "Let's eat together at noon on Saturday, OK?"
+   ],
+   "hant_alt": [
+    "我們禮拜六中午吃飯，好嗎？"
+   ]
+  },
+  {
+   "id": "s-u08-017",
+   "hant": "昨天晚上我吃了牛肉麵。",
+   "pinyin": "zuó tiān wǎn shàng wǒ chī le niú ròu miàn .",
+   "en": "I had beef noodle soup last night.",
+   "words": [
+    "w-zuotian",
+    "w-wanshang",
+    "w-wo",
+    "w-chi",
+    "w-le",
+    "w-niuroumian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Last night I ate beef noodle soup.",
+    "I ate beef noodles yesterday evening."
+   ],
+   "hant_alt": [
+    "我昨天晚上吃了牛肉麵。"
+   ]
+  },
+  {
+   "id": "s-u08-018",
+   "hant": "我早上喝咖啡，下午喝茶。",
+   "pinyin": "wǒ zǎo shàng hē kā fēi , xià wǔ hē chá .",
+   "en": "I drink coffee in the morning and tea in the afternoon.",
+   "words": [
+    "w-wo",
+    "w-zaoshang",
+    "w-he",
+    "w-kafei",
+    "w-xiawu",
+    "w-cha"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "In the morning I drink coffee and in the afternoon I drink tea."
+   ]
+  },
+  {
+   "id": "s-u08-019",
+   "hant": "下午兩點，可以嗎？",
+   "pinyin": "xià wǔ liǎng diǎn , kě yǐ ma ?",
+   "en": "Two in the afternoon, is that OK?",
+   "words": [
+    "w-xiawu",
+    "w-liang",
+    "w-dian",
+    "w-keyi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is 2 pm OK?",
+    "How about two in the afternoon?"
+   ]
+  },
+  {
+   "id": "s-u08-020",
+   "hant": "晚上見！",
+   "pinyin": "wǎn shàng jiàn !",
+   "en": "See you tonight!",
+   "words": [
+    "w-wanshang",
+    "w-jian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "See you this evening!"
+   ]
+  },
+  {
+   "id": "s-u08-021",
+   "hant": "等一下見！",
+   "pinyin": "děng yī xià jiàn !",
+   "en": "See you in a bit!",
+   "words": [
+    "w-dengyixia",
+    "w-jian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "See you soon!",
+    "See you in a moment!"
+   ]
+  },
+  {
+   "id": "s-u08-022",
+   "hant": "今天晚上我們吃什麼？",
+   "pinyin": "jīn tiān wǎn shàng wǒ men chī shén me ?",
+   "en": "What are we eating tonight?",
+   "words": [
+    "w-jintian",
+    "w-wanshang",
+    "w-women",
+    "w-chi",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What shall we eat tonight?",
+    "What are we having this evening?"
+   ]
+  },
+  {
+   "id": "s-u08-023",
+   "hant": "你知道現在幾點嗎？",
+   "pinyin": "nǐ zhī dào xiàn zài jǐ diǎn ma ?",
+   "en": "Do you know what time it is?",
+   "words": [
+    "w-ni",
+    "w-zhidao",
+    "w-xianzai",
+    "w-ji",
+    "w-dian",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Do you know what time it is now?"
+   ]
+  },
+  {
+   "id": "s-u08-024",
+   "hant": "我星期六有空。",
+   "pinyin": "wǒ xīng qí liù yǒu kòng .",
+   "en": "I'm free on Saturday.",
+   "words": [
+    "w-wo",
+    "w-xingqi",
+    "w-liu",
+    "w-you",
+    "w-kong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have time on Saturday."
+   ],
+   "hant_alt": [
+    "我禮拜六有空。"
+   ]
+  },
+  {
+   "id": "s-u08-025",
+   "hant": "我們星期六晚上吃飯，好嗎？",
+   "pinyin": "wǒ men xīng qí liù wǎn shàng chī fàn , hǎo ma ?",
+   "en": "Let's have dinner on Saturday evening, OK?",
+   "words": [
+    "w-women",
+    "w-xingqi",
+    "w-liu",
+    "w-wanshang",
+    "w-chi",
+    "w-fan",
+    "w-hao",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Shall we have dinner on Saturday night?"
+   ]
+  },
+  {
+   "id": "s-u08-026",
+   "hant": "好！幾點？",
+   "pinyin": "hǎo ! jǐ diǎn ?",
+   "en": "OK! What time?",
+   "words": [
+    "w-hao",
+    "w-ji",
+    "w-dian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Sure! What time?"
+   ]
+  },
+  {
+   "id": "s-u08-027",
+   "hant": "七點，可以嗎？",
+   "pinyin": "qī diǎn , kě yǐ ma ?",
+   "en": "Seven o'clock, is that OK?",
+   "words": [
+    "w-qi",
+    "w-dian",
+    "w-keyi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is seven OK?"
+   ]
+  },
+  {
+   "id": "s-u08-028",
+   "hant": "沒問題。星期六見！",
+   "pinyin": "méi wèn tí . xīng qí liù jiàn !",
+   "en": "No problem. See you on Saturday!",
+   "words": [
+    "w-meiwenti",
+    "w-xingqi",
+    "w-liu",
+    "w-jian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "hant_alt": [
+    "沒問題。禮拜六見！"
+   ]
+  },
+  {
+   "id": "s-u08-029",
+   "hant": "現在六點半了！",
+   "pinyin": "xiàn zài liù diǎn bàn le !",
+   "en": "It's already half past six!",
+   "words": [
+    "w-xianzai",
+    "w-liu",
+    "w-dian",
+    "w-ban",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's half past six now!",
+    "It's 6:30 already!"
+   ]
+  },
+  {
+   "id": "s-u08-030",
+   "hant": "對不起！我們幾點見？",
+   "pinyin": "duì bù qǐ ! wǒ men jǐ diǎn jiàn ?",
+   "en": "Sorry! What time are we meeting?",
+   "words": [
+    "w-duibuqi",
+    "w-women",
+    "w-ji",
+    "w-dian",
+    "w-jian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Sorry! What time shall we meet?"
+   ]
+  },
+  {
+   "id": "s-u08-031",
+   "hant": "六點！",
+   "pinyin": "liù diǎn !",
+   "en": "Six o'clock!",
+   "words": [
+    "w-liu",
+    "w-dian"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Six!",
+    "At six!"
+   ]
+  },
+  {
+   "id": "s-u08-032",
+   "hant": "不好意思，我不知道。等一下見！",
+   "pinyin": "bù hǎo yì si , wǒ bù zhī dào . děng yī xià jiàn !",
+   "en": "Sorry, I didn't know. See you in a bit!",
+   "words": [
+    "w-buhaoyisi",
+    "w-wo",
+    "w-bu",
+    "w-zhidao",
+    "w-dengyixia",
+    "w-jian"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Sorry, I don't know. See you soon!"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u08-1",
+   "title": "Making plans",
+   "setting": "Her brother wants to take you out.",
+   "lines": [
+    {
+     "speaker": "Brother",
+     "sentence": "s-u08-015"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u08-024"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u08-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u08-026"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u08-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u08-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which day do they agree on?",
+     "options": [
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What time will they meet?",
+     "options": [
+      "Six",
+      "Seven",
+      "Half past seven"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "older_brother",
+    "younger_brother"
+   ]
+  },
+  {
+   "id": "d-u08-2",
+   "title": "Running late",
+   "setting": "A friend phones while you are still on your way.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u08-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u08-030"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u08-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u08-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time is it in the dialogue?",
+     "options": [
+      "Six o'clock",
+      "Half past six",
+      "Seven o'clock"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What time were they supposed to meet?",
+     "options": [
+      "Six o'clock",
+      "Half past six",
+      "Seven o'clock"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u08-1",
+   "title": "Telling the time",
+   "pattern": "number + 點 (+ number + 分 / 半)",
+   "explanation": "The hour is a number plus 點, and minutes follow with 分. Half past is 半. Two o'clock is 兩點, never 二點. Put 早上, 下午 or 晚上 in front where English would say am or pm.",
+   "examples": [
+    "s-u08-002",
+    "s-u08-003"
+   ]
+  },
+  {
+   "id": "g-u08-2",
+   "title": "Days of the week",
+   "pattern": "星期 / 禮拜 + number",
+   "explanation": "Monday to Saturday are 星期 plus the numbers one to six. Sunday is 星期天. 禮拜 can replace 星期 everywhere. To ask which day, put 幾 where the number goes.",
+   "examples": [
+    "s-u08-004",
+    "s-u08-005",
+    "s-u08-006"
+   ]
+  },
+  {
+   "id": "g-u08-3",
+   "title": "Time goes before the verb",
+   "pattern": "subject + time + verb",
+   "explanation": "Say when something happens before you say what happens: 我明天晚上有空. The time can also open the sentence, but it never goes at the end as it does in English.",
+   "examples": [
+    "s-u08-011",
+    "s-u08-014",
+    "s-u08-018"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "吃飯 means getting together",
+   "body": "我們吃飯 literally means 'let's eat a meal', but it is how people in Taiwan suggest meeting up. An invitation to 吃飯 from a relative is an invitation to spend time together."
+  },
+  {
+   "title": "早安 and 早",
+   "body": "Greet her family in the morning with 早安. Among friends and at breakfast shops you will hear the short 早 just as often."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u08-1",
+   "title": "星期 in Taiwan",
+   "body": "The second syllable of 星期 rises in Taiwan: xīng qí. Mainland speakers say xīngqī with two high tones, so apps and textbooks from China will sound different.",
+   "examples": [
+    "w-xingqi",
+    "w-qi"
+   ]
+  },
+  {
+   "id": "p-u08-2",
+   "title": "Falling tones in a row",
+   "body": "現在, 晚上 and 早上 end on a falling tone. Let it drop quickly and firmly. A weak fourth tone is easily heard as a first tone.",
+   "examples": [
+    "w-xianzai",
+    "w-wanshang",
+    "w-zaoshang",
+    "w-jian"
+   ]
+  }
+ ],
+ "mission": "Agree a day and a time for your next meal out with {partner}, entirely in Chinese.",
+ "family_focus": [
+  "older_brother",
+  "younger_brother",
+  "older_sister",
+  "younger_sister"
+ ]
+}

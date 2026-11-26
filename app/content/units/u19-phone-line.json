@@ -1,0 +1,911 @@
+{
+ "id": "u19-phone-line",
+ "level": "novice2",
+ "order": 19,
+ "title": "Phone and LINE",
+ "goal": "I can answer the phone, swap LINE contacts, send a message and ask for the wifi password.",
+ "situation": "phone",
+ "minutes": 40,
+ "core": false,
+ "words": [
+  {
+   "id": "w-wei2",
+   "hant": "喂",
+   "pinyin": "wéi",
+   "en": "hello (on the phone)",
+   "pos": "phrase",
+   "en_alt": [
+    "hello"
+   ],
+   "note": "Only used to answer or check a phone line. Taiwan says it with a rising tone.",
+   "example": "s-u19-001"
+  },
+  {
+   "id": "w-da3",
+   "hant": "打",
+   "pinyin": "dǎ",
+   "en": "to make (a call), to hit",
+   "pos": "verb",
+   "en_alt": [
+    "to call",
+    "to hit",
+    "to play (ball games)"
+   ],
+   "example": "s-u19-004"
+  },
+  {
+   "id": "w-jie",
+   "hant": "接",
+   "pinyin": "jiē",
+   "en": "to answer (the phone), to pick up",
+   "pos": "verb",
+   "en_alt": [
+    "to answer",
+    "to pick up",
+    "to meet someone"
+   ],
+   "example": "s-u19-005"
+  },
+  {
+   "id": "w-shouji",
+   "hant": "手機",
+   "pinyin": "shǒu jī",
+   "en": "mobile phone",
+   "pos": "noun",
+   "en_alt": [
+    "cell phone",
+    "phone"
+   ],
+   "hans": "手机",
+   "example": "s-u19-013"
+  },
+  {
+   "id": "w-haoma",
+   "hant": "號碼",
+   "pinyin": "hào mǎ",
+   "en": "number",
+   "pos": "noun",
+   "hans": "号码",
+   "example": "s-u19-016"
+  },
+  {
+   "id": "w-chuan2",
+   "hant": "傳",
+   "pinyin": "chuán",
+   "en": "to send (a message)",
+   "pos": "verb",
+   "en_alt": [
+    "to send",
+    "to pass on"
+   ],
+   "note": "The Taiwan verb for sending a message. The mainland says 發.",
+   "hans": "传",
+   "example": "s-u19-007"
+  },
+  {
+   "id": "w-xunxi",
+   "hant": "訊息",
+   "pinyin": "xùn xí",
+   "en": "message",
+   "pos": "noun",
+   "en_alt": [
+    "text message",
+    "text"
+   ],
+   "note": "The Taiwan word. The mainland says 信息 or 短信.",
+   "hans": "讯息",
+   "example": "s-u19-007"
+  },
+  {
+   "id": "w-qunzu",
+   "hant": "群組",
+   "pinyin": "qún zǔ",
+   "en": "group chat",
+   "pos": "noun",
+   "en_alt": [
+    "group"
+   ],
+   "hans": "群组",
+   "example": "s-u19-019"
+  },
+  {
+   "id": "w-tietu",
+   "hant": "貼圖",
+   "pinyin": "tiē tú",
+   "en": "sticker",
+   "pos": "noun",
+   "en_alt": [
+    "stickers"
+   ],
+   "hans": "贴图",
+   "example": "s-u19-018"
+  },
+  {
+   "id": "w-zhaopian",
+   "hant": "照片",
+   "pinyin": "zhào piàn",
+   "en": "photo",
+   "pos": "noun",
+   "en_alt": [
+    "picture",
+    "photograph"
+   ],
+   "example": "s-u19-008"
+  },
+  {
+   "id": "w-paizhao",
+   "hant": "拍照",
+   "pinyin": "pāi zhào",
+   "en": "to take a photo",
+   "pos": "verb",
+   "en_alt": [
+    "to take pictures"
+   ],
+   "example": "s-u19-009"
+  },
+  {
+   "id": "w-shixun",
+   "hant": "視訊",
+   "pinyin": "shì xùn",
+   "en": "video call",
+   "pos": "noun",
+   "en_alt": [
+    "to video call",
+    "video chat"
+   ],
+   "note": "The Taiwan word. The mainland says 視頻.",
+   "hans": "视讯",
+   "example": "s-u19-017"
+  },
+  {
+   "id": "w-wanglu",
+   "hant": "網路",
+   "pinyin": "wǎng lù",
+   "en": "internet",
+   "pos": "noun",
+   "en_alt": [
+    "network",
+    "the net"
+   ],
+   "note": "The Taiwan word. The mainland says 網絡.",
+   "hans": "网路",
+   "example": "s-u19-015"
+  },
+  {
+   "id": "w-shangwang",
+   "hant": "上網",
+   "pinyin": "shàng wǎng",
+   "en": "to go online",
+   "pos": "verb",
+   "en_alt": [
+    "to use the internet"
+   ],
+   "hans": "上网",
+   "example": "s-u19-020"
+  },
+  {
+   "id": "w-mima",
+   "hant": "密碼",
+   "pinyin": "mì mǎ",
+   "en": "password",
+   "pos": "noun",
+   "hans": "密码",
+   "example": "s-u19-012"
+  },
+  {
+   "id": "w-meidian",
+   "hant": "沒電",
+   "pinyin": "méi diàn",
+   "en": "out of battery",
+   "pos": "phrase",
+   "en_alt": [
+    "dead battery",
+    "no power"
+   ],
+   "hans": "没电",
+   "example": "s-u19-013"
+  },
+  {
+   "id": "w-chongdian",
+   "hant": "充電",
+   "pinyin": "chōng diàn",
+   "en": "to charge (a device)",
+   "pos": "verb",
+   "en_alt": [
+    "to charge"
+   ],
+   "hans": "充电",
+   "example": "s-u19-014"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u19-001",
+   "hant": "喂？",
+   "pinyin": "wéi ?",
+   "en": "Hello?",
+   "words": [
+    "w-wei2"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u19-002",
+   "hant": "請問你找誰？",
+   "pinyin": "qǐng wèn nǐ zhǎo shéi ?",
+   "en": "Who are you looking for, please?",
+   "words": [
+    "w-qingwen",
+    "w-ni",
+    "w-zhao",
+    "w-shei"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "May I ask who you want to speak to?",
+    "Who would you like to speak to?"
+   ]
+  },
+  {
+   "id": "s-u19-003",
+   "hant": "她不在。",
+   "pinyin": "tā bù zài .",
+   "en": "She's not here.",
+   "words": [
+    "w-ta-she",
+    "w-bu",
+    "w-zai4"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "She is not in.",
+    "She isn't here."
+   ]
+  },
+  {
+   "id": "s-u19-004",
+   "hant": "我等一下打電話給你。",
+   "pinyin": "wǒ děng yī xià dǎ diàn huà gěi nǐ .",
+   "en": "I'll call you in a moment.",
+   "words": [
+    "w-wo",
+    "w-dengyixia",
+    "w-da3",
+    "w-dianhua",
+    "w-gei",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'll phone you shortly.",
+    "I'll call you in a bit."
+   ]
+  },
+  {
+   "id": "s-u19-005",
+   "hant": "他沒有接電話。",
+   "pinyin": "tā méi yǒu jiē diàn huà .",
+   "en": "He didn't answer the phone.",
+   "words": [
+    "w-ta",
+    "w-meiyou",
+    "w-jie",
+    "w-dianhua"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He didn't pick up."
+   ]
+  },
+  {
+   "id": "s-u19-006",
+   "hant": "可以加你的LINE嗎？",
+   "pinyin": "kě yǐ jiā nǐ de LINE ma ?",
+   "en": "Can I add you on LINE?",
+   "words": [
+    "w-keyi",
+    "w-jia1",
+    "w-ni",
+    "w-de",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "May I add your LINE?"
+   ]
+  },
+  {
+   "id": "s-u19-007",
+   "hant": "我傳訊息給你。",
+   "pinyin": "wǒ chuán xùn xí gěi nǐ .",
+   "en": "I'll send you a message.",
+   "words": [
+    "w-wo",
+    "w-chuan2",
+    "w-xunxi",
+    "w-gei",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll message you.",
+    "I'll text you."
+   ]
+  },
+  {
+   "id": "s-u19-008",
+   "hant": "你可以傳照片給我嗎？",
+   "pinyin": "nǐ kě yǐ chuán zhào piàn gěi wǒ ma ?",
+   "en": "Can you send me the photo?",
+   "words": [
+    "w-ni",
+    "w-keyi",
+    "w-chuan2",
+    "w-zhaopian",
+    "w-gei",
+    "w-wo",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Could you send me the photos?"
+   ]
+  },
+  {
+   "id": "s-u19-009",
+   "hant": "我們拍照吧！",
+   "pinyin": "wǒ men pāi zhào ba !",
+   "en": "Let's take a photo!",
+   "words": [
+    "w-women",
+    "w-paizhao",
+    "w-ba0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let's take a picture!"
+   ]
+  },
+  {
+   "id": "s-u19-010",
+   "hant": "可以幫我們拍照嗎？",
+   "pinyin": "kě yǐ bāng wǒ men pāi zhào ma ?",
+   "en": "Could you take a photo for us?",
+   "words": [
+    "w-keyi",
+    "w-bang",
+    "w-women",
+    "w-paizhao",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can you take our picture?",
+    "Would you take a photo of us?"
+   ]
+  },
+  {
+   "id": "s-u19-011",
+   "hant": "這裡有Wi-Fi嗎？",
+   "pinyin": "zhè lǐ yǒu Wi-Fi ma ?",
+   "en": "Is there wifi here?",
+   "words": [
+    "w-zheli",
+    "w-you",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you have Wi-Fi here?"
+   ]
+  },
+  {
+   "id": "s-u19-012",
+   "hant": "Wi-Fi的密碼是什麼？",
+   "pinyin": "Wi-Fi de mì mǎ shì shén me ?",
+   "en": "What is the wifi password?",
+   "words": [
+    "w-de",
+    "w-mima",
+    "w-shi",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What's the Wi-Fi password?"
+   ]
+  },
+  {
+   "id": "s-u19-013",
+   "hant": "我的手機沒電了。",
+   "pinyin": "wǒ de shǒu jī méi diàn le .",
+   "en": "My phone is out of battery.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-shouji",
+    "w-meidian",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My phone has died.",
+    "My phone battery is dead."
+   ]
+  },
+  {
+   "id": "s-u19-014",
+   "hant": "這裡可以充電嗎？",
+   "pinyin": "zhè lǐ kě yǐ chōng diàn ma ?",
+   "en": "Can I charge my phone here?",
+   "words": [
+    "w-zheli",
+    "w-keyi",
+    "w-chongdian",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is it possible to charge here?"
+   ]
+  },
+  {
+   "id": "s-u19-015",
+   "hant": "這裡的網路很慢。",
+   "pinyin": "zhè lǐ de wǎng lù hěn màn .",
+   "en": "The internet here is very slow.",
+   "words": [
+    "w-zheli",
+    "w-de",
+    "w-wanglu",
+    "w-hen",
+    "w-man"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The network is slow here."
+   ]
+  },
+  {
+   "id": "s-u19-016",
+   "hant": "你的手機號碼是幾號？",
+   "pinyin": "nǐ de shǒu jī hào mǎ shì jǐ hào ?",
+   "en": "What is your mobile number?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-shouji",
+    "w-haoma",
+    "w-shi",
+    "w-ji",
+    "w-hao4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "What's your cell phone number?"
+   ]
+  },
+  {
+   "id": "s-u19-017",
+   "hant": "我跟{partner}每天視訊。",
+   "pinyin": "wǒ gēn {partner} měi tiān shì xùn .",
+   "en": "{partner} and I video call every day.",
+   "words": [
+    "w-wo",
+    "w-gen",
+    "w-mei",
+    "w-tian",
+    "w-shixun"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I video chat with {partner} every day."
+   ]
+  },
+  {
+   "id": "s-u19-018",
+   "hant": "伯母喜歡傳貼圖。",
+   "pinyin": "bó mǔ xǐ huān chuán tiē tú .",
+   "en": "Auntie likes sending stickers.",
+   "words": [
+    "w-bomu",
+    "w-xihuan",
+    "w-chuan2",
+    "w-tietu"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Auntie loves to send stickers."
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u19-019",
+   "hant": "我在她家的LINE群組。",
+   "pinyin": "wǒ zài tā jiā de LINE qún zǔ .",
+   "en": "I'm in her family's LINE group.",
+   "words": [
+    "w-wo",
+    "w-zai4",
+    "w-ta-she",
+    "w-jia",
+    "w-de",
+    "w-qunzu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I am in her family's group chat on LINE."
+   ]
+  },
+  {
+   "id": "s-u19-020",
+   "hant": "我想上網，可是沒有網路。",
+   "pinyin": "wǒ xiǎng shàng wǎng , kě shì méi yǒu wǎng lù .",
+   "en": "I want to go online, but there's no internet.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-shangwang",
+    "w-keshi",
+    "w-meiyou",
+    "w-wanglu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'd like to get online but there is no connection."
+   ]
+  },
+  {
+   "id": "s-u19-021",
+   "hant": "喂？請問你找誰？",
+   "pinyin": "wéi ? qǐng wèn nǐ zhǎo shéi ?",
+   "en": "Hello? Who are you looking for, please?",
+   "words": [
+    "w-wei2",
+    "w-qingwen",
+    "w-ni",
+    "w-zhao",
+    "w-shei"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u19-022",
+   "hant": "伯母好，我是{learner}。請問{partner}在嗎？",
+   "pinyin": "bó mǔ hǎo , wǒ shì {learner} . qǐng wèn {partner} zài ma ?",
+   "en": "Hello Auntie, this is {learner}. Is {partner} there, please?",
+   "words": [
+    "w-bomu",
+    "w-hao",
+    "w-wo",
+    "w-shi",
+    "w-qingwen",
+    "w-zai4",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u19-023",
+   "hant": "她不在，她的手機沒電了。",
+   "pinyin": "tā bù zài , tā de shǒu jī méi diàn le .",
+   "en": "She's not here, and her phone is out of battery.",
+   "words": [
+    "w-ta-she",
+    "w-bu",
+    "w-zai4",
+    "w-de",
+    "w-shouji",
+    "w-meidian",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u19-024",
+   "hant": "沒關係，我等一下傳訊息給她。",
+   "pinyin": "méi guān xi , wǒ děng yī xià chuán xùn xí gěi tā .",
+   "en": "That's OK, I'll send her a message in a bit.",
+   "words": [
+    "w-meiguanxi",
+    "w-wo",
+    "w-dengyixia",
+    "w-chuan2",
+    "w-xunxi",
+    "w-gei",
+    "w-ta-she"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Never mind, I'll message her later."
+   ]
+  },
+  {
+   "id": "s-u19-025",
+   "hant": "好。你吃飽了嗎？",
+   "pinyin": "hǎo . nǐ chī bǎo le ma ?",
+   "en": "OK. Have you eaten?",
+   "words": [
+    "w-hao",
+    "w-ni",
+    "w-chi",
+    "w-bao",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u19-026",
+   "hant": "好！你可以傳照片給我嗎？",
+   "pinyin": "hǎo ! nǐ kě yǐ chuán zhào piàn gěi wǒ ma ?",
+   "en": "OK! Can you send me the photo?",
+   "words": [
+    "w-hao",
+    "w-ni",
+    "w-keyi",
+    "w-chuan2",
+    "w-zhaopian",
+    "w-gei",
+    "w-wo",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u19-027",
+   "hant": "沒問題。可以加你的LINE嗎？",
+   "pinyin": "méi wèn tí . kě yǐ jiā nǐ de LINE ma ?",
+   "en": "No problem. Can I add you on LINE?",
+   "words": [
+    "w-meiwenti",
+    "w-keyi",
+    "w-jia1",
+    "w-ni",
+    "w-de",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u19-028",
+   "hant": "可以。這裡有Wi-Fi嗎？我的網路很慢。",
+   "pinyin": "kě yǐ . zhè lǐ yǒu Wi-Fi ma ? wǒ de wǎng lù hěn màn .",
+   "en": "Sure. Is there wifi here? My internet is very slow.",
+   "words": [
+    "w-keyi",
+    "w-zheli",
+    "w-you",
+    "w-ma",
+    "w-wo",
+    "w-de",
+    "w-wanglu",
+    "w-hen",
+    "w-man"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Yes. Is there Wi-Fi here? My connection is slow."
+   ]
+  },
+  {
+   "id": "s-u19-029",
+   "hant": "有，密碼是一二三四五六七八。",
+   "pinyin": "yǒu , mì mǎ shì yī èr sān sì wǔ liù qī bā .",
+   "en": "Yes, the password is one two three four five six seven eight.",
+   "words": [
+    "w-you",
+    "w-mima",
+    "w-shi",
+    "w-yi",
+    "w-er",
+    "w-san",
+    "w-si",
+    "w-wu",
+    "w-liu",
+    "w-qi",
+    "w-ba"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Yes, the password is 12345678."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u19-1",
+   "title": "Calling the house",
+   "setting": "You phone {partner}'s home and her mother answers.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u19-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u19-022"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u19-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u19-024"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u19-025"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why can the learner not reach {partner}?",
+     "options": [
+      "She is asleep",
+      "Her phone is out of battery",
+      "She is at work"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will he do instead?",
+     "options": [
+      "Send her a message later",
+      "Come to the house",
+      "Call her office"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "d-u19-2",
+   "title": "Swapping LINE",
+   "setting": "You have hit it off with one of her friends at dinner.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u19-009"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u19-026"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u19-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u19-028"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u19-029"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the friend want to do first?",
+     "options": [
+      "Take a photo",
+      "Order dessert",
+      "Make a call"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the wifi password?",
+     "options": [
+      "87654321",
+      "12345678",
+      "00001234"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u19-1",
+   "title": "Doing something for or to someone",
+   "pattern": "verb + thing + 給 + person",
+   "explanation": "With calling and sending, the receiver comes at the end after 給: 打電話給你, 傳訊息給她, 傳照片給我.",
+   "examples": [
+    "s-u19-004",
+    "s-u19-007",
+    "s-u19-008"
+   ]
+  },
+  {
+   "id": "g-u19-2",
+   "title": "Asking a favour with 幫",
+   "pattern": "可以幫我 + verb + 嗎？",
+   "explanation": "幫 means 'to help', and 可以幫我 before a verb is the standard way to ask a stranger for a favour, such as taking your picture.",
+   "examples": [
+    "s-u19-010"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "LINE runs Taiwan",
+   "body": "Almost nobody texts or uses other chat apps. Friends, shops, doctors and grandparents are all on LINE. Being added to her family's 群組 is a real step towards being one of them."
+  },
+  {
+   "title": "Stickers and morning greetings",
+   "body": "Older relatives love sending 貼圖 and cheerful good-morning pictures to the family group. A sticker in reply is the perfect answer, and needs no grammar."
+  },
+  {
+   "title": "Answering the phone",
+   "body": "People answer with 喂 and often do not say who they are. Start by giving your own name, as in the first dialogue."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u19-1",
+   "title": "The rising 喂",
+   "body": "On the phone 喂 rises like a question: wéi? Keep it short and light.",
+   "examples": [
+    "w-wei2",
+    "w-shei"
+   ]
+  },
+  {
+   "id": "p-u19-2",
+   "title": "ch, q and x in phone words",
+   "body": "傳 is chuán, 群 is qún and 訊 is xùn. The u after q and x is the rounded ü, while the u after ch is an ordinary 'oo'.",
+   "examples": [
+    "w-chuan2",
+    "w-qunzu",
+    "w-xunxi",
+    "w-shixun"
+   ]
+  }
+ ],
+ "mission": "Send {partner} three LINE messages in Chinese characters today, with no English.",
+ "family_focus": [
+  "mother",
+  "older_brother",
+  "older_sister",
+  "younger_brother",
+  "younger_sister"
+ ]
+}

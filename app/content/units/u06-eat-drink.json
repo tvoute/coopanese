@@ -1,0 +1,1003 @@
+{
+ "id": "u06-eat-drink",
+ "level": "novice1",
+ "order": 6,
+ "title": "Tea, coffee or noodles?",
+ "goal": "I can say what I want to eat or drink, say it tastes good and say when I am full.",
+ "situation": "food",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-chi",
+   "hant": "吃",
+   "pinyin": "chī",
+   "en": "to eat",
+   "pos": "verb",
+   "example": "s-u06-006"
+  },
+  {
+   "id": "w-he",
+   "hant": "喝",
+   "pinyin": "hē",
+   "en": "to drink",
+   "pos": "verb",
+   "example": "s-u06-001"
+  },
+  {
+   "id": "w-xiang",
+   "hant": "想",
+   "pinyin": "xiǎng",
+   "en": "would like to, to think",
+   "pos": "verb",
+   "en_alt": [
+    "to want to",
+    "would like to",
+    "to think",
+    "to miss"
+   ],
+   "example": "s-u06-001"
+  },
+  {
+   "id": "w-yao",
+   "hant": "要",
+   "pinyin": "yào",
+   "en": "to want",
+   "pos": "verb",
+   "en_alt": [
+    "to need",
+    "will",
+    "going to"
+   ],
+   "example": "s-u06-003"
+  },
+  {
+   "id": "w-xihuan",
+   "hant": "喜歡",
+   "pinyin": "xǐ huān",
+   "en": "to like",
+   "pos": "verb",
+   "note": "Taiwan keeps the full first tone on 歡.",
+   "hans": "喜欢",
+   "example": "s-u06-008"
+  },
+  {
+   "id": "w-cha",
+   "hant": "茶",
+   "pinyin": "chá",
+   "en": "tea",
+   "pos": "noun",
+   "example": "s-u06-002"
+  },
+  {
+   "id": "w-shui",
+   "hant": "水",
+   "pinyin": "shuǐ",
+   "en": "water",
+   "pos": "noun",
+   "example": "s-u06-022"
+  },
+  {
+   "id": "w-kafei",
+   "hant": "咖啡",
+   "pinyin": "kā fēi",
+   "en": "coffee",
+   "pos": "noun",
+   "example": "s-u06-003"
+  },
+  {
+   "id": "w-fan",
+   "hant": "飯",
+   "pinyin": "fàn",
+   "en": "rice, a meal",
+   "pos": "noun",
+   "en_alt": [
+    "rice",
+    "meal",
+    "food"
+   ],
+   "hans": "饭",
+   "example": "s-u06-008"
+  },
+  {
+   "id": "w-mian",
+   "hant": "麵",
+   "pinyin": "miàn",
+   "en": "noodles",
+   "pos": "noun",
+   "hans": "面",
+   "example": "s-u06-008"
+  },
+  {
+   "id": "w-niuroumian",
+   "hant": "牛肉麵",
+   "pinyin": "niú ròu miàn",
+   "en": "beef noodle soup",
+   "pos": "noun",
+   "en_alt": [
+    "beef noodles"
+   ],
+   "note": "Taiwan's signature dish. Every family has an opinion on where to find the best bowl.",
+   "hans": "牛肉面",
+   "example": "s-u06-005"
+  },
+  {
+   "id": "w-dongxi",
+   "hant": "東西",
+   "pinyin": "dōng xi",
+   "en": "thing, stuff",
+   "pos": "noun",
+   "en_alt": [
+    "thing",
+    "something",
+    "stuff"
+   ],
+   "hans": "东西",
+   "example": "s-u06-019"
+  },
+  {
+   "id": "w-haochi",
+   "hant": "好吃",
+   "pinyin": "hǎo chī",
+   "en": "tasty (food)",
+   "pos": "adj",
+   "en_alt": [
+    "delicious",
+    "tasty",
+    "good"
+   ],
+   "example": "s-u06-010"
+  },
+  {
+   "id": "w-haohe",
+   "hant": "好喝",
+   "pinyin": "hǎo hē",
+   "en": "tasty (drinks)",
+   "pos": "adj",
+   "en_alt": [
+    "delicious",
+    "tasty",
+    "good"
+   ],
+   "example": "s-u06-011"
+  },
+  {
+   "id": "w-e",
+   "hant": "餓",
+   "pinyin": "è",
+   "en": "hungry",
+   "pos": "adj",
+   "hans": "饿",
+   "example": "s-u06-013"
+  },
+  {
+   "id": "w-bao",
+   "hant": "飽",
+   "pinyin": "bǎo",
+   "en": "full (after eating)",
+   "pos": "adj",
+   "en_alt": [
+    "full"
+   ],
+   "hans": "饱",
+   "example": "s-u06-015"
+  },
+  {
+   "id": "w-bei",
+   "hant": "杯",
+   "pinyin": "bēi",
+   "en": "cup (counting word)",
+   "pos": "measure",
+   "en_alt": [
+    "cup of",
+    "glass of"
+   ],
+   "example": "s-u06-004"
+  },
+  {
+   "id": "w-wan",
+   "hant": "碗",
+   "pinyin": "wǎn",
+   "en": "bowl (counting word)",
+   "pos": "measure",
+   "en_alt": [
+    "bowl of"
+   ],
+   "example": "s-u06-005"
+  },
+  {
+   "id": "w-nage",
+   "hant": "那個",
+   "pinyin": "nà ge",
+   "en": "that one",
+   "pos": "pronoun",
+   "en_alt": [
+    "that"
+   ],
+   "hans": "那个",
+   "example": "s-u06-020"
+  },
+  {
+   "id": "w-haishi",
+   "hant": "還是",
+   "pinyin": "hái shì",
+   "en": "or (in questions)",
+   "pos": "other",
+   "en_alt": [
+    "or"
+   ],
+   "hans": "还是",
+   "example": "s-u06-003"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u06-001",
+   "hant": "你想喝什麼？",
+   "pinyin": "nǐ xiǎng hē shén me ?",
+   "en": "What would you like to drink?",
+   "words": [
+    "w-ni",
+    "w-xiang",
+    "w-he",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you want to drink?"
+   ]
+  },
+  {
+   "id": "s-u06-002",
+   "hant": "我想喝茶。",
+   "pinyin": "wǒ xiǎng hē chá .",
+   "en": "I'd like to drink tea.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-he",
+    "w-cha"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I would like tea.",
+    "I'd like some tea.",
+    "I want to drink tea."
+   ]
+  },
+  {
+   "id": "s-u06-003",
+   "hant": "你要喝茶還是咖啡？",
+   "pinyin": "nǐ yào hē chá hái shì kā fēi ?",
+   "en": "Do you want tea or coffee?",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-he",
+    "w-cha",
+    "w-haishi",
+    "w-kafei"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Would you like tea or coffee?",
+    "Do you want to drink tea or coffee?"
+   ]
+  },
+  {
+   "id": "s-u06-004",
+   "hant": "我要一杯咖啡。",
+   "pinyin": "wǒ yào yī bēi kā fēi .",
+   "en": "I want a cup of coffee.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-yi",
+    "w-bei",
+    "w-kafei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like a coffee.",
+    "I'll have one coffee.",
+    "I want one cup of coffee."
+   ]
+  },
+  {
+   "id": "s-u06-005",
+   "hant": "我要兩碗牛肉麵。",
+   "pinyin": "wǒ yào liǎng wǎn niú ròu miàn .",
+   "en": "I want two bowls of beef noodle soup.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-liang",
+    "w-wan",
+    "w-niuroumian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like two bowls of beef noodles.",
+    "Two beef noodle soups, please."
+   ]
+  },
+  {
+   "id": "s-u06-006",
+   "hant": "你想吃什麼？",
+   "pinyin": "nǐ xiǎng chī shén me ?",
+   "en": "What would you like to eat?",
+   "words": [
+    "w-ni",
+    "w-xiang",
+    "w-chi",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you want to eat?"
+   ]
+  },
+  {
+   "id": "s-u06-007",
+   "hant": "我想吃牛肉麵。",
+   "pinyin": "wǒ xiǎng chī niú ròu miàn .",
+   "en": "I'd like to eat beef noodle soup.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-chi",
+    "w-niuroumian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want to eat beef noodles.",
+    "I'd like beef noodle soup."
+   ]
+  },
+  {
+   "id": "s-u06-008",
+   "hant": "你喜歡吃麵還是吃飯？",
+   "pinyin": "nǐ xǐ huān chī miàn hái shì chī fàn ?",
+   "en": "Do you prefer noodles or rice?",
+   "words": [
+    "w-ni",
+    "w-xihuan",
+    "w-chi",
+    "w-mian",
+    "w-haishi",
+    "w-fan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Do you like eating noodles or rice?",
+    "Do you like noodles or rice?"
+   ]
+  },
+  {
+   "id": "s-u06-009",
+   "hant": "我喜歡吃麵。",
+   "pinyin": "wǒ xǐ huān chī miàn .",
+   "en": "I like noodles.",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-chi",
+    "w-mian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I like eating noodles.",
+    "I like to eat noodles."
+   ]
+  },
+  {
+   "id": "s-u06-010",
+   "hant": "這個很好吃！",
+   "pinyin": "zhè ge hěn hǎo chī !",
+   "en": "This is delicious!",
+   "words": [
+    "w-zhege",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "This is very tasty!",
+    "This is really good!"
+   ]
+  },
+  {
+   "id": "s-u06-011",
+   "hant": "這杯茶很好喝。",
+   "pinyin": "zhè bēi chá hěn hǎo hē .",
+   "en": "This tea is very good.",
+   "words": [
+    "w-zhe",
+    "w-bei",
+    "w-cha",
+    "w-hen",
+    "w-haohe"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This cup of tea is delicious.",
+    "This tea tastes great."
+   ]
+  },
+  {
+   "id": "s-u06-012",
+   "hant": "台灣的茶很好喝。",
+   "pinyin": "tái wān de chá hěn hǎo hē .",
+   "en": "Taiwanese tea is very good.",
+   "words": [
+    "w-taiwan",
+    "w-de",
+    "w-cha",
+    "w-hen",
+    "w-haohe"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Taiwan's tea is delicious.",
+    "Tea from Taiwan is very good."
+   ]
+  },
+  {
+   "id": "s-u06-013",
+   "hant": "你餓了嗎？",
+   "pinyin": "nǐ è le ma ?",
+   "en": "Are you hungry?",
+   "words": [
+    "w-ni",
+    "w-e",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you hungry yet?",
+    "Have you got hungry?"
+   ],
+   "hant_alt": [
+    "你餓嗎？"
+   ]
+  },
+  {
+   "id": "s-u06-014",
+   "hant": "我很餓。",
+   "pinyin": "wǒ hěn è .",
+   "en": "I'm very hungry.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-e"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm hungry.",
+    "I am hungry."
+   ]
+  },
+  {
+   "id": "s-u06-015",
+   "hant": "你吃飽了嗎？",
+   "pinyin": "nǐ chī bǎo le ma ?",
+   "en": "Have you eaten?",
+   "words": [
+    "w-ni",
+    "w-chi",
+    "w-bao",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you full?",
+    "Have you had enough to eat?"
+   ]
+  },
+  {
+   "id": "s-u06-016",
+   "hant": "我吃飽了，謝謝。",
+   "pinyin": "wǒ chī bǎo le , xiè xie .",
+   "en": "I'm full, thank you.",
+   "words": [
+    "w-wo",
+    "w-chi",
+    "w-bao",
+    "w-le",
+    "w-xiexie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I've had enough, thanks.",
+    "I've eaten, thank you."
+   ]
+  },
+  {
+   "id": "s-u06-017",
+   "hant": "請喝茶。",
+   "pinyin": "qǐng hē chá .",
+   "en": "Please have some tea.",
+   "words": [
+    "w-qing",
+    "w-he",
+    "w-cha"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Please drink some tea.",
+    "Have some tea."
+   ]
+  },
+  {
+   "id": "s-u06-018",
+   "hant": "我不喜歡喝咖啡。",
+   "pinyin": "wǒ bù xǐ huān hē kā fēi .",
+   "en": "I don't like coffee.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-xihuan",
+    "w-he",
+    "w-kafei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't like drinking coffee.",
+    "I don't like to drink coffee."
+   ]
+  },
+  {
+   "id": "s-u06-019",
+   "hant": "我想吃東西。",
+   "pinyin": "wǒ xiǎng chī dōng xi .",
+   "en": "I want to eat something.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-chi",
+    "w-dongxi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like something to eat.",
+    "I'd like to eat something."
+   ]
+  },
+  {
+   "id": "s-u06-020",
+   "hant": "我要這個，不要那個。",
+   "pinyin": "wǒ yào zhè ge , bù yào nà ge .",
+   "en": "I want this one, not that one.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-zhege",
+    "w-bu",
+    "w-nage"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'll have this one, not that one.",
+    "I'd like this one, not that one."
+   ]
+  },
+  {
+   "id": "s-u06-021",
+   "hant": "我不要，謝謝。",
+   "pinyin": "wǒ bù yào , xiè xie .",
+   "en": "No, thank you.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-yao",
+    "w-xiexie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't want any, thanks.",
+    "Not for me, thanks."
+   ]
+  },
+  {
+   "id": "s-u06-022",
+   "hant": "我朋友想喝水。",
+   "pinyin": "wǒ péng yǒu xiǎng hē shuǐ .",
+   "en": "My friend would like some water.",
+   "words": [
+    "w-wo",
+    "w-pengyou",
+    "w-xiang",
+    "w-he",
+    "w-shui"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My friend wants to drink water.",
+    "My friend wants water."
+   ]
+  },
+  {
+   "id": "s-u06-023",
+   "hant": "太好吃了！",
+   "pinyin": "tài hǎo chī le !",
+   "en": "So delicious!",
+   "words": [
+    "w-tai",
+    "w-haochi",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It's so tasty!",
+    "This is too good!",
+    "Delicious!"
+   ]
+  },
+  {
+   "id": "s-u06-024",
+   "hant": "你餓了嗎？你想吃什麼？",
+   "pinyin": "nǐ è le ma ? nǐ xiǎng chī shén me ?",
+   "en": "Are you hungry? What would you like to eat?",
+   "words": [
+    "w-ni",
+    "w-e",
+    "w-le",
+    "w-ma",
+    "w-xiang",
+    "w-chi",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u06-025",
+   "hant": "我很餓！我想吃麵。",
+   "pinyin": "wǒ hěn è ! wǒ xiǎng chī miàn .",
+   "en": "I'm very hungry! I'd like to eat noodles.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-e",
+    "w-xiang",
+    "w-chi",
+    "w-mian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm hungry! I'd like noodles."
+   ]
+  },
+  {
+   "id": "s-u06-026",
+   "hant": "好吃嗎？",
+   "pinyin": "hǎo chī ma ?",
+   "en": "Is it tasty?",
+   "words": [
+    "w-haochi",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Is it good?",
+    "Does it taste good?"
+   ]
+  },
+  {
+   "id": "s-u06-027",
+   "hant": "再吃一碗！",
+   "pinyin": "zài chī yī wǎn !",
+   "en": "Have another bowl!",
+   "words": [
+    "w-zai",
+    "w-chi",
+    "w-yi",
+    "w-wan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Eat another bowl!",
+    "Have one more bowl!"
+   ]
+  },
+  {
+   "id": "s-u06-028",
+   "hant": "我吃飽了，謝謝伯母。",
+   "pinyin": "wǒ chī bǎo le , xiè xie bó mǔ .",
+   "en": "I'm full, thank you, Auntie.",
+   "words": [
+    "w-wo",
+    "w-chi",
+    "w-bao",
+    "w-le",
+    "w-xiexie",
+    "w-bomu"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "I've had enough, thank you, Auntie."
+   ]
+  },
+  {
+   "id": "s-u06-029",
+   "hant": "你想喝什麼？茶還是咖啡？",
+   "pinyin": "nǐ xiǎng hē shén me ? chá hái shì kā fēi ?",
+   "en": "What would you like to drink? Tea or coffee?",
+   "words": [
+    "w-ni",
+    "w-xiang",
+    "w-he",
+    "w-shenme",
+    "w-cha",
+    "w-haishi",
+    "w-kafei"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u06-030",
+   "hant": "我想喝茶，謝謝。",
+   "pinyin": "wǒ xiǎng hē chá , xiè xie .",
+   "en": "I'd like tea, thank you.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-he",
+    "w-cha",
+    "w-xiexie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like to drink tea, thanks."
+   ]
+  },
+  {
+   "id": "s-u06-031",
+   "hant": "這杯茶很好喝！這是台灣的茶嗎？",
+   "pinyin": "zhè bēi chá hěn hǎo hē ! zhè shì tái wān de chá ma ?",
+   "en": "This tea is very good! Is this Taiwanese tea?",
+   "words": [
+    "w-zhe",
+    "w-bei",
+    "w-cha",
+    "w-hen",
+    "w-haohe",
+    "w-shi",
+    "w-taiwan",
+    "w-de",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u06-032",
+   "hant": "對，這是台灣的茶。",
+   "pinyin": "duì , zhè shì tái wān de chá .",
+   "en": "Yes, this is Taiwanese tea.",
+   "words": [
+    "w-dui",
+    "w-zhe",
+    "w-shi",
+    "w-taiwan",
+    "w-de",
+    "w-cha"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Right, this is tea from Taiwan."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u06-1",
+   "title": "Auntie keeps feeding you",
+   "setting": "Lunch at her parents' home.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u06-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u06-025"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u06-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u06-023"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u06-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u06-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner ask for?",
+     "options": [
+      "Rice",
+      "Noodles",
+      "Coffee"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does he turn down a second bowl?",
+     "options": [
+      "He says he is full",
+      "He says it is not tasty",
+      "He says he has to leave"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "d-u06-2",
+   "title": "Something to drink",
+   "setting": "A friend is hosting you at home.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u06-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u06-030"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u06-017"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u06-031"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u06-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner choose to drink?",
+     "options": [
+      "Coffee",
+      "Water",
+      "Tea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is the tea from?",
+     "options": [
+      "Taiwan",
+      "The United States",
+      "He does not ask"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u06-1",
+   "title": "想 and 要",
+   "pattern": "想 + verb / 要 + verb or noun",
+   "explanation": "想 is the soft 'would like to' and always needs a verb after it. 要 is a firmer 'want' and can take a noun directly, which makes it the normal word when ordering: 我要一杯咖啡.",
+   "examples": [
+    "s-u06-001",
+    "s-u06-002"
+   ]
+  },
+  {
+   "id": "g-u06-2",
+   "title": "Choices with 還是",
+   "pattern": "A 還是 B？",
+   "explanation": "還是 means 'or' when you are offering a choice in a question. Do not add 嗎, because the sentence is already a question.",
+   "examples": [
+    "s-u06-003",
+    "s-u06-008"
+   ]
+  },
+  {
+   "id": "g-u06-3",
+   "title": "Counting words for food and drink",
+   "pattern": "number + 杯 / 碗 + noun",
+   "explanation": "Drinks are counted by the cup with 杯 and noodles, rice and soup by the bowl with 碗. The counting word also follows 這 and 那: 這杯茶 is 'this cup of tea'.",
+   "examples": [
+    "s-u06-004",
+    "s-u06-005"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Have you eaten?",
+   "body": "你吃飽了嗎, or the shorter 吃飽沒, is a greeting as much as a question. It means 'I care about you'. The easy reply is 吃飽了, 'I've eaten', whether or not you have."
+  },
+  {
+   "title": "Food is affection",
+   "body": "Her mother and grandmother will keep filling your bowl. Eating well and saying 好吃 often is the best compliment you can give. When you really cannot eat more, 我吃飽了 with a smile is the polite way out."
+  },
+  {
+   "title": "Tea culture",
+   "body": "Taiwan grows some of the world's best oolong tea. Being served tea at home is a welcome, so accept a cup and say it is 好喝."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u06-1",
+   "title": "ch and the buzz vowel",
+   "body": "In 吃 the i is not 'ee'. Hold the tongue where the ch was made and let it buzz. The same happens in 是, 十 and 知.",
+   "examples": [
+    "w-chi",
+    "w-shi",
+    "w-shi2",
+    "w-zhidao"
+   ]
+  },
+  {
+   "id": "p-u06-2",
+   "title": "Third tone before other tones",
+   "body": "A third tone before a first, second or fourth tone stays low and does not rise at the end: 好吃, 好喝, 很餓. Only say the full dip when the third tone is the last syllable or stands alone.",
+   "examples": [
+    "w-haochi",
+    "w-haohe",
+    "w-xiang",
+    "w-wan"
+   ]
+  }
+ ],
+ "mission": "At your next meal with {partner}, say what you want in Chinese and tell her it tastes good.",
+ "family_focus": [
+  "mother",
+  "grandmother_paternal",
+  "grandmother_maternal"
+ ]
+}

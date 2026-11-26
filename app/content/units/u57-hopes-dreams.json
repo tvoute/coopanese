@@ -1,0 +1,1053 @@
+{
+ "id": "u57-hopes-dreams",
+ "level": "level2",
+ "order": 57,
+ "title": "Hopes, dreams and the future",
+ "goal": "I can talk about my goals and dreams, say what I will do whatever happens, and answer her family's questions about our future.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-mengxiang",
+   "hant": "夢想",
+   "pinyin": "mèng xiǎng",
+   "en": "dream, ambition",
+   "pos": "noun",
+   "en_alt": [
+    "dream",
+    "to dream of"
+   ],
+   "hans": "梦想",
+   "example": "s-u57-001"
+  },
+  {
+   "id": "w-mubiao",
+   "hant": "目標",
+   "pinyin": "mù biāo",
+   "en": "goal, target",
+   "pos": "noun",
+   "en_alt": [
+    "aim",
+    "objective"
+   ],
+   "hans": "目标",
+   "example": "s-u57-003"
+  },
+  {
+   "id": "w-jianglai",
+   "hant": "將來",
+   "pinyin": "jiāng lái",
+   "en": "in the future",
+   "pos": "noun",
+   "en_alt": [
+    "the future",
+    "one day"
+   ],
+   "hans": "将来",
+   "example": "s-u57-004"
+  },
+  {
+   "id": "w-chenggong",
+   "hant": "成功",
+   "pinyin": "chéng gōng",
+   "en": "to succeed, success",
+   "pos": "verb",
+   "en_alt": [
+    "success",
+    "successful"
+   ],
+   "example": "s-u57-006"
+  },
+  {
+   "id": "w-shibai",
+   "hant": "失敗",
+   "pinyin": "shī bài",
+   "en": "to fail, failure",
+   "pos": "verb",
+   "en_alt": [
+    "failure",
+    "to lose"
+   ],
+   "hans": "失败",
+   "example": "s-u57-010"
+  },
+  {
+   "id": "w-shixian",
+   "hant": "實現",
+   "pinyin": "shí xiàn",
+   "en": "to come true, to achieve",
+   "pos": "verb",
+   "en_alt": [
+    "to make come true",
+    "to realise"
+   ],
+   "hans": "实现",
+   "example": "s-u57-011"
+  },
+  {
+   "id": "w-fangqi",
+   "hant": "放棄",
+   "pinyin": "fàng qì",
+   "en": "to give up",
+   "pos": "verb",
+   "en_alt": [
+    "to abandon",
+    "to quit"
+   ],
+   "hans": "放弃",
+   "example": "s-u57-008"
+  },
+  {
+   "id": "w-jixu",
+   "hant": "繼續",
+   "pinyin": "jì xù",
+   "en": "to carry on",
+   "pos": "verb",
+   "en_alt": [
+    "to continue",
+    "to keep on"
+   ],
+   "hans": "继续",
+   "example": "s-u57-012"
+  },
+  {
+   "id": "w-xuanze",
+   "hant": "選擇",
+   "pinyin": "xuǎn zé",
+   "en": "to choose, choice",
+   "pos": "verb",
+   "en_alt": [
+    "choice",
+    "to pick",
+    "option"
+   ],
+   "hans": "选择",
+   "example": "s-u57-014"
+  },
+  {
+   "id": "w-guowai",
+   "hant": "國外",
+   "pinyin": "guó wài",
+   "en": "abroad",
+   "pos": "noun",
+   "en_alt": [
+    "overseas",
+    "a foreign country"
+   ],
+   "hans": "国外",
+   "example": "s-u57-015"
+  },
+  {
+   "id": "w-shijie",
+   "hant": "世界",
+   "pinyin": "shì jiè",
+   "en": "the world",
+   "pos": "noun",
+   "en_alt": [
+    "world"
+   ],
+   "example": "s-u57-016"
+  },
+  {
+   "id": "w-gaibian",
+   "hant": "改變",
+   "pinyin": "gǎi biàn",
+   "en": "to change",
+   "pos": "verb",
+   "en_alt": [
+    "a change",
+    "to transform"
+   ],
+   "hans": "改变",
+   "example": "s-u57-017"
+  },
+  {
+   "id": "w-shenghuo",
+   "hant": "生活",
+   "pinyin": "shēng huó",
+   "en": "life, daily life",
+   "pos": "noun",
+   "en_alt": [
+    "life",
+    "living",
+    "to live"
+   ],
+   "example": "s-u57-017"
+  },
+  {
+   "id": "w-yibeizi",
+   "hant": "一輩子",
+   "pinyin": "yī bèi zi",
+   "en": "all one's life",
+   "pos": "noun",
+   "en_alt": [
+    "a lifetime",
+    "for life",
+    "my whole life"
+   ],
+   "hans": "一辈子",
+   "example": "s-u57-018"
+  },
+  {
+   "id": "w-yexu",
+   "hant": "也許",
+   "pinyin": "yě xǔ",
+   "en": "perhaps",
+   "pos": "adv",
+   "en_alt": [
+    "maybe",
+    "possibly"
+   ],
+   "hans": "也许",
+   "example": "s-u57-019"
+  },
+  {
+   "id": "w-zhiyao",
+   "hant": "只要",
+   "pinyin": "zhǐ yào",
+   "en": "as long as",
+   "pos": "other",
+   "en_alt": [
+    "so long as",
+    "provided that"
+   ],
+   "example": "s-u57-006"
+  },
+  {
+   "id": "w-buguan",
+   "hant": "不管",
+   "pinyin": "bù guǎn",
+   "en": "no matter",
+   "pos": "other",
+   "en_alt": [
+    "whatever",
+    "regardless of"
+   ],
+   "example": "s-u57-008"
+  },
+  {
+   "id": "w-yuanyi",
+   "hant": "願意",
+   "pinyin": "yuàn yì",
+   "en": "to be willing",
+   "pos": "verb",
+   "en_alt": [
+    "willing",
+    "would like to"
+   ],
+   "hans": "愿意",
+   "example": "s-u57-020"
+  },
+  {
+   "id": "w-zhuan4",
+   "hant": "賺",
+   "pinyin": "zhuàn",
+   "en": "to earn",
+   "pos": "verb",
+   "en_alt": [
+    "to make (money)"
+   ],
+   "hans": "赚",
+   "example": "s-u57-021"
+  },
+  {
+   "id": "w-liuli",
+   "hant": "流利",
+   "pinyin": "liú lì",
+   "en": "fluent",
+   "pos": "adj",
+   "en_alt": [
+    "fluently"
+   ],
+   "example": "s-u57-003"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u57-001",
+   "hant": "你的夢想是什麼？",
+   "pinyin": "nǐ de mèng xiǎng shì shén me ?",
+   "en": "What's your dream?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-mengxiang",
+    "w-shi",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-002",
+   "hant": "我的夢想是開一間咖啡店。",
+   "pinyin": "wǒ de mèng xiǎng shì kāi yī jiān kā fēi diàn .",
+   "en": "My dream is to open a coffee shop.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-mengxiang",
+    "w-shi",
+    "w-kai",
+    "w-yi",
+    "w-jian1",
+    "w-kafei",
+    "w-dian4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-003",
+   "hant": "我今年的目標是說流利的中文。",
+   "pinyin": "wǒ jīn nián de mù biāo shì shuō liú lì de zhōng wén .",
+   "en": "My goal this year is to speak fluent Chinese.",
+   "words": [
+    "w-wo",
+    "w-jinnian",
+    "w-de",
+    "w-mubiao",
+    "w-shi",
+    "w-shuo",
+    "w-liuli",
+    "w-zhongwen"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-004",
+   "hant": "將來我們想住在台灣。",
+   "pinyin": "jiāng lái wǒ men xiǎng zhù zài tái wān .",
+   "en": "In the future we'd like to live in Taiwan.",
+   "words": [
+    "w-jianglai",
+    "w-women",
+    "w-xiang",
+    "w-zhu",
+    "w-zai4",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-005",
+   "hant": "有一天，我會說流利的中文。",
+   "pinyin": "yǒu yī tiān , wǒ huì shuō liú lì de zhōng wén .",
+   "en": "One day I'll speak fluent Chinese.",
+   "words": [
+    "w-you",
+    "w-yi",
+    "w-tian",
+    "w-wo",
+    "w-hui",
+    "w-shuo",
+    "w-liuli",
+    "w-de",
+    "w-zhongwen"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-006",
+   "hant": "只要努力，就會成功。",
+   "pinyin": "zhǐ yào nǔ lì , jiù huì chéng gōng .",
+   "en": "As long as you work hard, you'll succeed.",
+   "words": [
+    "w-zhiyao",
+    "w-nuli",
+    "w-jiu4",
+    "w-hui",
+    "w-chenggong"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-007",
+   "hant": "只要跟你在一起，我就很幸福。",
+   "pinyin": "zhǐ yào gēn nǐ zài yī qǐ , wǒ jiù hěn xìng fú .",
+   "en": "As long as I'm with you, I'm happy.",
+   "words": [
+    "w-zhiyao",
+    "w-gen",
+    "w-ni",
+    "w-zai4",
+    "w-yiqi",
+    "w-wo",
+    "w-jiu4",
+    "w-hen",
+    "w-xingfu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-008",
+   "hant": "不管多難，我都不會放棄。",
+   "pinyin": "bù guǎn duō nán , wǒ dōu bù huì fàng qì .",
+   "en": "However hard it is, I won't give up.",
+   "words": [
+    "w-buguan",
+    "w-duo",
+    "w-nan",
+    "w-wo",
+    "w-dou",
+    "w-bu",
+    "w-hui",
+    "w-fangqi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "No matter how difficult it is, I will not give up."
+   ]
+  },
+  {
+   "id": "s-u57-009",
+   "hant": "不管住在哪裡，我們都是一家人。",
+   "pinyin": "bù guǎn zhù zài nǎ lǐ , wǒ men dōu shì yī jiā rén .",
+   "en": "Wherever we live, we're one family.",
+   "words": [
+    "w-buguan",
+    "w-zhu",
+    "w-zai4",
+    "w-nali",
+    "w-women",
+    "w-dou",
+    "w-shi",
+    "w-yi",
+    "w-jia",
+    "w-ren"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-010",
+   "hant": "失敗沒關係，再試一次。",
+   "pinyin": "shī bài méi guān xi , zài shì yī cì .",
+   "en": "It doesn't matter if you fail. Try again.",
+   "words": [
+    "w-shibai",
+    "w-meiguanxi",
+    "w-zai",
+    "w-shi4",
+    "w-yici"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-011",
+   "hant": "我希望夢想可以實現。",
+   "pinyin": "wǒ xī wàng mèng xiǎng kě yǐ shí xiàn .",
+   "en": "I hope my dream can come true.",
+   "words": [
+    "w-wo",
+    "w-xiwang",
+    "w-mengxiang",
+    "w-keyi",
+    "w-shixian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-012",
+   "hant": "我要繼續學中文。",
+   "pinyin": "wǒ yào jì xù xué zhōng wén .",
+   "en": "I'm going to carry on learning Chinese.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-jixu",
+    "w-xue",
+    "w-zhongwen"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-013",
+   "hant": "我會堅持下去。",
+   "pinyin": "wǒ huì jiān chí xià qù .",
+   "en": "I'll keep at it.",
+   "words": [
+    "w-wo",
+    "w-hui",
+    "w-jianchi",
+    "w-xiaqu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll stick with it."
+   ]
+  },
+  {
+   "id": "s-u57-014",
+   "hant": "這是一個很難的選擇。",
+   "pinyin": "zhè shì yī ge hěn nán de xuǎn zé .",
+   "en": "This is a very hard choice.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-yi",
+    "w-ge",
+    "w-hen",
+    "w-nan",
+    "w-de",
+    "w-xuanze"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-015",
+   "hant": "她以前在國外住過三年。",
+   "pinyin": "tā yǐ qián zài guó wài zhù guò sān nián .",
+   "en": "She once lived abroad for three years.",
+   "words": [
+    "w-ta-she",
+    "w-yiqian",
+    "w-zai4",
+    "w-guowai",
+    "w-zhu",
+    "w-guo4",
+    "w-san",
+    "w-nian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-016",
+   "hant": "我想帶你去看世界。",
+   "pinyin": "wǒ xiǎng dài nǐ qù kàn shì jiè .",
+   "en": "I want to take you to see the world.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-dai",
+    "w-ni",
+    "w-qu",
+    "w-kan",
+    "w-shijie"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-017",
+   "hant": "認識你改變了我的生活。",
+   "pinyin": "rèn shì nǐ gǎi biàn le wǒ de shēng huó .",
+   "en": "Meeting you changed my life.",
+   "words": [
+    "w-renshi",
+    "w-ni",
+    "w-gaibian",
+    "w-le",
+    "w-wo",
+    "w-de",
+    "w-shenghuo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-018",
+   "hant": "我想一輩子跟你在一起。",
+   "pinyin": "wǒ xiǎng yī bèi zi gēn nǐ zài yī qǐ .",
+   "en": "I want to be with you all my life.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-yibeizi",
+    "w-gen",
+    "w-ni",
+    "w-zai4",
+    "w-yiqi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-019",
+   "hant": "也許明年我們會搬到台灣。",
+   "pinyin": "yě xǔ míng nián wǒ men huì bān dào tái wān .",
+   "en": "Perhaps we'll move to Taiwan next year.",
+   "words": [
+    "w-yexu",
+    "w-mingnian",
+    "w-women",
+    "w-hui",
+    "w-ban1",
+    "w-dao",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-020",
+   "hant": "你願意跟我一起去嗎？",
+   "pinyin": "nǐ yuàn yì gēn wǒ yī qǐ qù ma ?",
+   "en": "Would you be willing to come with me?",
+   "words": [
+    "w-ni",
+    "w-yuanyi",
+    "w-gen",
+    "w-wo",
+    "w-yiqi",
+    "w-qu",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-021",
+   "hant": "賺錢很重要，可是快樂更重要。",
+   "pinyin": "zhuàn qián hěn zhòng yào , kě shì kuài lè gèng zhòng yào .",
+   "en": "Earning money matters, but being happy matters more.",
+   "words": [
+    "w-zhuan4",
+    "w-qian",
+    "w-hen",
+    "w-zhongyao",
+    "w-keshi",
+    "w-kuaile",
+    "w-geng"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-022",
+   "hant": "你覺得五年以後我們會在哪裡？",
+   "pinyin": "nǐ jué de wǔ nián yǐ hòu wǒ men huì zài nǎ lǐ ?",
+   "en": "Where do you think we'll be in five years?",
+   "words": [
+    "w-ni",
+    "w-juede",
+    "w-wu",
+    "w-nian",
+    "w-yihou",
+    "w-women",
+    "w-hui",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-023",
+   "hant": "也許在台灣，也許在{home_country}。不管住在哪裡，有你就好。",
+   "pinyin": "yě xǔ zài tái wān , yě xǔ zài {home_country} . bù guǎn zhù zài nǎ lǐ , yǒu nǐ jiù hǎo .",
+   "en": "Perhaps in Taiwan, perhaps in {home_country}. Wherever we live, having you is enough.",
+   "words": [
+    "w-yexu",
+    "w-zai4",
+    "w-taiwan",
+    "w-buguan",
+    "w-zhu",
+    "w-nali",
+    "w-you",
+    "w-ni",
+    "w-jiu4",
+    "w-hao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-024",
+   "hant": "你有什麼夢想？",
+   "pinyin": "nǐ yǒu shén me mèng xiǎng ?",
+   "en": "What dreams do you have?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-mengxiang"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-025",
+   "hant": "我想開一間小咖啡店。你呢？",
+   "pinyin": "wǒ xiǎng kāi yī jiān xiǎo kā fēi diàn . nǐ ne ?",
+   "en": "I'd like to open a little coffee shop. What about you?",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-kai",
+    "w-yi",
+    "w-jian1",
+    "w-xiao",
+    "w-kafei",
+    "w-dian4",
+    "w-ni",
+    "w-ne"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-026",
+   "hant": "我想去國外看世界，然後回來生小孩。",
+   "pinyin": "wǒ xiǎng qù guó wài kàn shì jiè , rán hòu huí lái shēng xiǎo hái .",
+   "en": "I want to go abroad and see the world, then come back and have children.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-qu",
+    "w-guowai",
+    "w-kan",
+    "w-shijie",
+    "w-ranhou",
+    "w-huilai",
+    "w-sheng",
+    "w-xiaohai"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-027",
+   "hant": "好，只要我們一起努力，一定可以實現。",
+   "pinyin": "hǎo , zhǐ yào wǒ men yī qǐ nǔ lì , yī dìng kě yǐ shí xiàn .",
+   "en": "All right. As long as we work at it together, we can definitely make it happen.",
+   "words": [
+    "w-hao",
+    "w-zhiyao",
+    "w-women",
+    "w-yiqi",
+    "w-nuli",
+    "w-yiding",
+    "w-keyi",
+    "w-shixian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-028",
+   "hant": "你們將來有什麼打算？",
+   "pinyin": "nǐ men jiāng lái yǒu shén me dǎ suàn ?",
+   "en": "What are your plans for the future?",
+   "words": [
+    "w-nimen",
+    "w-jianglai",
+    "w-you",
+    "w-shenme",
+    "w-dasuan"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-029",
+   "hant": "伯父，我的目標是先把中文學好，然後在台灣找工作。",
+   "pinyin": "bó fù , wǒ de mù biāo shì xiān bǎ zhōng wén xué hǎo , rán hòu zài tái wān zhǎo gōng zuò .",
+   "en": "Uncle, my goal is to learn Chinese properly first, and then find a job in Taiwan.",
+   "words": [
+    "w-bofu",
+    "w-wo",
+    "w-de",
+    "w-mubiao",
+    "w-shi",
+    "w-xian",
+    "w-ba3",
+    "w-zhongwen",
+    "w-xue",
+    "w-hao",
+    "w-ranhou",
+    "w-zai4",
+    "w-taiwan",
+    "w-zhao",
+    "w-gongzuo"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u57-030",
+   "hant": "在台灣賺錢不容易喔。",
+   "pinyin": "zài tái wān zhuàn qián bù róng yì o .",
+   "en": "Earning a living in Taiwan isn't easy, you know.",
+   "words": [
+    "w-zai4",
+    "w-taiwan",
+    "w-zhuan4",
+    "w-qian",
+    "w-bu",
+    "w-rongyi",
+    "w-o"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-031",
+   "hant": "我知道。不管多難，我都不會放棄。",
+   "pinyin": "wǒ zhī dào . bù guǎn duō nán , wǒ dōu bù huì fàng qì .",
+   "en": "I know. However hard it is, I won't give up.",
+   "words": [
+    "w-wo",
+    "w-zhidao",
+    "w-buguan",
+    "w-duo",
+    "w-nan",
+    "w-dou",
+    "w-bu",
+    "w-hui",
+    "w-fangqi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-032",
+   "hant": "好。生活不用有很多錢，兩個人開心最重要。",
+   "pinyin": "hǎo . shēng huó bù yòng yǒu hěn duō qián , liǎng ge rén kāi xīn zuì zhòng yào .",
+   "en": "Good. Life doesn't need a lot of money. The two of you being happy matters most.",
+   "words": [
+    "w-hao",
+    "w-shenghuo",
+    "w-bu",
+    "w-yong",
+    "w-you",
+    "w-hen",
+    "w-duo",
+    "w-qian",
+    "w-liang",
+    "w-ge",
+    "w-ren",
+    "w-kaixin",
+    "w-zui",
+    "w-zhongyao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u57-033",
+   "hant": "謝謝伯父。我會讓她一輩子幸福。",
+   "pinyin": "xiè xie bó fù . wǒ huì ràng tā yī bèi zi xìng fú .",
+   "en": "Thank you, Uncle. I'll make her happy all her life.",
+   "words": [
+    "w-xiexie",
+    "w-bofu",
+    "w-wo",
+    "w-hui",
+    "w-rang",
+    "w-ta-she",
+    "w-yibeizi",
+    "w-xingfu"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u57-1",
+   "title": "Five years from now",
+   "setting": "A quiet evening, and {partner} is in a thoughtful mood.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u57-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u57-023"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u57-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u57-025"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u57-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u57-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the learner's dream?",
+     "options": [
+      "To open a coffee shop",
+      "To become a teacher",
+      "To buy a car"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does {partner} want to do first?",
+     "options": [
+      "Have children",
+      "See the world",
+      "Buy a home"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u57-2",
+   "title": "Her father's question",
+   "setting": "{partner}'s father pours the tea and comes to the point.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u57-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u57-029"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u57-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u57-031"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u57-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u57-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner plan to do first?",
+     "options": [
+      "Find a job",
+      "Learn Chinese properly",
+      "Open a shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does her father say matters most?",
+     "options": [
+      "Money",
+      "A big home",
+      "Being happy together"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u57-1",
+   "title": "As long as, with 只要 … 就",
+   "pattern": "只要 + condition + 就 + result",
+   "explanation": "只要 gives the one condition that is enough, and 就 introduces what follows from it: 只要努力，就會成功. The subject of the second half goes before 就: 只要跟你在一起，我就很幸福.",
+   "examples": [
+    "s-u57-006",
+    "s-u57-007",
+    "s-u57-027"
+   ]
+  },
+  {
+   "id": "g-u57-2",
+   "title": "No matter, with 不管 … 都",
+   "pattern": "不管 + question form + 都 + result",
+   "explanation": "不管 must be followed by something open, such as a question word, 多 + adjective or A 還是 B. 都 then says the result holds in every case: 不管多難，我都不會放棄. 不管住在哪裡，我們都是一家人.",
+   "examples": [
+    "s-u57-008",
+    "s-u57-009",
+    "s-u57-023"
+   ]
+  },
+  {
+   "id": "g-u57-3",
+   "title": "Some day",
+   "pattern": "有一天 / 將來 / 也許 + … + 會 + verb",
+   "explanation": "有一天 is 'one day', 將來 is 'in the future' and 也許 is 'perhaps'. All three usually go with 會, which marks what you expect to happen: 有一天我會說流利的中文. 也許明年我們會搬到台灣.",
+   "examples": [
+    "s-u57-005",
+    "s-u57-019"
+   ]
+  },
+  {
+   "id": "g-u57-4",
+   "title": "Carrying on",
+   "pattern": "繼續 + verb ・ verb + 下去",
+   "explanation": "繼續 before a verb means to continue doing it: 繼續學中文. 下去 after a verb means to keep going from here on: 堅持下去, 學下去. They are often used together: 繼續學下去.",
+   "examples": [
+    "s-u57-012",
+    "s-u57-013"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "A plan for her parents",
+   "body": "Her parents will ask about the future, and what reassures them is something concrete: where you will live, what work you will do and whether you are saving. Say it simply and modestly. A small, realistic plan carries more weight than a grand one."
+  },
+  {
+   "title": "Modest ambition",
+   "body": "Ambitions are usually stated as hopes and effort, with 希望 and 努力, and not as certainties. Saying 我會努力 at the end of almost any plan is the natural finishing touch."
+  },
+  {
+   "title": "The coffee shop dream",
+   "body": "Opening a small coffee shop is one of the most common dreams among young people in Taiwan, and independent cafes are everywhere. Small, sure pleasures such as a good cup of coffee or a quiet afternoon are much talked about and much valued."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u57-1",
+   "title": "Two third tones: 也許",
+   "body": "When two third tones meet, the first one rises. 也許 yě xǔ sounds like yé xǔ. The same thing happens in 可以 and 你好.",
+   "examples": [
+    "w-yexu",
+    "w-keyi",
+    "w-zhiyao"
+   ]
+  },
+  {
+   "id": "p-u57-2",
+   "title": "x and sh",
+   "body": "選 xuǎn and 現 xiàn start with x, tongue flat and lips spread or rounded. 實 shí, 世 shì and 失 shī start with sh, tongue curled back.",
+   "examples": [
+    "w-xuanze",
+    "w-shixian",
+    "w-shijie",
+    "w-shibai"
+   ]
+  }
+ ],
+ "mission": "Tell {partner} in Chinese where you hope the two of you will be in five years, and ask her the same question.",
+ "family_focus": [
+  "father",
+  "partner",
+  "mother"
+ ]
+}

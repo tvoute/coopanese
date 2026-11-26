@@ -1,0 +1,157 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "id": "novice1",
+   "title": "Novice 1",
+   "tocfl": "Novice 1",
+   "cefr": "pre-A1",
+   "hsk": "HSK 1",
+   "summary": "Say hello, introduce yourself, count, pay and survive when you do not understand.",
+   "can_do": [
+    "I can greet her family politely and say who I am.",
+    "I can say where I am from and that I speak a little Chinese.",
+    "I can name family members and say how old someone is.",
+    "I can say I do not understand and ask someone to slow down.",
+    "I can say what I want to eat or drink and pay for it.",
+    "I can agree a day and time to meet.",
+    "I can ask where something is and say where I am going.",
+    "I can give a 30-second introduction about my work and what I like."
+   ],
+   "units": [
+    "u01-hello",
+    "u02-where-from",
+    "u03-family",
+    "u04-numbers",
+    "u05-say-again",
+    "u06-eat-drink",
+    "u07-paying",
+    "u08-time",
+    "u09-places",
+    "u10-about-me"
+   ]
+  },
+  {
+   "id": "novice2",
+   "title": "Novice 2",
+   "tocfl": "Novice 2",
+   "cefr": "pre-A1 to A1",
+   "hsk": "HSK 2",
+   "summary": "Order bubble tea and a meal, get through a family dinner and make simple plans.",
+   "can_do": [
+    "I can order a drink with the sugar and ice I want.",
+    "I can order a meal, ask for a recommendation and get the bill.",
+    "I can eat with her family, accept or refuse food politely and join a toast.",
+    "I can talk about dates, birthdays and the main holidays.",
+    "I can make small talk about the weather and how I have been.",
+    "I can follow simple directions and buy a train ticket.",
+    "I can describe people and say how I feel.",
+    "I can swap LINE contacts and send a simple message.",
+    "I can say what I have done and have not done yet."
+   ],
+   "units": [
+    "u11-bubble-tea",
+    "u12-restaurant",
+    "u13-family-dinner",
+    "u14-breakfast-store",
+    "u15-dates",
+    "u16-weather",
+    "u17-getting-around",
+    "u18-people-feelings",
+    "u19-phone-line",
+    "u20-experience"
+   ]
+  },
+  {
+   "id": "level1",
+   "title": "Level 1",
+   "tocfl": "Band A Level 1",
+   "cefr": "A1",
+   "hsk": "HSK 3",
+   "summary": "Chat about daily life, shop, travel around Taiwan and visit her family's home with good manners.",
+   "can_do": [
+    "I can talk about my routine, hobbies and weekend.",
+    "I can shop for clothes and gifts and compare things.",
+    "I can say I feel unwell and explain a food allergy.",
+    "I can arrive at her family's home with a gift and say the right things.",
+    "I can book a room and get around Taiwan by train.",
+    "I can invite someone, accept, and turn an invitation down politely.",
+    "I can tell a short story in order."
+   ],
+   "units": [
+    "u21-weekend-hobbies",
+    "u22-daily-routine",
+    "u23-shopping-clothes",
+    "u24-comparing",
+    "u25-health",
+    "u26-visiting-home",
+    "u27-travel-taiwan",
+    "u28-hometown-family",
+    "u29-invitations",
+    "u30-temples-festivals",
+    "u31-telling-a-story",
+    "u32-opinions-plans"
+   ]
+  },
+  {
+   "id": "level2",
+   "title": "Level 2",
+   "tocfl": "Band A Level 2",
+   "cefr": "A2",
+   "hsk": "HSK 4",
+   "summary": "Hold a simple conversation with relatives, tell short stories and give opinions with reasons.",
+   "can_do": [
+    "I can keep a conversation going with her relatives on familiar topics.",
+    "I can tell the story of how we met and talk about our plans.",
+    "I can give an opinion, agree and disagree politely.",
+    "I can make a toast and give good wishes at a wedding or festival.",
+    "I can handle a phone call, a pharmacy visit and a problem at a hotel.",
+    "I can read menus, signs, short messages and simple notices."
+   ],
+   "units": [
+    "u33-how-we-met",
+    "u34-taiwan-particles",
+    "u35-wider-family",
+    "u36-engagement-wedding",
+    "u37-in-the-kitchen",
+    "u38-feelings",
+    "u39-learning-chinese",
+    "u40-problems-requests",
+    "u41-seeing-a-doctor",
+    "u42-work-talk",
+    "u43-up-down-in-out",
+    "u44-ktv-nights-out",
+    "u45-food-flavours",
+    "u46-personality",
+    "u47-advice-suggestions",
+    "u48-renting-a-home",
+    "u49-money-matters",
+    "u50-scooters-traffic",
+    "u51-games-mahjong-baseball",
+    "u52-habits-lifestyle",
+    "u53-manners-taboos",
+    "u54-calls-appointments",
+    "u55-typhoons-earthquakes",
+    "u56-children-school",
+    "u57-hopes-dreams",
+    "u58-thanks-toasts",
+    "u59-arguments-making-up",
+    "u60-a-whole-evening"
+   ]
+  },
+  {
+   "id": "level3",
+   "title": "Level 3",
+   "tocfl": "Band B Level 3",
+   "cefr": "B1",
+   "hsk": "HSK 5",
+   "summary": "Follow family conversation at normal speed and join in on familiar topics.",
+   "can_do": [
+    "I can follow the main points of family conversation at normal speed.",
+    "I can explain, compare and persuade on everyday topics.",
+    "I can read short articles and longer messages on familiar subjects."
+   ],
+   "units": []
+  }
+ ]
+}

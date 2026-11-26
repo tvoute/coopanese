@@ -1,0 +1,1021 @@
+{
+ "id": "u43-up-down-in-out",
+ "level": "level2",
+ "order": 43,
+ "title": "Come up, go down, bring it in",
+ "goal": "I can say which way people and things are moving, ask someone to bring something up, down, in or out, and say how something seems.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-shanglai",
+   "hant": "上來",
+   "pinyin": "shàng lái",
+   "en": "to come up",
+   "pos": "verb",
+   "en_alt": [
+    "come up",
+    "up here"
+   ],
+   "hans": "上来",
+   "example": "s-u43-001"
+  },
+  {
+   "id": "w-shangqu",
+   "hant": "上去",
+   "pinyin": "shàng qù",
+   "en": "to go up",
+   "pos": "verb",
+   "en_alt": [
+    "go up",
+    "up there"
+   ],
+   "example": "s-u43-010"
+  },
+  {
+   "id": "w-xialai",
+   "hant": "下來",
+   "pinyin": "xià lái",
+   "en": "to come down",
+   "pos": "verb",
+   "en_alt": [
+    "come down",
+    "down here"
+   ],
+   "hans": "下来",
+   "example": "s-u43-011"
+  },
+  {
+   "id": "w-xiaqu",
+   "hant": "下去",
+   "pinyin": "xià qù",
+   "en": "to go down",
+   "pos": "verb",
+   "en_alt": [
+    "go down",
+    "down there"
+   ],
+   "example": "s-u43-002"
+  },
+  {
+   "id": "w-jinqu",
+   "hant": "進去",
+   "pinyin": "jìn qù",
+   "en": "to go in",
+   "pos": "verb",
+   "en_alt": [
+    "go in",
+    "to enter"
+   ],
+   "hans": "进去",
+   "example": "s-u43-003"
+  },
+  {
+   "id": "w-chulai",
+   "hant": "出來",
+   "pinyin": "chū lái",
+   "en": "to come out",
+   "pos": "verb",
+   "en_alt": [
+    "come out",
+    "out"
+   ],
+   "hans": "出来",
+   "example": "s-u43-004"
+  },
+  {
+   "id": "w-huilai",
+   "hant": "回來",
+   "pinyin": "huí lái",
+   "en": "to come back",
+   "pos": "verb",
+   "en_alt": [
+    "to return",
+    "come back",
+    "back"
+   ],
+   "hans": "回来",
+   "example": "s-u43-005"
+  },
+  {
+   "id": "w-guolai",
+   "hant": "過來",
+   "pinyin": "guò lái",
+   "en": "to come over",
+   "pos": "verb",
+   "en_alt": [
+    "come over",
+    "come here"
+   ],
+   "hans": "过来",
+   "example": "s-u43-007"
+  },
+  {
+   "id": "w-guoqu",
+   "hant": "過去",
+   "pinyin": "guò qù",
+   "en": "to go over",
+   "pos": "verb",
+   "en_alt": [
+    "go over",
+    "to head over"
+   ],
+   "hans": "过去",
+   "example": "s-u43-008"
+  },
+  {
+   "id": "w-qilai",
+   "hant": "起來",
+   "pinyin": "qǐ lái",
+   "en": "to get up, up",
+   "pos": "verb",
+   "en_alt": [
+    "to get up",
+    "to rise",
+    "up"
+   ],
+   "note": "After 看 or 聽 it means 'seems': 看起來 is 'looks' and 聽起來 is 'sounds'.",
+   "hans": "起来",
+   "example": "s-u43-009"
+  },
+  {
+   "id": "w-loushang",
+   "hant": "樓上",
+   "pinyin": "lóu shàng",
+   "en": "upstairs",
+   "pos": "noun",
+   "en_alt": [
+    "the floor above"
+   ],
+   "hans": "楼上",
+   "example": "s-u43-018"
+  },
+  {
+   "id": "w-louxia",
+   "hant": "樓下",
+   "pinyin": "lóu xià",
+   "en": "downstairs",
+   "pos": "noun",
+   "en_alt": [
+    "the floor below"
+   ],
+   "hans": "楼下",
+   "example": "s-u43-018"
+  },
+  {
+   "id": "w-dianti",
+   "hant": "電梯",
+   "pinyin": "diàn tī",
+   "en": "lift",
+   "pos": "noun",
+   "en_alt": [
+    "elevator"
+   ],
+   "hans": "电梯",
+   "example": "s-u43-017"
+  },
+  {
+   "id": "w-louti",
+   "hant": "樓梯",
+   "pinyin": "lóu tī",
+   "en": "stairs",
+   "pos": "noun",
+   "en_alt": [
+    "staircase"
+   ],
+   "hans": "楼梯",
+   "example": "s-u43-017"
+  },
+  {
+   "id": "w-waimian",
+   "hant": "外面",
+   "pinyin": "wài miàn",
+   "en": "outside",
+   "pos": "noun",
+   "en_alt": [
+    "outdoors"
+   ],
+   "example": "s-u43-019"
+  },
+  {
+   "id": "w-zhebian",
+   "hant": "這邊",
+   "pinyin": "zhè biān",
+   "en": "here, this side",
+   "pos": "noun",
+   "en_alt": [
+    "over here",
+    "this way",
+    "this side"
+   ],
+   "hans": "这边",
+   "example": "s-u43-020"
+  },
+  {
+   "id": "w-xiangzi",
+   "hant": "箱子",
+   "pinyin": "xiāng zi",
+   "en": "box",
+   "pos": "noun",
+   "en_alt": [
+    "case",
+    "suitcase",
+    "crate"
+   ],
+   "example": "s-u43-010"
+  },
+  {
+   "id": "w-yizi",
+   "hant": "椅子",
+   "pinyin": "yǐ zi",
+   "en": "chair",
+   "pos": "noun",
+   "example": "s-u43-026"
+  },
+  {
+   "id": "w-chuang",
+   "hant": "床",
+   "pinyin": "chuáng",
+   "en": "bed",
+   "pos": "noun",
+   "example": "s-u43-025"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u43-001",
+   "hant": "你上來吧！",
+   "pinyin": "nǐ shàng lái ba !",
+   "en": "Come on up!",
+   "words": [
+    "w-ni",
+    "w-shanglai",
+    "w-ba0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Come up!"
+   ]
+  },
+  {
+   "id": "s-u43-002",
+   "hant": "我馬上下去。",
+   "pinyin": "wǒ mǎ shàng xià qù .",
+   "en": "I'll be right down.",
+   "words": [
+    "w-wo",
+    "w-mashang",
+    "w-xiaqu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm coming down right away."
+   ]
+  },
+  {
+   "id": "s-u43-003",
+   "hant": "你先進去，我等一下來。",
+   "pinyin": "nǐ xiān jìn qù , wǒ děng yī xià lái .",
+   "en": "You go in first, I'll come in a moment.",
+   "words": [
+    "w-ni",
+    "w-xian",
+    "w-jinqu",
+    "w-wo",
+    "w-dengyixia",
+    "w-lai"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-004",
+   "hant": "她還沒出來。",
+   "pinyin": "tā hái méi chū lái .",
+   "en": "She hasn't come out yet.",
+   "words": [
+    "w-ta-she",
+    "w-haimei",
+    "w-chulai"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-005",
+   "hant": "你什麼時候回來？",
+   "pinyin": "nǐ shén me shí hòu huí lái ?",
+   "en": "When are you coming back?",
+   "words": [
+    "w-ni",
+    "w-shenme",
+    "w-shihou",
+    "w-huilai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When will you be back?"
+   ]
+  },
+  {
+   "id": "s-u43-006",
+   "hant": "我六點回來吃晚餐。",
+   "pinyin": "wǒ liù diǎn huí lái chī wǎn cān .",
+   "en": "I'll be back at six for dinner.",
+   "words": [
+    "w-wo",
+    "w-liu",
+    "w-dian",
+    "w-huilai",
+    "w-chi",
+    "w-wancan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm coming back at six to eat dinner."
+   ]
+  },
+  {
+   "id": "s-u43-007",
+   "hant": "你過來一下。",
+   "pinyin": "nǐ guò lái yī xià .",
+   "en": "Come over here for a second.",
+   "words": [
+    "w-ni",
+    "w-guolai",
+    "w-yixia"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Come here a moment."
+   ]
+  },
+  {
+   "id": "s-u43-008",
+   "hant": "我現在過去找你。",
+   "pinyin": "wǒ xiàn zài guò qù zhǎo nǐ .",
+   "en": "I'll come over and find you now.",
+   "words": [
+    "w-wo",
+    "w-xianzai",
+    "w-guoqu",
+    "w-zhao",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm heading over to you now."
+   ]
+  },
+  {
+   "id": "s-u43-009",
+   "hant": "快起來！已經八點了。",
+   "pinyin": "kuài qǐ lái ! yǐ jīng bā diǎn le .",
+   "en": "Get up, quick! It's already eight o'clock.",
+   "words": [
+    "w-kuai",
+    "w-qilai",
+    "w-yijing",
+    "w-ba",
+    "w-dian",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-010",
+   "hant": "請把箱子搬上去。",
+   "pinyin": "qǐng bǎ xiāng zi bān shàng qù .",
+   "en": "Please carry the box up.",
+   "words": [
+    "w-qing",
+    "w-ba3",
+    "w-xiangzi",
+    "w-ban1",
+    "w-shangqu"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Please take the boxes upstairs."
+   ]
+  },
+  {
+   "id": "s-u43-011",
+   "hant": "可以幫我把這個拿下來嗎？",
+   "pinyin": "kě yǐ bāng wǒ bǎ zhè ge ná xià lái ma ?",
+   "en": "Could you get this down for me?",
+   "words": [
+    "w-keyi",
+    "w-bang",
+    "w-wo",
+    "w-ba3",
+    "w-zhege",
+    "w-na2",
+    "w-xialai",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can you help me take this down?"
+   ]
+  },
+  {
+   "id": "s-u43-012",
+   "hant": "他把錢包拿出來。",
+   "pinyin": "tā bǎ qián bāo ná chū lái .",
+   "en": "He took out his wallet.",
+   "words": [
+    "w-ta",
+    "w-ba3",
+    "w-qianbao",
+    "w-na2",
+    "w-chulai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He got his wallet out."
+   ]
+  },
+  {
+   "id": "s-u43-013",
+   "hant": "這是我從{home_country}帶回來的。",
+   "pinyin": "zhè shì wǒ cóng {home_country} dài huí lái de .",
+   "en": "I brought this back from {home_country}.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-cong",
+    "w-dai",
+    "w-huilai",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This is something I brought back from {home_country}."
+   ]
+  },
+  {
+   "id": "s-u43-014",
+   "hant": "她走過來了。",
+   "pinyin": "tā zǒu guò lái le .",
+   "en": "She's walking over here.",
+   "words": [
+    "w-ta-she",
+    "w-zou",
+    "w-guolai",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She has walked over."
+   ]
+  },
+  {
+   "id": "s-u43-015",
+   "hant": "這個箱子看起來很重。",
+   "pinyin": "zhè ge xiāng zi kàn qǐ lái hěn zhòng .",
+   "en": "This box looks heavy.",
+   "words": [
+    "w-zhege",
+    "w-xiangzi",
+    "w-kan",
+    "w-qilai",
+    "w-hen",
+    "w-zhong4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-016",
+   "hant": "聽起來不錯！",
+   "pinyin": "tīng qǐ lái bù cuò !",
+   "en": "That sounds good!",
+   "words": [
+    "w-ting",
+    "w-qilai",
+    "w-bucuo"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Sounds great!"
+   ]
+  },
+  {
+   "id": "s-u43-017",
+   "hant": "電梯壞了，我們走樓梯吧。",
+   "pinyin": "diàn tī huài le , wǒ men zǒu lóu tī ba .",
+   "en": "The lift is broken, so let's take the stairs.",
+   "words": [
+    "w-dianti",
+    "w-huai",
+    "w-le",
+    "w-women",
+    "w-zou",
+    "w-louti",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The elevator is out of order. Let's use the stairs."
+   ]
+  },
+  {
+   "id": "s-u43-018",
+   "hant": "我們住樓上，她父母住樓下。",
+   "pinyin": "wǒ men zhù lóu shàng , tā fù mǔ zhù lóu xià .",
+   "en": "We live upstairs and her parents live downstairs.",
+   "words": [
+    "w-women",
+    "w-zhu",
+    "w-loushang",
+    "w-ta-she",
+    "w-fumu",
+    "w-louxia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-019",
+   "hant": "外面在下雨。",
+   "pinyin": "wài miàn zài xià yǔ .",
+   "en": "It's raining outside.",
+   "words": [
+    "w-waimian",
+    "w-zai4",
+    "w-xiayu"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-020",
+   "hant": "這邊請。",
+   "pinyin": "zhè biān qǐng .",
+   "en": "This way, please.",
+   "words": [
+    "w-zhebian",
+    "w-qing"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Over here, please."
+   ]
+  },
+  {
+   "id": "s-u43-021",
+   "hant": "我到了！你住幾樓？",
+   "pinyin": "wǒ dào le ! nǐ zhù jǐ lóu ?",
+   "en": "I'm here! Which floor do you live on?",
+   "words": [
+    "w-wo",
+    "w-dao",
+    "w-le",
+    "w-ni",
+    "w-zhu",
+    "w-ji",
+    "w-lou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-022",
+   "hant": "五樓。電梯壞了，你走樓梯上來吧。",
+   "pinyin": "wǔ lóu . diàn tī huài le , nǐ zǒu lóu tī shàng lái ba .",
+   "en": "The fifth. The lift is broken, so come up by the stairs.",
+   "words": [
+    "w-wu",
+    "w-lou",
+    "w-dianti",
+    "w-huai",
+    "w-le",
+    "w-ni",
+    "w-zou",
+    "w-louti",
+    "w-shanglai",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-023",
+   "hant": "五樓？好吧。這個箱子看起來很重。",
+   "pinyin": "wǔ lóu ? hǎo ba . zhè ge xiāng zi kàn qǐ lái hěn zhòng .",
+   "en": "The fifth floor? All right. This box looks heavy.",
+   "words": [
+    "w-wu",
+    "w-lou",
+    "w-hao",
+    "w-ba0",
+    "w-zhege",
+    "w-xiangzi",
+    "w-kan",
+    "w-qilai",
+    "w-hen",
+    "w-zhong4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-024",
+   "hant": "裡面都是書。我下去幫你。",
+   "pinyin": "lǐ miàn dōu shì shū . wǒ xià qù bāng nǐ .",
+   "en": "It's full of books. I'll come down and help you.",
+   "words": [
+    "w-limian",
+    "w-dou",
+    "w-shi",
+    "w-shu",
+    "w-wo",
+    "w-xiaqu",
+    "w-bang",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-025",
+   "hant": "不用，我自己搬上去。床放哪裡？",
+   "pinyin": "bù yòng , wǒ zì jǐ bān shàng qù . chuáng fàng nǎ lǐ ?",
+   "en": "No need, I'll carry it up myself. Where does the bed go?",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-wo",
+    "w-ziji",
+    "w-ban1",
+    "w-shangqu",
+    "w-chuang",
+    "w-fang",
+    "w-nali"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-026",
+   "hant": "床放這邊。椅子我等一下自己搬進去。",
+   "pinyin": "chuáng fàng zhè biān . yǐ zi wǒ děng yī xià zì jǐ bān jìn qù .",
+   "en": "The bed goes here. I'll carry the chairs in myself later.",
+   "words": [
+    "w-chuang",
+    "w-fang",
+    "w-zhebian",
+    "w-yizi",
+    "w-wo",
+    "w-dengyixia",
+    "w-ziji",
+    "w-ban1",
+    "w-jinqu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-027",
+   "hant": "好。搬完以後你要請我吃飯喔！",
+   "pinyin": "hǎo . bān wán yǐ hòu nǐ yào qǐng wǒ chī fàn o !",
+   "en": "OK. Once we've finished, you're buying me dinner, right?",
+   "words": [
+    "w-hao",
+    "w-ban1",
+    "w-wan-finish",
+    "w-yihou",
+    "w-ni",
+    "w-yao",
+    "w-qing",
+    "w-wo",
+    "w-chi",
+    "w-fan",
+    "w-o"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u43-028",
+   "hant": "晚餐好了！你們快下來吃。",
+   "pinyin": "wǎn cān hǎo le ! nǐ men kuài xià lái chī .",
+   "en": "Dinner's ready! Come down and eat, quick.",
+   "words": [
+    "w-wancan",
+    "w-hao",
+    "w-le",
+    "w-nimen",
+    "w-kuai",
+    "w-xialai",
+    "w-chi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-029",
+   "hant": "好，我馬上下去。可是{partner}還沒回來。",
+   "pinyin": "hǎo , wǒ mǎ shàng xià qù . kě shì {partner} hái méi huí lái .",
+   "en": "OK, I'll be right down. But {partner} isn't back yet.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-mashang",
+    "w-xiaqu",
+    "w-keshi",
+    "w-haimei",
+    "w-huilai"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-030",
+   "hant": "她什麼時候回來？",
+   "pinyin": "tā shén me shí hòu huí lái ?",
+   "en": "When is she coming back?",
+   "words": [
+    "w-ta-she",
+    "w-shenme",
+    "w-shihou",
+    "w-huilai"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-031",
+   "hant": "她說六點半。伯母，需要我帶什麼下去嗎？",
+   "pinyin": "tā shuō liù diǎn bàn . bó mǔ , xū yào wǒ dài shén me xià qù ma ?",
+   "en": "She said half past six. Auntie, do you need me to bring anything down?",
+   "words": [
+    "w-ta-she",
+    "w-shuo",
+    "w-liu",
+    "w-dian",
+    "w-ban",
+    "w-bomu",
+    "w-xuyao",
+    "w-wo",
+    "w-dai",
+    "w-shenme",
+    "w-xiaqu",
+    "w-ma"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u43-032",
+   "hant": "把冰箱裡面的水果拿下來。",
+   "pinyin": "bǎ bīng xiāng lǐ miàn de shuǐ guǒ ná xià lái .",
+   "en": "Bring down the fruit that's in the fridge.",
+   "words": [
+    "w-ba3",
+    "w-bingxiang",
+    "w-limian",
+    "w-de",
+    "w-shuiguo",
+    "w-na2",
+    "w-xialai"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u43-033",
+   "hant": "好，我現在過去。",
+   "pinyin": "hǎo , wǒ xiàn zài guò qù .",
+   "en": "OK, I'm coming over now.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-xianzai",
+    "w-guoqu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u43-1",
+   "title": "Moving day",
+   "setting": "A friend has come to help you move into a fifth-floor flat.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u43-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u43-022"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u43-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u43-024"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u43-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u43-026"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u43-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why do they have to use the stairs?",
+     "options": [
+      "There is no lift",
+      "The lift is broken",
+      "The box is too big"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is in the heavy box?",
+     "options": [
+      "Books",
+      "Plates",
+      "Clothes"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u43-2",
+   "title": "Dinner is ready",
+   "setting": "You live upstairs from {partner}'s parents, and her mother calls up.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u43-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u43-029"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u43-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u43-031"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u43-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u43-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Is {partner} home yet?",
+     "options": [
+      "Yes",
+      "No, she is back at half past six",
+      "No, she is away overnight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What should the learner bring down?",
+     "options": [
+      "Beer",
+      "Plates",
+      "The fruit from the fridge"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u43-1",
+   "title": "Towards me or away from me",
+   "pattern": "上 / 下 / 進 / 出 / 回 / 過 + 來 or 去",
+   "explanation": "Each direction pairs with 來 if the movement is towards the speaker and 去 if it is away. Someone upstairs says 你上來. Someone downstairs says 你上去. On the phone, think about where the listener is.",
+   "examples": [
+    "s-u43-001",
+    "s-u43-002",
+    "s-u43-003",
+    "s-u43-004"
+   ]
+  },
+  {
+   "id": "g-u43-2",
+   "title": "Carrying, walking and bringing",
+   "pattern": "verb + direction word",
+   "explanation": "Put the direction after an action verb to say how the movement happens: 搬上去 is 'carry up', 拿下來 is 'take down', 走過來 is 'walk over' and 帶回來 is 'bring back'.",
+   "examples": [
+    "s-u43-013",
+    "s-u43-014",
+    "s-u43-022"
+   ]
+  },
+  {
+   "id": "g-u43-3",
+   "title": "Moving a thing, with 把",
+   "pattern": "把 + thing + verb + direction",
+   "explanation": "With an object, 把 is the natural frame: 把箱子搬上去, 把水果拿下來. The direction word satisfies the rule that something must follow the verb after 把.",
+   "examples": [
+    "s-u43-010",
+    "s-u43-011",
+    "s-u43-012",
+    "s-u43-032"
+   ]
+  },
+  {
+   "id": "g-u43-4",
+   "title": "It looks, it sounds",
+   "pattern": "看起來 / 聽起來 + adjective",
+   "explanation": "看起來 gives an impression from what you see and 聽起來 from what you hear: 看起來很重, 聽起來不錯. They are safe ways to give an opinion without sounding too sure.",
+   "examples": [
+    "s-u43-015",
+    "s-u43-016"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Upstairs from the parents",
+   "body": "Married children often live in the same building as one set of parents, on a different floor, or a few streets away. Meals, childcare and spare keys are shared. Being called down to dinner is part of the arrangement."
+  },
+  {
+   "title": "Old walk-up flats",
+   "body": "Much of urban Taiwan is four- and five-storey blocks without lifts. Many buildings have no fourth floor on the buttons at all, because 四 sounds like the word for death. Hospitals almost never have one."
+  },
+  {
+   "title": "Paying friends back",
+   "body": "Friends who help you move expect no money, but they do expect a meal. After you are settled, people may bring small gifts for the new home and wish you well there."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u43-1",
+   "title": "來 and 去 after a verb",
+   "body": "In 上來, 出來 and 回來 the 來 is lighter than the first syllable, and Taiwan speakers usually still give it a rising shape. 去 in 下去 and 進去 keeps a short fall.",
+   "examples": [
+    "w-shanglai",
+    "w-chulai",
+    "w-huilai",
+    "w-xiaqu",
+    "w-jinqu"
+   ]
+  },
+  {
+   "id": "p-u43-2",
+   "title": "qù needs round lips",
+   "body": "去 is qù: the vowel is ü, so say 'chee' with the lips pushed forward into a small circle. Without the rounding it sounds like 氣 qì.",
+   "examples": [
+    "w-guoqu",
+    "w-shangqu",
+    "w-xiaqu",
+    "w-lengqi"
+   ]
+  }
+ ],
+ "mission": "Next time you carry things with {partner}, give and follow five instructions in Chinese such as 拿上來 and 搬進去.",
+ "family_focus": [
+  "mother",
+  "partner"
+ ]
+}

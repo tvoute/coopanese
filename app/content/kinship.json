@@ -1,0 +1,394 @@
+[
+ {
+  "key": "partner",
+  "label_en": "Your partner",
+  "address": {
+   "hant": "{partner}",
+   "pinyin": "{partner}",
+   "en": "her name"
+  },
+  "refer": {
+   "hant": "我未婚妻",
+   "pinyin": "wǒ wèi hūn qī",
+   "en": "my fiancée"
+  },
+  "refer_after_marriage": {
+   "hant": "我太太",
+   "pinyin": "wǒ tài tai",
+   "en": "my wife"
+  },
+  "note_en": "Among friends 我老婆 (wǒ lǎo pó) is the casual word for my wife."
+ },
+ {
+  "key": "father",
+  "label_en": "Her father",
+  "address": {
+   "hant": "伯父",
+   "pinyin": "bó fù",
+   "en": "uncle (polite, before marriage)"
+  },
+  "address_after_marriage": {
+   "hant": "爸",
+   "pinyin": "bà",
+   "en": "Dad"
+  },
+  "refer": {
+   "hant": "她爸爸",
+   "pinyin": "tā bà ba",
+   "en": "her dad"
+  },
+  "note_en": "If her parents are relaxed, 叔叔 (shú shu) is a warmer alternative. Ask {partner} which they prefer."
+ },
+ {
+  "key": "mother",
+  "label_en": "Her mother",
+  "address": {
+   "hant": "伯母",
+   "pinyin": "bó mǔ",
+   "en": "auntie (polite, before marriage)"
+  },
+  "address_after_marriage": {
+   "hant": "媽",
+   "pinyin": "mā",
+   "en": "Mum"
+  },
+  "refer": {
+   "hant": "她媽媽",
+   "pinyin": "tā mā ma",
+   "en": "her mum"
+  },
+  "note_en": "阿姨 (ā yí) is the warmer, more casual alternative."
+ },
+ {
+  "key": "older_brother",
+  "label_en": "Her older brother",
+  "address": {
+   "hant": "大哥",
+   "pinyin": "dà gē",
+   "en": "big brother"
+  },
+  "refer": {
+   "hant": "她哥哥",
+   "pinyin": "tā gē ge",
+   "en": "her older brother"
+  },
+  "note_en": "Many families just use first names between people of the same generation. Follow {partner}'s lead."
+ },
+ {
+  "key": "younger_brother",
+  "label_en": "Her younger brother",
+  "by_name": true,
+  "address": {
+   "hant": "叫名字",
+   "pinyin": "jiào míng zi",
+   "en": "use their first name"
+  },
+  "refer": {
+   "hant": "她弟弟",
+   "pinyin": "tā dì di",
+   "en": "her younger brother"
+  }
+ },
+ {
+  "key": "older_sister",
+  "label_en": "Her older sister",
+  "address": {
+   "hant": "姊",
+   "pinyin": "jiě",
+   "en": "big sister"
+  },
+  "refer": {
+   "hant": "她姊姊",
+   "pinyin": "tā jiě jie",
+   "en": "her older sister"
+  }
+ },
+ {
+  "key": "younger_sister",
+  "label_en": "Her younger sister",
+  "by_name": true,
+  "address": {
+   "hant": "叫名字",
+   "pinyin": "jiào míng zi",
+   "en": "use their first name"
+  },
+  "refer": {
+   "hant": "她妹妹",
+   "pinyin": "tā mèi mei",
+   "en": "her younger sister"
+  }
+ },
+ {
+  "key": "grandfather_paternal",
+  "label_en": "Her father's father",
+  "address": {
+   "hant": "阿公",
+   "pinyin": "ā gōng",
+   "en": "Grandpa"
+  },
+  "refer": {
+   "hant": "她爺爺",
+   "pinyin": "tā yé ye",
+   "en": "her grandfather (father's side)"
+  },
+  "note_en": "阿公 is what most Taiwanese families say. 爺爺 (yé ye) is the textbook word."
+ },
+ {
+  "key": "grandmother_paternal",
+  "label_en": "Her father's mother",
+  "address": {
+   "hant": "阿嬤",
+   "pinyin": "ā mà",
+   "en": "Grandma"
+  },
+  "refer": {
+   "hant": "她奶奶",
+   "pinyin": "tā nǎi nai",
+   "en": "her grandmother (father's side)"
+  },
+  "note_en": "阿嬤 is what most Taiwanese families say. 奶奶 (nǎi nai) is the textbook word."
+ },
+ {
+  "key": "grandfather_maternal",
+  "label_en": "Her mother's father",
+  "address": {
+   "hant": "阿公",
+   "pinyin": "ā gōng",
+   "en": "Grandpa"
+  },
+  "refer": {
+   "hant": "她外公",
+   "pinyin": "tā wài gōng",
+   "en": "her grandfather (mother's side)"
+  }
+ },
+ {
+  "key": "grandmother_maternal",
+  "label_en": "Her mother's mother",
+  "address": {
+   "hant": "阿嬤",
+   "pinyin": "ā mà",
+   "en": "Grandma"
+  },
+  "refer": {
+   "hant": "她外婆",
+   "pinyin": "tā wài pó",
+   "en": "her grandmother (mother's side)"
+  }
+ },
+ {
+  "key": "uncle",
+  "label_en": "Her uncle",
+  "address": {
+   "hant": "叔叔",
+   "pinyin": "shú shu",
+   "en": "uncle (safe default)"
+  },
+  "refer": {
+   "hant": "她叔叔",
+   "pinyin": "tā shú shu",
+   "en": "her uncle"
+  },
+  "note_en": "The exact title depends on the side of the family, so copy what {partner} calls him.",
+  "variants": [
+   {
+    "when_en": "father's older brother",
+    "hant": "伯伯",
+    "pinyin": "bó bo",
+    "en": "uncle"
+   },
+   {
+    "when_en": "father's younger brother",
+    "hant": "叔叔",
+    "pinyin": "shú shu",
+    "en": "uncle"
+   },
+   {
+    "when_en": "mother's brother",
+    "hant": "舅舅",
+    "pinyin": "jiù jiu",
+    "en": "uncle"
+   },
+   {
+    "when_en": "husband of father's sister",
+    "hant": "姑丈",
+    "pinyin": "gū zhàng",
+    "en": "uncle"
+   },
+   {
+    "when_en": "husband of mother's sister",
+    "hant": "姨丈",
+    "pinyin": "yí zhàng",
+    "en": "uncle"
+   }
+  ]
+ },
+ {
+  "key": "aunt",
+  "label_en": "Her aunt",
+  "address": {
+   "hant": "阿姨",
+   "pinyin": "ā yí",
+   "en": "auntie (safe default)"
+  },
+  "refer": {
+   "hant": "她阿姨",
+   "pinyin": "tā ā yí",
+   "en": "her aunt"
+  },
+  "note_en": "The exact title depends on the side of the family, so copy what {partner} calls her.",
+  "variants": [
+   {
+    "when_en": "father's sister",
+    "hant": "姑姑",
+    "pinyin": "gū gu",
+    "en": "aunt"
+   },
+   {
+    "when_en": "mother's sister",
+    "hant": "阿姨",
+    "pinyin": "ā yí",
+    "en": "aunt"
+   },
+   {
+    "when_en": "wife of father's older brother",
+    "hant": "伯母",
+    "pinyin": "bó mǔ",
+    "en": "aunt"
+   },
+   {
+    "when_en": "wife of father's younger brother",
+    "hant": "嬸嬸",
+    "pinyin": "shěn shen",
+    "en": "aunt"
+   },
+   {
+    "when_en": "wife of mother's brother",
+    "hant": "舅媽",
+    "pinyin": "jiù mā",
+    "en": "aunt"
+   }
+  ]
+ },
+ {
+  "key": "cousin",
+  "label_en": "Her cousin",
+  "by_name": true,
+  "address": {
+   "hant": "叫名字",
+   "pinyin": "jiào míng zi",
+   "en": "use their first name"
+  },
+  "refer": {
+   "hant": "她表哥",
+   "pinyin": "tā biǎo gē",
+   "en": "her older male cousin"
+  },
+  "note_en": "Cousins on her father's brothers' side use 堂 (táng), all others use 表 (biǎo), followed by 哥, 姊, 弟 or 妹.",
+  "variants": [
+   {
+    "when_en": "older female cousin",
+    "hant": "表姊",
+    "pinyin": "biǎo jiě",
+    "en": "cousin"
+   },
+   {
+    "when_en": "younger male cousin",
+    "hant": "表弟",
+    "pinyin": "biǎo dì",
+    "en": "cousin"
+   },
+   {
+    "when_en": "younger female cousin",
+    "hant": "表妹",
+    "pinyin": "biǎo mèi",
+    "en": "cousin"
+   }
+  ]
+ },
+ {
+  "key": "niece_or_nephew",
+  "label_en": "Her niece or nephew",
+  "by_name": true,
+  "address": {
+   "hant": "叫名字",
+   "pinyin": "jiào míng zi",
+   "en": "use their first name"
+  },
+  "refer": {
+   "hant": "她姪子",
+   "pinyin": "tā zhí zi",
+   "en": "her nephew (brother's son)"
+  },
+  "variants": [
+   {
+    "when_en": "brother's daughter",
+    "hant": "姪女",
+    "pinyin": "zhí nǚ",
+    "en": "niece"
+   },
+   {
+    "when_en": "sister's son",
+    "hant": "外甥",
+    "pinyin": "wài shēng",
+    "en": "nephew"
+   },
+   {
+    "when_en": "sister's daughter",
+    "hant": "外甥女",
+    "pinyin": "wài shēng nǚ",
+    "en": "niece"
+   }
+  ]
+ },
+ {
+  "key": "child",
+  "label_en": "A child in the family",
+  "by_name": true,
+  "address": {
+   "hant": "叫名字",
+   "pinyin": "jiào míng zi",
+   "en": "use their first name"
+  },
+  "refer": {
+   "hant": "小孩",
+   "pinyin": "xiǎo hái",
+   "en": "child"
+  }
+ },
+ {
+  "key": "sibling_spouse",
+  "label_en": "Her brother's or sister's spouse",
+  "address": {
+   "hant": "姊夫",
+   "pinyin": "jiě fū",
+   "en": "older sister's husband"
+  },
+  "refer": {
+   "hant": "她姊夫",
+   "pinyin": "tā jiě fū",
+   "en": "her older sister's husband"
+  },
+  "note_en": "Use a title for the spouses of her older siblings and first names for the spouses of younger ones.",
+  "variants": [
+   {
+    "when_en": "older brother's wife",
+    "hant": "大嫂",
+    "pinyin": "dà sǎo",
+    "en": "sister-in-law"
+   },
+   {
+    "when_en": "younger sister's husband",
+    "hant": "妹夫",
+    "pinyin": "mèi fū",
+    "en": "brother-in-law"
+   },
+   {
+    "when_en": "younger brother's wife",
+    "hant": "弟妹",
+    "pinyin": "dì mèi",
+    "en": "sister-in-law"
+   }
+  ]
+ }
+]

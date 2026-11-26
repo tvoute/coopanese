@@ -1,0 +1,1096 @@
+{
+ "id": "u60-a-whole-evening",
+ "level": "level2",
+ "order": 60,
+ "title": "A whole evening with the family",
+ "goal": "I can get through a long family evening in Chinese: follow most of the talk, join in, be teased, be fed, thank everyone and take my leave properly.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-bian",
+   "hant": "變",
+   "pinyin": "biàn",
+   "en": "to become, to change",
+   "pos": "verb",
+   "en_alt": [
+    "to turn",
+    "to get"
+   ],
+   "hans": "变",
+   "example": "s-u60-001"
+  },
+  {
+   "id": "w-guanxin",
+   "hant": "關心",
+   "pinyin": "guān xīn",
+   "en": "to care about, concern",
+   "pos": "verb",
+   "en_alt": [
+    "to be concerned about",
+    "care"
+   ],
+   "hans": "关心",
+   "example": "s-u60-003"
+  },
+  {
+   "id": "w-huati",
+   "hant": "話題",
+   "pinyin": "huà tí",
+   "en": "topic, subject",
+   "pos": "noun",
+   "en_alt": [
+    "subject of conversation"
+   ],
+   "hans": "话题",
+   "example": "s-u60-004"
+  },
+  {
+   "id": "w-qifen",
+   "hant": "氣氛",
+   "pinyin": "qì fēn",
+   "en": "atmosphere, mood",
+   "pos": "noun",
+   "en_alt": [
+    "mood",
+    "ambience"
+   ],
+   "hans": "气氛",
+   "example": "s-u60-005"
+  },
+  {
+   "id": "w-huiyi",
+   "hant": "回憶",
+   "pinyin": "huí yì",
+   "en": "memory",
+   "pos": "noun",
+   "en_alt": [
+    "memories",
+    "to look back on"
+   ],
+   "hans": "回忆",
+   "example": "s-u60-006"
+  },
+  {
+   "id": "w-xingyun",
+   "hant": "幸運",
+   "pinyin": "xìng yùn",
+   "en": "lucky, fortunate",
+   "pos": "adj",
+   "en_alt": [
+    "fortunate"
+   ],
+   "hans": "幸运",
+   "example": "s-u60-007"
+  },
+  {
+   "id": "w-shebude",
+   "hant": "捨不得",
+   "pinyin": "shě bù dé",
+   "en": "to hate to part with, cannot bear to",
+   "pos": "phrase",
+   "en_alt": [
+    "to be reluctant to",
+    "can't bear to"
+   ],
+   "hans": "舍不得",
+   "example": "s-u60-008"
+  },
+  {
+   "id": "w-xiangnian",
+   "hant": "想念",
+   "pinyin": "xiǎng niàn",
+   "en": "to miss",
+   "pos": "verb",
+   "en_alt": [
+    "to long for"
+   ],
+   "example": "s-u60-009"
+  },
+  {
+   "id": "w-baozhong",
+   "hant": "保重",
+   "pinyin": "bǎo zhòng",
+   "en": "take care of yourself",
+   "pos": "verb",
+   "en_alt": [
+    "look after yourself",
+    "take care"
+   ],
+   "example": "s-u60-020"
+  },
+  {
+   "id": "w-manzou",
+   "hant": "慢走",
+   "pinyin": "màn zǒu",
+   "en": "goodbye, mind how you go",
+   "pos": "phrase",
+   "en_alt": [
+    "take care",
+    "safe journey"
+   ],
+   "note": "Said by the host to a guest who is leaving. The guest does not say it back.",
+   "example": "s-u60-019"
+  },
+  {
+   "id": "w-lushang",
+   "hant": "路上",
+   "pinyin": "lù shàng",
+   "en": "on the way",
+   "pos": "noun",
+   "en_alt": [
+    "on the road",
+    "on the journey"
+   ],
+   "example": "s-u60-019"
+  },
+  {
+   "id": "w-zhaodai",
+   "hant": "招待",
+   "pinyin": "zhāo dài",
+   "en": "hospitality, to entertain guests",
+   "pos": "noun",
+   "en_alt": [
+    "to host",
+    "to look after guests"
+   ],
+   "example": "s-u60-010"
+  },
+  {
+   "id": "w-nvxu",
+   "hant": "女婿",
+   "pinyin": "nǚ xù",
+   "en": "son-in-law",
+   "pos": "noun",
+   "example": "s-u60-011"
+  },
+  {
+   "id": "w-zijiren",
+   "hant": "自己人",
+   "pinyin": "zì jǐ rén",
+   "en": "one of us, family",
+   "pos": "noun",
+   "en_alt": [
+    "one of the family",
+    "our own people"
+   ],
+   "example": "s-u60-012"
+  },
+  {
+   "id": "w-kaiwanxiao",
+   "hant": "開玩笑",
+   "pinyin": "kāi wán xiào",
+   "en": "to joke",
+   "pos": "verb",
+   "en_alt": [
+    "to be joking",
+    "to tease",
+    "to kid"
+   ],
+   "hans": "开玩笑",
+   "example": "s-u60-013"
+  },
+  {
+   "id": "w-jia2",
+   "hant": "夾",
+   "pinyin": "jiá",
+   "en": "to pick up with chopsticks",
+   "pos": "verb",
+   "en_alt": [
+    "to pick up",
+    "to serve (food) with chopsticks"
+   ],
+   "note": "Taiwan says jiá. 幫你夾菜 means putting food into your bowl for you.",
+   "hans": "夹",
+   "example": "s-u60-014"
+  },
+  {
+   "id": "w-dabufen",
+   "hant": "大部分",
+   "pinyin": "dà bù fèn",
+   "en": "most, the greater part",
+   "pos": "noun",
+   "en_alt": [
+    "mostly",
+    "the majority"
+   ],
+   "example": "s-u60-015"
+  },
+  {
+   "id": "w-wanquan",
+   "hant": "完全",
+   "pinyin": "wán quán",
+   "en": "completely",
+   "pos": "adv",
+   "en_alt": [
+    "entirely",
+    "totally",
+    "fully"
+   ],
+   "example": "s-u60-016"
+  },
+  {
+   "id": "w-suishi",
+   "hant": "隨時",
+   "pinyin": "suí shí",
+   "en": "at any time",
+   "pos": "adv",
+   "en_alt": [
+    "any time",
+    "whenever"
+   ],
+   "hans": "随时",
+   "example": "s-u60-017"
+  },
+  {
+   "id": "w-gai1",
+   "hant": "該",
+   "pinyin": "gāi",
+   "en": "should, it is time to",
+   "pos": "verb",
+   "en_alt": [
+    "ought to",
+    "to be time to"
+   ],
+   "hans": "该",
+   "example": "s-u60-018"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u60-001",
+   "hant": "你的中文變好了！",
+   "pinyin": "nǐ de zhōng wén biàn hǎo le !",
+   "en": "Your Chinese has got better!",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-zhongwen",
+    "w-bian",
+    "w-hao",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Your Chinese has improved!"
+   ]
+  },
+  {
+   "id": "s-u60-002",
+   "hant": "天氣變冷了，多穿一點。",
+   "pinyin": "tiān qì biàn lěng le , duō chuān yī diǎn .",
+   "en": "The weather has turned cold. Put more clothes on.",
+   "words": [
+    "w-tianqi",
+    "w-bian",
+    "w-leng",
+    "w-le",
+    "w-duo",
+    "w-chuan",
+    "w-yidian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-003",
+   "hant": "謝謝你們這麼關心我。",
+   "pinyin": "xiè xie nǐ men zhè me guān xīn wǒ .",
+   "en": "Thank you for caring about me so much.",
+   "words": [
+    "w-xiexie",
+    "w-nimen",
+    "w-zheme",
+    "w-guanxin",
+    "w-wo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-004",
+   "hant": "我們換一個話題吧。",
+   "pinyin": "wǒ men huàn yī ge huà tí ba .",
+   "en": "Let's change the subject.",
+   "words": [
+    "w-women",
+    "w-huan",
+    "w-yi",
+    "w-ge",
+    "w-huati",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-005",
+   "hant": "今天晚上的氣氛很好。",
+   "pinyin": "jīn tiān wǎn shàng de qì fēn hěn hǎo .",
+   "en": "The atmosphere this evening is lovely.",
+   "words": [
+    "w-jintian",
+    "w-wanshang",
+    "w-de",
+    "w-qifen",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-006",
+   "hant": "這會是很好的回憶。",
+   "pinyin": "zhè huì shì hěn hǎo de huí yì .",
+   "en": "This will be a lovely memory.",
+   "words": [
+    "w-zhe",
+    "w-hui",
+    "w-shi",
+    "w-hen",
+    "w-hao",
+    "w-de",
+    "w-huiyi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-007",
+   "hant": "認識你們，我覺得很幸運。",
+   "pinyin": "rèn shì nǐ men , wǒ jué de hěn xìng yùn .",
+   "en": "I feel very lucky to know you.",
+   "words": [
+    "w-renshi",
+    "w-nimen",
+    "w-wo",
+    "w-juede",
+    "w-hen",
+    "w-xingyun"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-008",
+   "hant": "我捨不得走。",
+   "pinyin": "wǒ shě bù dé zǒu .",
+   "en": "I don't want to leave.",
+   "words": [
+    "w-wo",
+    "w-shebude",
+    "w-zou"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I hate to go."
+   ]
+  },
+  {
+   "id": "s-u60-009",
+   "hant": "回{home_country}以後，我會很想念大家。",
+   "pinyin": "huí {home_country} yǐ hòu , wǒ huì hěn xiǎng niàn dà jiā .",
+   "en": "When I go back to {home_country}, I'll miss you all very much.",
+   "words": [
+    "w-hui2",
+    "w-yihou",
+    "w-wo",
+    "w-hui",
+    "w-hen",
+    "w-xiangnian",
+    "w-dajia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-010",
+   "hant": "謝謝你們的招待。",
+   "pinyin": "xiè xie nǐ men de zhāo dài .",
+   "en": "Thank you for your hospitality.",
+   "words": [
+    "w-xiexie",
+    "w-nimen",
+    "w-de",
+    "w-zhaodai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Thank you for having us."
+   ]
+  },
+  {
+   "id": "s-u60-011",
+   "hant": "他是我們家的女婿。",
+   "pinyin": "tā shì wǒ men jiā de nǚ xù .",
+   "en": "He's our son-in-law.",
+   "words": [
+    "w-ta",
+    "w-shi",
+    "w-women",
+    "w-jia",
+    "w-de",
+    "w-nvxu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-012",
+   "hant": "我們把你當自己人。",
+   "pinyin": "wǒ men bǎ nǐ dāng zì jǐ rén .",
+   "en": "We think of you as one of the family.",
+   "words": [
+    "w-women",
+    "w-ba3",
+    "w-ni",
+    "w-dang",
+    "w-zijiren"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-013",
+   "hant": "不要生氣，我開玩笑的。",
+   "pinyin": "bù yào shēng qì , wǒ kāi wán xiào de .",
+   "en": "Don't be cross, I was only joking.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-shengqi",
+    "w-wo",
+    "w-kaiwanxiao",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-014",
+   "hant": "伯母一直幫我夾菜。",
+   "pinyin": "bó mǔ yī zhí bāng wǒ jiá cài .",
+   "en": "Auntie keeps putting food in my bowl.",
+   "words": [
+    "w-bomu",
+    "w-yizhi",
+    "w-bang",
+    "w-wo",
+    "w-jia2",
+    "w-cai"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u60-015",
+   "hant": "你們說的話，我大部分都聽得懂。",
+   "pinyin": "nǐ men shuō de huà , wǒ dà bù fèn dōu tīng de dǒng .",
+   "en": "I can understand most of what you say.",
+   "words": [
+    "w-nimen",
+    "w-shuo",
+    "w-de",
+    "w-hua4",
+    "w-wo",
+    "w-dabufen",
+    "w-dou",
+    "w-ting",
+    "w-de-complement",
+    "w-dong"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-016",
+   "hant": "我還不能完全聽懂。",
+   "pinyin": "wǒ hái bù néng wán quán tīng dǒng .",
+   "en": "I can't follow everything yet.",
+   "words": [
+    "w-wo",
+    "w-hai",
+    "w-bu",
+    "w-neng",
+    "w-wanquan",
+    "w-ting",
+    "w-dong"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-017",
+   "hant": "我們家隨時歡迎你。",
+   "pinyin": "wǒ men jiā suí shí huān yíng nǐ .",
+   "en": "You're welcome at our home any time.",
+   "words": [
+    "w-women",
+    "w-jia",
+    "w-suishi",
+    "w-huanying",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-018",
+   "hant": "時間不早了，我們該走了。",
+   "pinyin": "shí jiān bù zǎo le , wǒ men gāi zǒu le .",
+   "en": "It's getting late. We should be going.",
+   "words": [
+    "w-shijian",
+    "w-bu",
+    "w-zao",
+    "w-le",
+    "w-women",
+    "w-gai1",
+    "w-zou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-019",
+   "hant": "慢走，路上小心。",
+   "pinyin": "màn zǒu , lù shàng xiǎo xīn .",
+   "en": "Goodbye, and take care on the way home.",
+   "words": [
+    "w-manzou",
+    "w-lushang",
+    "w-xiaoxin"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Mind how you go."
+   ]
+  },
+  {
+   "id": "s-u60-020",
+   "hant": "伯父、伯母，多保重。",
+   "pinyin": "bó fù , bó mǔ , duō bǎo zhòng .",
+   "en": "Uncle, Auntie, look after yourselves.",
+   "words": [
+    "w-bofu",
+    "w-bomu",
+    "w-duo",
+    "w-baozhong"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u60-021",
+   "hant": "今天我很多親戚都會來，你緊張嗎？",
+   "pinyin": "jīn tiān wǒ hěn duō qīn qī dōu huì lái , nǐ jǐn zhāng ma ?",
+   "en": "A lot of my relatives are coming today. Are you nervous?",
+   "words": [
+    "w-jintian",
+    "w-wo",
+    "w-hen",
+    "w-duo",
+    "w-qinqi",
+    "w-dou",
+    "w-hui",
+    "w-lai",
+    "w-ni",
+    "w-jinzhang",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-022",
+   "hant": "有一點。可是你們說的話，我大部分都聽得懂了。",
+   "pinyin": "yǒu yī diǎn . kě shì nǐ men shuō de huà , wǒ dà bù fèn dōu tīng de dǒng le .",
+   "en": "A little. But I can understand most of what you all say now.",
+   "words": [
+    "w-you",
+    "w-yidian",
+    "w-keshi",
+    "w-nimen",
+    "w-shuo",
+    "w-de",
+    "w-hua4",
+    "w-wo",
+    "w-dabufen",
+    "w-dou",
+    "w-ting",
+    "w-de-complement",
+    "w-dong",
+    "w-le"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-023",
+   "hant": "如果他們問什麼時候生小孩，我要怎麼說？",
+   "pinyin": "rú guǒ tā men wèn shén me shí hòu shēng xiǎo hái , wǒ yào zěn me shuō ?",
+   "en": "If they ask when we're having children, what should I say?",
+   "words": [
+    "w-ruguo",
+    "w-tamen",
+    "w-wen",
+    "w-shenme",
+    "w-shihou",
+    "w-sheng",
+    "w-xiaohai",
+    "w-wo",
+    "w-yao",
+    "w-zenme",
+    "w-shuo"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-024",
+   "hant": "你就笑一下，然後換一個話題。",
+   "pinyin": "nǐ jiù xiào yī xià , rán hòu huàn yī ge huà tí .",
+   "en": "Just smile, and then change the subject.",
+   "words": [
+    "w-ni",
+    "w-jiu4",
+    "w-xiao4",
+    "w-yixia",
+    "w-ranhou",
+    "w-huan",
+    "w-yi",
+    "w-ge",
+    "w-huati"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-025",
+   "hant": "來，多吃一點。我幫你夾菜。",
+   "pinyin": "lái , duō chī yī diǎn . wǒ bāng nǐ jiá cài .",
+   "en": "Come on, eat some more. Let me serve you.",
+   "words": [
+    "w-lai",
+    "w-duo",
+    "w-chi",
+    "w-yidian",
+    "w-wo",
+    "w-bang",
+    "w-ni",
+    "w-jia2",
+    "w-cai"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-026",
+   "hant": "謝謝伯母，我自己來。這個魚非常好吃。",
+   "pinyin": "xiè xie bó mǔ , wǒ zì jǐ lái . zhè ge yú fēi cháng hǎo chī .",
+   "en": "Thank you, Auntie, I'll help myself. This fish is absolutely delicious.",
+   "words": [
+    "w-xiexie",
+    "w-bomu",
+    "w-wo",
+    "w-ziji",
+    "w-lai",
+    "w-zhe",
+    "w-ge",
+    "w-yu",
+    "w-feichang",
+    "w-haochi"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u60-027",
+   "hant": "他現在筷子用得比我好。",
+   "pinyin": "tā xiàn zài kuài zi yòng de bǐ wǒ hǎo .",
+   "en": "He uses chopsticks better than I do these days.",
+   "words": [
+    "w-ta",
+    "w-xianzai",
+    "w-kuaizi",
+    "w-yong",
+    "w-de-complement",
+    "w-bi",
+    "w-wo",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-028",
+   "hant": "伯父在開玩笑。我還要多練習。",
+   "pinyin": "bó fù zài kāi wán xiào . wǒ hái yào duō liàn xí .",
+   "en": "Uncle is joking. I still need a lot more practice.",
+   "words": [
+    "w-bofu",
+    "w-zai4",
+    "w-kaiwanxiao",
+    "w-wo",
+    "w-hai",
+    "w-yao",
+    "w-duo",
+    "w-lianxi"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u60-029",
+   "hant": "不要客氣，我們把你當自己人。",
+   "pinyin": "bù yào kè qì , wǒ men bǎ nǐ dāng zì jǐ rén .",
+   "en": "Don't stand on ceremony. We think of you as one of the family.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-keqi",
+    "w-women",
+    "w-ba3",
+    "w-ni",
+    "w-dang",
+    "w-zijiren"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-030",
+   "hant": "謝謝你們這麼關心我。認識你們，我覺得很幸運。",
+   "pinyin": "xiè xie nǐ men zhè me guān xīn wǒ . rèn shì nǐ men , wǒ jué de hěn xìng yùn .",
+   "en": "Thank you for caring about me so much. I feel very lucky to know you.",
+   "words": [
+    "w-xiexie",
+    "w-nimen",
+    "w-zheme",
+    "w-guanxin",
+    "w-wo",
+    "w-renshi",
+    "w-juede",
+    "w-hen",
+    "w-xingyun"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-031",
+   "hant": "這麼快？帶一點水果回去。",
+   "pinyin": "zhè me kuài ? dài yī diǎn shuǐ guǒ huí qù .",
+   "en": "So soon? Take some fruit home with you.",
+   "words": [
+    "w-zheme",
+    "w-kuai",
+    "w-dai",
+    "w-yidian",
+    "w-shuiguo",
+    "w-hui2",
+    "w-qu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-032",
+   "hant": "謝謝你們的招待。我捨不得走。",
+   "pinyin": "xiè xie nǐ men de zhāo dài . wǒ shě bù dé zǒu .",
+   "en": "Thank you for your hospitality. I don't want to leave.",
+   "words": [
+    "w-xiexie",
+    "w-nimen",
+    "w-de",
+    "w-zhaodai",
+    "w-wo",
+    "w-shebude",
+    "w-zou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-033",
+   "hant": "慢走，路上小心。到家告訴我們。",
+   "pinyin": "màn zǒu , lù shàng xiǎo xīn . dào jiā gào sù wǒ men .",
+   "en": "Goodbye, and take care on the way. Let us know when you're home.",
+   "words": [
+    "w-manzou",
+    "w-lushang",
+    "w-xiaoxin",
+    "w-dao",
+    "w-jia",
+    "w-gaosu",
+    "w-women"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u60-034",
+   "hant": "好。伯父、伯母，多保重。掰掰！",
+   "pinyin": "hǎo . bó fù , bó mǔ , duō bǎo zhòng . bāi bāi !",
+   "en": "We will. Uncle, Auntie, look after yourselves. Bye!",
+   "words": [
+    "w-hao",
+    "w-bofu",
+    "w-bomu",
+    "w-duo",
+    "w-baozhong",
+    "w-baibai"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u60-1",
+   "title": "On the way there",
+   "setting": "You and {partner} are walking to her parents' home for a big family dinner.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u60-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u60-022"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u60-001"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u60-023"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u60-024"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much can the learner understand now?",
+     "options": [
+      "Almost nothing",
+      "Most of it",
+      "Every word"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What should he do if asked about children?",
+     "options": [
+      "Answer in detail",
+      "Smile and change the subject",
+      "Leave the room"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u60-2",
+   "title": "At the table",
+   "setting": "Dinner is under way and your bowl is never empty.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u60-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u60-026"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u60-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u60-028"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u60-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u60-030"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Uncle tease the learner about?",
+     "options": [
+      "His accent",
+      "His skill with chopsticks",
+      "His appetite"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does the family see him?",
+     "options": [
+      "As a guest",
+      "As one of the family",
+      "As a stranger"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother",
+    "father"
+   ]
+  },
+  {
+   "id": "d-u60-3",
+   "title": "Taking your leave",
+   "setting": "It is late, and saying goodbye will take a while.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u60-018"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u60-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u60-032"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u60-017"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u60-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u60-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Auntie give them to take home?",
+     "options": [
+      "Fruit",
+      "Tea",
+      "A red envelope"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What should they do when they get home?",
+     "options": [
+      "Go straight to sleep",
+      "Let her parents know",
+      "Ring the neighbours"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother",
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u60-1",
+   "title": "Becoming, with 變",
+   "pattern": "thing + 變 + adjective + 了",
+   "explanation": "變 with an adjective and 了 says something has become different: 你的中文變好了, 天氣變冷了. 改變 is for changing something on purpose. 變 on its own is for how things turn out.",
+   "examples": [
+    "s-u60-001",
+    "s-u60-002"
+   ]
+  },
+  {
+   "id": "g-u60-2",
+   "title": "Time to go, with 該 … 了",
+   "pattern": "(我們) + 該 + verb + 了",
+   "explanation": "該 is short for 應該. With 了 at the end it means the moment has come: 我們該走了, 該睡了. 時間不早了 is the usual lead-in.",
+   "examples": [
+    "s-u60-018"
+   ]
+  },
+  {
+   "id": "g-u60-3",
+   "title": "Treating someone as, with 把 … 當",
+   "pattern": "把 + person + 當 + role",
+   "explanation": "把 A 當 B means to regard or treat A as B: 我們把你當自己人. You can say the same about them: 我把你們當家人.",
+   "examples": [
+    "s-u60-012",
+    "s-u60-029"
+   ]
+  },
+  {
+   "id": "g-u60-4",
+   "title": "Fixed phrases with 不",
+   "pattern": "捨不得 ・ 受不了 ・ 吃不下 ・ 聽不懂",
+   "explanation": "Many everyday expressions are frozen verb + 不 + result phrases. 捨不得 means you cannot bear to let go, and takes a verb or a person: 捨不得走, 捨不得你. Learn each of these as a single word.",
+   "examples": [
+    "s-u60-008",
+    "s-u60-032"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Being fed",
+   "body": "Putting food into your bowl is how affection is shown at the table, and your bowl will be refilled the moment it empties. 我自己來 is the polite way to slow things down. Finishing everything tells the cook you want more."
+  },
+  {
+   "title": "Leaving takes time",
+   "body": "Announce that you are going, expect to be told it is too early, accept the fruit or leftovers pressed on you, and be walked to the door, the lift or the street. The host says 慢走. A message to say you are home safely is expected the same night."
+  },
+  {
+   "title": "One of the family",
+   "body": "The clearest sign that you belong is that people stop being polite with you: they tease you, give you jobs to do and tell you 不要客氣. When her mother calls you 自己人, Level 2 has done its work."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u60-1",
+   "title": "Taiwan reading: 夾",
+   "body": "Taiwan says 夾 jiá, with a rising tone. Mainland speakers usually say jiā.",
+   "examples": [
+    "w-jia2",
+    "w-zhaodai",
+    "w-huiyi"
+   ]
+  },
+  {
+   "id": "p-u60-2",
+   "title": "Goodbye tones",
+   "body": "慢走 màn zǒu falls and then dips. 保重 bǎo zhòng dips and then falls. 路上 lù shàng falls twice. Say the three together as one smooth farewell.",
+   "examples": [
+    "w-manzou",
+    "w-baozhong",
+    "w-lushang"
+   ]
+  }
+ ],
+ "mission": "Spend one whole evening with {partner}'s family or friends speaking only Chinese. Afterwards, tell {partner} in Chinese what you understood and what you missed.",
+ "family_focus": [
+  "mother",
+  "father",
+  "partner"
+ ]
+}

@@ -1,0 +1,913 @@
+{
+ "id": "u01-hello",
+ "level": "novice1",
+ "order": 1,
+ "title": "Hello, I'm {learner}",
+ "goal": "I can greet someone, say my name and ask theirs.",
+ "situation": "intro",
+ "minutes": 35,
+ "core": true,
+ "words": [
+  {
+   "id": "w-nihao",
+   "hant": "你好",
+   "pinyin": "nǐ hǎo",
+   "en": "hello",
+   "pos": "phrase",
+   "en_alt": [
+    "hi"
+   ],
+   "example": "s-u01-001"
+  },
+  {
+   "id": "w-nin",
+   "hant": "您",
+   "pinyin": "nín",
+   "en": "you (respectful)",
+   "pos": "pronoun",
+   "en_alt": [
+    "you"
+   ],
+   "note": "Use 您 with her parents, grandparents and anyone clearly older.",
+   "example": "s-u01-002"
+  },
+  {
+   "id": "w-dajia",
+   "hant": "大家",
+   "pinyin": "dà jiā",
+   "en": "everyone",
+   "pos": "pronoun",
+   "en_alt": [
+    "everybody"
+   ],
+   "example": "s-u01-003"
+  },
+  {
+   "id": "w-hao",
+   "hant": "好",
+   "pinyin": "hǎo",
+   "en": "good",
+   "pos": "adj",
+   "en_alt": [
+    "fine",
+    "OK",
+    "well"
+   ],
+   "example": "s-u01-002"
+  },
+  {
+   "id": "w-wo",
+   "hant": "我",
+   "pinyin": "wǒ",
+   "en": "I",
+   "pos": "pronoun",
+   "en_alt": [
+    "me"
+   ],
+   "example": "s-u01-004"
+  },
+  {
+   "id": "w-ni",
+   "hant": "你",
+   "pinyin": "nǐ",
+   "en": "you",
+   "pos": "pronoun",
+   "example": "s-u01-006"
+  },
+  {
+   "id": "w-jiao",
+   "hant": "叫",
+   "pinyin": "jiào",
+   "en": "to be called",
+   "pos": "verb",
+   "en_alt": [
+    "to be named",
+    "to call"
+   ],
+   "example": "s-u01-004"
+  },
+  {
+   "id": "w-shi",
+   "hant": "是",
+   "pinyin": "shì",
+   "en": "to be",
+   "pos": "verb",
+   "en_alt": [
+    "am",
+    "is",
+    "are",
+    "yes"
+   ],
+   "example": "s-u01-005"
+  },
+  {
+   "id": "w-shenme",
+   "hant": "什麼",
+   "pinyin": "shén me",
+   "en": "what",
+   "pos": "pronoun",
+   "hans": "什么",
+   "example": "s-u01-006"
+  },
+  {
+   "id": "w-mingzi",
+   "hant": "名字",
+   "pinyin": "míng zi",
+   "en": "name",
+   "pos": "noun",
+   "example": "s-u01-006"
+  },
+  {
+   "id": "w-qingwen",
+   "hant": "請問",
+   "pinyin": "qǐng wèn",
+   "en": "excuse me, may I ask",
+   "pos": "phrase",
+   "en_alt": [
+    "may I ask",
+    "excuse me"
+   ],
+   "hans": "请问",
+   "example": "s-u01-007"
+  },
+  {
+   "id": "w-ma",
+   "hant": "嗎",
+   "pinyin": "ma",
+   "en": "(turns a statement into a yes/no question)",
+   "pos": "particle",
+   "hans": "吗",
+   "example": "s-u01-008"
+  },
+  {
+   "id": "w-ne",
+   "hant": "呢",
+   "pinyin": "ne",
+   "en": "and what about...?",
+   "pos": "particle",
+   "en_alt": [
+    "what about"
+   ],
+   "example": "s-u01-010"
+  },
+  {
+   "id": "w-hen",
+   "hant": "很",
+   "pinyin": "hěn",
+   "en": "very",
+   "pos": "adv",
+   "en_alt": [
+    "quite"
+   ],
+   "example": "s-u01-009"
+  },
+  {
+   "id": "w-ye",
+   "hant": "也",
+   "pinyin": "yě",
+   "en": "also",
+   "pos": "adv",
+   "en_alt": [
+    "too"
+   ],
+   "example": "s-u01-011"
+  },
+  {
+   "id": "w-gaoxing",
+   "hant": "高興",
+   "pinyin": "gāo xìng",
+   "en": "happy",
+   "pos": "adj",
+   "en_alt": [
+    "glad",
+    "pleased"
+   ],
+   "hans": "高兴",
+   "example": "s-u01-012"
+  },
+  {
+   "id": "w-renshi",
+   "hant": "認識",
+   "pinyin": "rèn shì",
+   "en": "to meet, to know (a person)",
+   "pos": "verb",
+   "en_alt": [
+    "to know",
+    "to meet"
+   ],
+   "note": "Taiwan keeps the full fourth tone on 識. Mainland speakers say rènshi.",
+   "hans": "认识",
+   "example": "s-u01-012"
+  },
+  {
+   "id": "w-xiexie",
+   "hant": "謝謝",
+   "pinyin": "xiè xie",
+   "en": "thank you",
+   "pos": "phrase",
+   "en_alt": [
+    "thanks"
+   ],
+   "hans": "谢谢",
+   "example": "s-u01-009"
+  },
+  {
+   "id": "w-bukeqi",
+   "hant": "不客氣",
+   "pinyin": "bù kè qì",
+   "en": "you're welcome",
+   "pos": "phrase",
+   "note": "In Taiwan you will hear 不會 (bú huì) even more often as the reply to thanks.",
+   "hans": "不客气",
+   "example": "s-u01-017"
+  },
+  {
+   "id": "w-baibai",
+   "hant": "掰掰",
+   "pinyin": "bāi bāi",
+   "en": "bye-bye",
+   "pos": "phrase",
+   "en_alt": [
+    "bye",
+    "goodbye"
+   ],
+   "note": "The everyday goodbye in Taiwan. 再見 (zài jiàn) sounds formal.",
+   "example": "s-u01-018"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u01-001",
+   "hant": "你好！",
+   "pinyin": "nǐ hǎo !",
+   "en": "Hello!",
+   "words": [
+    "w-nihao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Hi!"
+   ],
+   "hant_alt": [
+    "您好！"
+   ]
+  },
+  {
+   "id": "s-u01-002",
+   "hant": "您好！",
+   "pinyin": "nín hǎo !",
+   "en": "Hello! (to an elder)",
+   "words": [
+    "w-nin",
+    "w-hao"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Hello!"
+   ],
+   "hant_alt": [
+    "你好！"
+   ]
+  },
+  {
+   "id": "s-u01-003",
+   "hant": "大家好！",
+   "pinyin": "dà jiā hǎo !",
+   "en": "Hello, everyone!",
+   "words": [
+    "w-dajia",
+    "w-hao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Hi everyone!",
+    "Hello everybody!"
+   ]
+  },
+  {
+   "id": "s-u01-004",
+   "hant": "我叫{learner}。",
+   "pinyin": "wǒ jiào {learner} .",
+   "en": "My name is {learner}.",
+   "words": [
+    "w-wo",
+    "w-jiao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm called {learner}.",
+    "I'm {learner}."
+   ],
+   "hant_alt": [
+    "我是{learner}。",
+    "我的名字是{learner}。"
+   ]
+  },
+  {
+   "id": "s-u01-005",
+   "hant": "我是{learner}。",
+   "pinyin": "wǒ shì {learner} .",
+   "en": "I am {learner}.",
+   "words": [
+    "w-wo",
+    "w-shi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm {learner}."
+   ],
+   "hant_alt": [
+    "我叫{learner}。"
+   ]
+  },
+  {
+   "id": "s-u01-006",
+   "hant": "你叫什麼名字？",
+   "pinyin": "nǐ jiào shén me míng zi ?",
+   "en": "What is your name?",
+   "words": [
+    "w-ni",
+    "w-jiao",
+    "w-shenme",
+    "w-mingzi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What's your name?"
+   ]
+  },
+  {
+   "id": "s-u01-007",
+   "hant": "請問，您叫什麼名字？",
+   "pinyin": "qǐng wèn , nín jiào shén me míng zi ?",
+   "en": "Excuse me, what is your name? (polite)",
+   "words": [
+    "w-qingwen",
+    "w-nin",
+    "w-jiao",
+    "w-shenme",
+    "w-mingzi"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "May I ask your name?",
+    "Excuse me, what is your name?"
+   ]
+  },
+  {
+   "id": "s-u01-008",
+   "hant": "你好嗎？",
+   "pinyin": "nǐ hǎo ma ?",
+   "en": "How are you?",
+   "words": [
+    "w-ni",
+    "w-hao",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "hant_alt": [
+    "您好嗎？"
+   ]
+  },
+  {
+   "id": "s-u01-009",
+   "hant": "我很好，謝謝。",
+   "pinyin": "wǒ hěn hǎo , xiè xie .",
+   "en": "I'm fine, thank you.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-hao",
+    "w-xiexie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm very well, thanks.",
+    "I'm good, thanks."
+   ]
+  },
+  {
+   "id": "s-u01-010",
+   "hant": "你呢？",
+   "pinyin": "nǐ ne ?",
+   "en": "And you?",
+   "words": [
+    "w-ni",
+    "w-ne"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What about you?",
+    "How about you?"
+   ],
+   "hant_alt": [
+    "您呢？"
+   ]
+  },
+  {
+   "id": "s-u01-011",
+   "hant": "我也很好。",
+   "pinyin": "wǒ yě hěn hǎo .",
+   "en": "I'm fine too.",
+   "words": [
+    "w-wo",
+    "w-ye",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm also very well.",
+    "I'm good too."
+   ]
+  },
+  {
+   "id": "s-u01-012",
+   "hant": "很高興認識你。",
+   "pinyin": "hěn gāo xìng rèn shì nǐ .",
+   "en": "Nice to meet you.",
+   "words": [
+    "w-hen",
+    "w-gaoxing",
+    "w-renshi",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Pleased to meet you.",
+    "I'm happy to meet you."
+   ],
+   "hant_alt": [
+    "很高興認識您。"
+   ]
+  },
+  {
+   "id": "s-u01-013",
+   "hant": "很高興認識您。",
+   "pinyin": "hěn gāo xìng rèn shì nín .",
+   "en": "Nice to meet you. (to an elder)",
+   "words": [
+    "w-hen",
+    "w-gaoxing",
+    "w-renshi",
+    "w-nin"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Nice to meet you."
+   ],
+   "hant_alt": [
+    "很高興認識你。"
+   ]
+  },
+  {
+   "id": "s-u01-014",
+   "hant": "我也很高興認識你。",
+   "pinyin": "wǒ yě hěn gāo xìng rèn shì nǐ .",
+   "en": "Nice to meet you too.",
+   "words": [
+    "w-wo",
+    "w-ye",
+    "w-hen",
+    "w-gaoxing",
+    "w-renshi",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm happy to meet you too."
+   ],
+   "hant_alt": [
+    "我也很高興認識您。"
+   ]
+  },
+  {
+   "id": "s-u01-015",
+   "hant": "謝謝你！",
+   "pinyin": "xiè xie nǐ !",
+   "en": "Thank you!",
+   "words": [
+    "w-xiexie",
+    "w-ni"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Thanks!"
+   ],
+   "hant_alt": [
+    "謝謝！",
+    "謝謝您！"
+   ]
+  },
+  {
+   "id": "s-u01-016",
+   "hant": "謝謝您！",
+   "pinyin": "xiè xie nín !",
+   "en": "Thank you! (to an elder)",
+   "words": [
+    "w-xiexie",
+    "w-nin"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Thank you!"
+   ],
+   "hant_alt": [
+    "謝謝你！",
+    "謝謝！"
+   ]
+  },
+  {
+   "id": "s-u01-017",
+   "hant": "不客氣。",
+   "pinyin": "bù kè qì .",
+   "en": "You're welcome.",
+   "words": [
+    "w-bukeqi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "hant_alt": [
+    "不會。"
+   ]
+  },
+  {
+   "id": "s-u01-018",
+   "hant": "掰掰！",
+   "pinyin": "bāi bāi !",
+   "en": "Bye-bye!",
+   "words": [
+    "w-baibai"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Bye!",
+    "Goodbye!"
+   ],
+   "hant_alt": [
+    "再見！"
+   ]
+  },
+  {
+   "id": "s-u01-019",
+   "hant": "你是{learner}嗎？",
+   "pinyin": "nǐ shì {learner} ma ?",
+   "en": "Are you {learner}?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u01-020",
+   "hant": "是，我是{learner}。",
+   "pinyin": "shì , wǒ shì {learner} .",
+   "en": "Yes, I'm {learner}.",
+   "words": [
+    "w-shi",
+    "w-wo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Yes, I am {learner}."
+   ]
+  },
+  {
+   "id": "s-u01-021",
+   "hant": "你叫什麼？",
+   "pinyin": "nǐ jiào shén me ?",
+   "en": "What are you called?",
+   "words": [
+    "w-ni",
+    "w-jiao",
+    "w-shenme"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What's your name?"
+   ],
+   "hant_alt": [
+    "你叫什麼名字？"
+   ]
+  },
+  {
+   "id": "s-u01-022",
+   "hant": "大家好，我叫{learner}，很高興認識大家。",
+   "pinyin": "dà jiā hǎo , wǒ jiào {learner} , hěn gāo xìng rèn shì dà jiā .",
+   "en": "Hello everyone, my name is {learner}. Nice to meet you all.",
+   "words": [
+    "w-dajia",
+    "w-hao",
+    "w-wo",
+    "w-jiao",
+    "w-hen",
+    "w-gaoxing",
+    "w-renshi"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Hi everyone, I'm {learner}. Nice to meet you all.",
+    "Hello everyone, my name is {learner}. Nice to meet everyone."
+   ]
+  },
+  {
+   "id": "s-u01-023",
+   "hant": "你好！你是{learner}嗎？",
+   "pinyin": "nǐ hǎo ! nǐ shì {learner} ma ?",
+   "en": "Hello! Are you {learner}?",
+   "words": [
+    "w-nihao",
+    "w-ni",
+    "w-shi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u01-024",
+   "hant": "是，我是{learner}。您好！",
+   "pinyin": "shì , wǒ shì {learner} . nín hǎo !",
+   "en": "Yes, I'm {learner}. Hello!",
+   "words": [
+    "w-shi",
+    "w-wo",
+    "w-nin",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u01-025",
+   "hant": "我也很高興認識您。",
+   "pinyin": "wǒ yě hěn gāo xìng rèn shì nín .",
+   "en": "Nice to meet you too. (to an elder)",
+   "words": [
+    "w-wo",
+    "w-ye",
+    "w-hen",
+    "w-gaoxing",
+    "w-renshi",
+    "w-nin"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Nice to meet you too."
+   ]
+  },
+  {
+   "id": "s-u01-026",
+   "hant": "你好！你叫什麼名字？",
+   "pinyin": "nǐ hǎo ! nǐ jiào shén me míng zi ?",
+   "en": "Hello! What's your name?",
+   "words": [
+    "w-nihao",
+    "w-ni",
+    "w-jiao",
+    "w-shenme",
+    "w-mingzi"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u01-027",
+   "hant": "你好，我叫{learner}。你呢？",
+   "pinyin": "nǐ hǎo , wǒ jiào {learner} . nǐ ne ?",
+   "en": "Hello, my name is {learner}. And you?",
+   "words": [
+    "w-nihao",
+    "w-wo",
+    "w-jiao",
+    "w-ni",
+    "w-ne"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Hi, I'm {learner}. What about you?"
+   ]
+  },
+  {
+   "id": "s-u01-028",
+   "hant": "我叫Amy。很高興認識你！",
+   "pinyin": "wǒ jiào Amy . hěn gāo xìng rèn shì nǐ !",
+   "en": "My name is Amy. Nice to meet you!",
+   "words": [
+    "w-wo",
+    "w-jiao",
+    "w-hen",
+    "w-gaoxing",
+    "w-renshi",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm Amy. Nice to meet you!"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u01-1",
+   "title": "At the door",
+   "setting": "Her mother opens the door on your first visit.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u01-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u01-024"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u01-012"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u01-025"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which word for 'you' does the learner use with her mother?",
+     "options": [
+      "你",
+      "您",
+      "大家"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does her mother ask first?",
+     "options": [
+      "Whether he is {learner}",
+      "How he is",
+      "What his job is"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "d-u01-2",
+   "title": "Meeting her friend",
+   "setting": "{partner} introduces you to a friend at a cafe.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u01-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u01-027"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u01-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u01-014"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u01-018"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the friend say goodbye?",
+     "options": [
+      "再見",
+      "掰掰",
+      "謝謝"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the friend's name?",
+     "options": [
+      "{partner}",
+      "Amy",
+      "{learner}"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u01-1",
+   "title": "Saying who you are",
+   "pattern": "A 是 B / A 叫 B",
+   "explanation": "是 links two nouns, like 'am', 'is' and 'are', and it never changes form. Use 叫 with a name to say what someone is called.",
+   "examples": [
+    "s-u01-005"
+   ]
+  },
+  {
+   "id": "g-u01-2",
+   "title": "Yes/no questions with 嗎",
+   "pattern": "statement + 嗎？",
+   "explanation": "Add 嗎 to the end of a statement to turn it into a yes/no question. The word order does not change.",
+   "examples": [
+    "s-u01-008",
+    "s-u01-019"
+   ]
+  },
+  {
+   "id": "g-u01-3",
+   "title": "Adjectives take 很, not 是",
+   "pattern": "A 很 + adjective",
+   "explanation": "Chinese does not use 是 before an adjective. Put 很 there instead. In a plain statement 很 is only a light link and does not really mean 'very'.",
+   "examples": [
+    "s-u01-009",
+    "s-u01-012"
+   ]
+  },
+  {
+   "id": "g-u01-4",
+   "title": "Bouncing a question back with 呢",
+   "pattern": "noun or pronoun + 呢？",
+   "explanation": "呢 after a noun or pronoun asks 'and what about...?' so you do not have to repeat the whole question.",
+   "examples": [
+    "s-u01-010"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "你 and 您",
+   "body": "您 is the respectful 'you'. Use it for her parents, grandparents and older relatives until they tell you to relax. Using 你 with her friends and siblings is normal."
+  },
+  {
+   "title": "Goodbye is 掰掰",
+   "body": "Almost everyone in Taiwan says 掰掰 when leaving, including adults. 再見 is correct but sounds like a formal announcement."
+  },
+  {
+   "title": "How are you?",
+   "body": "你好嗎 is understood but rarely used as a greeting. Friends and family are more likely to ask whether you have eaten, which you will learn in unit 6."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u01-1",
+   "title": "The four tones",
+   "body": "Mandarin has four tones plus a light neutral tone: high and flat (mā), rising (má), low (mǎ) and falling (mà). The tone is part of the word, so practise every new word with its tone from the start.",
+   "examples": [
+    "w-gaoxing",
+    "w-mingzi",
+    "w-wo",
+    "w-shi"
+   ]
+  },
+  {
+   "id": "p-u01-2",
+   "title": "Two third tones together",
+   "body": "When two third tones meet, the first one rises. 你好 is written nǐ hǎo but said ní hǎo, and 很好 is said hén hǎo. The app writes the dictionary tones and plays the real ones.",
+   "examples": [
+    "w-nihao",
+    "w-hen",
+    "w-hao"
+   ]
+  }
+ ],
+ "mission": "Greet {partner} in Chinese tonight and introduce yourself as if you had just met.",
+ "family_focus": [
+  "mother",
+  "father"
+ ]
+}

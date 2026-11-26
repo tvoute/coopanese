@@ -1,0 +1,1042 @@
+{
+ "id": "u37-in-the-kitchen",
+ "level": "level2",
+ "order": 37,
+ "title": "Helping in the kitchen",
+ "goal": "I can offer to help with a meal, follow simple kitchen instructions and say what I have finished doing.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-ba3",
+   "hant": "把",
+   "pinyin": "bǎ",
+   "en": "(moves the object before the verb)",
+   "pos": "particle",
+   "en_alt": [
+    "to take"
+   ],
+   "example": "s-u37-002"
+  },
+  {
+   "id": "w-na2",
+   "hant": "拿",
+   "pinyin": "ná",
+   "en": "to take, to hold, to bring",
+   "pos": "verb",
+   "en_alt": [
+    "to take",
+    "to hold",
+    "to carry",
+    "to fetch"
+   ],
+   "example": "s-u37-002"
+  },
+  {
+   "id": "w-xi",
+   "hant": "洗",
+   "pinyin": "xǐ",
+   "en": "to wash",
+   "pos": "verb",
+   "example": "s-u37-006"
+  },
+  {
+   "id": "w-qie",
+   "hant": "切",
+   "pinyin": "qiē",
+   "en": "to cut, to chop",
+   "pos": "verb",
+   "en_alt": [
+    "to cut",
+    "to slice",
+    "to chop"
+   ],
+   "example": "s-u37-013"
+  },
+  {
+   "id": "w-chao3",
+   "hant": "炒",
+   "pinyin": "chǎo",
+   "en": "to stir-fry",
+   "pos": "verb",
+   "en_alt": [
+    "to fry"
+   ],
+   "example": "s-u37-014"
+  },
+  {
+   "id": "w-dao-pour",
+   "hant": "倒",
+   "pinyin": "dào",
+   "en": "to pour, to tip out",
+   "pos": "verb",
+   "en_alt": [
+    "to pour",
+    "to empty",
+    "to throw out"
+   ],
+   "note": "倒垃圾 is 'to take out the rubbish'.",
+   "example": "s-u37-021"
+  },
+  {
+   "id": "w-ca",
+   "hant": "擦",
+   "pinyin": "cā",
+   "en": "to wipe",
+   "pos": "verb",
+   "en_alt": [
+    "to clean",
+    "to rub"
+   ],
+   "example": "s-u37-018"
+  },
+  {
+   "id": "w-shou1",
+   "hant": "收",
+   "pinyin": "shōu",
+   "en": "to clear away, to put away",
+   "pos": "verb",
+   "en_alt": [
+    "to tidy away",
+    "to collect",
+    "to receive"
+   ],
+   "example": "s-u37-019"
+  },
+  {
+   "id": "w-wan-finish",
+   "hant": "完",
+   "pinyin": "wán",
+   "en": "finished (after a verb)",
+   "pos": "verb",
+   "en_alt": [
+    "to finish",
+    "done",
+    "used up"
+   ],
+   "example": "s-u37-006"
+  },
+  {
+   "id": "w-yixia",
+   "hant": "一下",
+   "pinyin": "yī xià",
+   "en": "for a moment, quickly",
+   "pos": "adv",
+   "en_alt": [
+    "a bit",
+    "briefly",
+    "quickly"
+   ],
+   "example": "s-u37-011"
+  },
+  {
+   "id": "w-panzi",
+   "hant": "盤子",
+   "pinyin": "pán zi",
+   "en": "plate",
+   "pos": "noun",
+   "en_alt": [
+    "dish"
+   ],
+   "hans": "盘子",
+   "example": "s-u37-002"
+  },
+  {
+   "id": "w-zhuozi",
+   "hant": "桌子",
+   "pinyin": "zhuō zi",
+   "en": "table",
+   "pos": "noun",
+   "en_alt": [
+    "desk"
+   ],
+   "example": "s-u37-003"
+  },
+  {
+   "id": "w-bingxiang",
+   "hant": "冰箱",
+   "pinyin": "bīng xiāng",
+   "en": "fridge",
+   "pos": "noun",
+   "en_alt": [
+    "refrigerator"
+   ],
+   "example": "s-u37-004"
+  },
+  {
+   "id": "w-tangchi",
+   "hant": "湯匙",
+   "pinyin": "tāng chí",
+   "en": "spoon",
+   "pos": "noun",
+   "hans": "汤匙",
+   "example": "s-u37-020"
+  },
+  {
+   "id": "w-lese",
+   "hant": "垃圾",
+   "pinyin": "lè sè",
+   "en": "rubbish",
+   "pos": "noun",
+   "en_alt": [
+    "garbage",
+    "trash"
+   ],
+   "note": "Taiwan says lè sè. The mainland reading of the same characters is lā jī.",
+   "example": "s-u37-022"
+  },
+  {
+   "id": "w-yan",
+   "hant": "鹽",
+   "pinyin": "yán",
+   "en": "salt",
+   "pos": "noun",
+   "hans": "盐",
+   "example": "s-u37-009"
+  },
+  {
+   "id": "w-huo",
+   "hant": "火",
+   "pinyin": "huǒ",
+   "en": "fire, heat (on the stove)",
+   "pos": "noun",
+   "en_alt": [
+    "fire",
+    "heat",
+    "flame"
+   ],
+   "example": "s-u37-012"
+  },
+  {
+   "id": "w-shou2",
+   "hant": "熟",
+   "pinyin": "shóu",
+   "en": "cooked, done",
+   "pos": "adj",
+   "en_alt": [
+    "cooked through",
+    "ripe",
+    "done"
+   ],
+   "note": "Taiwan says shóu in everyday speech.",
+   "example": "s-u37-017"
+  },
+  {
+   "id": "w-limian",
+   "hant": "裡面",
+   "pinyin": "lǐ miàn",
+   "en": "inside",
+   "pos": "noun",
+   "en_alt": [
+    "in",
+    "inside of"
+   ],
+   "hans": "里面",
+   "example": "s-u37-004"
+  },
+  {
+   "id": "w-shangmian",
+   "hant": "上面",
+   "pinyin": "shàng miàn",
+   "en": "on top, on",
+   "pos": "noun",
+   "en_alt": [
+    "on",
+    "on top of",
+    "above"
+   ],
+   "example": "s-u37-003"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u37-001",
+   "hant": "我來幫忙！",
+   "pinyin": "wǒ lái bāng máng !",
+   "en": "Let me help!",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-bangmang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'll help!"
+   ]
+  },
+  {
+   "id": "s-u37-002",
+   "hant": "請把盤子拿給我。",
+   "pinyin": "qǐng bǎ pán zi ná gěi wǒ .",
+   "en": "Please pass me the plates.",
+   "words": [
+    "w-qing",
+    "w-ba3",
+    "w-panzi",
+    "w-na2",
+    "w-gei",
+    "w-wo"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Please hand me the plate."
+   ]
+  },
+  {
+   "id": "s-u37-003",
+   "hant": "把菜放在桌子上面。",
+   "pinyin": "bǎ cài fàng zài zhuō zi shàng miàn .",
+   "en": "Put the food on the table.",
+   "words": [
+    "w-ba3",
+    "w-cai",
+    "w-fang",
+    "w-zai4",
+    "w-zhuozi",
+    "w-shangmian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Put the dishes on the table."
+   ]
+  },
+  {
+   "id": "s-u37-004",
+   "hant": "把牛肉放在冰箱裡面。",
+   "pinyin": "bǎ niú ròu fàng zài bīng xiāng lǐ miàn .",
+   "en": "Put the beef in the fridge.",
+   "words": [
+    "w-ba3",
+    "w-niurou",
+    "w-fang",
+    "w-zai4",
+    "w-bingxiang",
+    "w-limian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-005",
+   "hant": "冰箱裡面有啤酒。",
+   "pinyin": "bīng xiāng lǐ miàn yǒu pí jiǔ .",
+   "en": "There's beer in the fridge.",
+   "words": [
+    "w-bingxiang",
+    "w-limian",
+    "w-you",
+    "w-pijiu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-006",
+   "hant": "我把碗洗完了。",
+   "pinyin": "wǒ bǎ wǎn xǐ wán le .",
+   "en": "I've finished washing the bowls.",
+   "words": [
+    "w-wo",
+    "w-ba3",
+    "w-wan",
+    "w-xi",
+    "w-wan-finish",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have washed all the bowls."
+   ]
+  },
+  {
+   "id": "s-u37-007",
+   "hant": "你吃完了嗎？",
+   "pinyin": "nǐ chī wán le ma ?",
+   "en": "Have you finished eating?",
+   "words": [
+    "w-ni",
+    "w-chi",
+    "w-wan-finish",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-008",
+   "hant": "我還沒吃完。",
+   "pinyin": "wǒ hái méi chī wán .",
+   "en": "I haven't finished eating yet.",
+   "words": [
+    "w-wo",
+    "w-haimei",
+    "w-chi",
+    "w-wan-finish"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-009",
+   "hant": "鹽用完了。",
+   "pinyin": "yán yòng wán le .",
+   "en": "The salt has run out.",
+   "words": [
+    "w-yan",
+    "w-yong",
+    "w-wan-finish",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We've used up the salt.",
+    "We're out of salt."
+   ]
+  },
+  {
+   "id": "s-u37-010",
+   "hant": "吃完飯以後，我來洗碗。",
+   "pinyin": "chī wán fàn yǐ hòu , wǒ lái xǐ wǎn .",
+   "en": "After we've eaten, I'll do the washing-up.",
+   "words": [
+    "w-chi",
+    "w-wan-finish",
+    "w-fan",
+    "w-yihou",
+    "w-wo",
+    "w-lai",
+    "w-xiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'll wash the dishes after the meal."
+   ]
+  },
+  {
+   "id": "s-u37-011",
+   "hant": "青菜要先洗一下。",
+   "pinyin": "qīng cài yào xiān xǐ yī xià .",
+   "en": "The vegetables need a quick wash first.",
+   "words": [
+    "w-qingcai",
+    "w-yao",
+    "w-xian",
+    "w-xi",
+    "w-yixia"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The greens should be washed first."
+   ]
+  },
+  {
+   "id": "s-u37-012",
+   "hant": "請你幫我看一下火。",
+   "pinyin": "qǐng nǐ bāng wǒ kàn yī xià huǒ .",
+   "en": "Could you keep an eye on the heat for a moment?",
+   "words": [
+    "w-qing",
+    "w-ni",
+    "w-bang",
+    "w-wo",
+    "w-kan",
+    "w-yixia",
+    "w-huo"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Please watch the stove for me for a second."
+   ]
+  },
+  {
+   "id": "s-u37-013",
+   "hant": "你可以幫我切水果嗎？",
+   "pinyin": "nǐ kě yǐ bāng wǒ qiē shuǐ guǒ ma ?",
+   "en": "Could you cut up the fruit for me?",
+   "words": [
+    "w-ni",
+    "w-keyi",
+    "w-bang",
+    "w-wo",
+    "w-qie",
+    "w-shuiguo",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can you help me slice the fruit?"
+   ]
+  },
+  {
+   "id": "s-u37-014",
+   "hant": "我來炒青菜。",
+   "pinyin": "wǒ lái chǎo qīng cài .",
+   "en": "I'll stir-fry the vegetables.",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-chao3",
+    "w-qingcai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let me stir-fry the greens."
+   ]
+  },
+  {
+   "id": "s-u37-015",
+   "hant": "火太大了！",
+   "pinyin": "huǒ tài dà le !",
+   "en": "The heat's too high!",
+   "words": [
+    "w-huo",
+    "w-tai",
+    "w-da",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The flame is too big!"
+   ]
+  },
+  {
+   "id": "s-u37-016",
+   "hant": "請幫我關火。",
+   "pinyin": "qǐng bāng wǒ guān huǒ .",
+   "en": "Please turn the heat off for me.",
+   "words": [
+    "w-qing",
+    "w-bang",
+    "w-wo",
+    "w-guan",
+    "w-huo"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Please turn off the stove for me."
+   ]
+  },
+  {
+   "id": "s-u37-017",
+   "hant": "肉熟了嗎？",
+   "pinyin": "ròu shóu le ma ?",
+   "en": "Is the meat cooked?",
+   "words": [
+    "w-rou",
+    "w-shou2",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is the meat done?"
+   ]
+  },
+  {
+   "id": "s-u37-018",
+   "hant": "我來擦桌子。",
+   "pinyin": "wǒ lái cā zhuō zi .",
+   "en": "I'll wipe the table.",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-ca",
+    "w-zhuozi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let me wipe the table."
+   ]
+  },
+  {
+   "id": "s-u37-019",
+   "hant": "我來收盤子。",
+   "pinyin": "wǒ lái shōu pán zi .",
+   "en": "I'll clear the plates.",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-shou1",
+    "w-panzi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let me clear away the plates."
+   ]
+  },
+  {
+   "id": "s-u37-020",
+   "hant": "湯匙在哪裡？",
+   "pinyin": "tāng chí zài nǎ lǐ ?",
+   "en": "Where are the spoons?",
+   "words": [
+    "w-tangchi",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Where is the spoon?"
+   ]
+  },
+  {
+   "id": "s-u37-021",
+   "hant": "請幫我倒一杯水。",
+   "pinyin": "qǐng bāng wǒ dào yī bēi shuǐ .",
+   "en": "Please pour me a glass of water.",
+   "words": [
+    "w-qing",
+    "w-bang",
+    "w-wo",
+    "w-dao-pour",
+    "w-yi",
+    "w-bei",
+    "w-shui"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Could you pour a glass of water for me?"
+   ]
+  },
+  {
+   "id": "s-u37-022",
+   "hant": "我去倒垃圾。",
+   "pinyin": "wǒ qù dào lè sè .",
+   "en": "I'll go and take the rubbish out.",
+   "words": [
+    "w-wo",
+    "w-qu",
+    "w-dao-pour",
+    "w-lese"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll take out the trash."
+   ]
+  },
+  {
+   "id": "s-u37-023",
+   "hant": "伯母，我來幫忙！",
+   "pinyin": "bó mǔ , wǒ lái bāng máng !",
+   "en": "Auntie, let me help!",
+   "words": [
+    "w-bomu",
+    "w-wo",
+    "w-lai",
+    "w-bangmang"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u37-024",
+   "hant": "不用啦！你去客廳坐。",
+   "pinyin": "bù yòng la ! nǐ qù kè tīng zuò .",
+   "en": "There's no need! Go and sit in the living room.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-la0",
+    "w-ni",
+    "w-qu",
+    "w-keting",
+    "w-zuo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-025",
+   "hant": "沒關係，我想學。我可以做什麼？",
+   "pinyin": "méi guān xi , wǒ xiǎng xué . wǒ kě yǐ zuò shén me ?",
+   "en": "It's all right, I'd like to learn. What can I do?",
+   "words": [
+    "w-meiguanxi",
+    "w-wo",
+    "w-xiang",
+    "w-xue",
+    "w-keyi",
+    "w-zuo4",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-026",
+   "hant": "好吧。你把青菜洗一下，然後把盤子拿給我。",
+   "pinyin": "hǎo ba . nǐ bǎ qīng cài xǐ yī xià , rán hòu bǎ pán zi ná gěi wǒ .",
+   "en": "All right then. Give the vegetables a quick wash, then pass me the plates.",
+   "words": [
+    "w-hao",
+    "w-ba0",
+    "w-ni",
+    "w-ba3",
+    "w-qingcai",
+    "w-xi",
+    "w-yixia",
+    "w-ranhou",
+    "w-panzi",
+    "w-na2",
+    "w-gei",
+    "w-wo"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-027",
+   "hant": "洗完了。要切嗎？",
+   "pinyin": "xǐ wán le . yào qiē ma ?",
+   "en": "They're washed. Shall I cut them?",
+   "words": [
+    "w-xi",
+    "w-wan-finish",
+    "w-le",
+    "w-yao",
+    "w-qie",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I've finished washing. Do they need cutting?"
+   ]
+  },
+  {
+   "id": "s-u37-028",
+   "hant": "我來切。請你幫我看一下火。",
+   "pinyin": "wǒ lái qiē . qǐng nǐ bāng wǒ kàn yī xià huǒ .",
+   "en": "I'll do the cutting. Could you keep an eye on the heat for a moment?",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-qie",
+    "w-qing",
+    "w-ni",
+    "w-bang",
+    "w-kan",
+    "w-yixia",
+    "w-huo"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u37-029",
+   "hant": "伯母，火太大了！",
+   "pinyin": "bó mǔ , huǒ tài dà le !",
+   "en": "Auntie, the heat's too high!",
+   "words": [
+    "w-bomu",
+    "w-huo",
+    "w-tai",
+    "w-da",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u37-030",
+   "hant": "吃完了。我來洗碗，你休息。",
+   "pinyin": "chī wán le . wǒ lái xǐ wǎn , nǐ xiū xí .",
+   "en": "I've finished. I'll do the washing-up and you rest.",
+   "words": [
+    "w-chi",
+    "w-wan-finish",
+    "w-le",
+    "w-wo",
+    "w-lai",
+    "w-xiwan",
+    "w-ni",
+    "w-xiuxi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-031",
+   "hant": "謝謝！那我把菜放在冰箱裡面。",
+   "pinyin": "xiè xie ! nà wǒ bǎ cài fàng zài bīng xiāng lǐ miàn .",
+   "en": "Thanks! Then I'll put the food in the fridge.",
+   "words": [
+    "w-xiexie",
+    "w-na4",
+    "w-wo",
+    "w-ba3",
+    "w-cai",
+    "w-fang",
+    "w-zai4",
+    "w-bingxiang",
+    "w-limian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-032",
+   "hant": "好。垃圾呢？",
+   "pinyin": "hǎo . lè sè ne ?",
+   "en": "OK. What about the rubbish?",
+   "words": [
+    "w-hao",
+    "w-lese",
+    "w-ne"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-033",
+   "hant": "糟糕，我聽到音樂了！快把垃圾拿出去！",
+   "pinyin": "zāo gāo , wǒ tīng dào yīn yuè le ! kuài bǎ lè sè ná chū qù !",
+   "en": "Oh no, I can hear the music! Quick, take the rubbish out!",
+   "words": [
+    "w-zaogao",
+    "w-wo",
+    "w-tingdao",
+    "w-yinyue",
+    "w-le",
+    "w-kuai",
+    "w-ba3",
+    "w-lese",
+    "w-na2",
+    "w-chuqu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u37-034",
+   "hant": "好，我去！",
+   "pinyin": "hǎo , wǒ qù !",
+   "en": "OK, I'm going!",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-qu"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u37-1",
+   "title": "Let me help",
+   "setting": "{partner}'s mother is cooking for eight and you step into the kitchen.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u37-023"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u37-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u37-025"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u37-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u37-027"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u37-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u37-029"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the learner asked to do first?",
+     "options": [
+      "Wash the vegetables",
+      "Cut the meat",
+      "Set the table"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who does the cutting?",
+     "options": [
+      "The learner",
+      "{partner}",
+      "{partner}'s mother"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "d-u37-2",
+   "title": "The rubbish truck",
+   "setting": "After dinner at home with {partner}.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u37-007"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u37-030"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u37-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u37-032"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u37-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u37-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is going to wash up?",
+     "options": [
+      "The learner",
+      "{partner}",
+      "Nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the rubbish have to go out quickly?",
+     "options": [
+      "It smells",
+      "The rubbish truck's music has started",
+      "Guests are coming"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u37-1",
+   "title": "Doing something to a thing, with 把",
+   "pattern": "把 + thing + verb + result or place",
+   "explanation": "把 brings the object in front of the verb so that the end of the sentence can say what happens to it: 把盤子拿給我, 把菜放在桌子上面, 把碗洗完了. The verb can never stand alone after 把. Something must follow it, such as 完, 了, 一下, a place or a person.",
+   "examples": [
+    "s-u37-002",
+    "s-u37-003",
+    "s-u37-006"
+   ]
+  },
+  {
+   "id": "g-u37-2",
+   "title": "Finishing, with 完",
+   "pattern": "verb + 完",
+   "explanation": "完 after a verb means the action is finished or the thing is used up: 吃完, 洗完, 用完. The negative is 還沒 before the verb: 還沒吃完.",
+   "examples": [
+    "s-u37-007",
+    "s-u37-008",
+    "s-u37-009",
+    "s-u37-010"
+   ]
+  },
+  {
+   "id": "g-u37-3",
+   "title": "Inside and on top",
+   "pattern": "noun + 裡面 / 上面",
+   "explanation": "Location words come after the noun: 冰箱裡面 is 'in the fridge' and 桌子上面 is 'on the table'. With 在 they say where something is or where to put it: 放在冰箱裡面.",
+   "examples": [
+    "s-u37-004",
+    "s-u37-005"
+   ]
+  },
+  {
+   "id": "g-u37-4",
+   "title": "A quick one, with 一下",
+   "pattern": "verb + 一下",
+   "explanation": "一下 after a verb makes a request light and casual, as if it will only take a second: 洗一下, 看一下, 等一下. It is one of the most common softeners in Taiwan speech.",
+   "examples": [
+    "s-u37-011",
+    "s-u37-012"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Offering to help",
+   "body": "A guest is not expected to work, and the first answer to 我來幫忙 will be 不用啦. Offer a second time and you will usually be given a small job. What counts is having offered, and clearing plates after the meal is always welcome."
+  },
+  {
+   "title": "The musical rubbish truck",
+   "body": "There are no rubbish bins on the pavement in Taiwan. A yellow truck comes at a fixed time each evening playing a tune, and everyone on the street walks out with their bags. Missing it means keeping the rubbish until tomorrow."
+  },
+  {
+   "title": "How dinner is cooked",
+   "body": "A home dinner is several shared dishes, mostly stir-fried quickly over high heat, plus a soup and a rice cooker full of rice. Everything arrives on the table at about the same time, and the cook is the last to sit down."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u37-1",
+   "title": "Taiwan reading: 垃圾",
+   "body": "Taiwan says lè sè. Mainland speakers read the same two characters as lājī. This is one of the best-known differences between the two.",
+   "examples": [
+    "w-lese",
+    "w-shou2"
+   ]
+  },
+  {
+   "id": "p-u37-2",
+   "title": "q, ch and c",
+   "body": "切 qiē, 炒 chǎo and 擦 cā start with three different sounds. For q the tongue is flat, for ch it curls back, and c is 'ts' with the tongue tip forward.",
+   "examples": [
+    "w-qie",
+    "w-chao3",
+    "w-ca"
+   ]
+  }
+ ],
+ "mission": "Help prepare or clear one meal at {partner}'s family home and say three 把 sentences while you do it.",
+ "family_focus": [
+  "mother",
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "partner"
+ ]
+}

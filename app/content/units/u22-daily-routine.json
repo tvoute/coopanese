@@ -1,0 +1,1041 @@
+{
+ "id": "u22-daily-routine",
+ "level": "level1",
+ "order": 22,
+ "title": "My day",
+ "goal": "I can describe my day in order, say what I am doing right now and what I have just done.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-qichuang",
+   "hant": "起床",
+   "pinyin": "qǐ chuáng",
+   "en": "to get up",
+   "pos": "verb",
+   "en_alt": [
+    "to get out of bed",
+    "to wake up"
+   ],
+   "example": "s-u22-002"
+  },
+  {
+   "id": "w-shuaya",
+   "hant": "刷牙",
+   "pinyin": "shuā yá",
+   "en": "to brush your teeth",
+   "pos": "verb",
+   "en_alt": [
+    "to brush teeth"
+   ],
+   "example": "s-u22-004"
+  },
+  {
+   "id": "w-xizao",
+   "hant": "洗澡",
+   "pinyin": "xǐ zǎo",
+   "en": "to have a shower",
+   "pos": "verb",
+   "en_alt": [
+    "to shower",
+    "to take a bath",
+    "to bathe"
+   ],
+   "example": "s-u22-008"
+  },
+  {
+   "id": "w-chumen",
+   "hant": "出門",
+   "pinyin": "chū mén",
+   "en": "to leave the house",
+   "pos": "verb",
+   "en_alt": [
+    "to go out",
+    "to head out"
+   ],
+   "hans": "出门",
+   "example": "s-u22-005"
+  },
+  {
+   "id": "w-xiaban",
+   "hant": "下班",
+   "pinyin": "xià bān",
+   "en": "to finish work",
+   "pos": "verb",
+   "en_alt": [
+    "to get off work",
+    "to leave work"
+   ],
+   "example": "s-u22-006"
+  },
+  {
+   "id": "w-kaishi",
+   "hant": "開始",
+   "pinyin": "kāi shǐ",
+   "en": "to start",
+   "pos": "verb",
+   "en_alt": [
+    "to begin",
+    "start",
+    "beginning"
+   ],
+   "hans": "开始",
+   "example": "s-u22-005"
+  },
+  {
+   "id": "w-jieshu",
+   "hant": "結束",
+   "pinyin": "jié shù",
+   "en": "to end",
+   "pos": "verb",
+   "en_alt": [
+    "to finish",
+    "to be over"
+   ],
+   "hans": "结束",
+   "example": "s-u22-013"
+  },
+  {
+   "id": "w-xian",
+   "hant": "先",
+   "pinyin": "xiān",
+   "en": "first",
+   "pos": "adv",
+   "en_alt": [
+    "first of all",
+    "beforehand"
+   ],
+   "example": "s-u22-004"
+  },
+  {
+   "id": "w-ranhou",
+   "hant": "然後",
+   "pinyin": "rán hòu",
+   "en": "then, after that",
+   "pos": "adv",
+   "en_alt": [
+    "then",
+    "after that",
+    "and then"
+   ],
+   "hans": "然后",
+   "example": "s-u22-004"
+  },
+  {
+   "id": "w-shijian",
+   "hant": "時間",
+   "pinyin": "shí jiān",
+   "en": "time",
+   "pos": "noun",
+   "hans": "时间",
+   "example": "s-u22-021"
+  },
+  {
+   "id": "w-xiaoshi",
+   "hant": "小時",
+   "pinyin": "xiǎo shí",
+   "en": "hour",
+   "pos": "noun",
+   "en_alt": [
+    "hours"
+   ],
+   "hans": "小时",
+   "example": "s-u22-014"
+  },
+  {
+   "id": "w-zao",
+   "hant": "早",
+   "pinyin": "zǎo",
+   "en": "early, good morning",
+   "pos": "adj",
+   "en_alt": [
+    "early",
+    "morning",
+    "good morning"
+   ],
+   "note": "On its own, 早 is the everyday way to say good morning in Taiwan.",
+   "example": "s-u22-001"
+  },
+  {
+   "id": "w-wan3",
+   "hant": "晚",
+   "pinyin": "wǎn",
+   "en": "late",
+   "pos": "adj",
+   "example": "s-u22-007"
+  },
+  {
+   "id": "w-zhunbei",
+   "hant": "準備",
+   "pinyin": "zhǔn bèi",
+   "en": "to prepare, to get ready",
+   "pos": "verb",
+   "en_alt": [
+    "to prepare",
+    "to get ready",
+    "to plan to"
+   ],
+   "hans": "准备",
+   "example": "s-u22-009"
+  },
+  {
+   "id": "w-dasao",
+   "hant": "打掃",
+   "pinyin": "dǎ sǎo",
+   "en": "to clean (a room or house)",
+   "pos": "verb",
+   "en_alt": [
+    "to clean",
+    "to clean up",
+    "to tidy"
+   ],
+   "hans": "打扫",
+   "example": "s-u22-016"
+  },
+  {
+   "id": "w-gang",
+   "hant": "剛",
+   "pinyin": "gāng",
+   "en": "just (a moment ago)",
+   "pos": "adv",
+   "en_alt": [
+    "just",
+    "just now"
+   ],
+   "hans": "刚",
+   "example": "s-u22-010"
+  },
+  {
+   "id": "w-zhengzai",
+   "hant": "正在",
+   "pinyin": "zhèng zài",
+   "en": "in the middle of (doing)",
+   "pos": "adv",
+   "en_alt": [
+    "right now",
+    "currently",
+    "in the process of"
+   ],
+   "example": "s-u22-008"
+  },
+  {
+   "id": "w-wangji",
+   "hant": "忘記",
+   "pinyin": "wàng jì",
+   "en": "to forget",
+   "pos": "verb",
+   "hans": "忘记",
+   "example": "s-u22-017"
+  },
+  {
+   "id": "w-jide",
+   "hant": "記得",
+   "pinyin": "jì de",
+   "en": "to remember",
+   "pos": "verb",
+   "hans": "记得",
+   "example": "s-u22-018"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u22-001",
+   "hant": "早！",
+   "pinyin": "zǎo !",
+   "en": "Morning!",
+   "words": [
+    "w-zao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Good morning!"
+   ]
+  },
+  {
+   "id": "s-u22-002",
+   "hant": "你每天幾點起床？",
+   "pinyin": "nǐ měi tiān jǐ diǎn qǐ chuáng ?",
+   "en": "What time do you get up every day?",
+   "words": [
+    "w-ni",
+    "w-mei",
+    "w-tian",
+    "w-ji",
+    "w-dian",
+    "w-qichuang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "When do you get up each day?"
+   ]
+  },
+  {
+   "id": "s-u22-003",
+   "hant": "我平常六點半起床。",
+   "pinyin": "wǒ píng cháng liù diǎn bàn qǐ chuáng .",
+   "en": "I usually get up at half past six.",
+   "words": [
+    "w-wo",
+    "w-pingchang",
+    "w-liu",
+    "w-dian",
+    "w-ban",
+    "w-qichuang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I normally get up at 6:30."
+   ]
+  },
+  {
+   "id": "s-u22-004",
+   "hant": "我先刷牙，然後吃早餐。",
+   "pinyin": "wǒ xiān shuā yá , rán hòu chī zǎo cān .",
+   "en": "First I brush my teeth, then I have breakfast.",
+   "words": [
+    "w-wo",
+    "w-xian",
+    "w-shuaya",
+    "w-ranhou",
+    "w-chi",
+    "w-zaocan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I brush my teeth first and then eat breakfast."
+   ]
+  },
+  {
+   "id": "s-u22-005",
+   "hant": "我七點出門，八點開始上班。",
+   "pinyin": "wǒ qī diǎn chū mén , bā diǎn kāi shǐ shàng bān .",
+   "en": "I leave the house at seven and start work at eight.",
+   "words": [
+    "w-wo",
+    "w-qi",
+    "w-dian",
+    "w-chumen",
+    "w-ba",
+    "w-kaishi",
+    "w-shangban"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I go out at 7 and begin work at 8."
+   ]
+  },
+  {
+   "id": "s-u22-006",
+   "hant": "你幾點下班？",
+   "pinyin": "nǐ jǐ diǎn xià bān ?",
+   "en": "What time do you finish work?",
+   "words": [
+    "w-ni",
+    "w-ji",
+    "w-dian",
+    "w-xiaban"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When do you get off work?"
+   ]
+  },
+  {
+   "id": "s-u22-007",
+   "hant": "我今天很晚下班。",
+   "pinyin": "wǒ jīn tiān hěn wǎn xià bān .",
+   "en": "I'm finishing work late today.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-hen",
+    "w-wan3",
+    "w-xiaban"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I get off work very late today."
+   ]
+  },
+  {
+   "id": "s-u22-008",
+   "hant": "她正在洗澡。",
+   "pinyin": "tā zhèng zài xǐ zǎo .",
+   "en": "She's in the shower right now.",
+   "words": [
+    "w-ta-she",
+    "w-zhengzai",
+    "w-xizao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "She is taking a shower.",
+    "She is having a shower at the moment."
+   ]
+  },
+  {
+   "id": "s-u22-009",
+   "hant": "我正在準備晚餐。",
+   "pinyin": "wǒ zhèng zài zhǔn bèi wǎn cān .",
+   "en": "I'm in the middle of making dinner.",
+   "words": [
+    "w-wo",
+    "w-zhengzai",
+    "w-zhunbei",
+    "w-wancan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm preparing dinner right now."
+   ]
+  },
+  {
+   "id": "s-u22-010",
+   "hant": "我剛起床。",
+   "pinyin": "wǒ gāng qǐ chuáng .",
+   "en": "I've just got up.",
+   "words": [
+    "w-wo",
+    "w-gang",
+    "w-qichuang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I just woke up.",
+    "I just got up."
+   ]
+  },
+  {
+   "id": "s-u22-011",
+   "hant": "他剛下班，很累。",
+   "pinyin": "tā gāng xià bān , hěn lèi .",
+   "en": "He has just finished work and he's tired.",
+   "words": [
+    "w-ta",
+    "w-gang",
+    "w-xiaban",
+    "w-hen",
+    "w-lei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He just got off work. He is very tired."
+   ]
+  },
+  {
+   "id": "s-u22-012",
+   "hant": "電影幾點開始？",
+   "pinyin": "diàn yǐng jǐ diǎn kāi shǐ ?",
+   "en": "What time does the film start?",
+   "words": [
+    "w-dianying",
+    "w-ji",
+    "w-dian",
+    "w-kaishi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When does the movie begin?"
+   ]
+  },
+  {
+   "id": "s-u22-013",
+   "hant": "電影九點結束。",
+   "pinyin": "diàn yǐng jiǔ diǎn jié shù .",
+   "en": "The film ends at nine.",
+   "words": [
+    "w-dianying",
+    "w-jiu",
+    "w-dian",
+    "w-jieshu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The movie finishes at 9."
+   ]
+  },
+  {
+   "id": "s-u22-014",
+   "hant": "我每天工作八個小時。",
+   "pinyin": "wǒ měi tiān gōng zuò bā ge xiǎo shí .",
+   "en": "I work eight hours a day.",
+   "words": [
+    "w-wo",
+    "w-mei",
+    "w-tian",
+    "w-gongzuo",
+    "w-ba",
+    "w-ge",
+    "w-xiaoshi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I work for eight hours every day."
+   ]
+  },
+  {
+   "id": "s-u22-015",
+   "hant": "我每天學一個小時的中文。",
+   "pinyin": "wǒ měi tiān xué yī ge xiǎo shí de zhōng wén .",
+   "en": "I study Chinese for an hour every day.",
+   "words": [
+    "w-wo",
+    "w-mei",
+    "w-tian",
+    "w-xue",
+    "w-yi",
+    "w-ge",
+    "w-xiaoshi",
+    "w-de",
+    "w-zhongwen"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Every day I learn Chinese for one hour."
+   ]
+  },
+  {
+   "id": "s-u22-016",
+   "hant": "我週末在家打掃。",
+   "pinyin": "wǒ zhōu mò zài jiā dǎ sǎo .",
+   "en": "I clean the house at the weekend.",
+   "words": [
+    "w-wo",
+    "w-zhoumo",
+    "w-zai4",
+    "w-jia",
+    "w-dasao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "On weekends I clean at home."
+   ]
+  },
+  {
+   "id": "s-u22-017",
+   "hant": "我忘記帶雨傘了。",
+   "pinyin": "wǒ wàng jì dài yǔ sǎn le .",
+   "en": "I forgot to bring an umbrella.",
+   "words": [
+    "w-wo",
+    "w-wangji",
+    "w-dai",
+    "w-yusan",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I forgot my umbrella."
+   ]
+  },
+  {
+   "id": "s-u22-018",
+   "hant": "我不記得他的名字。",
+   "pinyin": "wǒ bù jì de tā de míng zi .",
+   "en": "I don't remember his name.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-jide",
+    "w-ta",
+    "w-de",
+    "w-mingzi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I can't remember his name."
+   ]
+  },
+  {
+   "id": "s-u22-019",
+   "hant": "明天要早一點起床。",
+   "pinyin": "míng tiān yào zǎo yī diǎn qǐ chuáng .",
+   "en": "We need to get up a bit earlier tomorrow.",
+   "words": [
+    "w-mingtian",
+    "w-yao",
+    "w-zao",
+    "w-yidian",
+    "w-qichuang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have to get up a little earlier tomorrow.",
+    "Tomorrow you need to get up a little early."
+   ]
+  },
+  {
+   "id": "s-u22-020",
+   "hant": "你準備好了嗎？",
+   "pinyin": "nǐ zhǔn bèi hǎo le ma ?",
+   "en": "Are you ready?",
+   "words": [
+    "w-ni",
+    "w-zhunbei",
+    "w-hao",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Have you finished getting ready?"
+   ]
+  },
+  {
+   "id": "s-u22-021",
+   "hant": "我今天沒有時間。",
+   "pinyin": "wǒ jīn tiān méi yǒu shí jiān .",
+   "en": "I don't have time today.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-meiyou",
+    "w-shijian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have no time today."
+   ]
+  },
+  {
+   "id": "s-u22-022",
+   "hant": "太晚了，我要回家了。",
+   "pinyin": "tài wǎn le , wǒ yào huí jiā le .",
+   "en": "It's too late, I should go home.",
+   "words": [
+    "w-tai",
+    "w-wan3",
+    "w-le",
+    "w-wo",
+    "w-yao",
+    "w-hui2",
+    "w-jia"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's getting late. I'm going home."
+   ]
+  },
+  {
+   "id": "s-u22-023",
+   "hant": "你今天幾點下班？",
+   "pinyin": "nǐ jīn tiān jǐ diǎn xià bān ?",
+   "en": "What time do you finish work today?",
+   "words": [
+    "w-ni",
+    "w-jintian",
+    "w-ji",
+    "w-dian",
+    "w-xiaban"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-024",
+   "hant": "我今天很晚下班，可能九點。",
+   "pinyin": "wǒ jīn tiān hěn wǎn xià bān , kě néng jiǔ diǎn .",
+   "en": "I'm finishing work late today, maybe nine o'clock.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-hen",
+    "w-wan3",
+    "w-xiaban",
+    "w-keneng",
+    "w-jiu",
+    "w-dian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-025",
+   "hant": "太晚了吧！你吃晚餐了嗎？",
+   "pinyin": "tài wǎn le ba ! nǐ chī wǎn cān le ma ?",
+   "en": "That's too late! Have you had dinner?",
+   "words": [
+    "w-tai",
+    "w-wan3",
+    "w-le",
+    "w-ba0",
+    "w-ni",
+    "w-chi",
+    "w-wancan",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-026",
+   "hant": "還沒。我正在準備明天的工作。",
+   "pinyin": "hái méi . wǒ zhèng zài zhǔn bèi míng tiān de gōng zuò .",
+   "en": "Not yet. I'm in the middle of preparing tomorrow's work.",
+   "words": [
+    "w-haimei",
+    "w-wo",
+    "w-zhengzai",
+    "w-zhunbei",
+    "w-mingtian",
+    "w-de",
+    "w-gongzuo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-027",
+   "hant": "辛苦了！你先吃飯，然後再工作吧。",
+   "pinyin": "xīn kǔ le ! nǐ xiān chī fàn , rán hòu zài gōng zuò ba .",
+   "en": "Poor you! Eat first, then go back to work.",
+   "words": [
+    "w-xinkule",
+    "w-ni",
+    "w-xian",
+    "w-chi",
+    "w-fan",
+    "w-ranhou",
+    "w-zai",
+    "w-gongzuo",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "You're working hard! Have a meal first and then work."
+   ]
+  },
+  {
+   "id": "s-u22-028",
+   "hant": "好，我等一下去買便當。",
+   "pinyin": "hǎo , wǒ děng yī xià qù mǎi biàn dāng .",
+   "en": "OK, I'll go and buy a lunchbox in a moment.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-dengyixia",
+    "w-qu",
+    "w-mai",
+    "w-biandang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-029",
+   "hant": "早！你起床了？",
+   "pinyin": "zǎo ! nǐ qǐ chuáng le ?",
+   "en": "Morning! You're up?",
+   "words": [
+    "w-zao",
+    "w-ni",
+    "w-qichuang",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-030",
+   "hant": "伯母早！我剛起床。",
+   "pinyin": "bó mǔ zǎo ! wǒ gāng qǐ chuáng .",
+   "en": "Morning, Auntie! I've just got up.",
+   "words": [
+    "w-bomu",
+    "w-zao",
+    "w-wo",
+    "w-gang",
+    "w-qichuang"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u22-031",
+   "hant": "早餐準備好了。你先去刷牙，然後來吃。",
+   "pinyin": "zǎo cān zhǔn bèi hǎo le . nǐ xiān qù shuā yá , rán hòu lái chī .",
+   "en": "Breakfast is ready. Go and brush your teeth first, then come and eat.",
+   "words": [
+    "w-zaocan",
+    "w-zhunbei",
+    "w-hao",
+    "w-le",
+    "w-ni",
+    "w-xian",
+    "w-qu",
+    "w-shuaya",
+    "w-ranhou",
+    "w-lai",
+    "w-chi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-032",
+   "hant": "謝謝伯母。{partner}呢？",
+   "pinyin": "xiè xie bó mǔ . {partner} ne ?",
+   "en": "Thank you, Auntie. Where's {partner}?",
+   "words": [
+    "w-xiexie",
+    "w-bomu",
+    "w-ne"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Thanks, Auntie. And {partner}?"
+   ]
+  },
+  {
+   "id": "s-u22-033",
+   "hant": "她正在洗澡。你們昨天幾點睡覺？",
+   "pinyin": "tā zhèng zài xǐ zǎo . nǐ men zuó tiān jǐ diǎn shuì jiào ?",
+   "en": "She's in the shower. What time did you two go to bed yesterday?",
+   "words": [
+    "w-ta-she",
+    "w-zhengzai",
+    "w-xizao",
+    "w-nimen",
+    "w-zuotian",
+    "w-ji",
+    "w-dian",
+    "w-shuijiao44"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u22-034",
+   "hant": "十二點。我們看電影，忘記時間了。",
+   "pinyin": "shí èr diǎn . wǒ men kàn diàn yǐng , wàng jì shí jiān le .",
+   "en": "Twelve o'clock. We were watching a film and forgot the time.",
+   "words": [
+    "w-shi2",
+    "w-er",
+    "w-dian",
+    "w-women",
+    "w-kan",
+    "w-dianying",
+    "w-wangji",
+    "w-shijian",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u22-1",
+   "title": "A long day",
+   "setting": "{partner} messages you from home in the evening.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u22-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u22-024"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u22-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u22-026"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u22-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u22-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time will the learner probably finish work?",
+     "options": [
+      "Seven o'clock",
+      "Nine o'clock",
+      "Eleven o'clock"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does {partner} tell him to do first?",
+     "options": [
+      "Eat",
+      "Go home",
+      "Call her mother"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u22-2",
+   "title": "Morning at her parents'",
+   "setting": "You come downstairs on your first morning at {partner}'s family home.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u22-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u22-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u22-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u22-032"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u22-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u22-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What should the learner do before breakfast?",
+     "options": [
+      "Have a shower",
+      "Brush his teeth",
+      "Go for a run"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did they go to bed late?",
+     "options": [
+      "They were working",
+      "They went to the night market",
+      "They were watching a film"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u22-1",
+   "title": "First this, then that",
+   "pattern": "先 + verb … 然後 + verb",
+   "explanation": "先 goes before the first action and 然後 opens the second. Both come after the subject and before the verb. 再 can follow 然後 for 'and only then'.",
+   "examples": [
+    "s-u22-004"
+   ]
+  },
+  {
+   "id": "g-u22-2",
+   "title": "In the middle of doing",
+   "pattern": "正在 + verb",
+   "explanation": "正在 before a verb says the action is going on right now, like English '-ing'. In speech it is often shortened to 在.",
+   "examples": [
+    "s-u22-008",
+    "s-u22-009"
+   ]
+  },
+  {
+   "id": "g-u22-3",
+   "title": "Just now with 剛",
+   "pattern": "剛 + verb",
+   "explanation": "剛 before a verb means it happened a moment ago: 剛起床, 剛下班, 剛到. No 了 is needed.",
+   "examples": [
+    "s-u22-010",
+    "s-u22-011"
+   ]
+  },
+  {
+   "id": "g-u22-4",
+   "title": "Saying how long",
+   "pattern": "verb + number + 個小時 (+ 的 + object)",
+   "explanation": "How long something lasts comes after the verb: 工作八個小時. If there is an object, it goes at the very end, often with 的: 學一個小時的中文.",
+   "examples": [
+    "s-u22-014",
+    "s-u22-015"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Just 早",
+   "body": "Family, neighbours and colleagues greet each other in the morning with a single cheerful 早. 早安 is correct but a little more formal."
+  },
+  {
+   "title": "Showers at night",
+   "body": "Most people in Taiwan shower in the evening so that they go to bed clean. A host may tell you the bathroom is free and that you should 先洗澡. It is hospitality, not a hint."
+  },
+  {
+   "title": "Have you eaten, again",
+   "body": "Asking whether someone has had a meal yet is how family members show they care. Answer honestly, because if you say 還沒 food will appear."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u22-1",
+   "title": "Two third tones",
+   "body": "洗澡 and 打掃 are each written with two third tones. In speech the first one rises, so they sound like xí zǎo and dá sǎo.",
+   "examples": [
+    "w-xizao",
+    "w-dasao",
+    "w-xiaoshi"
+   ]
+  },
+  {
+   "id": "p-u22-2",
+   "title": "q and ch side by side",
+   "body": "起床 has both sounds. For q the tongue tip stays down behind the lower teeth and the lips smile. For ch the tongue curls back and the lips round.",
+   "examples": [
+    "w-qichuang",
+    "w-chumen",
+    "w-zhunbei"
+   ]
+  }
+ ],
+ "mission": "Tell {partner} your whole day in Chinese tonight, in order, using 先 and 然後 at least twice.",
+ "family_focus": [
+  "partner",
+  "mother"
+ ]
+}

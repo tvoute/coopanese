@@ -1,0 +1,992 @@
+{
+ "id": "u50-scooters-traffic",
+ "level": "level2",
+ "order": 50,
+ "title": "Scooters, cars and traffic",
+ "goal": "I can talk about riding and driving, accept a lift, deal with parking and traffic jams, and say what I can and cannot manage to do.",
+ "situation": "travel",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-che",
+   "hant": "車",
+   "pinyin": "chē",
+   "en": "car, vehicle",
+   "pos": "noun",
+   "en_alt": [
+    "car",
+    "vehicle"
+   ],
+   "hans": "车",
+   "example": "s-u50-003"
+  },
+  {
+   "id": "w-jiche",
+   "hant": "機車",
+   "pinyin": "jī chē",
+   "en": "scooter, motorbike",
+   "pos": "noun",
+   "en_alt": [
+    "scooter",
+    "motorcycle",
+    "moped"
+   ],
+   "note": "The Taiwan word. The mainland says 摩托車.",
+   "hans": "机车",
+   "example": "s-u50-001"
+  },
+  {
+   "id": "w-jiaotache",
+   "hant": "腳踏車",
+   "pinyin": "jiǎo tà chē",
+   "en": "bicycle",
+   "pos": "noun",
+   "en_alt": [
+    "bike"
+   ],
+   "note": "The Taiwan word. The mainland says 自行車.",
+   "hans": "脚踏车",
+   "example": "s-u50-018"
+  },
+  {
+   "id": "w-qi2",
+   "hant": "騎",
+   "pinyin": "qí",
+   "en": "to ride (a bike, scooter or horse)",
+   "pos": "verb",
+   "en_alt": [
+    "to ride",
+    "to cycle"
+   ],
+   "hans": "骑",
+   "example": "s-u50-001"
+  },
+  {
+   "id": "w-kaiche",
+   "hant": "開車",
+   "pinyin": "kāi chē",
+   "en": "to drive",
+   "pos": "verb",
+   "en_alt": [
+    "to drive a car"
+   ],
+   "hans": "开车",
+   "example": "s-u50-026"
+  },
+  {
+   "id": "w-zai-lift",
+   "hant": "載",
+   "pinyin": "zài",
+   "en": "to give a lift to, to carry",
+   "pos": "verb",
+   "en_alt": [
+    "to give a ride",
+    "to drive someone",
+    "to carry"
+   ],
+   "hans": "载",
+   "example": "s-u50-004"
+  },
+  {
+   "id": "w-ting2",
+   "hant": "停",
+   "pinyin": "tíng",
+   "en": "to stop",
+   "pos": "verb",
+   "en_alt": [
+    "to park"
+   ],
+   "example": "s-u50-012"
+  },
+  {
+   "id": "w-tingche",
+   "hant": "停車",
+   "pinyin": "tíng chē",
+   "en": "to park",
+   "pos": "verb",
+   "en_alt": [
+    "parking"
+   ],
+   "hans": "停车",
+   "example": "s-u50-007"
+  },
+  {
+   "id": "w-saiche",
+   "hant": "塞車",
+   "pinyin": "sāi chē",
+   "en": "traffic jam",
+   "pos": "verb",
+   "en_alt": [
+    "to be stuck in traffic",
+    "congestion"
+   ],
+   "note": "The Taiwan word. The mainland says 堵車.",
+   "hans": "塞车",
+   "example": "s-u50-010"
+  },
+  {
+   "id": "w-lu",
+   "hant": "路",
+   "pinyin": "lù",
+   "en": "road",
+   "pos": "noun",
+   "en_alt": [
+    "street",
+    "way",
+    "route"
+   ],
+   "example": "s-u50-010"
+  },
+  {
+   "id": "w-malu",
+   "hant": "馬路",
+   "pinyin": "mǎ lù",
+   "en": "road, street",
+   "pos": "noun",
+   "en_alt": [
+    "the road"
+   ],
+   "note": "過馬路 is 'to cross the road'.",
+   "hans": "马路",
+   "example": "s-u50-011"
+  },
+  {
+   "id": "w-anquan",
+   "hant": "安全",
+   "pinyin": "ān quán",
+   "en": "safe, safety",
+   "pos": "adj",
+   "en_alt": [
+    "safe",
+    "safety"
+   ],
+   "example": "s-u50-014"
+  },
+  {
+   "id": "w-weixian",
+   "hant": "危險",
+   "pinyin": "wéi xiǎn",
+   "en": "dangerous",
+   "pos": "adj",
+   "en_alt": [
+    "danger",
+    "risky"
+   ],
+   "note": "Taiwan says wéi xiǎn with a rising first syllable.",
+   "hans": "危险",
+   "example": "s-u50-013"
+  },
+  {
+   "id": "w-anquanmao",
+   "hant": "安全帽",
+   "pinyin": "ān quán mào",
+   "en": "helmet",
+   "pos": "noun",
+   "en_alt": [
+    "crash helmet"
+   ],
+   "example": "s-u50-006"
+  },
+  {
+   "id": "w-jiazhao",
+   "hant": "駕照",
+   "pinyin": "jià zhào",
+   "en": "driving licence",
+   "pos": "noun",
+   "en_alt": [
+    "driver's license",
+    "licence"
+   ],
+   "hans": "驾照",
+   "example": "s-u50-003"
+  },
+  {
+   "id": "w-hongdeng",
+   "hant": "紅燈",
+   "pinyin": "hóng dēng",
+   "en": "red light",
+   "pos": "noun",
+   "hans": "红灯",
+   "example": "s-u50-012"
+  },
+  {
+   "id": "w-fadan",
+   "hant": "罰單",
+   "pinyin": "fá dān",
+   "en": "fine, ticket",
+   "pos": "noun",
+   "en_alt": [
+    "parking ticket",
+    "traffic ticket",
+    "fine"
+   ],
+   "hans": "罚单",
+   "example": "s-u50-015"
+  },
+  {
+   "id": "w-chaosu",
+   "hant": "超速",
+   "pinyin": "chāo sù",
+   "en": "to speed",
+   "pos": "verb",
+   "en_alt": [
+    "speeding",
+    "to break the speed limit"
+   ],
+   "example": "s-u50-016"
+  },
+  {
+   "id": "w-jiayouzhan",
+   "hant": "加油站",
+   "pinyin": "jiā yóu zhàn",
+   "en": "petrol station",
+   "pos": "noun",
+   "en_alt": [
+    "gas station"
+   ],
+   "example": "s-u50-017"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u50-001",
+   "hant": "你會騎機車嗎？",
+   "pinyin": "nǐ huì qí jī chē ma ?",
+   "en": "Can you ride a scooter?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-qi2",
+    "w-jiche",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-002",
+   "hant": "我不敢在台北騎機車。",
+   "pinyin": "wǒ bù gǎn zài tái běi qí jī chē .",
+   "en": "I don't dare ride a scooter in Taipei.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-gan",
+    "w-zai4",
+    "w-taibei",
+    "w-qi2",
+    "w-jiche"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-003",
+   "hant": "我有駕照，可是沒有在台灣開過車。",
+   "pinyin": "wǒ yǒu jià zhào , kě shì méi yǒu zài tái wān kāi guò chē .",
+   "en": "I have a licence, but I've never driven in Taiwan.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-jiazhao",
+    "w-keshi",
+    "w-meiyou",
+    "w-zai4",
+    "w-taiwan",
+    "w-kai",
+    "w-guo4",
+    "w-che"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-004",
+   "hant": "我載你去捷運站。",
+   "pinyin": "wǒ zài nǐ qù jié yùn zhàn .",
+   "en": "I'll give you a lift to the metro station.",
+   "words": [
+    "w-wo",
+    "w-zai-lift",
+    "w-ni",
+    "w-qu",
+    "w-jieyun",
+    "w-zhan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'll drive you to the MRT station."
+   ]
+  },
+  {
+   "id": "s-u50-005",
+   "hant": "可以載我回家嗎？",
+   "pinyin": "kě yǐ zài wǒ huí jiā ma ?",
+   "en": "Could you give me a lift home?",
+   "words": [
+    "w-keyi",
+    "w-zai-lift",
+    "w-wo",
+    "w-hui2",
+    "w-jia",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can you take me home?"
+   ]
+  },
+  {
+   "id": "s-u50-006",
+   "hant": "一定要戴安全帽。",
+   "pinyin": "yī dìng yào dài ān quán mào .",
+   "en": "You must wear a helmet.",
+   "words": [
+    "w-yiding",
+    "w-yao",
+    "w-dai4",
+    "w-anquanmao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You definitely have to wear a helmet."
+   ]
+  },
+  {
+   "id": "s-u50-007",
+   "hant": "這裡可以停車嗎？",
+   "pinyin": "zhè lǐ kě yǐ tíng chē ma ?",
+   "en": "Can I park here?",
+   "words": [
+    "w-zheli",
+    "w-keyi",
+    "w-tingche",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is parking allowed here?"
+   ]
+  },
+  {
+   "id": "s-u50-008",
+   "hant": "我找不到停車的地方。",
+   "pinyin": "wǒ zhǎo bù dào tíng chē de dì fāng .",
+   "en": "I can't find anywhere to park.",
+   "words": [
+    "w-wo",
+    "w-zhao",
+    "w-bu",
+    "w-dao",
+    "w-tingche",
+    "w-de",
+    "w-difang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I can't find a parking space."
+   ]
+  },
+  {
+   "id": "s-u50-009",
+   "hant": "你聽得懂台語嗎？",
+   "pinyin": "nǐ tīng de dǒng tái yǔ ma ?",
+   "en": "Can you understand Taiwanese?",
+   "words": [
+    "w-ni",
+    "w-ting",
+    "w-de-complement",
+    "w-dong",
+    "w-taiyu",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-010",
+   "hant": "路上塞車，我會晚一點到。",
+   "pinyin": "lù shàng sāi chē , wǒ huì wǎn yī diǎn dào .",
+   "en": "There's a jam on the road, so I'll be a bit late.",
+   "words": [
+    "w-lu",
+    "w-shang",
+    "w-saiche",
+    "w-wo",
+    "w-hui",
+    "w-wan3",
+    "w-yidian",
+    "w-dao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm stuck in traffic and will arrive a little late."
+   ]
+  },
+  {
+   "id": "s-u50-011",
+   "hant": "過馬路要小心。",
+   "pinyin": "guò mǎ lù yào xiǎo xīn .",
+   "en": "Be careful crossing the road.",
+   "words": [
+    "w-guo4",
+    "w-malu",
+    "w-yao",
+    "w-xiaoxin"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You need to be careful when you cross the street."
+   ]
+  },
+  {
+   "id": "s-u50-012",
+   "hant": "紅燈！快停！",
+   "pinyin": "hóng dēng ! kuài tíng !",
+   "en": "Red light! Stop, quick!",
+   "words": [
+    "w-hongdeng",
+    "w-kuai",
+    "w-ting2"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-013",
+   "hant": "騎太快很危險。",
+   "pinyin": "qí tài kuài hěn wéi xiǎn .",
+   "en": "Riding too fast is dangerous.",
+   "words": [
+    "w-qi2",
+    "w-tai",
+    "w-kuai",
+    "w-hen",
+    "w-weixian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-014",
+   "hant": "安全最重要。",
+   "pinyin": "ān quán zuì zhòng yào .",
+   "en": "Safety comes first.",
+   "words": [
+    "w-anquan",
+    "w-zui",
+    "w-zhongyao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Safety is the most important thing."
+   ]
+  },
+  {
+   "id": "s-u50-015",
+   "hant": "我被開了一張罰單。",
+   "pinyin": "wǒ bèi kāi le yī zhāng fá dān .",
+   "en": "I got a ticket.",
+   "words": [
+    "w-wo",
+    "w-bei4",
+    "w-kai",
+    "w-le",
+    "w-yi",
+    "w-zhang",
+    "w-fadan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I was given a fine."
+   ]
+  },
+  {
+   "id": "s-u50-016",
+   "hant": "他超速，被警察看到了。",
+   "pinyin": "tā chāo sù , bèi jǐng chá kàn dào le .",
+   "en": "He was speeding and the police saw him.",
+   "words": [
+    "w-ta",
+    "w-chaosu",
+    "w-bei4",
+    "w-jingcha",
+    "w-kandao",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "He was caught speeding by the police."
+   ]
+  },
+  {
+   "id": "s-u50-017",
+   "hant": "附近有加油站嗎？",
+   "pinyin": "fù jìn yǒu jiā yóu zhàn ma ?",
+   "en": "Is there a petrol station nearby?",
+   "words": [
+    "w-fujin",
+    "w-you",
+    "w-jiayouzhan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-018",
+   "hant": "我們騎腳踏車去海邊吧。",
+   "pinyin": "wǒ men qí jiǎo tà chē qù hǎi biān ba .",
+   "en": "Let's cycle to the seaside.",
+   "words": [
+    "w-women",
+    "w-qi2",
+    "w-jiaotache",
+    "w-qu",
+    "w-haibian",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Let's ride bikes to the beach."
+   ]
+  },
+  {
+   "id": "s-u50-019",
+   "hant": "台北的機車好多！",
+   "pinyin": "tái běi de jī chē hǎo duō !",
+   "en": "There are so many scooters in Taipei!",
+   "words": [
+    "w-taibei",
+    "w-de",
+    "w-jiche",
+    "w-hao",
+    "w-duo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-020",
+   "hant": "上車吧，我載你去。",
+   "pinyin": "shàng chē ba , wǒ zài nǐ qù .",
+   "en": "Hop on, I'll take you there.",
+   "words": [
+    "w-shang",
+    "w-che",
+    "w-ba0",
+    "w-wo",
+    "w-zai-lift",
+    "w-ni",
+    "w-qu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-021",
+   "hant": "謝謝！可是我沒有安全帽。",
+   "pinyin": "xiè xie ! kě shì wǒ méi yǒu ān quán mào .",
+   "en": "Thanks! But I don't have a helmet.",
+   "words": [
+    "w-xiexie",
+    "w-keshi",
+    "w-wo",
+    "w-meiyou",
+    "w-anquanmao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-022",
+   "hant": "我有兩個。一定要戴，不然會被開罰單。",
+   "pinyin": "wǒ yǒu liǎng ge . yī dìng yào dài , bù rán huì bèi kāi fá dān .",
+   "en": "I've got two. You must wear one, otherwise we'll get a ticket.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-liang",
+    "w-ge",
+    "w-yiding",
+    "w-yao",
+    "w-dai4",
+    "w-buran",
+    "w-hui",
+    "w-bei4",
+    "w-kai",
+    "w-fadan"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-023",
+   "hant": "好。你騎慢一點喔，我第一次坐機車。",
+   "pinyin": "hǎo . nǐ qí màn yī diǎn o , wǒ dì yī cì zuò jī chē .",
+   "en": "OK. Ride a bit slowly, all right? It's my first time on a scooter.",
+   "words": [
+    "w-hao",
+    "w-ni",
+    "w-qi2",
+    "w-man",
+    "w-yidian",
+    "w-o",
+    "w-wo",
+    "w-di",
+    "w-yici",
+    "w-zuo",
+    "w-jiche"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-024",
+   "hant": "放心，安全最重要。",
+   "pinyin": "fàng xīn , ān quán zuì zhòng yào .",
+   "en": "Don't worry, safety comes first.",
+   "words": [
+    "w-fangxin",
+    "w-anquan",
+    "w-zui",
+    "w-zhongyao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-025",
+   "hant": "哇，台北的機車好多！",
+   "pinyin": "wā , tái běi de jī chē hǎo duō !",
+   "en": "Wow, there are so many scooters in Taipei!",
+   "words": [
+    "w-wa",
+    "w-taibei",
+    "w-de",
+    "w-jiche",
+    "w-hao",
+    "w-duo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-026",
+   "hant": "你在{home_country}開車嗎？",
+   "pinyin": "nǐ zài {home_country} kāi chē ma ?",
+   "en": "Do you drive in {home_country}?",
+   "words": [
+    "w-ni",
+    "w-zai4",
+    "w-kaiche",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-027",
+   "hant": "開。我有駕照，可是沒有在台灣開過車。",
+   "pinyin": "kāi . wǒ yǒu jià zhào , kě shì méi yǒu zài tái wān kāi guò chē .",
+   "en": "Yes. I have a licence, but I've never driven in Taiwan.",
+   "words": [
+    "w-kai",
+    "w-wo",
+    "w-you",
+    "w-jiazhao",
+    "w-keshi",
+    "w-meiyou",
+    "w-zai4",
+    "w-taiwan",
+    "w-guo4",
+    "w-che"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-028",
+   "hant": "台灣的路比較小，機車也很多，你要小心。",
+   "pinyin": "tái wān de lù bǐ jiào xiǎo , jī chē yě hěn duō , nǐ yào xiǎo xīn .",
+   "en": "The roads in Taiwan are narrower and there are a lot of scooters too, so you need to be careful.",
+   "words": [
+    "w-taiwan",
+    "w-de",
+    "w-lu",
+    "w-bijiao",
+    "w-xiao",
+    "w-jiche",
+    "w-ye",
+    "w-hen",
+    "w-duo",
+    "w-ni",
+    "w-yao",
+    "w-xiaoxin"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-029",
+   "hant": "我知道。我不敢在台北開車，也找不到停車的地方。",
+   "pinyin": "wǒ zhī dào . wǒ bù gǎn zài tái běi kāi chē , yě zhǎo bù dào tíng chē de dì fāng .",
+   "en": "I know. I don't dare drive in Taipei, and I can't find anywhere to park either.",
+   "words": [
+    "w-wo",
+    "w-zhidao",
+    "w-bu",
+    "w-gan",
+    "w-zai4",
+    "w-taibei",
+    "w-kaiche",
+    "w-ye",
+    "w-zhao",
+    "w-dao",
+    "w-tingche",
+    "w-de",
+    "w-difang"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-030",
+   "hant": "那你可以騎腳踏車。很方便，也不會塞車。",
+   "pinyin": "nà nǐ kě yǐ qí jiǎo tà chē . hěn fāng biàn , yě bù huì sāi chē .",
+   "en": "Then you can ride a bike. It's convenient, and you won't get stuck in traffic either.",
+   "words": [
+    "w-na4",
+    "w-ni",
+    "w-keyi",
+    "w-qi2",
+    "w-jiaotache",
+    "w-hen",
+    "w-fangbian",
+    "w-ye",
+    "w-bu",
+    "w-hui",
+    "w-saiche"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u50-031",
+   "hant": "好主意！",
+   "pinyin": "hǎo zhǔ yì !",
+   "en": "Good idea!",
+   "words": [
+    "w-hao",
+    "w-zhuyi"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u50-1",
+   "title": "First scooter ride",
+   "setting": "A friend offers to take you across town.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u50-020"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u50-021"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u50-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u50-023"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u50-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u50-025"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why must the learner wear a helmet?",
+     "options": [
+      "It is raining",
+      "Otherwise they will be fined",
+      "The friend rides fast"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many times has he been on a scooter before?",
+     "options": [
+      "Never",
+      "Once",
+      "Many times"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u50-2",
+   "title": "Driving in Taiwan",
+   "setting": "Her brother wonders whether you will buy a car.",
+   "lines": [
+    {
+     "speaker": "Brother",
+     "sentence": "s-u50-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u50-027"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u50-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u50-029"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u50-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u50-031"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Has the learner driven in Taiwan?",
+     "options": [
+      "Yes, often",
+      "Once",
+      "Never"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does her brother suggest?",
+     "options": [
+      "Buying a scooter",
+      "Riding a bike",
+      "Taking taxis"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "older_brother",
+    "younger_brother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u50-1",
+   "title": "Ride, drive or sit",
+   "pattern": "騎 / 開 / 坐 + vehicle",
+   "explanation": "Anything you sit astride takes 騎: 騎機車, 騎腳踏車. A car you control takes 開: 開車. As a passenger on anything, use 坐: 坐計程車, 坐機車.",
+   "examples": [
+    "s-u50-001",
+    "s-u50-002",
+    "s-u50-003"
+   ]
+  },
+  {
+   "id": "g-u50-2",
+   "title": "Giving a lift, with 載",
+   "pattern": "載 + person + 去 / 回 + place",
+   "explanation": "載 means to carry someone on your scooter or in your car: 我載你去捷運站, 載我回家.",
+   "examples": [
+    "s-u50-004",
+    "s-u50-005"
+   ]
+  },
+  {
+   "id": "g-u50-3",
+   "title": "Can and cannot manage",
+   "pattern": "verb + 得 / 不 + result",
+   "explanation": "Putting 不 between a verb and its result says the result cannot be achieved: 找不到, 買不到, 聽不懂, 吃不下. Putting 得 there says it can: 找得到, 聽得懂.",
+   "examples": [
+    "s-u50-008",
+    "s-u50-009"
+   ]
+  },
+  {
+   "id": "g-u50-4",
+   "title": "被 with a ticket",
+   "pattern": "被 + (doer) + verb + 了",
+   "explanation": "Traffic trouble is classic 被 territory: 被開了一張罰單, 被警察看到了. 開罰單 is 'to write a ticket'.",
+   "examples": [
+    "s-u50-015",
+    "s-u50-016"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "The island of scooters",
+   "body": "Taiwan has roughly one scooter for every two people. They fill the front of every junction and park on every pavement. Helmets are compulsory for rider and passenger. As a pedestrian, look carefully even when the light is green."
+  },
+  {
+   "title": "Public bikes",
+   "body": "Cities have public bicycles at docking stations on most corners, unlocked with the same 悠遊卡 you use on the metro. The first half hour is very cheap, and riverside cycle paths run for miles."
+  },
+  {
+   "title": "Arriving late",
+   "body": "路上塞車 is the universal explanation for being late, and it is usually true. A quick message to say you will be 晚一點到 is expected."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u50-1",
+   "title": "Taiwan reading: 危險",
+   "body": "Taiwan says wéi xiǎn, with a rising first syllable. Mainland speakers say wēixiǎn with a high, level one.",
+   "examples": [
+    "w-weixian",
+    "w-anquan",
+    "w-chaosu"
+   ]
+  },
+  {
+   "id": "p-u50-2",
+   "title": "Tones in 機車 and 騎車",
+   "body": "機 jī is high and level. 騎 qí rises. 機車 is the scooter and 騎車 is riding one, so the tone and the puff of air on q both matter.",
+   "examples": [
+    "w-jiche",
+    "w-qi2",
+    "w-che"
+   ]
+  }
+ ],
+ "mission": "Ask {partner} or one of her relatives how they get to work and what the traffic is like, and understand the answer.",
+ "family_focus": [
+  "older_brother",
+  "younger_brother",
+  "father"
+ ]
+}

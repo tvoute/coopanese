@@ -1,0 +1,916 @@
+{
+ "id": "u05-say-again",
+ "level": "novice1",
+ "order": 5,
+ "title": "Sorry, say that again?",
+ "goal": "I can apologise, say I do not understand and ask people to repeat or slow down.",
+ "situation": "smalltalk",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-buhaoyisi",
+   "hant": "不好意思",
+   "pinyin": "bù hǎo yì si",
+   "en": "excuse me, sorry",
+   "pos": "phrase",
+   "en_alt": [
+    "excuse me",
+    "sorry",
+    "pardon me"
+   ],
+   "note": "Taiwan's all-purpose polite word: to get attention, squeeze past, apologise lightly or thank someone for trouble.",
+   "example": "s-u05-001"
+  },
+  {
+   "id": "w-duibuqi",
+   "hant": "對不起",
+   "pinyin": "duì bù qǐ",
+   "en": "I'm sorry",
+   "pos": "phrase",
+   "en_alt": [
+    "sorry"
+   ],
+   "note": "A real apology. For small things Taiwanese speakers prefer 不好意思.",
+   "hans": "对不起",
+   "example": "s-u05-002"
+  },
+  {
+   "id": "w-meiguanxi",
+   "hant": "沒關係",
+   "pinyin": "méi guān xi",
+   "en": "it's OK, never mind",
+   "pos": "phrase",
+   "en_alt": [
+    "it's OK",
+    "never mind",
+    "no worries",
+    "it doesn't matter"
+   ],
+   "hans": "没关系",
+   "example": "s-u05-003"
+  },
+  {
+   "id": "w-meiwenti",
+   "hant": "沒問題",
+   "pinyin": "méi wèn tí",
+   "en": "no problem",
+   "pos": "phrase",
+   "hans": "没问题",
+   "example": "s-u05-016"
+  },
+  {
+   "id": "w-qing",
+   "hant": "請",
+   "pinyin": "qǐng",
+   "en": "please",
+   "pos": "verb",
+   "en_alt": [
+    "to invite"
+   ],
+   "hans": "请",
+   "example": "s-u05-004"
+  },
+  {
+   "id": "w-keyi",
+   "hant": "可以",
+   "pinyin": "kě yǐ",
+   "en": "may, can",
+   "pos": "verb",
+   "en_alt": [
+    "can",
+    "may",
+    "OK"
+   ],
+   "example": "s-u05-005"
+  },
+  {
+   "id": "w-ting",
+   "hant": "聽",
+   "pinyin": "tīng",
+   "en": "to listen",
+   "pos": "verb",
+   "en_alt": [
+    "to hear"
+   ],
+   "hans": "听",
+   "example": "s-u05-021"
+  },
+  {
+   "id": "w-dong",
+   "hant": "懂",
+   "pinyin": "dǒng",
+   "en": "to understand",
+   "pos": "verb",
+   "example": "s-u05-008"
+  },
+  {
+   "id": "w-tingbudong",
+   "hant": "聽不懂",
+   "pinyin": "tīng bù dǒng",
+   "en": "to not understand (what you hear)",
+   "pos": "phrase",
+   "en_alt": [
+    "don't understand",
+    "can't understand"
+   ],
+   "hans": "听不懂",
+   "example": "s-u05-002"
+  },
+  {
+   "id": "w-zhidao",
+   "hant": "知道",
+   "pinyin": "zhī dào",
+   "en": "to know (a fact)",
+   "pos": "verb",
+   "en_alt": [
+    "to know"
+   ],
+   "note": "Taiwan keeps the full fourth tone on 道.",
+   "example": "s-u05-011"
+  },
+  {
+   "id": "w-zai",
+   "hant": "再",
+   "pinyin": "zài",
+   "en": "again",
+   "pos": "adv",
+   "en_alt": [
+    "once more"
+   ],
+   "example": "s-u05-004"
+  },
+  {
+   "id": "w-yici",
+   "hant": "一次",
+   "pinyin": "yī cì",
+   "en": "once, one time",
+   "pos": "other",
+   "en_alt": [
+    "once",
+    "one time"
+   ],
+   "example": "s-u05-004"
+  },
+  {
+   "id": "w-man",
+   "hant": "慢",
+   "pinyin": "màn",
+   "en": "slow",
+   "pos": "adj",
+   "en_alt": [
+    "slowly"
+   ],
+   "example": "s-u05-006"
+  },
+  {
+   "id": "w-kuai",
+   "hant": "快",
+   "pinyin": "kuài",
+   "en": "fast",
+   "pos": "adj",
+   "en_alt": [
+    "quick",
+    "quickly"
+   ],
+   "example": "s-u05-007"
+  },
+  {
+   "id": "w-tai",
+   "hant": "太",
+   "pinyin": "tài",
+   "en": "too (much)",
+   "pos": "adv",
+   "en_alt": [
+    "too"
+   ],
+   "example": "s-u05-007"
+  },
+  {
+   "id": "w-le",
+   "hant": "了",
+   "pinyin": "le",
+   "en": "(marks a change or a completed action)",
+   "pos": "particle",
+   "example": "s-u05-007"
+  },
+  {
+   "id": "w-dengyixia",
+   "hant": "等一下",
+   "pinyin": "děng yī xià",
+   "en": "wait a moment",
+   "pos": "phrase",
+   "en_alt": [
+    "hold on",
+    "just a moment",
+    "in a moment"
+   ],
+   "example": "s-u05-013"
+  },
+  {
+   "id": "w-zhege",
+   "hant": "這個",
+   "pinyin": "zhè ge",
+   "en": "this one",
+   "pos": "pronoun",
+   "en_alt": [
+    "this"
+   ],
+   "hans": "这个",
+   "example": "s-u05-014"
+  },
+  {
+   "id": "w-yisi",
+   "hant": "意思",
+   "pinyin": "yì si",
+   "en": "meaning",
+   "pos": "noun",
+   "example": "s-u05-015"
+  },
+  {
+   "id": "w-zenme",
+   "hant": "怎麼",
+   "pinyin": "zěn me",
+   "en": "how",
+   "pos": "pronoun",
+   "hans": "怎么",
+   "example": "s-u05-014"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u05-001",
+   "hant": "不好意思！",
+   "pinyin": "bù hǎo yì si !",
+   "en": "Excuse me!",
+   "words": [
+    "w-buhaoyisi"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Sorry!",
+    "Pardon me!"
+   ]
+  },
+  {
+   "id": "s-u05-002",
+   "hant": "對不起，我聽不懂。",
+   "pinyin": "duì bù qǐ , wǒ tīng bù dǒng .",
+   "en": "Sorry, I don't understand.",
+   "words": [
+    "w-duibuqi",
+    "w-wo",
+    "w-tingbudong"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm sorry, I don't understand."
+   ],
+   "hant_alt": [
+    "不好意思，我聽不懂。"
+   ]
+  },
+  {
+   "id": "s-u05-003",
+   "hant": "沒關係。",
+   "pinyin": "méi guān xi .",
+   "en": "It's OK.",
+   "words": [
+    "w-meiguanxi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Never mind.",
+    "No worries.",
+    "It doesn't matter."
+   ]
+  },
+  {
+   "id": "s-u05-004",
+   "hant": "請再說一次。",
+   "pinyin": "qǐng zài shuō yī cì .",
+   "en": "Please say it again.",
+   "words": [
+    "w-qing",
+    "w-zai",
+    "w-shuo",
+    "w-yici"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Please say that again.",
+    "Please say it one more time."
+   ]
+  },
+  {
+   "id": "s-u05-005",
+   "hant": "可以再說一次嗎？",
+   "pinyin": "kě yǐ zài shuō yī cì ma ?",
+   "en": "Could you say that again?",
+   "words": [
+    "w-keyi",
+    "w-zai",
+    "w-shuo",
+    "w-yici",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can you say it again?",
+    "Could you repeat that?"
+   ]
+  },
+  {
+   "id": "s-u05-006",
+   "hant": "請說慢一點。",
+   "pinyin": "qǐng shuō màn yī diǎn .",
+   "en": "Please speak a bit slower.",
+   "words": [
+    "w-qing",
+    "w-shuo",
+    "w-man",
+    "w-yidian"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Please speak more slowly.",
+    "Please speak a little slower."
+   ]
+  },
+  {
+   "id": "s-u05-007",
+   "hant": "太快了，我聽不懂。",
+   "pinyin": "tài kuài le , wǒ tīng bù dǒng .",
+   "en": "That's too fast, I don't understand.",
+   "words": [
+    "w-tai",
+    "w-kuai",
+    "w-le",
+    "w-wo",
+    "w-tingbudong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Too fast, I don't understand.",
+    "It's too fast, I can't understand."
+   ]
+  },
+  {
+   "id": "s-u05-008",
+   "hant": "我懂了。",
+   "pinyin": "wǒ dǒng le .",
+   "en": "I get it now.",
+   "words": [
+    "w-wo",
+    "w-dong",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I understand now.",
+    "Now I understand.",
+    "Got it."
+   ]
+  },
+  {
+   "id": "s-u05-009",
+   "hant": "我不懂。",
+   "pinyin": "wǒ bù dǒng .",
+   "en": "I don't understand.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-dong"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I do not understand."
+   ]
+  },
+  {
+   "id": "s-u05-010",
+   "hant": "你懂嗎？",
+   "pinyin": "nǐ dǒng ma ?",
+   "en": "Do you understand?",
+   "words": [
+    "w-ni",
+    "w-dong",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u05-011",
+   "hant": "我知道。",
+   "pinyin": "wǒ zhī dào .",
+   "en": "I know.",
+   "words": [
+    "w-wo",
+    "w-zhidao"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u05-012",
+   "hant": "我不知道。",
+   "pinyin": "wǒ bù zhī dào .",
+   "en": "I don't know.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-zhidao"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I do not know."
+   ]
+  },
+  {
+   "id": "s-u05-013",
+   "hant": "等一下！",
+   "pinyin": "děng yī xià !",
+   "en": "Wait a moment!",
+   "words": [
+    "w-dengyixia"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Hold on!",
+    "Just a moment!",
+    "Wait a second!"
+   ]
+  },
+  {
+   "id": "s-u05-014",
+   "hant": "這個中文怎麼說？",
+   "pinyin": "zhè ge zhōng wén zěn me shuō ?",
+   "en": "How do you say this in Chinese?",
+   "words": [
+    "w-zhege",
+    "w-zhongwen",
+    "w-zenme",
+    "w-shuo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How do I say this in Chinese?"
+   ]
+  },
+  {
+   "id": "s-u05-015",
+   "hant": "這是什麼意思？",
+   "pinyin": "zhè shì shén me yì si ?",
+   "en": "What does this mean?",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-shenme",
+    "w-yisi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What is the meaning of this?"
+   ]
+  },
+  {
+   "id": "s-u05-016",
+   "hant": "沒問題！",
+   "pinyin": "méi wèn tí !",
+   "en": "No problem!",
+   "words": [
+    "w-meiwenti"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u05-017",
+   "hant": "不好意思，我的中文不好。",
+   "pinyin": "bù hǎo yì si , wǒ de zhōng wén bù hǎo .",
+   "en": "Sorry, my Chinese is not good.",
+   "words": [
+    "w-buhaoyisi",
+    "w-wo",
+    "w-de",
+    "w-zhongwen",
+    "w-bu",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me, my Chinese isn't good."
+   ]
+  },
+  {
+   "id": "s-u05-018",
+   "hant": "可以說英文嗎？",
+   "pinyin": "kě yǐ shuō yīng wén ma ?",
+   "en": "Can we speak English?",
+   "words": [
+    "w-keyi",
+    "w-shuo",
+    "w-yingwen",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can you speak English?",
+    "Is English OK?"
+   ]
+  },
+  {
+   "id": "s-u05-019",
+   "hant": "可以，沒問題。",
+   "pinyin": "kě yǐ , méi wèn tí .",
+   "en": "Sure, no problem.",
+   "words": [
+    "w-keyi",
+    "w-meiwenti"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Yes, no problem.",
+    "OK, no problem."
+   ]
+  },
+  {
+   "id": "s-u05-020",
+   "hant": "你說什麼？",
+   "pinyin": "nǐ shuō shén me ?",
+   "en": "What did you say?",
+   "words": [
+    "w-ni",
+    "w-shuo",
+    "w-shenme"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What are you saying?"
+   ]
+  },
+  {
+   "id": "s-u05-021",
+   "hant": "請聽我說。",
+   "pinyin": "qǐng tīng wǒ shuō .",
+   "en": "Please listen to me.",
+   "words": [
+    "w-qing",
+    "w-ting",
+    "w-wo",
+    "w-shuo"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Please hear me out."
+   ]
+  },
+  {
+   "id": "s-u05-022",
+   "hant": "太好了！",
+   "pinyin": "tài hǎo le !",
+   "en": "Great!",
+   "words": [
+    "w-tai",
+    "w-hao",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "That's great!",
+    "Wonderful!"
+   ]
+  },
+  {
+   "id": "s-u05-023",
+   "hant": "你是哪裡人？",
+   "pinyin": "nǐ shì nǎ lǐ rén ?",
+   "en": "Where are you from?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-nali",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u05-024",
+   "hant": "對不起，我聽不懂。請說慢一點。",
+   "pinyin": "duì bù qǐ , wǒ tīng bù dǒng . qǐng shuō màn yī diǎn .",
+   "en": "Sorry, I don't understand. Please speak a bit slower.",
+   "words": [
+    "w-duibuqi",
+    "w-wo",
+    "w-tingbudong",
+    "w-qing",
+    "w-shuo",
+    "w-man",
+    "w-yidian"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u05-025",
+   "hant": "沒關係。你是哪裡人？",
+   "pinyin": "méi guān xi . nǐ shì nǎ lǐ rén ?",
+   "en": "It's OK. Where are you from? (slowly)",
+   "words": [
+    "w-meiguanxi",
+    "w-ni",
+    "w-shi",
+    "w-nali",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's OK. Where are you from?",
+    "Never mind. Where are you from?"
+   ]
+  },
+  {
+   "id": "s-u05-026",
+   "hant": "我懂了！我是{home_country}人。",
+   "pinyin": "wǒ dǒng le ! wǒ shì {home_country} rén .",
+   "en": "I get it now! I'm from {home_country}.",
+   "words": [
+    "w-wo",
+    "w-dong",
+    "w-le",
+    "w-shi",
+    "w-ren"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Now I understand! I'm from {home_country}."
+   ]
+  },
+  {
+   "id": "s-u05-027",
+   "hant": "不好意思，這個中文怎麼說？",
+   "pinyin": "bù hǎo yì si , zhè ge zhōng wén zěn me shuō ?",
+   "en": "Excuse me, how do you say this in Chinese?",
+   "words": [
+    "w-buhaoyisi",
+    "w-zhege",
+    "w-zhongwen",
+    "w-zenme",
+    "w-shuo"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u05-028",
+   "hant": "這是電話。",
+   "pinyin": "zhè shì diàn huà .",
+   "en": "This is a phone.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-dianhua"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u05-029",
+   "hant": "沒問題。電話。",
+   "pinyin": "méi wèn tí . diàn huà .",
+   "en": "No problem. Phone. (slowly)",
+   "words": [
+    "w-meiwenti",
+    "w-dianhua"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "No problem. Phone."
+   ]
+  },
+  {
+   "id": "s-u05-030",
+   "hant": "我懂了，謝謝你！",
+   "pinyin": "wǒ dǒng le , xiè xie nǐ !",
+   "en": "I get it now, thank you!",
+   "words": [
+    "w-wo",
+    "w-dong",
+    "w-le",
+    "w-xiexie",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Got it, thanks!"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u05-1",
+   "title": "Lost at the dinner table",
+   "setting": "Her father asks you something at full speed.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u05-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u05-024"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u05-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u05-026"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u05-022"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner ask her father to do?",
+     "options": [
+      "Speak English",
+      "Speak more slowly",
+      "Write it down"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does her father react when he is not understood?",
+     "options": [
+      "He says it is OK and repeats slowly",
+      "He gives up",
+      "He switches to English"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "d-u05-2",
+   "title": "A new word",
+   "setting": "You point at the phone on a shop counter.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u05-027"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u05-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u05-005"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u05-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u05-030"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the learner trying to find out?",
+     "options": [
+      "A price",
+      "The Chinese word for something",
+      "The way to the station"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does he ask the staff member to do?",
+     "options": [
+      "Say it again",
+      "Speak English",
+      "Wait a moment"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u05-1",
+   "title": "Polite requests with 請",
+   "pattern": "請 + verb",
+   "explanation": "Put 請 in front of a verb to make a polite request. It works on its own too: 請, with a gesture, means 'after you' or 'go ahead'.",
+   "examples": [
+    "s-u05-004"
+   ]
+  },
+  {
+   "id": "g-u05-2",
+   "title": "Asking permission with 可以",
+   "pattern": "可以 + verb + 嗎？",
+   "explanation": "可以 asks whether something is allowed or possible, like 'could you' or 'may I'. The short answers are 可以 for yes and 不可以 for no.",
+   "examples": [
+    "s-u05-005",
+    "s-u05-018"
+   ]
+  },
+  {
+   "id": "g-u05-3",
+   "title": "A bit more with 一點",
+   "pattern": "adjective + 一點",
+   "explanation": "一點 after an adjective means 'a bit more': 慢一點 is 'a bit slower' and 快一點 is 'a bit faster'.",
+   "examples": [
+    "s-u05-006"
+   ]
+  },
+  {
+   "id": "g-u05-4",
+   "title": "Too much with 太…了",
+   "pattern": "太 + adjective + 了",
+   "explanation": "太 and 了 wrap around an adjective to say 'too' or 'so'. It can be a complaint, as in 太快了, or praise, as in 太好了.",
+   "examples": [
+    "s-u05-007",
+    "s-u05-022"
+   ]
+  },
+  {
+   "id": "g-u05-5",
+   "title": "了 for a change",
+   "pattern": "verb or adjective + 了",
+   "explanation": "了 at the end of a sentence shows that something has changed. 我懂 states a fact, while 我懂了 means 'now I understand, and before I did not'.",
+   "examples": [
+    "s-u05-008"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "不好意思 or 對不起",
+   "body": "不好意思 covers nearly every small social moment in Taiwan: stopping a waiter, getting off a crowded train, arriving late, receiving a favour. Save 對不起 for when you have really done something wrong."
+  },
+  {
+   "title": "Asking is welcome",
+   "body": "Asking someone to repeat or slow down is not rude. Her relatives will be pleased you are trying, and most will switch to slower, simpler Mandarin straight away."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u05-1",
+   "title": "Reduced syllables",
+   "body": "The last syllable of 不好意思, 沒關係 and 什麼 is neutral, so it is short and light. Saying every syllable with full weight is the most common thing that makes a learner sound stiff.",
+   "examples": [
+    "w-buhaoyisi",
+    "w-meiguanxi",
+    "w-shenme",
+    "w-zenme"
+   ]
+  },
+  {
+   "id": "p-u05-2",
+   "title": "The sounds of 知道 and 聽",
+   "body": "zh in 知 is like a light 'j' with the tongue pulled back slightly, and the i after it is just a buzz, not 'ee'. In 聽 the t has a strong puff of air.",
+   "examples": [
+    "w-zhidao",
+    "w-ting",
+    "w-dong"
+   ]
+  }
+ ],
+ "mission": "Ask {partner} to speak to you in Chinese at full speed for one minute and use these phrases to slow her down."
+}

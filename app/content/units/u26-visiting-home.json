@@ -1,0 +1,1031 @@
+{
+ "id": "u26-visiting-home",
+ "level": "level1",
+ "order": 26,
+ "title": "Visiting her family's home",
+ "goal": "I can arrive politely at someone's home, hand over a gift, find my way around the house and leave gracefully.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-huanying",
+   "hant": "歡迎",
+   "pinyin": "huān yíng",
+   "en": "welcome",
+   "pos": "verb",
+   "en_alt": [
+    "to welcome"
+   ],
+   "hans": "欢迎",
+   "example": "s-u26-002"
+  },
+  {
+   "id": "w-qingjin",
+   "hant": "請進",
+   "pinyin": "qǐng jìn",
+   "en": "please come in",
+   "pos": "phrase",
+   "en_alt": [
+    "come in"
+   ],
+   "hans": "请进",
+   "example": "s-u26-001"
+  },
+  {
+   "id": "w-jinlai",
+   "hant": "進來",
+   "pinyin": "jìn lái",
+   "en": "to come in",
+   "pos": "verb",
+   "en_alt": [
+    "to enter",
+    "come inside"
+   ],
+   "hans": "进来",
+   "example": "s-u26-011"
+  },
+  {
+   "id": "w-daraole",
+   "hant": "打擾了",
+   "pinyin": "dǎ rǎo le",
+   "en": "sorry to disturb you",
+   "pos": "phrase",
+   "en_alt": [
+    "sorry to intrude",
+    "excuse the intrusion"
+   ],
+   "note": "Said as you step into someone's home, and again when you leave.",
+   "hans": "打扰了",
+   "example": "s-u26-003"
+  },
+  {
+   "id": "w-keren",
+   "hant": "客人",
+   "pinyin": "kè rén",
+   "en": "guest",
+   "pos": "noun",
+   "en_alt": [
+    "visitor",
+    "customer"
+   ],
+   "example": "s-u26-019"
+  },
+  {
+   "id": "w-banshouli",
+   "hant": "伴手禮",
+   "pinyin": "bàn shǒu lǐ",
+   "en": "gift you bring when visiting",
+   "pos": "noun",
+   "en_alt": [
+    "souvenir gift",
+    "visiting gift",
+    "gift"
+   ],
+   "note": "A Taiwan word for the edible gift you bring to a host or back from a trip.",
+   "hans": "伴手礼",
+   "example": "s-u26-028"
+  },
+  {
+   "id": "w-shuiguo",
+   "hant": "水果",
+   "pinyin": "shuǐ guǒ",
+   "en": "fruit",
+   "pos": "noun",
+   "example": "s-u26-007"
+  },
+  {
+   "id": "w-tuo",
+   "hant": "脫",
+   "pinyin": "tuō",
+   "en": "to take off (shoes, clothes)",
+   "pos": "verb",
+   "en_alt": [
+    "to take off",
+    "to remove"
+   ],
+   "hans": "脱",
+   "example": "s-u26-004"
+  },
+  {
+   "id": "w-tuoxie",
+   "hant": "拖鞋",
+   "pinyin": "tuō xié",
+   "en": "slippers",
+   "pos": "noun",
+   "en_alt": [
+    "house slippers",
+    "flip-flops"
+   ],
+   "example": "s-u26-005"
+  },
+  {
+   "id": "w-men",
+   "hant": "門",
+   "pinyin": "mén",
+   "en": "door",
+   "pos": "noun",
+   "en_alt": [
+    "gate"
+   ],
+   "hans": "门",
+   "example": "s-u26-020"
+  },
+  {
+   "id": "w-kai",
+   "hant": "開",
+   "pinyin": "kāi",
+   "en": "to open, to turn on",
+   "pos": "verb",
+   "en_alt": [
+    "to open",
+    "to turn on",
+    "to drive"
+   ],
+   "hans": "开",
+   "example": "s-u26-020"
+  },
+  {
+   "id": "w-guan",
+   "hant": "關",
+   "pinyin": "guān",
+   "en": "to close, to turn off",
+   "pos": "verb",
+   "en_alt": [
+    "to close",
+    "to shut",
+    "to turn off"
+   ],
+   "hans": "关",
+   "example": "s-u26-021"
+  },
+  {
+   "id": "w-lou",
+   "hant": "樓",
+   "pinyin": "lóu",
+   "en": "floor (of a building)",
+   "pos": "noun",
+   "en_alt": [
+    "floor",
+    "storey"
+   ],
+   "hans": "楼",
+   "example": "s-u26-013"
+  },
+  {
+   "id": "w-keting",
+   "hant": "客廳",
+   "pinyin": "kè tīng",
+   "en": "living room",
+   "pos": "noun",
+   "hans": "客厅",
+   "example": "s-u26-017"
+  },
+  {
+   "id": "w-fangjian",
+   "hant": "房間",
+   "pinyin": "fáng jiān",
+   "en": "room, bedroom",
+   "pos": "noun",
+   "en_alt": [
+    "room",
+    "bedroom"
+   ],
+   "hans": "房间",
+   "example": "s-u26-015"
+  },
+  {
+   "id": "w-chufang",
+   "hant": "廚房",
+   "pinyin": "chú fáng",
+   "en": "kitchen",
+   "pos": "noun",
+   "hans": "厨房",
+   "example": "s-u26-016"
+  },
+  {
+   "id": "w-shafa",
+   "hant": "沙發",
+   "pinyin": "shā fā",
+   "en": "sofa",
+   "pos": "noun",
+   "en_alt": [
+    "couch"
+   ],
+   "hans": "沙发",
+   "example": "s-u26-018"
+  },
+  {
+   "id": "w-suibian",
+   "hant": "隨便",
+   "pinyin": "suí biàn",
+   "en": "anything is fine, as you like",
+   "pos": "adj",
+   "en_alt": [
+    "whatever",
+    "anywhere",
+    "as you please",
+    "casual"
+   ],
+   "hans": "随便",
+   "example": "s-u26-011"
+  },
+  {
+   "id": "w-mafan",
+   "hant": "麻煩",
+   "pinyin": "má fán",
+   "en": "to trouble (someone), a bother",
+   "pos": "verb",
+   "en_alt": [
+    "to bother",
+    "trouble",
+    "troublesome"
+   ],
+   "note": "Taiwan says má fán with a full rising second syllable.",
+   "hans": "麻烦",
+   "example": "s-u26-021"
+  },
+  {
+   "id": "w-yiding",
+   "hant": "一定",
+   "pinyin": "yī dìng",
+   "en": "definitely, must",
+   "pos": "adv",
+   "en_alt": [
+    "certainly",
+    "for sure",
+    "definitely"
+   ],
+   "example": "s-u26-023"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u26-001",
+   "hant": "請進！",
+   "pinyin": "qǐng jìn !",
+   "en": "Please come in!",
+   "words": [
+    "w-qingjin"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Come in!"
+   ]
+  },
+  {
+   "id": "s-u26-002",
+   "hant": "歡迎歡迎！",
+   "pinyin": "huān yíng huān yíng !",
+   "en": "Welcome, welcome!",
+   "words": [
+    "w-huanying"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Welcome!"
+   ]
+  },
+  {
+   "id": "s-u26-003",
+   "hant": "打擾了。",
+   "pinyin": "dǎ rǎo le .",
+   "en": "Sorry to disturb you.",
+   "words": [
+    "w-daraole"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Excuse the intrusion.",
+    "Sorry to intrude."
+   ]
+  },
+  {
+   "id": "s-u26-004",
+   "hant": "要脫鞋子嗎？",
+   "pinyin": "yào tuō xié zi ma ?",
+   "en": "Should I take my shoes off?",
+   "words": [
+    "w-yao",
+    "w-tuo",
+    "w-xiezi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do I need to take off my shoes?"
+   ]
+  },
+  {
+   "id": "s-u26-005",
+   "hant": "這是你的拖鞋。",
+   "pinyin": "zhè shì nǐ de tuō xié .",
+   "en": "Here are your slippers.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-ni",
+    "w-de",
+    "w-tuoxie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "These are your slippers."
+   ]
+  },
+  {
+   "id": "s-u26-006",
+   "hant": "這是一點小意思。",
+   "pinyin": "zhè shì yī diǎn xiǎo yì si .",
+   "en": "This is just a little something.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-yidian",
+    "w-xiao",
+    "w-yisi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's just a small token.",
+    "Here's a small gift."
+   ]
+  },
+  {
+   "id": "s-u26-007",
+   "hant": "我帶了一點水果。",
+   "pinyin": "wǒ dài le yī diǎn shuǐ guǒ .",
+   "en": "I've brought some fruit.",
+   "words": [
+    "w-wo",
+    "w-dai",
+    "w-le",
+    "w-yidian",
+    "w-shuiguo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I brought a little fruit."
+   ]
+  },
+  {
+   "id": "s-u26-008",
+   "hant": "你太客氣了！",
+   "pinyin": "nǐ tài kè qì le !",
+   "en": "You shouldn't have!",
+   "words": [
+    "w-ni",
+    "w-tai",
+    "w-keqi",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You're too kind!",
+    "You are too polite!"
+   ]
+  },
+  {
+   "id": "s-u26-009",
+   "hant": "不用這麼客氣！",
+   "pinyin": "bù yòng zhè me kè qì !",
+   "en": "There's no need to be so polite!",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-zheme",
+    "w-keqi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You don't need to be so formal!"
+   ]
+  },
+  {
+   "id": "s-u26-010",
+   "hant": "不用脫鞋子。",
+   "pinyin": "bù yòng tuō xié zi .",
+   "en": "You don't need to take your shoes off.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-tuo",
+    "w-xiezi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "No need to take off your shoes."
+   ]
+  },
+  {
+   "id": "s-u26-011",
+   "hant": "快進來，隨便坐。",
+   "pinyin": "kuài jìn lái , suí biàn zuò .",
+   "en": "Come in, come in, sit anywhere.",
+   "words": [
+    "w-kuai",
+    "w-jinlai",
+    "w-suibian",
+    "w-zuo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Quick, come in and sit wherever you like."
+   ]
+  },
+  {
+   "id": "s-u26-012",
+   "hant": "隨便，都可以。",
+   "pinyin": "suí biàn , dōu kě yǐ .",
+   "en": "Anything is fine.",
+   "words": [
+    "w-suibian",
+    "w-dou",
+    "w-keyi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Whatever, either is fine.",
+    "I don't mind."
+   ]
+  },
+  {
+   "id": "s-u26-013",
+   "hant": "我們家在三樓。",
+   "pinyin": "wǒ men jiā zài sān lóu .",
+   "en": "Our home is on the third floor.",
+   "words": [
+    "w-women",
+    "w-jia",
+    "w-zai4",
+    "w-san",
+    "w-lou"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We live on the third floor."
+   ]
+  },
+  {
+   "id": "s-u26-014",
+   "hant": "洗手間在二樓。",
+   "pinyin": "xǐ shǒu jiān zài èr lóu .",
+   "en": "The bathroom is on the second floor.",
+   "words": [
+    "w-xishoujian",
+    "w-zai4",
+    "w-er",
+    "w-lou"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The toilet is on the second floor."
+   ]
+  },
+  {
+   "id": "s-u26-015",
+   "hant": "這是我的房間。",
+   "pinyin": "zhè shì wǒ de fáng jiān .",
+   "en": "This is my room.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-de",
+    "w-fangjian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is my bedroom."
+   ]
+  },
+  {
+   "id": "s-u26-016",
+   "hant": "她在廚房煮飯。",
+   "pinyin": "tā zài chú fáng zhǔ fàn .",
+   "en": "She's cooking in the kitchen.",
+   "words": [
+    "w-ta-she",
+    "w-zai4",
+    "w-chufang",
+    "w-zhu3",
+    "w-fan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She is in the kitchen making a meal."
+   ]
+  },
+  {
+   "id": "s-u26-017",
+   "hant": "大家都在客廳。",
+   "pinyin": "dà jiā dōu zài kè tīng .",
+   "en": "Everyone is in the living room.",
+   "words": [
+    "w-dajia",
+    "w-dou",
+    "w-zai4",
+    "w-keting"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u26-018",
+   "hant": "你坐沙發吧。",
+   "pinyin": "nǐ zuò shā fā ba .",
+   "en": "Have a seat on the sofa.",
+   "words": [
+    "w-ni",
+    "w-zuo",
+    "w-shafa",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Sit on the sofa.",
+    "Why don't you sit on the couch."
+   ]
+  },
+  {
+   "id": "s-u26-019",
+   "hant": "今天有客人要來。",
+   "pinyin": "jīn tiān yǒu kè rén yào lái .",
+   "en": "We have guests coming today.",
+   "words": [
+    "w-jintian",
+    "w-you",
+    "w-keren",
+    "w-yao",
+    "w-lai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "A guest is coming today."
+   ]
+  },
+  {
+   "id": "s-u26-020",
+   "hant": "可以幫我開門嗎？",
+   "pinyin": "kě yǐ bāng wǒ kāi mén ma ?",
+   "en": "Could you open the door for me?",
+   "words": [
+    "w-keyi",
+    "w-bang",
+    "w-wo",
+    "w-kai",
+    "w-men",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can you help me open the door?"
+   ]
+  },
+  {
+   "id": "s-u26-021",
+   "hant": "麻煩你關門。",
+   "pinyin": "má fán nǐ guān mén .",
+   "en": "Could I trouble you to close the door?",
+   "words": [
+    "w-mafan",
+    "w-ni",
+    "w-guan",
+    "w-men"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Please close the door.",
+    "Would you mind closing the door?"
+   ]
+  },
+  {
+   "id": "s-u26-022",
+   "hant": "今天麻煩你了。",
+   "pinyin": "jīn tiān má fán nǐ le .",
+   "en": "Thank you for going to so much trouble today.",
+   "words": [
+    "w-jintian",
+    "w-mafan",
+    "w-ni",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Sorry for all the trouble today.",
+    "I've put you to a lot of trouble today."
+   ]
+  },
+  {
+   "id": "s-u26-023",
+   "hant": "你下次一定要再來！",
+   "pinyin": "nǐ xià cì yī dìng yào zài lái !",
+   "en": "You must come again next time!",
+   "words": [
+    "w-ni",
+    "w-xiaci",
+    "w-yiding",
+    "w-yao",
+    "w-zai",
+    "w-lai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "You definitely have to come again!"
+   ]
+  },
+  {
+   "id": "s-u26-024",
+   "hant": "我一定會再來。",
+   "pinyin": "wǒ yī dìng huì zài lái .",
+   "en": "I'll definitely come again.",
+   "words": [
+    "w-wo",
+    "w-yiding",
+    "w-hui",
+    "w-zai",
+    "w-lai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I will certainly come back."
+   ]
+  },
+  {
+   "id": "s-u26-025",
+   "hant": "請進！歡迎歡迎！",
+   "pinyin": "qǐng jìn ! huān yíng huān yíng !",
+   "en": "Please come in! Welcome, welcome!",
+   "words": [
+    "w-qingjin",
+    "w-huanying"
+   ],
+   "difficulty": 1,
+   "register": "polite"
+  },
+  {
+   "id": "s-u26-026",
+   "hant": "伯母好，打擾了。要脫鞋子嗎？",
+   "pinyin": "bó mǔ hǎo , dǎ rǎo le . yào tuō xié zi ma ?",
+   "en": "Hello Auntie, sorry to disturb you. Should I take my shoes off?",
+   "words": [
+    "w-bomu",
+    "w-hao",
+    "w-daraole",
+    "w-yao",
+    "w-tuo",
+    "w-xiezi",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u26-027",
+   "hant": "要，這是你的拖鞋。",
+   "pinyin": "yào , zhè shì nǐ de tuō xié .",
+   "en": "Yes, here are your slippers.",
+   "words": [
+    "w-yao",
+    "w-zhe",
+    "w-shi",
+    "w-ni",
+    "w-de",
+    "w-tuoxie"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u26-028",
+   "hant": "謝謝。這是一點小意思，是{home_country}的伴手禮。",
+   "pinyin": "xiè xie . zhè shì yī diǎn xiǎo yì si , shì {home_country} de bàn shǒu lǐ .",
+   "en": "Thank you. This is just a little something, a gift from {home_country}.",
+   "words": [
+    "w-xiexie",
+    "w-zhe",
+    "w-shi",
+    "w-yidian",
+    "w-xiao",
+    "w-yisi",
+    "w-de",
+    "w-banshouli"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u26-029",
+   "hant": "你太客氣了！快進來，隨便坐。",
+   "pinyin": "nǐ tài kè qì le ! kuài jìn lái , suí biàn zuò .",
+   "en": "You shouldn't have! Come in, come in, sit anywhere.",
+   "words": [
+    "w-ni",
+    "w-tai",
+    "w-keqi",
+    "w-le",
+    "w-kuai",
+    "w-jinlai",
+    "w-suibian",
+    "w-zuo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u26-030",
+   "hant": "請進！不用脫鞋子。",
+   "pinyin": "qǐng jìn ! bù yòng tuō xié zi .",
+   "en": "Please come in! You don't need to take your shoes off.",
+   "words": [
+    "w-qingjin",
+    "w-bu",
+    "w-yong",
+    "w-tuo",
+    "w-xiezi"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u26-031",
+   "hant": "沒關係，我脫。我帶了一點水果。",
+   "pinyin": "méi guān xi , wǒ tuō . wǒ dài le yī diǎn shuǐ guǒ .",
+   "en": "That's all right, I'll take them off. I've brought some fruit.",
+   "words": [
+    "w-meiguanxi",
+    "w-wo",
+    "w-tuo",
+    "w-dai",
+    "w-le",
+    "w-yidian",
+    "w-shuiguo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u26-032",
+   "hant": "謝謝！你坐沙發吧。想喝什麼？",
+   "pinyin": "xiè xie ! nǐ zuò shā fā ba . xiǎng hē shén me ?",
+   "en": "Thank you! Have a seat on the sofa. What would you like to drink?",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-zuo",
+    "w-shafa",
+    "w-ba0",
+    "w-xiang",
+    "w-he",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u26-033",
+   "hant": "隨便，都可以。請問洗手間在哪裡？",
+   "pinyin": "suí biàn , dōu kě yǐ . qǐng wèn xǐ shǒu jiān zài nǎ lǐ ?",
+   "en": "Anything is fine. Where's the bathroom, please?",
+   "words": [
+    "w-suibian",
+    "w-dou",
+    "w-keyi",
+    "w-qingwen",
+    "w-xishoujian",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u26-034",
+   "hant": "謝謝。今天麻煩你了。",
+   "pinyin": "xiè xie . jīn tiān má fán nǐ le .",
+   "en": "Thanks. Thank you for going to so much trouble today.",
+   "words": [
+    "w-xiexie",
+    "w-jintian",
+    "w-mafan",
+    "w-ni",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u26-1",
+   "title": "At the door",
+   "setting": "You ring the bell at {partner}'s parents' flat with a gift bag in your hand.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u26-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u26-026"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u26-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u26-028"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u26-029"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner do at the door?",
+     "options": [
+      "Keeps his shoes on",
+      "Changes into slippers",
+      "Waits outside"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the gift from?",
+     "options": [
+      "His home country",
+      "The night market",
+      "Tainan"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "d-u26-2",
+   "title": "A friend's flat",
+   "setting": "A friend of {partner}'s has invited you both over.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u26-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u26-031"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u26-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u26-033"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u26-014"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u26-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the learner bring?",
+     "options": [
+      "Tea",
+      "Fruit",
+      "Beer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the bathroom?",
+     "options": [
+      "On the second floor",
+      "On the third floor",
+      "Next to the kitchen"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u26-1",
+   "title": "Coming and going with 來 and 去",
+   "pattern": "verb + 來 / 去",
+   "explanation": "來 after a movement verb means towards the speaker and 去 means away: 進來 is 'come in' and 出去 is 'go out'. The host inside the house says 進來.",
+   "examples": [
+    "s-u26-011"
+   ]
+  },
+  {
+   "id": "g-u26-2",
+   "title": "No need to, with 不用",
+   "pattern": "不用 + verb",
+   "explanation": "不用 before a verb means 'there is no need to': 不用脫鞋子, 不用這麼客氣. It is softer than 不要, which is 'don't'.",
+   "examples": [
+    "s-u26-009",
+    "s-u26-010"
+   ]
+  },
+  {
+   "id": "g-u26-3",
+   "title": "Definitely, with 一定",
+   "pattern": "一定 + 要 / 會 + verb",
+   "explanation": "一定要 is a warm 'you really must' and 一定會 is a promise that something will happen: 你一定要再來, 我一定會再來.",
+   "examples": [
+    "s-u26-023",
+    "s-u26-024"
+   ]
+  },
+  {
+   "id": "g-u26-4",
+   "title": "Which floor",
+   "pattern": "number + 樓",
+   "explanation": "Floors are a number plus 樓, and the ground floor is 一樓. So 二樓 is the floor above street level.",
+   "examples": [
+    "s-u26-013",
+    "s-u26-014"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Shoes off, slippers on",
+   "body": "Almost every home has a row of slippers by the door. Take your shoes off without being asked, and wear clean socks with no holes. Some homes have separate slippers for the bathroom."
+  },
+  {
+   "title": "Never arrive empty-handed",
+   "body": "Bring a box of fruit, pastries or something from your own country, and offer it with both hands. Avoid clocks and umbrellas, which sound unlucky. Your host will protest with 你太客氣了 and then accept."
+  },
+  {
+   "title": "The polite refusal",
+   "body": "Hosts offer several times and guests refuse once or twice before accepting. 隨便，都可以 keeps things easy for the host. On leaving, say 打擾了 or 今天麻煩你了, and expect to be walked to the door."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u26-1",
+   "title": "Taiwan reading: 麻煩",
+   "body": "Taiwan says má fán, with both syllables rising. Mainland speakers say máfan with a light second syllable.",
+   "examples": [
+    "w-mafan",
+    "w-suibian",
+    "w-keren"
+   ]
+  },
+  {
+   "id": "p-u26-2",
+   "title": "ui is 'way'",
+   "body": "The ui in 隨 and 水 is a short 'way', not 'wee': suí biàn, shuǐ guǒ. 對 and 會 have the same sound.",
+   "examples": [
+    "w-suibian",
+    "w-shuiguo",
+    "w-dui",
+    "w-hui"
+   ]
+  }
+ ],
+ "mission": "On your next visit to {partner}'s family, say 打擾了 at the door and hand over a gift with 這是一點小意思.",
+ "family_focus": [
+  "father",
+  "mother",
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "grandfather_paternal",
+  "grandfather_maternal"
+ ]
+}

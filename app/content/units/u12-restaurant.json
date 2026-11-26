@@ -1,0 +1,972 @@
+{
+ "id": "u12-restaurant",
+ "level": "novice2",
+ "order": 12,
+ "title": "At a restaurant",
+ "goal": "I can get a table, order a meal, ask for a recommendation and pay the bill.",
+ "situation": "food",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-wei4",
+   "hant": "位",
+   "pinyin": "wèi",
+   "en": "(polite counting word for people)",
+   "pos": "measure",
+   "note": "Restaurant staff ask 幾位 for 'how many people'. Answer with a number and 位.",
+   "example": "s-u12-001"
+  },
+  {
+   "id": "w-caidan",
+   "hant": "菜單",
+   "pinyin": "cài dān",
+   "en": "menu",
+   "pos": "noun",
+   "hans": "菜单",
+   "example": "s-u12-003"
+  },
+  {
+   "id": "w-diancan",
+   "hant": "點餐",
+   "pinyin": "diǎn cān",
+   "en": "to order food",
+   "pos": "verb",
+   "en_alt": [
+    "to order"
+   ],
+   "hans": "点餐",
+   "example": "s-u12-004"
+  },
+  {
+   "id": "w-tuijian",
+   "hant": "推薦",
+   "pinyin": "tuī jiàn",
+   "en": "to recommend",
+   "pos": "verb",
+   "en_alt": [
+    "recommendation"
+   ],
+   "hans": "推荐",
+   "example": "s-u12-005"
+  },
+  {
+   "id": "w-cai",
+   "hant": "菜",
+   "pinyin": "cài",
+   "en": "dish, vegetable",
+   "pos": "noun",
+   "en_alt": [
+    "dish",
+    "food",
+    "vegetables",
+    "cuisine"
+   ],
+   "example": "s-u12-016"
+  },
+  {
+   "id": "w-rou",
+   "hant": "肉",
+   "pinyin": "ròu",
+   "en": "meat",
+   "pos": "noun",
+   "example": "s-u12-013"
+  },
+  {
+   "id": "w-niurou",
+   "hant": "牛肉",
+   "pinyin": "niú ròu",
+   "en": "beef",
+   "pos": "noun",
+   "example": "s-u12-012"
+  },
+  {
+   "id": "w-zhurou",
+   "hant": "豬肉",
+   "pinyin": "zhū ròu",
+   "en": "pork",
+   "pos": "noun",
+   "hans": "猪肉",
+   "example": "s-u12-011"
+  },
+  {
+   "id": "w-jirou",
+   "hant": "雞肉",
+   "pinyin": "jī ròu",
+   "en": "chicken",
+   "pos": "noun",
+   "hans": "鸡肉",
+   "example": "s-u12-014"
+  },
+  {
+   "id": "w-yu",
+   "hant": "魚",
+   "pinyin": "yú",
+   "en": "fish",
+   "pos": "noun",
+   "hans": "鱼",
+   "example": "s-u12-015"
+  },
+  {
+   "id": "w-qingcai",
+   "hant": "青菜",
+   "pinyin": "qīng cài",
+   "en": "green vegetables",
+   "pos": "noun",
+   "en_alt": [
+    "greens",
+    "vegetables"
+   ],
+   "example": "s-u12-015"
+  },
+  {
+   "id": "w-tang1",
+   "hant": "湯",
+   "pinyin": "tāng",
+   "en": "soup",
+   "pos": "noun",
+   "hans": "汤",
+   "example": "s-u12-009"
+  },
+  {
+   "id": "w-shuijiao",
+   "hant": "水餃",
+   "pinyin": "shuǐ jiǎo",
+   "en": "boiled dumplings",
+   "pos": "noun",
+   "en_alt": [
+    "dumplings"
+   ],
+   "hans": "水饺",
+   "example": "s-u12-009"
+  },
+  {
+   "id": "w-xiaolongbao",
+   "hant": "小籠包",
+   "pinyin": "xiǎo lóng bāo",
+   "en": "soup dumplings",
+   "pos": "noun",
+   "en_alt": [
+    "xiaolongbao",
+    "steamed soup dumplings"
+   ],
+   "hans": "小笼包",
+   "example": "s-u12-010"
+  },
+  {
+   "id": "w-la",
+   "hant": "辣",
+   "pinyin": "là",
+   "en": "spicy",
+   "pos": "adj",
+   "en_alt": [
+    "hot"
+   ],
+   "example": "s-u12-006"
+  },
+  {
+   "id": "w-fen4",
+   "hant": "份",
+   "pinyin": "fèn",
+   "en": "portion (counting word)",
+   "pos": "measure",
+   "en_alt": [
+    "serving",
+    "order of"
+   ],
+   "example": "s-u12-009"
+  },
+  {
+   "id": "w-kuaizi",
+   "hant": "筷子",
+   "pinyin": "kuài zi",
+   "en": "chopsticks",
+   "pos": "noun",
+   "example": "s-u12-018"
+  },
+  {
+   "id": "w-zheyangjiuhao",
+   "hant": "這樣就好",
+   "pinyin": "zhè yàng jiù hǎo",
+   "en": "that's all, that will do",
+   "pos": "phrase",
+   "en_alt": [
+    "that's all",
+    "that's it",
+    "that will be all"
+   ],
+   "hans": "这样就好",
+   "example": "s-u12-019"
+  },
+  {
+   "id": "w-maidan",
+   "hant": "買單",
+   "pinyin": "mǎi dān",
+   "en": "to pay the bill",
+   "pos": "verb",
+   "en_alt": [
+    "the bill",
+    "check, please"
+   ],
+   "hans": "买单",
+   "example": "s-u12-020"
+  },
+  {
+   "id": "w-xiaci",
+   "hant": "下次",
+   "pinyin": "xià cì",
+   "en": "next time",
+   "pos": "noun",
+   "example": "s-u12-022"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u12-001",
+   "hant": "請問幾位？",
+   "pinyin": "qǐng wèn jǐ wèi ?",
+   "en": "How many people, please?",
+   "words": [
+    "w-qingwen",
+    "w-ji",
+    "w-wei4"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "How many in your party?",
+    "Table for how many?"
+   ]
+  },
+  {
+   "id": "s-u12-002",
+   "hant": "兩位。",
+   "pinyin": "liǎng wèi .",
+   "en": "Two people.",
+   "words": [
+    "w-liang",
+    "w-wei4"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Two.",
+    "A table for two."
+   ],
+   "hant_alt": [
+    "兩個人。"
+   ]
+  },
+  {
+   "id": "s-u12-003",
+   "hant": "請給我菜單。",
+   "pinyin": "qǐng gěi wǒ cài dān .",
+   "en": "Please give me the menu.",
+   "words": [
+    "w-qing",
+    "w-gei",
+    "w-wo",
+    "w-caidan"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "May I have the menu, please?",
+    "The menu, please."
+   ]
+  },
+  {
+   "id": "s-u12-004",
+   "hant": "我們要點餐。",
+   "pinyin": "wǒ men yào diǎn cān .",
+   "en": "We'd like to order.",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-diancan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "We want to order.",
+    "We're ready to order."
+   ]
+  },
+  {
+   "id": "s-u12-005",
+   "hant": "你推薦什麼？",
+   "pinyin": "nǐ tuī jiàn shén me ?",
+   "en": "What do you recommend?",
+   "words": [
+    "w-ni",
+    "w-tuijian",
+    "w-shenme"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What would you recommend?"
+   ]
+  },
+  {
+   "id": "s-u12-006",
+   "hant": "這個辣嗎？",
+   "pinyin": "zhè ge là ma ?",
+   "en": "Is this spicy?",
+   "words": [
+    "w-zhege",
+    "w-la",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Is this one spicy?"
+   ]
+  },
+  {
+   "id": "s-u12-007",
+   "hant": "我不吃辣。",
+   "pinyin": "wǒ bù chī là .",
+   "en": "I don't eat spicy food.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-chi",
+    "w-la"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I can't eat spicy food.",
+    "I don't eat spicy."
+   ]
+  },
+  {
+   "id": "s-u12-008",
+   "hant": "可以不要辣嗎？",
+   "pinyin": "kě yǐ bù yào là ma ?",
+   "en": "Can you make it not spicy?",
+   "words": [
+    "w-keyi",
+    "w-bu",
+    "w-yao",
+    "w-la",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can I have it not spicy?",
+    "No spice, please?"
+   ]
+  },
+  {
+   "id": "s-u12-009",
+   "hant": "我要一份水餃跟一碗湯。",
+   "pinyin": "wǒ yào yī fèn shuǐ jiǎo gēn yī wǎn tāng .",
+   "en": "I'd like one order of dumplings and a bowl of soup.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-yi",
+    "w-fen4",
+    "w-shuijiao",
+    "w-gen",
+    "w-wan",
+    "w-tang1"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I want a portion of dumplings and a bowl of soup."
+   ]
+  },
+  {
+   "id": "s-u12-010",
+   "hant": "我們要兩份小籠包。",
+   "pinyin": "wǒ men yào liǎng fèn xiǎo lóng bāo .",
+   "en": "We'd like two orders of soup dumplings.",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-liang",
+    "w-fen4",
+    "w-xiaolongbao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We want two portions of xiaolongbao."
+   ]
+  },
+  {
+   "id": "s-u12-011",
+   "hant": "我不吃豬肉。",
+   "pinyin": "wǒ bù chī zhū ròu .",
+   "en": "I don't eat pork.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-chi",
+    "w-zhurou"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u12-012",
+   "hant": "你吃牛肉嗎？",
+   "pinyin": "nǐ chī niú ròu ma ?",
+   "en": "Do you eat beef?",
+   "words": [
+    "w-ni",
+    "w-chi",
+    "w-niurou",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u12-013",
+   "hant": "這是什麼肉？",
+   "pinyin": "zhè shì shén me ròu ?",
+   "en": "What meat is this?",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-shenme",
+    "w-rou"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What kind of meat is this?"
+   ]
+  },
+  {
+   "id": "s-u12-014",
+   "hant": "這是雞肉。",
+   "pinyin": "zhè shì jī ròu .",
+   "en": "This is chicken.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-jirou"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It's chicken."
+   ]
+  },
+  {
+   "id": "s-u12-015",
+   "hant": "我想吃魚跟青菜。",
+   "pinyin": "wǒ xiǎng chī yú gēn qīng cài .",
+   "en": "I'd like to eat fish and greens.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-chi",
+    "w-yu",
+    "w-gen",
+    "w-qingcai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want fish and green vegetables."
+   ]
+  },
+  {
+   "id": "s-u12-016",
+   "hant": "這個菜很好吃！",
+   "pinyin": "zhè ge cài hěn hǎo chī !",
+   "en": "This dish is delicious!",
+   "words": [
+    "w-zhege",
+    "w-cai",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This dish is very tasty!"
+   ]
+  },
+  {
+   "id": "s-u12-017",
+   "hant": "還要一碗飯。",
+   "pinyin": "hái yào yī wǎn fàn .",
+   "en": "One more bowl of rice, please.",
+   "words": [
+    "w-hai",
+    "w-yao",
+    "w-yi",
+    "w-wan",
+    "w-fan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Another bowl of rice.",
+    "I'd like one more bowl of rice."
+   ]
+  },
+  {
+   "id": "s-u12-018",
+   "hant": "可以給我筷子嗎？",
+   "pinyin": "kě yǐ gěi wǒ kuài zi ma ?",
+   "en": "Could I have some chopsticks?",
+   "words": [
+    "w-keyi",
+    "w-gei",
+    "w-wo",
+    "w-kuaizi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can you give me chopsticks?",
+    "May I have chopsticks?"
+   ]
+  },
+  {
+   "id": "s-u12-019",
+   "hant": "這樣就好，謝謝。",
+   "pinyin": "zhè yàng jiù hǎo , xiè xie .",
+   "en": "That's all, thank you.",
+   "words": [
+    "w-zheyangjiuhao",
+    "w-xiexie"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "That will be all, thanks.",
+    "That's it, thanks."
+   ]
+  },
+  {
+   "id": "s-u12-020",
+   "hant": "不好意思，買單！",
+   "pinyin": "bù hǎo yì si , mǎi dān !",
+   "en": "Excuse me, the bill, please!",
+   "words": [
+    "w-buhaoyisi",
+    "w-maidan"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Excuse me, check please!",
+    "Excuse me, can we pay?"
+   ]
+  },
+  {
+   "id": "s-u12-021",
+   "hant": "今天我請你們。",
+   "pinyin": "jīn tiān wǒ qǐng nǐ men .",
+   "en": "Today is my treat.",
+   "words": [
+    "w-jintian",
+    "w-wo",
+    "w-qing",
+    "w-nimen"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "It's on me today.",
+    "I'm treating you today."
+   ]
+  },
+  {
+   "id": "s-u12-022",
+   "hant": "下次我請。",
+   "pinyin": "xià cì wǒ qǐng .",
+   "en": "Next time it's my treat.",
+   "words": [
+    "w-xiaci",
+    "w-wo",
+    "w-qing"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "I'll treat next time.",
+    "Next time it's on me."
+   ]
+  },
+  {
+   "id": "s-u12-023",
+   "hant": "你好，請問幾位？",
+   "pinyin": "nǐ hǎo , qǐng wèn jǐ wèi ?",
+   "en": "Hello, how many people, please?",
+   "words": [
+    "w-nihao",
+    "w-qingwen",
+    "w-ji",
+    "w-wei4"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u12-024",
+   "hant": "兩位。請給我菜單。",
+   "pinyin": "liǎng wèi . qǐng gěi wǒ cài dān .",
+   "en": "Two people. Please give me the menu.",
+   "words": [
+    "w-liang",
+    "w-wei4",
+    "w-qing",
+    "w-gei",
+    "w-wo",
+    "w-caidan"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u12-025",
+   "hant": "好，請坐。",
+   "pinyin": "hǎo , qǐng zuò .",
+   "en": "OK, please sit down.",
+   "words": [
+    "w-hao",
+    "w-qing",
+    "w-zuo"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Sure, please have a seat."
+   ]
+  },
+  {
+   "id": "s-u12-026",
+   "hant": "不好意思，我們要點餐。你推薦什麼？",
+   "pinyin": "bù hǎo yì si , wǒ men yào diǎn cān . nǐ tuī jiàn shén me ?",
+   "en": "Excuse me, we'd like to order. What do you recommend?",
+   "words": [
+    "w-buhaoyisi",
+    "w-women",
+    "w-yao",
+    "w-diancan",
+    "w-ni",
+    "w-tuijian",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u12-027",
+   "hant": "我們的小籠包很好吃。",
+   "pinyin": "wǒ men de xiǎo lóng bāo hěn hǎo chī .",
+   "en": "Our soup dumplings are very good.",
+   "words": [
+    "w-women",
+    "w-de",
+    "w-xiaolongbao",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Our xiaolongbao are delicious."
+   ]
+  },
+  {
+   "id": "s-u12-028",
+   "hant": "好，我們要兩份小籠包跟一份青菜。",
+   "pinyin": "hǎo , wǒ men yào liǎng fèn xiǎo lóng bāo gēn yī fèn qīng cài .",
+   "en": "OK, we'd like two orders of soup dumplings and one order of greens.",
+   "words": [
+    "w-hao",
+    "w-women",
+    "w-yao",
+    "w-liang",
+    "w-fen4",
+    "w-xiaolongbao",
+    "w-gen",
+    "w-yi",
+    "w-qingcai"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u12-029",
+   "hant": "還要什麼嗎？",
+   "pinyin": "hái yào shén me ma ?",
+   "en": "Would you like anything else?",
+   "words": [
+    "w-hai",
+    "w-yao",
+    "w-shenme",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u12-030",
+   "hant": "不用，不用！今天我請。",
+   "pinyin": "bù yòng , bù yòng ! jīn tiān wǒ qǐng .",
+   "en": "No, no! Today is my treat.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-jintian",
+    "w-wo",
+    "w-qing"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "No need, no need! It's on me today."
+   ]
+  },
+  {
+   "id": "s-u12-031",
+   "hant": "伯父，今天我請你們！",
+   "pinyin": "bó fù , jīn tiān wǒ qǐng nǐ men !",
+   "en": "Uncle, today is my treat!",
+   "words": [
+    "w-bofu",
+    "w-jintian",
+    "w-wo",
+    "w-qing",
+    "w-nimen"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Uncle, let me treat you today!"
+   ]
+  },
+  {
+   "id": "s-u12-032",
+   "hant": "不可以！你是我們的朋友。",
+   "pinyin": "bù kě yǐ ! nǐ shì wǒ men de péng yǒu .",
+   "en": "No way! You are our friend.",
+   "words": [
+    "w-bu",
+    "w-keyi",
+    "w-ni",
+    "w-shi",
+    "w-women",
+    "w-de",
+    "w-pengyou"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Not allowed! You are our friend.",
+    "You can't! You're our friend."
+   ]
+  },
+  {
+   "id": "s-u12-033",
+   "hant": "謝謝伯父。下次我請！",
+   "pinyin": "xiè xie bó fù . xià cì wǒ qǐng !",
+   "en": "Thank you, Uncle. Next time it's my treat!",
+   "words": [
+    "w-xiexie",
+    "w-bofu",
+    "w-xiaci",
+    "w-wo",
+    "w-qing"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u12-1",
+   "title": "Ordering dinner",
+   "setting": "A dumpling restaurant in Taipei with {partner}.",
+   "lines": [
+    {
+     "speaker": "Staff",
+     "sentence": "s-u12-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u12-024"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u12-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u12-026"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u12-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u12-028"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u12-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u12-019"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the staff member recommend?",
+     "options": [
+      "The beef noodle soup",
+      "The soup dumplings",
+      "The fish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the learner order with the dumplings?",
+     "options": [
+      "A bowl of soup",
+      "A portion of greens",
+      "A bowl of rice"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u12-2",
+   "title": "Who pays?",
+   "setting": "The meal is over and her father reaches for the bill.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u12-020"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u12-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u12-031"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u12-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u12-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who pays for the meal in the end?",
+     "options": [
+      "The learner",
+      "Her father",
+      "They split it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the learner promise?",
+     "options": [
+      "To pay next time",
+      "To cook next time",
+      "To come back tomorrow"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u12-1",
+   "title": "Counting people politely",
+   "pattern": "number + 位",
+   "explanation": "位 is the respectful counting word for people. Staff use it for customers, and you use it back: 兩位, 四位. For your own family in ordinary talk, 個 is still right.",
+   "examples": [
+    "s-u12-001",
+    "s-u12-002"
+   ]
+  },
+  {
+   "id": "g-u12-2",
+   "title": "Ordering with 份",
+   "pattern": "number + 份 + dish",
+   "explanation": "份 counts a portion or order of food. Use it for dumplings, greens and anything that does not come by the bowl or cup.",
+   "examples": [
+    "s-u12-009",
+    "s-u12-010"
+   ]
+  },
+  {
+   "id": "g-u12-3",
+   "title": "Treating with 請",
+   "pattern": "A 請 B",
+   "explanation": "請 also means to treat someone to a meal. 我請你 is 'it's on me', and 我請 on its own works when it is clear who the guests are.",
+   "examples": [
+    "s-u12-021",
+    "s-u12-022"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Fighting for the bill",
+   "body": "Hosts insist on paying, and guests are expected to protest once or twice. With her parents, offer sincerely, give way gracefully and promise to treat them next time. Quietly paying on the way back from the restroom is the advanced move."
+  },
+  {
+   "title": "Beef and pork",
+   "body": "Some Taiwanese people, especially from farming families, do not eat beef. Others are vegetarian for religious reasons and say 我吃素. Asking 你吃牛肉嗎 before ordering is thoughtful."
+  },
+  {
+   "title": "Getting attention",
+   "body": "There is no need to wait to be noticed. Raise a hand and call 不好意思. Many small restaurants have a paper order form and a pencil on the table, which is good reading practice."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u12-1",
+   "title": "Fourth tone plus neutral",
+   "body": "In 筷子 the first syllable falls sharply and the second is short and low. The same shape appears in 袋子 and 爸爸.",
+   "examples": [
+    "w-kuaizi",
+    "w-daizi",
+    "w-baba"
+   ]
+  },
+  {
+   "id": "p-u12-2",
+   "title": "j, zh and the ü in 魚",
+   "body": "雞 is jī, with a flat tongue. 豬 is zhū, with the tongue pulled back. 魚 is yú, which is the ü sound on its own.",
+   "examples": [
+    "w-jirou",
+    "w-zhurou",
+    "w-yu"
+   ]
+  }
+ ],
+ "mission": "Next time you eat out with {partner}, do all the ordering yourself in Chinese."
+}

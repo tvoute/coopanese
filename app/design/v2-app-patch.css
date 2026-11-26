@@ -1,0 +1,63 @@
+/* Coopanese v2 look: overrides written against app-src/app/css/app.css as it stood at 19:45 on 26 Nov 2026.
+   Load after app.css with the v2 design/tokens.css, or fold each rule into app.css and delete this file.
+   Aim: clean and advanced, the way a senior Apple designer would build it. System type, flat white
+   cards with a whisper of shadow, one cobalt accent, seal red only on the microphone and the seal. */
+
+/* 1. Type: everything is the system font now. Drop fonts.css, the Newsreader files and the Noto Serif subset step in sync.mjs. */
+h1 { font: var(--type-large-title); letter-spacing: -0.02em; }
+h2 { font: var(--type-title); letter-spacing: -0.01em; }
+.head h1 { font: var(--type-headline); }                       /* in-session nav title is 17 semibold, centred */
+.hz-title, .pattern { font-family: var(--font-hanzi); font-weight: 600; }
+.pattern { color: var(--text-primary); }
+.numeral { letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+
+/* 2. Labels: sentence case, no tracking. No uppercase anywhere in the app. */
+.label, .pill, .hero-kicker { font: 600 13px/18px var(--font-body); letter-spacing: 0; text-transform: none; }
+
+/* 3. Cards: no border, barely-there shadow, 20px padding. */
+.card, .step, .unit-row, .tile-card, .stat, .list, .result, .flash { border: 0; box-shadow: var(--shadow-card); }
+.card, .result { padding: var(--card-padding); }
+.flash { border-radius: var(--radius-sheet); }
+
+/* 4. Hero: soft light from the top right, sans ghost hanzi at 8%. One hero per screen. */
+.hero { background: var(--hero-gradient); box-shadow: var(--shadow-hero); border-radius: var(--radius-hero); }
+.hero .ghost { font: 600 210px/1 var(--font-hanzi); opacity: 0.08; }
+.btn-hero { color: var(--accent); }
+
+/* 5. Colour discipline. Seal red (--secondary) is for the microphone and the seal only.
+      Wrong answers use --error on --error-soft; "behind pace" uses amber; the mission card is a plain card. */
+.mission { background: var(--surface); color: var(--text-primary); box-shadow: var(--shadow-card); }
+.mission .label { color: var(--text-secondary); opacity: 1; }
+.pill-behind { background: var(--warning-soft); color: var(--text-on-warning-soft); }
+.choice.is-wrong { background: var(--error-soft); border-color: var(--error); color: var(--error); }
+.tray.no { background: var(--error-soft); border-color: var(--error); }
+/* Score: a plain cobalt numeral beside the verdict, not a filled green square. */
+.score-row .numeral, .score-row .score { background: none; color: var(--accent); padding: 0; }
+
+/* 6. Buttons: 54px capsules. The second button in a pair is tinted, never outlined. */
+.btn { min-height: var(--button-height); }
+.btn-ghost { min-height: 44px; }
+.btn-outline { border: 0; background: var(--accent-soft); color: var(--text-on-accent-soft); }
+.btn-square { width: var(--button-height); }
+
+/* 7. Tab bar: a floating glass capsule, the selected tab on a tinted pill. */
+.app.has-tabs { padding-bottom: calc(var(--tab-bar-height) + 44px + env(safe-area-inset-bottom)); }
+.tabbar {
+  left: var(--tab-bar-inset-x); right: var(--tab-bar-inset-x); transform: none;
+  width: auto; max-width: calc(var(--content-max) - 2 * var(--tab-bar-inset-x)); margin: 0 auto;
+  bottom: max(14px, calc(env(safe-area-inset-bottom) - 8px));
+  height: var(--tab-bar-height); padding: 5px; gap: 2px;
+  border: 1px solid var(--glass-border); border-radius: var(--radius-pill);
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(24px) saturate(180%); backdrop-filter: blur(24px) saturate(180%);
+  box-shadow: var(--shadow-raised);
+}
+.tabbar button { border-radius: var(--radius-pill); font: var(--type-tab); gap: 1px; }
+.tabbar .is-on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+/* 8. Pinyin: tone colours on a focus word (flashcard hero, tone coach, a family term).
+      Under a whole sentence pinyin is one grey, so a line of text never turns into confetti. */
+.sentence .py, .example .py { color: var(--text-secondary); }
+
+/* 9. Microphone: 80px, seal red, soft halo. */
+.mic { width: var(--mic-size); height: var(--mic-size); border-radius: 50%; background: var(--secondary); color: var(--text-on-secondary); box-shadow: var(--shadow-mic); }

@@ -1,0 +1,996 @@
+{
+ "id": "u23-shopping-clothes",
+ "level": "level1",
+ "order": 23,
+ "title": "Shopping for clothes",
+ "goal": "I can ask for a size or colour, try things on, say whether they fit and ask about a discount.",
+ "situation": "shopping",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-yifu",
+   "hant": "衣服",
+   "pinyin": "yī fú",
+   "en": "clothes",
+   "pos": "noun",
+   "en_alt": [
+    "clothing",
+    "top"
+   ],
+   "note": "Taiwan says yī fú with a rising second syllable.",
+   "example": "s-u23-001"
+  },
+  {
+   "id": "w-kuzi",
+   "hant": "褲子",
+   "pinyin": "kù zi",
+   "en": "trousers",
+   "pos": "noun",
+   "en_alt": [
+    "pants"
+   ],
+   "hans": "裤子",
+   "example": "s-u23-014"
+  },
+  {
+   "id": "w-xiezi",
+   "hant": "鞋子",
+   "pinyin": "xié zi",
+   "en": "shoes",
+   "pos": "noun",
+   "en_alt": [
+    "shoe"
+   ],
+   "example": "s-u23-011"
+  },
+  {
+   "id": "w-jian4",
+   "hant": "件",
+   "pinyin": "jiàn",
+   "en": "(measure word for tops and items)",
+   "pos": "measure",
+   "en_alt": [
+    "piece",
+    "item"
+   ],
+   "example": "s-u23-001"
+  },
+  {
+   "id": "w-jian1",
+   "hant": "間",
+   "pinyin": "jiān",
+   "en": "(measure word for rooms, shops and buildings)",
+   "pos": "measure",
+   "en_alt": [
+    "room"
+   ],
+   "hans": "间",
+   "example": "s-u23-033"
+  },
+  {
+   "id": "w-shuang",
+   "hant": "雙",
+   "pinyin": "shuāng",
+   "en": "pair (measure word)",
+   "pos": "measure",
+   "en_alt": [
+    "pair"
+   ],
+   "hans": "双",
+   "example": "s-u23-011"
+  },
+  {
+   "id": "w-yanse",
+   "hant": "顏色",
+   "pinyin": "yán sè",
+   "en": "colour",
+   "pos": "noun",
+   "en_alt": [
+    "color"
+   ],
+   "hans": "颜色",
+   "example": "s-u23-006"
+  },
+  {
+   "id": "w-hongse",
+   "hant": "紅色",
+   "pinyin": "hóng sè",
+   "en": "red",
+   "pos": "noun",
+   "hans": "红色",
+   "example": "s-u23-010"
+  },
+  {
+   "id": "w-baise",
+   "hant": "白色",
+   "pinyin": "bái sè",
+   "en": "white",
+   "pos": "noun",
+   "example": "s-u23-009"
+  },
+  {
+   "id": "w-heise",
+   "hant": "黑色",
+   "pinyin": "hēi sè",
+   "en": "black",
+   "pos": "noun",
+   "example": "s-u23-009"
+  },
+  {
+   "id": "w-lanse",
+   "hant": "藍色",
+   "pinyin": "lán sè",
+   "en": "blue",
+   "pos": "noun",
+   "hans": "蓝色",
+   "example": "s-u23-008"
+  },
+  {
+   "id": "w-shichuan",
+   "hant": "試穿",
+   "pinyin": "shì chuān",
+   "en": "to try on",
+   "pos": "verb",
+   "hans": "试穿",
+   "example": "s-u23-003"
+  },
+  {
+   "id": "w-chicun",
+   "hant": "尺寸",
+   "pinyin": "chǐ cùn",
+   "en": "size",
+   "pos": "noun",
+   "example": "s-u23-013"
+  },
+  {
+   "id": "w-shihe",
+   "hant": "適合",
+   "pinyin": "shì hé",
+   "en": "to suit, to fit",
+   "pos": "verb",
+   "en_alt": [
+    "to suit",
+    "to fit",
+    "suitable"
+   ],
+   "hans": "适合",
+   "example": "s-u23-010"
+  },
+  {
+   "id": "w-haokan",
+   "hant": "好看",
+   "pinyin": "hǎo kàn",
+   "en": "good-looking, nice to look at",
+   "pos": "adj",
+   "en_alt": [
+    "looks good",
+    "nice",
+    "pretty",
+    "good (film or book)"
+   ],
+   "example": "s-u23-002"
+  },
+  {
+   "id": "w-dazhe",
+   "hant": "打折",
+   "pinyin": "dǎ zhé",
+   "en": "to give a discount",
+   "pos": "verb",
+   "en_alt": [
+    "to be on sale",
+    "discount",
+    "to be discounted"
+   ],
+   "note": "Discounts are stated as the part you pay: 八折 means you pay 80 percent, so 20 percent off.",
+   "example": "s-u23-014"
+  },
+  {
+   "id": "w-baihuogongsi",
+   "hant": "百貨公司",
+   "pinyin": "bǎi huò gōng sī",
+   "en": "department store",
+   "pos": "noun",
+   "hans": "百货公司",
+   "example": "s-u23-017"
+  },
+  {
+   "id": "w-biede",
+   "hant": "別的",
+   "pinyin": "bié de",
+   "en": "other, another",
+   "pos": "pronoun",
+   "en_alt": [
+    "other",
+    "others",
+    "something else"
+   ],
+   "hans": "别的",
+   "example": "s-u23-006"
+  },
+  {
+   "id": "w-xin",
+   "hant": "新",
+   "pinyin": "xīn",
+   "en": "new",
+   "pos": "adj",
+   "example": "s-u23-018"
+  },
+  {
+   "id": "w-mai4",
+   "hant": "賣",
+   "pinyin": "mài",
+   "en": "to sell",
+   "pos": "verb",
+   "note": "賣 mài is 'to sell' and 買 mǎi is 'to buy'. Only the tone is different.",
+   "hans": "卖",
+   "example": "s-u23-016"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u23-001",
+   "hant": "我想買一件衣服。",
+   "pinyin": "wǒ xiǎng mǎi yī jiàn yī fú .",
+   "en": "I'd like to buy a top.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-mai",
+    "w-yi",
+    "w-jian4",
+    "w-yifu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want to buy a piece of clothing."
+   ]
+  },
+  {
+   "id": "s-u23-002",
+   "hant": "這件衣服很好看。",
+   "pinyin": "zhè jiàn yī fú hěn hǎo kàn .",
+   "en": "This top looks really nice.",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-yifu",
+    "w-hen",
+    "w-haokan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This piece of clothing is very nice."
+   ]
+  },
+  {
+   "id": "s-u23-003",
+   "hant": "可以試穿嗎？",
+   "pinyin": "kě yǐ shì chuān ma ?",
+   "en": "Can I try it on?",
+   "words": [
+    "w-keyi",
+    "w-shichuan",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "May I try this on?"
+   ]
+  },
+  {
+   "id": "s-u23-004",
+   "hant": "這件太大了。",
+   "pinyin": "zhè jiàn tài dà le .",
+   "en": "This one is too big.",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-tai",
+    "w-da",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is too big."
+   ]
+  },
+  {
+   "id": "s-u23-005",
+   "hant": "有小一點的嗎？",
+   "pinyin": "yǒu xiǎo yī diǎn de ma ?",
+   "en": "Do you have a smaller one?",
+   "words": [
+    "w-you",
+    "w-xiao",
+    "w-yidian",
+    "w-de",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is there a slightly smaller one?"
+   ]
+  },
+  {
+   "id": "s-u23-006",
+   "hant": "有沒有別的顏色？",
+   "pinyin": "yǒu méi yǒu bié de yán sè ?",
+   "en": "Do you have any other colours?",
+   "words": [
+    "w-you",
+    "w-meiyou",
+    "w-biede",
+    "w-yanse"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are there other colors?"
+   ]
+  },
+  {
+   "id": "s-u23-007",
+   "hant": "你喜歡什麼顏色？",
+   "pinyin": "nǐ xǐ huān shén me yán sè ?",
+   "en": "What colour do you like?",
+   "words": [
+    "w-ni",
+    "w-xihuan",
+    "w-shenme",
+    "w-yanse"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Which color do you like?"
+   ]
+  },
+  {
+   "id": "s-u23-008",
+   "hant": "我喜歡藍色的。",
+   "pinyin": "wǒ xǐ huān lán sè de .",
+   "en": "I like the blue one.",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-lanse",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I like blue ones."
+   ]
+  },
+  {
+   "id": "s-u23-009",
+   "hant": "我要黑色的，不要白色的。",
+   "pinyin": "wǒ yào hēi sè de , bù yào bái sè de .",
+   "en": "I want the black one, not the white one.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-heise",
+    "w-de",
+    "w-bu",
+    "w-baise"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'd like the black one. I don't want the white one."
+   ]
+  },
+  {
+   "id": "s-u23-010",
+   "hant": "紅色很適合你。",
+   "pinyin": "hóng sè hěn shì hé nǐ .",
+   "en": "Red really suits you.",
+   "words": [
+    "w-hongse",
+    "w-hen",
+    "w-shihe",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Red looks great on you."
+   ]
+  },
+  {
+   "id": "s-u23-011",
+   "hant": "這雙鞋子多少錢？",
+   "pinyin": "zhè shuāng xié zi duō shǎo qián ?",
+   "en": "How much are these shoes?",
+   "words": [
+    "w-zhe",
+    "w-shuang",
+    "w-xiezi",
+    "w-duoshao",
+    "w-qian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How much is this pair of shoes?"
+   ]
+  },
+  {
+   "id": "s-u23-012",
+   "hant": "這雙鞋子很舒服。",
+   "pinyin": "zhè shuāng xié zi hěn shū fú .",
+   "en": "These shoes are very comfortable.",
+   "words": [
+    "w-zhe",
+    "w-shuang",
+    "w-xiezi",
+    "w-hen",
+    "w-shufu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This pair of shoes is comfortable."
+   ]
+  },
+  {
+   "id": "s-u23-013",
+   "hant": "你穿什麼尺寸？",
+   "pinyin": "nǐ chuān shén me chǐ cùn ?",
+   "en": "What size do you wear?",
+   "words": [
+    "w-ni",
+    "w-chuan",
+    "w-shenme",
+    "w-chicun"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What size are you?"
+   ]
+  },
+  {
+   "id": "s-u23-014",
+   "hant": "這件褲子現在有打折嗎？",
+   "pinyin": "zhè jiàn kù zi xiàn zài yǒu dǎ zhé ma ?",
+   "en": "Are these trousers on sale at the moment?",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-kuzi",
+    "w-xianzai",
+    "w-you",
+    "w-dazhe",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Is there a discount on these pants right now?"
+   ]
+  },
+  {
+   "id": "s-u23-015",
+   "hant": "可以便宜一點嗎？",
+   "pinyin": "kě yǐ pián yí yī diǎn ma ?",
+   "en": "Could it be a little cheaper?",
+   "words": [
+    "w-keyi",
+    "w-pianyi",
+    "w-yidian",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can you make it a bit cheaper?",
+    "Can you give me a better price?"
+   ]
+  },
+  {
+   "id": "s-u23-016",
+   "hant": "這裡有賣雨傘嗎？",
+   "pinyin": "zhè lǐ yǒu mài yǔ sǎn ma ?",
+   "en": "Do you sell umbrellas here?",
+   "words": [
+    "w-zheli",
+    "w-you",
+    "w-mai4",
+    "w-yusan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are umbrellas sold here?"
+   ]
+  },
+  {
+   "id": "s-u23-017",
+   "hant": "我們去百貨公司逛街吧。",
+   "pinyin": "wǒ men qù bǎi huò gōng sī guàng jiē ba .",
+   "en": "Let's go and look around the department store.",
+   "words": [
+    "w-women",
+    "w-qu",
+    "w-baihuogongsi",
+    "w-guangjie",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's go shopping at the department store."
+   ]
+  },
+  {
+   "id": "s-u23-018",
+   "hant": "這是我新買的外套。",
+   "pinyin": "zhè shì wǒ xīn mǎi de wài tào .",
+   "en": "This is the coat I've just bought.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-xin",
+    "w-mai",
+    "w-de",
+    "w-waitao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This is my newly bought jacket.",
+    "This is my new coat."
+   ]
+  },
+  {
+   "id": "s-u23-019",
+   "hant": "我再看看。",
+   "pinyin": "wǒ zài kàn kàn .",
+   "en": "I'll keep looking.",
+   "words": [
+    "w-wo",
+    "w-zai",
+    "w-kan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll look around a bit more.",
+    "Let me think about it."
+   ]
+  },
+  {
+   "id": "s-u23-020",
+   "hant": "我要這件。",
+   "pinyin": "wǒ yào zhè jiàn .",
+   "en": "I'll take this one.",
+   "words": [
+    "w-wo",
+    "w-yao",
+    "w-zhe",
+    "w-jian4"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want this one."
+   ]
+  },
+  {
+   "id": "s-u23-021",
+   "hant": "你穿這件很帥。",
+   "pinyin": "nǐ chuān zhè jiàn hěn shuài .",
+   "en": "You look handsome in this.",
+   "words": [
+    "w-ni",
+    "w-chuan",
+    "w-zhe",
+    "w-jian4",
+    "w-hen",
+    "w-shuai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "You look great wearing this one."
+   ]
+  },
+  {
+   "id": "s-u23-022",
+   "hant": "這件外套很適合你。",
+   "pinyin": "zhè jiàn wài tào hěn shì hé nǐ .",
+   "en": "This coat really suits you.",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-waitao",
+    "w-hen",
+    "w-shihe",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-023",
+   "hant": "可是有一點大。有小一點的嗎？",
+   "pinyin": "kě shì yǒu yī diǎn dà . yǒu xiǎo yī diǎn de ma ?",
+   "en": "But it's a bit big. Do you have a smaller one?",
+   "words": [
+    "w-keshi",
+    "w-you",
+    "w-yidian",
+    "w-da",
+    "w-xiao",
+    "w-de",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "It's a little big though. Is there a smaller one?"
+   ]
+  },
+  {
+   "id": "s-u23-024",
+   "hant": "有。你要黑色的還是藍色的？",
+   "pinyin": "yǒu . nǐ yào hēi sè de hái shì lán sè de ?",
+   "en": "Yes. Would you like the black one or the blue one?",
+   "words": [
+    "w-you",
+    "w-ni",
+    "w-yao",
+    "w-heise",
+    "w-de",
+    "w-haishi",
+    "w-lanse"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-025",
+   "hant": "藍色的。可以試穿嗎？",
+   "pinyin": "lán sè de . kě yǐ shì chuān ma ?",
+   "en": "The blue one. Can I try it on?",
+   "words": [
+    "w-lanse",
+    "w-de",
+    "w-keyi",
+    "w-shichuan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-026",
+   "hant": "可以。今天有打折，一件九百塊。",
+   "pinyin": "kě yǐ . jīn tiān yǒu dǎ zhé , yī jiàn jiǔ bǎi kuài .",
+   "en": "Sure. There's a discount today. One is nine hundred dollars.",
+   "words": [
+    "w-keyi",
+    "w-jintian",
+    "w-you",
+    "w-dazhe",
+    "w-yi",
+    "w-jian4",
+    "w-jiu",
+    "w-bai",
+    "w-kuai4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-027",
+   "hant": "好，我要這件。",
+   "pinyin": "hǎo , wǒ yào zhè jiàn .",
+   "en": "OK, I'll take this one.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-yao",
+    "w-zhe",
+    "w-jian4"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-028",
+   "hant": "你覺得這件怎麼樣？",
+   "pinyin": "nǐ jué de zhè jiàn zěn me yàng ?",
+   "en": "What do you think of this one?",
+   "words": [
+    "w-ni",
+    "w-juede",
+    "w-zhe",
+    "w-jian4",
+    "w-zenmeyang"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-029",
+   "hant": "很好看！紅色很適合你。",
+   "pinyin": "hěn hǎo kàn ! hóng sè hěn shì hé nǐ .",
+   "en": "It looks great! Red really suits you.",
+   "words": [
+    "w-hen",
+    "w-haokan",
+    "w-hongse",
+    "w-shihe",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-030",
+   "hant": "真的嗎？可是太貴了。",
+   "pinyin": "zhēn de ma ? kě shì tài guì le .",
+   "en": "Really? But it's too expensive.",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-keshi",
+    "w-tai",
+    "w-gui",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-031",
+   "hant": "沒關係，我買給你。",
+   "pinyin": "méi guān xi , wǒ mǎi gěi nǐ .",
+   "en": "Never mind, I'll buy it for you.",
+   "words": [
+    "w-meiguanxi",
+    "w-wo",
+    "w-mai",
+    "w-gei",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It doesn't matter. I'll get it for you."
+   ]
+  },
+  {
+   "id": "s-u23-032",
+   "hant": "謝謝！你也買一雙新鞋子吧。",
+   "pinyin": "xiè xie ! nǐ yě mǎi yī shuāng xīn xié zi ba .",
+   "en": "Thank you! You should buy a new pair of shoes too.",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-ye",
+    "w-mai",
+    "w-yi",
+    "w-shuang",
+    "w-xin",
+    "w-xiezi",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u23-033",
+   "hant": "這間店的衣服很好看。",
+   "pinyin": "zhè jiān diàn de yī fú hěn hǎo kàn .",
+   "en": "The clothes in this shop are really nice.",
+   "words": [
+    "w-zhe",
+    "w-jian1",
+    "w-dian4",
+    "w-de",
+    "w-yifu",
+    "w-hen",
+    "w-haokan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This shop has nice clothes."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u23-1",
+   "title": "Too big",
+   "setting": "You are trying on a jacket in a shop near the night market.",
+   "lines": [
+    {
+     "speaker": "Clerk",
+     "sentence": "s-u23-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u23-023"
+    },
+    {
+     "speaker": "Clerk",
+     "sentence": "s-u23-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u23-025"
+    },
+    {
+     "speaker": "Clerk",
+     "sentence": "s-u23-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u23-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is wrong with the first coat?",
+     "options": [
+      "It is too expensive",
+      "It is a bit big",
+      "It is the wrong colour"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which colour does the learner choose?",
+     "options": [
+      "Blue",
+      "Black",
+      "Red"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u23-2",
+   "title": "Shopping with her",
+   "setting": "{partner} wants your honest opinion in the department store.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u23-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u23-029"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u23-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u23-031"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u23-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u23-019"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does {partner} hesitate?",
+     "options": [
+      "It does not fit",
+      "It is too expensive",
+      "She dislikes red"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does she suggest he buys?",
+     "options": [
+      "A coat",
+      "Trousers",
+      "New shoes"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u23-1",
+   "title": "Measure words for clothes",
+   "pattern": "這 / 一 + 件 or 雙 + noun",
+   "explanation": "Tops, coats and items of clothing in general take 件. Things that come in pairs, such as shoes and chopsticks, take 雙. In shops 褲子 usually takes 件 in Taiwan, though 條 is also correct.",
+   "examples": [
+    "s-u23-001",
+    "s-u23-002",
+    "s-u23-004",
+    "s-u23-011"
+   ]
+  },
+  {
+   "id": "g-u23-2",
+   "title": "A little more with 一點",
+   "pattern": "adjective + 一點",
+   "explanation": "一點 after an adjective means 'a bit more': 小一點 is 'a bit smaller' and 便宜一點 is 'a bit cheaper'. Compare 有一點大, 'a bit too big', where 有一點 comes before the adjective and is a complaint.",
+   "examples": [
+    "s-u23-005",
+    "s-u23-015"
+   ]
+  },
+  {
+   "id": "g-u23-3",
+   "title": "The … one with 的",
+   "pattern": "adjective or colour + 的",
+   "explanation": "的 without a noun after it means 'the … one': 藍色的 is 'the blue one', 大的 is 'the big one' and 新的 is 'the new one'.",
+   "examples": [
+    "s-u23-008",
+    "s-u23-009"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "How discounts work",
+   "body": "A sign saying 八折 means you pay eighty percent, and 五折 is half price. Department stores hold big anniversary sales in autumn, called 週年慶, and the queues are famous."
+  },
+  {
+   "title": "Bargaining",
+   "body": "Prices are fixed in department stores and chain shops. At night markets and small independent stalls a friendly 可以便宜一點嗎 is acceptable, especially if you buy two."
+  },
+  {
+   "title": "Honest opinions",
+   "body": "Friends and relatives comment freely on what suits you, your weight and your haircut. It is meant warmly. 很適合你 is the safe compliment to give back."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u23-1",
+   "title": "買 and 賣",
+   "body": "買 mǎi dips low and 賣 mài falls sharply. Mixing them up turns 'I want to buy' into 'I want to sell'.",
+   "examples": [
+    "w-mai",
+    "w-mai4"
+   ]
+  },
+  {
+   "id": "p-u23-2",
+   "title": "The sè in colours",
+   "body": "色 is sè: the vowel is a flat 'uh', not 'ay'. Each colour word keeps its own tone on the first syllable and then falls on 色.",
+   "examples": [
+    "w-hongse",
+    "w-baise",
+    "w-heise",
+    "w-lanse",
+    "w-yanse"
+   ]
+  }
+ ],
+ "mission": "Next time you shop with {partner}, give your opinion on three things in Chinese using 好看, 適合 or 太…了.",
+ "family_focus": [
+  "partner",
+  "mother",
+  "older_sister",
+  "younger_sister"
+ ]
+}

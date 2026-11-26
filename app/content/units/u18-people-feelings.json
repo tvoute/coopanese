@@ -1,0 +1,967 @@
+{
+ "id": "u18-people-feelings",
+ "level": "novice2",
+ "order": 18,
+ "title": "People and feelings",
+ "goal": "I can describe what people are like, give and receive compliments, and say how I feel.",
+ "situation": "family",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-gao",
+   "hant": "高",
+   "pinyin": "gāo",
+   "en": "tall",
+   "pos": "adj",
+   "en_alt": [
+    "high"
+   ],
+   "example": "s-u18-010"
+  },
+  {
+   "id": "w-ai3",
+   "hant": "矮",
+   "pinyin": "ǎi",
+   "en": "short (in height)",
+   "pos": "adj",
+   "en_alt": [
+    "short"
+   ],
+   "example": "s-u18-020"
+  },
+  {
+   "id": "w-piaoliang",
+   "hant": "漂亮",
+   "pinyin": "piào liàng",
+   "en": "pretty",
+   "pos": "adj",
+   "en_alt": [
+    "beautiful",
+    "good-looking"
+   ],
+   "note": "Taiwan keeps the full fourth tone on 亮.",
+   "example": "s-u18-001"
+  },
+  {
+   "id": "w-shuai",
+   "hant": "帥",
+   "pinyin": "shuài",
+   "en": "handsome",
+   "pos": "adj",
+   "en_alt": [
+    "good-looking",
+    "cool"
+   ],
+   "hans": "帅",
+   "example": "s-u18-010"
+  },
+  {
+   "id": "w-keai",
+   "hant": "可愛",
+   "pinyin": "kě ài",
+   "en": "cute",
+   "pos": "adj",
+   "en_alt": [
+    "adorable",
+    "lovely"
+   ],
+   "hans": "可爱",
+   "example": "s-u18-004"
+  },
+  {
+   "id": "w-congming",
+   "hant": "聰明",
+   "pinyin": "cōng míng",
+   "en": "clever",
+   "pos": "adj",
+   "en_alt": [
+    "smart",
+    "intelligent"
+   ],
+   "hans": "聪明",
+   "example": "s-u18-015"
+  },
+  {
+   "id": "w-nianqing",
+   "hant": "年輕",
+   "pinyin": "nián qīng",
+   "en": "young",
+   "pos": "adj",
+   "hans": "年轻",
+   "example": "s-u18-012"
+  },
+  {
+   "id": "w-lao",
+   "hant": "老",
+   "pinyin": "lǎo",
+   "en": "old (of people)",
+   "pos": "adj",
+   "en_alt": [
+    "old",
+    "elderly"
+   ],
+   "example": "s-u18-021"
+  },
+  {
+   "id": "w-qinqie",
+   "hant": "親切",
+   "pinyin": "qīn qiè",
+   "en": "warm, kind",
+   "pos": "adj",
+   "en_alt": [
+    "friendly",
+    "kind",
+    "warm"
+   ],
+   "hans": "亲切",
+   "example": "s-u18-005"
+  },
+  {
+   "id": "w-youqu",
+   "hant": "有趣",
+   "pinyin": "yǒu qù",
+   "en": "interesting, fun",
+   "pos": "adj",
+   "en_alt": [
+    "interesting",
+    "fun",
+    "amusing"
+   ],
+   "example": "s-u18-011"
+  },
+  {
+   "id": "w-kaixin",
+   "hant": "開心",
+   "pinyin": "kāi xīn",
+   "en": "happy",
+   "pos": "adj",
+   "en_alt": [
+    "glad",
+    "cheerful"
+   ],
+   "hans": "开心",
+   "example": "s-u18-009"
+  },
+  {
+   "id": "w-jinzhang",
+   "hant": "緊張",
+   "pinyin": "jǐn zhāng",
+   "en": "nervous",
+   "pos": "adj",
+   "en_alt": [
+    "tense",
+    "anxious"
+   ],
+   "hans": "紧张",
+   "example": "s-u18-006"
+  },
+  {
+   "id": "w-haixiu",
+   "hant": "害羞",
+   "pinyin": "hài xiū",
+   "en": "shy",
+   "pos": "adj",
+   "example": "s-u18-016"
+  },
+  {
+   "id": "w-danxin",
+   "hant": "擔心",
+   "pinyin": "dān xīn",
+   "en": "to worry",
+   "pos": "verb",
+   "en_alt": [
+    "worried"
+   ],
+   "hans": "担心",
+   "example": "s-u18-008"
+  },
+  {
+   "id": "w-xiang4",
+   "hant": "像",
+   "pinyin": "xiàng",
+   "en": "to resemble, to be like",
+   "pos": "verb",
+   "en_alt": [
+    "to look like",
+    "like"
+   ],
+   "example": "s-u18-002"
+  },
+  {
+   "id": "w-zhangde",
+   "hant": "長得",
+   "pinyin": "zhǎng de",
+   "en": "to look (in appearance)",
+   "pos": "verb",
+   "en_alt": [
+    "to look"
+   ],
+   "note": "Introduces a comment on someone's looks: 長得很高, 長得像媽媽.",
+   "hans": "长得",
+   "example": "s-u18-002"
+  },
+  {
+   "id": "w-xiaohai",
+   "hant": "小孩",
+   "pinyin": "xiǎo hái",
+   "en": "child",
+   "pos": "noun",
+   "en_alt": [
+    "kid",
+    "children"
+   ],
+   "example": "s-u18-004"
+  },
+  {
+   "id": "w-nanpengyou",
+   "hant": "男朋友",
+   "pinyin": "nán péng yǒu",
+   "en": "boyfriend",
+   "pos": "noun",
+   "example": "s-u18-018"
+  },
+  {
+   "id": "w-xiansheng",
+   "hant": "先生",
+   "pinyin": "xiān shēng",
+   "en": "husband, Mr.",
+   "pos": "noun",
+   "en_alt": [
+    "husband",
+    "Mr.",
+    "sir"
+   ],
+   "note": "Taiwan keeps the full first tone on 生. After a surname it means Mr.",
+   "example": "s-u18-013"
+  },
+  {
+   "id": "w-taitai",
+   "hant": "太太",
+   "pinyin": "tài tai",
+   "en": "wife, Mrs.",
+   "pos": "noun",
+   "en_alt": [
+    "wife",
+    "Mrs."
+   ],
+   "example": "s-u18-014"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u18-001",
+   "hant": "你姊姊很漂亮。",
+   "pinyin": "nǐ jiě jie hěn piào liàng .",
+   "en": "Your older sister is very pretty.",
+   "words": [
+    "w-ni",
+    "w-jiejie",
+    "w-hen",
+    "w-piaoliang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Your big sister is beautiful."
+   ]
+  },
+  {
+   "id": "s-u18-002",
+   "hant": "她長得很像媽媽。",
+   "pinyin": "tā zhǎng de hěn xiàng mā ma .",
+   "en": "She looks a lot like her mum.",
+   "words": [
+    "w-ta-she",
+    "w-zhangde",
+    "w-hen",
+    "w-xiang4",
+    "w-mama"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She looks very much like her mother."
+   ]
+  },
+  {
+   "id": "s-u18-003",
+   "hant": "你長得像爸爸還是像媽媽？",
+   "pinyin": "nǐ zhǎng de xiàng bà ba hái shì xiàng mā ma ?",
+   "en": "Do you look like your dad or your mum?",
+   "words": [
+    "w-ni",
+    "w-zhangde",
+    "w-xiang4",
+    "w-baba",
+    "w-haishi",
+    "w-mama"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Do you take after your father or your mother?"
+   ]
+  },
+  {
+   "id": "s-u18-004",
+   "hant": "你們的小孩好可愛！",
+   "pinyin": "nǐ men de xiǎo hái hǎo kě ài !",
+   "en": "Your child is so cute!",
+   "words": [
+    "w-nimen",
+    "w-de",
+    "w-xiaohai",
+    "w-hao",
+    "w-keai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Your kids are so cute!",
+    "Your children are adorable!"
+   ]
+  },
+  {
+   "id": "s-u18-005",
+   "hant": "伯父很親切。",
+   "pinyin": "bó fù hěn qīn qiè .",
+   "en": "Uncle is very kind.",
+   "words": [
+    "w-bofu",
+    "w-hen",
+    "w-qinqie"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Uncle is very warm.",
+    "Uncle is very friendly."
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "s-u18-006",
+   "hant": "我有一點緊張。",
+   "pinyin": "wǒ yǒu yī diǎn jǐn zhāng .",
+   "en": "I'm a little nervous.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-jinzhang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm a bit nervous.",
+    "I feel a little nervous."
+   ]
+  },
+  {
+   "id": "s-u18-007",
+   "hant": "不要緊張。",
+   "pinyin": "bù yào jǐn zhāng .",
+   "en": "Don't be nervous.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-jinzhang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Don't get nervous.",
+    "Relax."
+   ]
+  },
+  {
+   "id": "s-u18-008",
+   "hant": "不用擔心。",
+   "pinyin": "bù yòng dān xīn .",
+   "en": "No need to worry.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-danxin"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Don't worry.",
+    "You don't need to worry."
+   ]
+  },
+  {
+   "id": "s-u18-009",
+   "hant": "我今天很開心。",
+   "pinyin": "wǒ jīn tiān hěn kāi xīn .",
+   "en": "I'm very happy today.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-hen",
+    "w-kaixin"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm really happy today."
+   ]
+  },
+  {
+   "id": "s-u18-010",
+   "hant": "他很高，也很帥。",
+   "pinyin": "tā hěn gāo , yě hěn shuài .",
+   "en": "He is tall and handsome too.",
+   "words": [
+    "w-ta",
+    "w-hen",
+    "w-gao",
+    "w-ye",
+    "w-shuai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "He's very tall and also very handsome."
+   ]
+  },
+  {
+   "id": "s-u18-011",
+   "hant": "她哥哥很有趣。",
+   "pinyin": "tā gē ge hěn yǒu qù .",
+   "en": "Her older brother is very funny.",
+   "words": [
+    "w-ta-she",
+    "w-gege",
+    "w-hen",
+    "w-youqu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Her big brother is very interesting.",
+    "Her older brother is fun."
+   ]
+  },
+  {
+   "id": "s-u18-012",
+   "hant": "阿嬤，您好年輕！",
+   "pinyin": "ā mà , nín hǎo nián qīng !",
+   "en": "Grandma, you look so young!",
+   "words": [
+    "w-ama",
+    "w-nin",
+    "w-hao",
+    "w-nianqing"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Grandma, you are so young!"
+   ]
+  },
+  {
+   "id": "s-u18-013",
+   "hant": "她先生是{home_country}人。",
+   "pinyin": "tā xiān shēng shì {home_country} rén .",
+   "en": "Her husband is from {home_country}.",
+   "words": [
+    "w-ta-she",
+    "w-xiansheng",
+    "w-shi",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u18-014",
+   "hant": "我太太是台灣人。",
+   "pinyin": "wǒ tài tai shì tái wān rén .",
+   "en": "My wife is Taiwanese.",
+   "words": [
+    "w-wo",
+    "w-taitai",
+    "w-shi",
+    "w-taiwan",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My wife is from Taiwan."
+   ]
+  },
+  {
+   "id": "s-u18-015",
+   "hant": "你很聰明！",
+   "pinyin": "nǐ hěn cōng míng !",
+   "en": "You're very clever!",
+   "words": [
+    "w-ni",
+    "w-hen",
+    "w-congming"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "You are smart!",
+    "You're so smart!"
+   ]
+  },
+  {
+   "id": "s-u18-016",
+   "hant": "我比較害羞。",
+   "pinyin": "wǒ bǐ jiào hài xiū .",
+   "en": "I'm rather shy.",
+   "words": [
+    "w-wo",
+    "w-bijiao",
+    "w-haixiu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm a bit shy.",
+    "I'm quite shy."
+   ]
+  },
+  {
+   "id": "s-u18-017",
+   "hant": "他們的小孩幾歲？",
+   "pinyin": "tā men de xiǎo hái jǐ suì ?",
+   "en": "How old is their child?",
+   "words": [
+    "w-tamen",
+    "w-de",
+    "w-xiaohai",
+    "w-ji",
+    "w-sui"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How old are their kids?"
+   ]
+  },
+  {
+   "id": "s-u18-018",
+   "hant": "你男朋友很帥！",
+   "pinyin": "nǐ nán péng yǒu hěn shuài !",
+   "en": "Your boyfriend is handsome!",
+   "words": [
+    "w-ni",
+    "w-nanpengyou",
+    "w-hen",
+    "w-shuai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Your boyfriend is very good-looking!"
+   ]
+  },
+  {
+   "id": "s-u18-019",
+   "hant": "哪裡，哪裡。",
+   "pinyin": "nǎ lǐ , nǎ lǐ .",
+   "en": "Not at all.",
+   "words": [
+    "w-nali"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "You flatter me.",
+    "Oh, not really.",
+    "No, no."
+   ]
+  },
+  {
+   "id": "s-u18-020",
+   "hant": "我很高，我弟弟比較矮。",
+   "pinyin": "wǒ hěn gāo , wǒ dì di bǐ jiào ǎi .",
+   "en": "I'm tall and my younger brother is shorter.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-gao",
+    "w-didi",
+    "w-bijiao",
+    "w-ai3"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm very tall, my little brother is rather short."
+   ]
+  },
+  {
+   "id": "s-u18-021",
+   "hant": "我不老，我很年輕！",
+   "pinyin": "wǒ bù lǎo , wǒ hěn nián qīng !",
+   "en": "I'm not old, I'm young!",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-lao",
+    "w-hen",
+    "w-nianqing"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm not old. I'm very young!"
+   ]
+  },
+  {
+   "id": "s-u18-022",
+   "hant": "你好高！好帥！",
+   "pinyin": "nǐ hǎo gāo ! hǎo shuài !",
+   "en": "You're so tall! So handsome!",
+   "words": [
+    "w-ni",
+    "w-hao",
+    "w-gao",
+    "w-shuai"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u18-023",
+   "hant": "哪裡，哪裡。阿嬤，您好年輕！",
+   "pinyin": "nǎ lǐ , nǎ lǐ . ā mà , nín hǎo nián qīng !",
+   "en": "Not at all. Grandma, you look so young!",
+   "words": [
+    "w-nali",
+    "w-ama",
+    "w-nin",
+    "w-hao",
+    "w-nianqing"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u18-024",
+   "hant": "你真的很可愛。你緊張嗎？",
+   "pinyin": "nǐ zhēn de hěn kě ài . nǐ jǐn zhāng ma ?",
+   "en": "You really are sweet. Are you nervous?",
+   "words": [
+    "w-ni",
+    "w-zhende",
+    "w-hen",
+    "w-keai",
+    "w-jinzhang",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "You're really cute. Are you nervous?"
+   ]
+  },
+  {
+   "id": "s-u18-025",
+   "hant": "不用擔心，我們都很喜歡你。",
+   "pinyin": "bù yòng dān xīn , wǒ men dōu hěn xǐ huān nǐ .",
+   "en": "No need to worry, we all like you very much.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-danxin",
+    "w-women",
+    "w-dou",
+    "w-hen",
+    "w-xihuan",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u18-026",
+   "hant": "你緊張嗎？",
+   "pinyin": "nǐ jǐn zhāng ma ?",
+   "en": "Are you nervous?",
+   "words": [
+    "w-ni",
+    "w-jinzhang",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u18-027",
+   "hant": "我有一點緊張。你的家人怎麼樣？",
+   "pinyin": "wǒ yǒu yī diǎn jǐn zhāng . nǐ de jiā rén zěn me yàng ?",
+   "en": "I'm a little nervous. What is your family like?",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-jinzhang",
+    "w-ni",
+    "w-de",
+    "w-jia",
+    "w-ren",
+    "w-zenmeyang"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u18-028",
+   "hant": "不用擔心。他們都很親切，也很有趣。",
+   "pinyin": "bù yòng dān xīn . tā men dōu hěn qīn qiè , yě hěn yǒu qù .",
+   "en": "No need to worry. They're all very kind, and fun too.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-danxin",
+    "w-tamen",
+    "w-dou",
+    "w-hen",
+    "w-qinqie",
+    "w-ye",
+    "w-youqu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u18-029",
+   "hant": "他們會喜歡我嗎？",
+   "pinyin": "tā men huì xǐ huān wǒ ma ?",
+   "en": "Will they like me?",
+   "words": [
+    "w-tamen",
+    "w-hui",
+    "w-xihuan",
+    "w-wo",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u18-030",
+   "hant": "會！你很聰明，也很可愛。",
+   "pinyin": "huì ! nǐ hěn cōng míng , yě hěn kě ài .",
+   "en": "They will! You're clever and cute too.",
+   "words": [
+    "w-hui",
+    "w-ni",
+    "w-hen",
+    "w-congming",
+    "w-ye",
+    "w-keai"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Yes! You're smart and also sweet."
+   ]
+  },
+  {
+   "id": "s-u18-031",
+   "hant": "真的嗎？太好了！",
+   "pinyin": "zhēn de ma ? tài hǎo le !",
+   "en": "Really? Great!",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-tai",
+    "w-hao",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u18-1",
+   "title": "Grandma's verdict",
+   "setting": "Her grandmother looks you up and down.",
+   "lines": [
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u18-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u18-023"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u18-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u18-006"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u18-025"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the learner answer the compliment?",
+     "options": [
+      "He agrees",
+      "He modestly denies it",
+      "He says nothing"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does he say he feels?",
+     "options": [
+      "A little nervous",
+      "Very tired",
+      "Very hungry"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  },
+  {
+   "id": "d-u18-2",
+   "title": "Before the big dinner",
+   "setting": "{partner} is trying to calm you down in the taxi.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u18-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u18-027"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u18-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u18-029"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u18-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u18-031"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does she describe her family?",
+     "options": [
+      "Strict and quiet",
+      "Kind and fun",
+      "Busy and tired"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the learner worried about?",
+     "options": [
+      "Whether they will like him",
+      "Whether the food is spicy",
+      "Whether he is late"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u18-1",
+   "title": "Commenting on looks with 長得",
+   "pattern": "person + 長得 + description",
+   "explanation": "長得 introduces how someone looks: 長得很高, 長得很漂亮. With 像 it says who someone takes after: 長得像媽媽.",
+   "examples": [
+    "s-u18-002",
+    "s-u18-003"
+   ]
+  },
+  {
+   "id": "g-u18-2",
+   "title": "A little, for things you would rather not be",
+   "pattern": "有一點 + adjective",
+   "explanation": "有一點 before an adjective means 'a little', and it is used for unwelcome states: 有一點緊張, 有一點累, 有一點貴. For 'a bit more' as a request, 一點 goes after the adjective instead, as in 慢一點.",
+   "examples": [
+    "s-u18-006"
+   ]
+  },
+  {
+   "id": "g-u18-3",
+   "title": "Deflecting praise",
+   "pattern": "哪裡，哪裡",
+   "explanation": "The modest answer to a compliment is to wave it away. 哪裡，哪裡 is the classic phrase. In Taiwan you will also hear 沒有啦 and 還好啦. A plain 謝謝 is fine too and is becoming more common.",
+   "examples": [
+    "s-u18-019"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Compliments are direct",
+   "body": "Relatives will comment openly on your height, your looks and your weight. It is meant warmly. Return a compliment when you can: telling a grandmother she looks young never fails."
+  },
+  {
+   "title": "Children",
+   "body": "Praising a family's children is the quickest way to everyone's heart. 好可愛 works for any child up to about ten."
+  },
+  {
+   "title": "先生 and 太太",
+   "body": "Once you are married, relatives will refer to you as her 先生 and to her as your 太太. Among friends the casual words are 老公 and 老婆."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u18-1",
+   "title": "Taiwan reading: 漂亮 and 先生",
+   "body": "漂亮 is piào liàng and 先生 is xiān shēng, both with a full tone on the second syllable. Mainland speakers make those syllables neutral.",
+   "examples": [
+    "w-piaoliang",
+    "w-xiansheng",
+    "w-congming"
+   ]
+  },
+  {
+   "id": "p-u18-2",
+   "title": "sh, x and the vowel after them",
+   "body": "帥 is shuài and 像 is xiàng. sh is made further back, and x with the tongue flat and forward. 羞 is xiū, where the iu rhymes with 'yo'.",
+   "examples": [
+    "w-shuai",
+    "w-xiang4",
+    "w-haixiu",
+    "w-xiansheng"
+   ]
+  }
+ ],
+ "mission": "Describe three members of {partner}'s family to her in Chinese and see if she can guess who you mean.",
+ "family_focus": [
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "older_sister",
+  "younger_sister",
+  "child"
+ ]
+}

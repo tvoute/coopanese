@@ -1,0 +1,1010 @@
+{
+ "id": "u44-ktv-nights-out",
+ "level": "level2",
+ "order": 44,
+ "title": "KTV and a night out",
+ "goal": "I can get through a karaoke night: choose a song, take my turn, praise other singers and go on for a late-night bite.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-chang4",
+   "hant": "唱",
+   "pinyin": "chàng",
+   "en": "to sing",
+   "pos": "verb",
+   "example": "s-u44-005"
+  },
+  {
+   "id": "w-ge1",
+   "hant": "歌",
+   "pinyin": "gē",
+   "en": "song",
+   "pos": "noun",
+   "example": "s-u44-004"
+  },
+  {
+   "id": "w-shou-song",
+   "hant": "首",
+   "pinyin": "shǒu",
+   "en": "(measure word for songs)",
+   "pos": "measure",
+   "example": "s-u44-004"
+  },
+  {
+   "id": "w-diange",
+   "hant": "點歌",
+   "pinyin": "diǎn gē",
+   "en": "to choose a song (at karaoke)",
+   "pos": "verb",
+   "en_alt": [
+    "to pick a song",
+    "to request a song"
+   ],
+   "hans": "点歌",
+   "example": "s-u44-003"
+  },
+  {
+   "id": "w-baoxiang",
+   "hant": "包廂",
+   "pinyin": "bāo xiāng",
+   "en": "private room (at KTV or a restaurant)",
+   "pos": "noun",
+   "en_alt": [
+    "private room",
+    "booth"
+   ],
+   "hans": "包厢",
+   "example": "s-u44-002"
+  },
+  {
+   "id": "w-maikefeng",
+   "hant": "麥克風",
+   "pinyin": "mài kè fēng",
+   "en": "microphone",
+   "pos": "noun",
+   "en_alt": [
+    "mic"
+   ],
+   "hans": "麦克风",
+   "example": "s-u44-008"
+  },
+  {
+   "id": "w-lundao",
+   "hant": "輪到",
+   "pinyin": "lún dào",
+   "en": "to be someone's turn",
+   "pos": "verb",
+   "en_alt": [
+    "it's the turn of"
+   ],
+   "hans": "轮到",
+   "example": "s-u44-007"
+  },
+  {
+   "id": "w-hechang",
+   "hant": "合唱",
+   "pinyin": "hé chàng",
+   "en": "to sing together, duet",
+   "pos": "verb",
+   "en_alt": [
+    "to sing a duet",
+    "duet",
+    "chorus"
+   ],
+   "example": "s-u44-014"
+  },
+  {
+   "id": "w-haoting",
+   "hant": "好聽",
+   "pinyin": "hǎo tīng",
+   "en": "nice to listen to",
+   "pos": "adj",
+   "en_alt": [
+    "sounds good",
+    "pleasant to hear",
+    "beautiful (of music)"
+   ],
+   "hans": "好听",
+   "example": "s-u44-004"
+  },
+  {
+   "id": "w-nanting",
+   "hant": "難聽",
+   "pinyin": "nán tīng",
+   "en": "unpleasant to listen to",
+   "pos": "adj",
+   "en_alt": [
+    "sounds bad",
+    "awful (of sound)"
+   ],
+   "hans": "难听",
+   "example": "s-u44-010"
+  },
+  {
+   "id": "w-geshou",
+   "hant": "歌手",
+   "pinyin": "gē shǒu",
+   "en": "singer",
+   "pos": "noun",
+   "example": "s-u44-013"
+  },
+  {
+   "id": "w-liuxing",
+   "hant": "流行",
+   "pinyin": "liú xíng",
+   "en": "popular, in fashion",
+   "pos": "adj",
+   "en_alt": [
+    "popular",
+    "fashionable",
+    "trendy"
+   ],
+   "example": "s-u44-011"
+  },
+  {
+   "id": "w-laoge",
+   "hant": "老歌",
+   "pinyin": "lǎo gē",
+   "en": "old song, golden oldie",
+   "pos": "noun",
+   "en_alt": [
+    "oldie",
+    "old songs"
+   ],
+   "example": "s-u44-012"
+  },
+  {
+   "id": "w-tiaowu",
+   "hant": "跳舞",
+   "pinyin": "tiào wǔ",
+   "en": "to dance",
+   "pos": "verb",
+   "en_alt": [
+    "dancing"
+   ],
+   "example": "s-u44-016"
+  },
+  {
+   "id": "w-paishou",
+   "hant": "拍手",
+   "pinyin": "pāi shǒu",
+   "en": "to clap",
+   "pos": "verb",
+   "en_alt": [
+    "to applaud"
+   ],
+   "example": "s-u44-015"
+  },
+  {
+   "id": "w-hezui",
+   "hant": "喝醉",
+   "pinyin": "hē zuì",
+   "en": "to get drunk",
+   "pos": "verb",
+   "en_alt": [
+    "drunk"
+   ],
+   "example": "s-u44-017"
+  },
+  {
+   "id": "w-xiaoye",
+   "hant": "宵夜",
+   "pinyin": "xiāo yè",
+   "en": "late-night snack",
+   "pos": "noun",
+   "en_alt": [
+    "midnight snack",
+    "late supper"
+   ],
+   "example": "s-u44-018"
+  },
+  {
+   "id": "w-rechao",
+   "hant": "熱炒",
+   "pinyin": "rè chǎo",
+   "en": "stir-fry and beer restaurant",
+   "pos": "noun",
+   "en_alt": [
+    "stir-fry restaurant",
+    "stir-fry dishes"
+   ],
+   "note": "Loud, cheap restaurants serving quick stir-fried dishes and cold beer until late.",
+   "hans": "热炒",
+   "example": "s-u44-019"
+  },
+  {
+   "id": "w-qingke",
+   "hant": "請客",
+   "pinyin": "qǐng kè",
+   "en": "to treat (pay for everyone)",
+   "pos": "verb",
+   "en_alt": [
+    "my treat",
+    "to pay for others",
+    "to host"
+   ],
+   "hans": "请客",
+   "example": "s-u44-020"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u44-001",
+   "hant": "我們去KTV唱歌吧！",
+   "pinyin": "wǒ men qù KTV chàng gē ba !",
+   "en": "Let's go and sing at KTV!",
+   "words": [
+    "w-women",
+    "w-qu",
+    "w-changge",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's go to karaoke!"
+   ]
+  },
+  {
+   "id": "s-u44-002",
+   "hant": "我們訂了一間包廂。",
+   "pinyin": "wǒ men dìng le yī jiān bāo xiāng .",
+   "en": "We've booked a private room.",
+   "words": [
+    "w-women",
+    "w-ding",
+    "w-le",
+    "w-yi",
+    "w-jian1",
+    "w-baoxiang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "We reserved a room."
+   ]
+  },
+  {
+   "id": "s-u44-003",
+   "hant": "我幫你點歌。",
+   "pinyin": "wǒ bāng nǐ diǎn gē .",
+   "en": "I'll put a song in for you.",
+   "words": [
+    "w-wo",
+    "w-bang",
+    "w-ni",
+    "w-diange"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll choose a song for you."
+   ]
+  },
+  {
+   "id": "s-u44-004",
+   "hant": "這首歌很好聽。",
+   "pinyin": "zhè shǒu gē hěn hǎo tīng .",
+   "en": "This song is lovely.",
+   "words": [
+    "w-zhe",
+    "w-shou-song",
+    "w-ge1",
+    "w-hen",
+    "w-haoting"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is a really nice song."
+   ]
+  },
+  {
+   "id": "s-u44-005",
+   "hant": "你會唱這首歌嗎？",
+   "pinyin": "nǐ huì chàng zhè shǒu gē ma ?",
+   "en": "Can you sing this song?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-chang4",
+    "w-zhe",
+    "w-shou-song",
+    "w-ge1",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Do you know how to sing this one?"
+   ]
+  },
+  {
+   "id": "s-u44-006",
+   "hant": "我只會唱一首中文歌。",
+   "pinyin": "wǒ zhǐ huì chàng yī shǒu zhōng wén gē .",
+   "en": "I can only sing one song in Chinese.",
+   "words": [
+    "w-wo",
+    "w-zhi",
+    "w-hui",
+    "w-chang4",
+    "w-yi",
+    "w-shou-song",
+    "w-zhongwen",
+    "w-ge1"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I only know one Chinese song."
+   ]
+  },
+  {
+   "id": "s-u44-007",
+   "hant": "輪到你了！",
+   "pinyin": "lún dào nǐ le !",
+   "en": "It's your turn!",
+   "words": [
+    "w-lundao",
+    "w-ni",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-008",
+   "hant": "麥克風給你。",
+   "pinyin": "mài kè fēng gěi nǐ .",
+   "en": "Here's the microphone.",
+   "words": [
+    "w-maikefeng",
+    "w-gei",
+    "w-ni"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "The mic is yours."
+   ]
+  },
+  {
+   "id": "s-u44-009",
+   "hant": "你唱得很好！",
+   "pinyin": "nǐ chàng de hěn hǎo !",
+   "en": "You sing really well!",
+   "words": [
+    "w-ni",
+    "w-chang4",
+    "w-de-complement",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You sang very well!"
+   ]
+  },
+  {
+   "id": "s-u44-010",
+   "hant": "我唱得很難聽。",
+   "pinyin": "wǒ chàng de hěn nán tīng .",
+   "en": "My singing sounds awful.",
+   "words": [
+    "w-wo",
+    "w-chang4",
+    "w-de-complement",
+    "w-hen",
+    "w-nanting"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I sing terribly."
+   ]
+  },
+  {
+   "id": "s-u44-011",
+   "hant": "這是現在很流行的歌。",
+   "pinyin": "zhè shì xiàn zài hěn liú xíng de gē .",
+   "en": "This is a very popular song at the moment.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-xianzai",
+    "w-hen",
+    "w-liuxing",
+    "w-de",
+    "w-ge1"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This song is really popular right now."
+   ]
+  },
+  {
+   "id": "s-u44-012",
+   "hant": "伯父喜歡唱老歌。",
+   "pinyin": "bó fù xǐ huān chàng lǎo gē .",
+   "en": "Uncle likes singing old songs.",
+   "words": [
+    "w-bofu",
+    "w-xihuan",
+    "w-chang4",
+    "w-laoge"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Uncle loves to sing oldies."
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "s-u44-013",
+   "hant": "她是我最喜歡的歌手。",
+   "pinyin": "tā shì wǒ zuì xǐ huān de gē shǒu .",
+   "en": "She's my favourite singer.",
+   "words": [
+    "w-ta-she",
+    "w-shi",
+    "w-wo",
+    "w-zui",
+    "w-xihuan",
+    "w-de",
+    "w-geshou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-014",
+   "hant": "我們合唱一首吧！",
+   "pinyin": "wǒ men hé chàng yī shǒu ba !",
+   "en": "Let's sing one together!",
+   "words": [
+    "w-women",
+    "w-hechang",
+    "w-yi",
+    "w-shou-song",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's do a duet!"
+   ]
+  },
+  {
+   "id": "s-u44-015",
+   "hant": "大家一起拍手！",
+   "pinyin": "dà jiā yī qǐ pāi shǒu !",
+   "en": "Everybody clap!",
+   "words": [
+    "w-dajia",
+    "w-yiqi",
+    "w-paishou"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let's all clap together!"
+   ]
+  },
+  {
+   "id": "s-u44-016",
+   "hant": "我不會跳舞。",
+   "pinyin": "wǒ bù huì tiào wǔ .",
+   "en": "I can't dance.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-hui",
+    "w-tiaowu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-017",
+   "hant": "我沒有喝醉！",
+   "pinyin": "wǒ méi yǒu hē zuì !",
+   "en": "I'm not drunk!",
+   "words": [
+    "w-wo",
+    "w-meiyou",
+    "w-hezui"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-018",
+   "hant": "唱完歌，我們去吃宵夜。",
+   "pinyin": "chàng wán gē , wǒ men qù chī xiāo yè .",
+   "en": "After singing, we're going for a late-night bite.",
+   "words": [
+    "w-chang4",
+    "w-wan-finish",
+    "w-ge1",
+    "w-women",
+    "w-qu",
+    "w-chi",
+    "w-xiaoye"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "When we finish singing, let's go and get a midnight snack."
+   ]
+  },
+  {
+   "id": "s-u44-019",
+   "hant": "我們去吃熱炒吧。",
+   "pinyin": "wǒ men qù chī rè chǎo ba .",
+   "en": "Let's go for stir-fry and beer.",
+   "words": [
+    "w-women",
+    "w-qu",
+    "w-chi",
+    "w-rechao",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's go to a stir-fry restaurant."
+   ]
+  },
+  {
+   "id": "s-u44-020",
+   "hant": "今天我請客。",
+   "pinyin": "jīn tiān wǒ qǐng kè .",
+   "en": "It's my treat today.",
+   "words": [
+    "w-jintian",
+    "w-wo",
+    "w-qingke"
+   ],
+   "difficulty": 1,
+   "register": "polite",
+   "en_alt": [
+    "Today is on me."
+   ]
+  },
+  {
+   "id": "s-u44-021",
+   "hant": "再來一首！",
+   "pinyin": "zài lái yī shǒu !",
+   "en": "One more song!",
+   "words": [
+    "w-zai",
+    "w-lai",
+    "w-yi",
+    "w-shou-song"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Encore!",
+    "Another one!"
+   ]
+  },
+  {
+   "id": "s-u44-022",
+   "hant": "輪到你了！麥克風給你。",
+   "pinyin": "lún dào nǐ le ! mài kè fēng gěi nǐ .",
+   "en": "It's your turn! Here's the microphone.",
+   "words": [
+    "w-lundao",
+    "w-ni",
+    "w-le",
+    "w-maikefeng",
+    "w-gei"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-023",
+   "hant": "我唱得很難聽，你們不要笑我。",
+   "pinyin": "wǒ chàng de hěn nán tīng , nǐ men bù yào xiào wǒ .",
+   "en": "My singing sounds awful, so don't laugh at me.",
+   "words": [
+    "w-wo",
+    "w-chang4",
+    "w-de-complement",
+    "w-hen",
+    "w-nanting",
+    "w-nimen",
+    "w-bu",
+    "w-yao",
+    "w-xiao4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-024",
+   "hant": "不會啦！你要唱哪首歌？",
+   "pinyin": "bù huì la ! nǐ yào chàng nǎ shǒu gē ?",
+   "en": "Of course we won't! Which song are you going to sing?",
+   "words": [
+    "w-bu",
+    "w-hui",
+    "w-la0",
+    "w-ni",
+    "w-yao",
+    "w-chang4",
+    "w-na",
+    "w-shou-song",
+    "w-ge1"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-025",
+   "hant": "我只會唱一首中文歌。是一首老歌。",
+   "pinyin": "wǒ zhǐ huì chàng yī shǒu zhōng wén gē . shì yī shǒu lǎo gē .",
+   "en": "I can only sing one song in Chinese. It's an old one.",
+   "words": [
+    "w-wo",
+    "w-zhi",
+    "w-hui",
+    "w-chang4",
+    "w-yi",
+    "w-shou-song",
+    "w-zhongwen",
+    "w-ge1",
+    "w-shi",
+    "w-laoge"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-026",
+   "hant": "沒關係，我跟你合唱。",
+   "pinyin": "méi guān xi , wǒ gēn nǐ hé chàng .",
+   "en": "It doesn't matter, I'll sing it with you.",
+   "words": [
+    "w-meiguanxi",
+    "w-wo",
+    "w-gen",
+    "w-ni",
+    "w-hechang"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-027",
+   "hant": "哇，你唱得很好耶！再來一首！",
+   "pinyin": "wā , nǐ chàng de hěn hǎo ye ! zài lái yī shǒu !",
+   "en": "Wow, you sing really well! One more song!",
+   "words": [
+    "w-wa",
+    "w-ni",
+    "w-chang4",
+    "w-de-complement",
+    "w-hen",
+    "w-hao",
+    "w-ye0",
+    "w-zai",
+    "w-lai",
+    "w-yi",
+    "w-shou-song"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-028",
+   "hant": "這首歌你聽過嗎？",
+   "pinyin": "zhè shǒu gē nǐ tīng guò ma ?",
+   "en": "Have you heard this song before?",
+   "words": [
+    "w-zhe",
+    "w-shou-song",
+    "w-ge1",
+    "w-ni",
+    "w-ting",
+    "w-guo4",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-029",
+   "hant": "沒有。是老歌嗎？",
+   "pinyin": "méi yǒu . shì lǎo gē ma ?",
+   "en": "No. Is it an old song?",
+   "words": [
+    "w-meiyou",
+    "w-shi",
+    "w-laoge",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-030",
+   "hant": "對，是我年輕的時候很流行的歌。",
+   "pinyin": "duì , shì wǒ nián qīng de shí hòu hěn liú xíng de gē .",
+   "en": "Yes, it was a very popular song when I was young.",
+   "words": [
+    "w-dui",
+    "w-shi",
+    "w-wo",
+    "w-nianqing",
+    "w-de",
+    "w-shihou",
+    "w-hen",
+    "w-liuxing",
+    "w-ge1"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u44-031",
+   "hant": "很好聽！伯父唱得比歌手還好。",
+   "pinyin": "hěn hǎo tīng ! bó fù chàng de bǐ gē shǒu hái hǎo .",
+   "en": "It's lovely! You sing even better than the singer, Uncle.",
+   "words": [
+    "w-hen",
+    "w-haoting",
+    "w-bofu",
+    "w-chang4",
+    "w-de-complement",
+    "w-bi",
+    "w-geshou",
+    "w-hai",
+    "w-hao"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u44-032",
+   "hant": "沒有啦！等一下我們去吃宵夜，我請客。",
+   "pinyin": "méi yǒu la ! děng yī xià wǒ men qù chī xiāo yè , wǒ qǐng kè .",
+   "en": "No, no, not really! We'll go for a late-night bite afterwards. It's my treat.",
+   "words": [
+    "w-meiyou",
+    "w-la0",
+    "w-dengyixia",
+    "w-women",
+    "w-qu",
+    "w-chi",
+    "w-xiaoye",
+    "w-wo",
+    "w-qingke"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u44-033",
+   "hant": "謝謝伯父！可是我不能喝太多，我怕喝醉。",
+   "pinyin": "xiè xie bó fù ! kě shì wǒ bù néng hē tài duō , wǒ pà hē zuì .",
+   "en": "Thank you, Uncle! But I can't drink too much. I'm afraid of getting drunk.",
+   "words": [
+    "w-xiexie",
+    "w-bofu",
+    "w-keshi",
+    "w-wo",
+    "w-bu",
+    "w-neng",
+    "w-he",
+    "w-tai",
+    "w-duo",
+    "w-pa",
+    "w-hezui"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u44-1",
+   "title": "Your turn",
+   "setting": "The room is dark, the screen is bright and a friend holds out the microphone.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u44-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u44-023"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u44-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u44-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u44-026"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u44-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many Chinese songs can the learner sing?",
+     "options": [
+      "None",
+      "One",
+      "Five"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the friend offer to do?",
+     "options": [
+      "Sing it with him",
+      "Choose an English song",
+      "Skip his turn"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u44-2",
+   "title": "Her father's old songs",
+   "setting": "At a family KTV night {partner}'s father has just finished a ballad.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u44-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u44-029"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u44-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u44-031"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u44-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u44-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What kind of song did her father sing?",
+     "options": [
+      "A new hit",
+      "A song from when he was young",
+      "An English song"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is paying for the late-night snack?",
+     "options": [
+      "The learner",
+      "{partner}",
+      "Her father"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u44-1",
+   "title": "Whose turn",
+   "pattern": "輪到 + person + (verb) + 了",
+   "explanation": "輪到 says the turn has come round to someone: 輪到你了. Add a verb to say what they must do: 輪到我唱了.",
+   "examples": [
+    "s-u44-007"
+   ]
+  },
+  {
+   "id": "g-u44-2",
+   "title": "Counting songs with 首",
+   "pattern": "number / 這 / 哪 + 首 + 歌",
+   "explanation": "Songs and poems are counted with 首: 一首歌, 這首歌, 哪首歌. Once the topic is clear the 歌 can be dropped: 再來一首.",
+   "examples": [
+    "s-u44-005",
+    "s-u44-006"
+   ]
+  },
+  {
+   "id": "g-u44-3",
+   "title": "Nice to and nasty to",
+   "pattern": "好 / 難 + verb",
+   "explanation": "好 before a sense verb makes an adjective meaning pleasant to do: 好聽, 好看, 好吃, 好喝, 好玩. 難 makes the opposite: 難聽, 難吃, 難喝.",
+   "examples": [
+    "s-u44-004",
+    "s-u44-010"
+   ]
+  },
+  {
+   "id": "g-u44-4",
+   "title": "How well someone sings",
+   "pattern": "唱得 + (很) + adjective",
+   "explanation": "The word 唱歌 splits when you comment on the singing: 唱 takes 得 and the comment follows, as in 你唱得很好. To compare, add 比: 唱得比歌手還好.",
+   "examples": [
+    "s-u44-009"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "How KTV works",
+   "body": "A group books a private room by the hour, orders drinks and snacks, and queues up songs on a screen. Everyone takes a turn, nobody is judged, and the room claps after every song. Refusing to sing at all is the only real mistake, so have one song ready."
+  },
+  {
+   "title": "Stir-fry and late-night food",
+   "body": "After KTV, or instead of it, people go on to a 熱炒 for quick dishes and cold beer, or to a late-night stall for 宵夜. Eating at midnight is completely normal."
+  },
+  {
+   "title": "Drinking with elders",
+   "body": "When an elder raises a glass to you, lift yours with both hands and drink. You do not have to empty it unless someone says 乾杯. Saying you cannot drink much is accepted. Drink-driving laws are strict, and everyone takes a taxi home."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u44-1",
+   "title": "gē and hē",
+   "body": "歌 gē and 喝 hē have the same vowel, a flat 'uh' said in the middle of the mouth. It is not 'gay' and not 'go'.",
+   "examples": [
+    "w-ge1",
+    "w-hezui",
+    "w-hechang"
+   ]
+  },
+  {
+   "id": "p-u44-2",
+   "title": "x and sh",
+   "body": "宵夜 and 包廂 start their second halves with x, made with a flat tongue and spread lips. 首 and 手 start with sh, made further back. 歌手 and 一首 sound alike at the end.",
+   "examples": [
+    "w-xiaoye",
+    "w-baoxiang",
+    "w-shou-song",
+    "w-geshou"
+   ]
+  }
+ ],
+ "mission": "Choose one Mandarin song with {partner}, learn the chorus and be ready to sing it at the next KTV night.",
+ "family_focus": [
+  "father",
+  "older_brother",
+  "younger_brother",
+  "cousin"
+ ]
+}

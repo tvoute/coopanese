@@ -1,0 +1,1025 @@
+{
+ "id": "u36-engagement-wedding",
+ "level": "level2",
+ "order": 36,
+ "title": "Engagement and wedding",
+ "goal": "I can talk about our engagement and wedding plans, follow what happens at a wedding banquet and give the classic blessings.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-dinghun",
+   "hant": "訂婚",
+   "pinyin": "dìng hūn",
+   "en": "to get engaged",
+   "pos": "verb",
+   "en_alt": [
+    "engagement",
+    "engaged"
+   ],
+   "hans": "订婚",
+   "example": "s-u36-001"
+  },
+  {
+   "id": "w-ban4",
+   "hant": "辦",
+   "pinyin": "bàn",
+   "en": "to hold (an event), to arrange",
+   "pos": "verb",
+   "en_alt": [
+    "to hold",
+    "to organise",
+    "to handle",
+    "to do"
+   ],
+   "hans": "办",
+   "example": "s-u36-002"
+  },
+  {
+   "id": "w-rizi",
+   "hant": "日子",
+   "pinyin": "rì zi",
+   "en": "day, date",
+   "pos": "noun",
+   "en_alt": [
+    "day",
+    "date",
+    "days"
+   ],
+   "note": "看日子 is choosing a lucky date from the traditional calendar.",
+   "example": "s-u36-020"
+  },
+  {
+   "id": "w-xitie",
+   "hant": "喜帖",
+   "pinyin": "xǐ tiě",
+   "en": "wedding invitation",
+   "pos": "noun",
+   "example": "s-u36-006"
+  },
+  {
+   "id": "w-xijiu",
+   "hant": "喜酒",
+   "pinyin": "xǐ jiǔ",
+   "en": "wedding banquet",
+   "pos": "noun",
+   "en_alt": [
+    "wedding reception",
+    "wedding feast"
+   ],
+   "note": "喝喜酒 means to attend a wedding banquet.",
+   "example": "s-u36-007"
+  },
+  {
+   "id": "w-zhuo",
+   "hant": "桌",
+   "pinyin": "zhuō",
+   "en": "table (also counts banquet tables)",
+   "pos": "measure",
+   "en_alt": [
+    "table"
+   ],
+   "example": "s-u36-009"
+  },
+  {
+   "id": "w-xinlang",
+   "hant": "新郎",
+   "pinyin": "xīn láng",
+   "en": "groom",
+   "pos": "noun",
+   "en_alt": [
+    "bridegroom"
+   ],
+   "example": "s-u36-011"
+  },
+  {
+   "id": "w-xinniang",
+   "hant": "新娘",
+   "pinyin": "xīn niáng",
+   "en": "bride",
+   "pos": "noun",
+   "example": "s-u36-010"
+  },
+  {
+   "id": "w-banlang",
+   "hant": "伴郎",
+   "pinyin": "bàn láng",
+   "en": "best man, groomsman",
+   "pos": "noun",
+   "en_alt": [
+    "best man",
+    "groomsman"
+   ],
+   "example": "s-u36-012"
+  },
+  {
+   "id": "w-banniang",
+   "hant": "伴娘",
+   "pinyin": "bàn niáng",
+   "en": "bridesmaid",
+   "pos": "noun",
+   "en_alt": [
+    "maid of honour"
+   ],
+   "example": "s-u36-013"
+  },
+  {
+   "id": "w-hunsha",
+   "hant": "婚紗",
+   "pinyin": "hūn shā",
+   "en": "wedding dress, wedding photos",
+   "pos": "noun",
+   "en_alt": [
+    "wedding dress",
+    "wedding gown",
+    "wedding photos"
+   ],
+   "hans": "婚纱",
+   "example": "s-u36-005"
+  },
+  {
+   "id": "w-pai",
+   "hant": "拍",
+   "pinyin": "pāi",
+   "en": "to take (a photo), to shoot",
+   "pos": "verb",
+   "en_alt": [
+    "to take",
+    "to shoot",
+    "to film",
+    "to clap"
+   ],
+   "example": "s-u36-005"
+  },
+  {
+   "id": "w-jingjiu",
+   "hant": "敬酒",
+   "pinyin": "jìng jiǔ",
+   "en": "to drink a toast to someone",
+   "pos": "verb",
+   "en_alt": [
+    "to toast",
+    "to propose a toast"
+   ],
+   "example": "s-u36-014"
+  },
+  {
+   "id": "w-bao1",
+   "hant": "包",
+   "pinyin": "bāo",
+   "en": "to wrap, to put money in (a red envelope)",
+   "pos": "verb",
+   "en_alt": [
+    "to wrap",
+    "to pack",
+    "bag"
+   ],
+   "example": "s-u36-015"
+  },
+  {
+   "id": "w-zhufu",
+   "hant": "祝福",
+   "pinyin": "zhù fú",
+   "en": "blessing, good wishes",
+   "pos": "noun",
+   "en_alt": [
+    "good wishes",
+    "to bless",
+    "to wish well"
+   ],
+   "example": "s-u36-019"
+  },
+  {
+   "id": "w-xingfu",
+   "hant": "幸福",
+   "pinyin": "xìng fú",
+   "en": "happy (deeply and lastingly)",
+   "pos": "adj",
+   "en_alt": [
+    "happiness",
+    "blessed",
+    "happy"
+   ],
+   "example": "s-u36-018"
+  },
+  {
+   "id": "w-yongyuan",
+   "hant": "永遠",
+   "pinyin": "yǒng yuǎn",
+   "en": "forever",
+   "pos": "adv",
+   "en_alt": [
+    "always",
+    "for ever"
+   ],
+   "hans": "永远",
+   "example": "s-u36-018"
+  },
+  {
+   "id": "w-bainianhaohe",
+   "hant": "百年好合",
+   "pinyin": "bǎi nián hǎo hé",
+   "en": "a hundred years of happy union",
+   "pos": "phrase",
+   "en_alt": [
+    "a long and happy marriage"
+   ],
+   "note": "The standard blessing for a couple at their wedding.",
+   "example": "s-u36-016"
+  },
+  {
+   "id": "w-zaoshengguizi",
+   "hant": "早生貴子",
+   "pinyin": "zǎo shēng guì zǐ",
+   "en": "may you soon have a child",
+   "pos": "phrase",
+   "en_alt": [
+    "may you have a baby soon"
+   ],
+   "note": "A traditional wedding blessing. Elders say it with a smile.",
+   "hans": "早生贵子",
+   "example": "s-u36-017"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u36-001",
+   "hant": "我們下個月訂婚。",
+   "pinyin": "wǒ men xià ge yuè dìng hūn .",
+   "en": "We're getting engaged next month.",
+   "words": [
+    "w-women",
+    "w-xia",
+    "w-ge",
+    "w-yue",
+    "w-dinghun"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-002",
+   "hant": "我們明年十月辦婚禮。",
+   "pinyin": "wǒ men míng nián shí yuè bàn hūn lǐ .",
+   "en": "We're holding the wedding next October.",
+   "words": [
+    "w-women",
+    "w-mingnian",
+    "w-shi2",
+    "w-yue",
+    "w-ban4",
+    "w-hunli"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Our wedding will be in October next year."
+   ]
+  },
+  {
+   "id": "s-u36-003",
+   "hant": "你們的婚禮打算在哪裡辦？",
+   "pinyin": "nǐ men de hūn lǐ dǎ suàn zài nǎ lǐ bàn ?",
+   "en": "Where are you planning to hold your wedding?",
+   "words": [
+    "w-nimen",
+    "w-de",
+    "w-hunli",
+    "w-dasuan",
+    "w-zai4",
+    "w-nali",
+    "w-ban4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-004",
+   "hant": "我們要在台灣跟{home_country}都辦一次。",
+   "pinyin": "wǒ men yào zài tái wān gēn {home_country} dōu bàn yī cì .",
+   "en": "We're going to hold one in Taiwan and one in {home_country}.",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-zai4",
+    "w-taiwan",
+    "w-gen",
+    "w-dou",
+    "w-ban4",
+    "w-yi",
+    "w-ci"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "We will have one each in Taiwan and {home_country}."
+   ]
+  },
+  {
+   "id": "s-u36-005",
+   "hant": "我們上個星期去拍婚紗。",
+   "pinyin": "wǒ men shàng ge xīng qí qù pāi hūn shā .",
+   "en": "We went to have our wedding photos taken last week.",
+   "words": [
+    "w-women",
+    "w-shang",
+    "w-ge",
+    "w-xingqi",
+    "w-qu",
+    "w-pai",
+    "w-hunsha"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Last week we did our wedding photo shoot."
+   ]
+  },
+  {
+   "id": "s-u36-006",
+   "hant": "這是我們的喜帖。",
+   "pinyin": "zhè shì wǒ men de xǐ tiě .",
+   "en": "This is our wedding invitation.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-women",
+    "w-de",
+    "w-xitie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Here's our wedding invitation."
+   ]
+  },
+  {
+   "id": "s-u36-007",
+   "hant": "歡迎你來喝喜酒！",
+   "pinyin": "huān yíng nǐ lái hē xǐ jiǔ !",
+   "en": "Do come to our wedding banquet!",
+   "words": [
+    "w-huanying",
+    "w-ni",
+    "w-lai",
+    "w-he",
+    "w-xijiu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You're welcome to come to our wedding reception!"
+   ]
+  },
+  {
+   "id": "s-u36-008",
+   "hant": "你們什麼時候請我們喝喜酒？",
+   "pinyin": "nǐ men shén me shí hòu qǐng wǒ men hē xǐ jiǔ ?",
+   "en": "When are you going to invite us to your wedding banquet?",
+   "words": [
+    "w-nimen",
+    "w-shenme",
+    "w-shihou",
+    "w-qing",
+    "w-women",
+    "w-he",
+    "w-xijiu"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "So when's the wedding?"
+   ]
+  },
+  {
+   "id": "s-u36-009",
+   "hant": "喜酒有三十桌。",
+   "pinyin": "xǐ jiǔ yǒu sān shí zhuō .",
+   "en": "There are thirty tables at the banquet.",
+   "words": [
+    "w-xijiu",
+    "w-you",
+    "w-san",
+    "w-shi2",
+    "w-zhuo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The wedding banquet has thirty tables."
+   ]
+  },
+  {
+   "id": "s-u36-010",
+   "hant": "新娘今天好漂亮！",
+   "pinyin": "xīn niáng jīn tiān hǎo piào liàng !",
+   "en": "The bride looks so beautiful today!",
+   "words": [
+    "w-xinniang",
+    "w-jintian",
+    "w-hao",
+    "w-piaoliang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The bride is so pretty today!"
+   ]
+  },
+  {
+   "id": "s-u36-011",
+   "hant": "新郎很緊張。",
+   "pinyin": "xīn láng hěn jǐn zhāng .",
+   "en": "The groom is very nervous.",
+   "words": [
+    "w-xinlang",
+    "w-hen",
+    "w-jinzhang"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-012",
+   "hant": "他是我的伴郎。",
+   "pinyin": "tā shì wǒ de bàn láng .",
+   "en": "He's my best man.",
+   "words": [
+    "w-ta",
+    "w-shi",
+    "w-wo",
+    "w-de",
+    "w-banlang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He is my groomsman."
+   ]
+  },
+  {
+   "id": "s-u36-013",
+   "hant": "伴娘是新娘的大學同學。",
+   "pinyin": "bàn niáng shì xīn niáng de dà xué tóng xué .",
+   "en": "The bridesmaid is a university classmate of the bride's.",
+   "words": [
+    "w-banniang",
+    "w-shi",
+    "w-xinniang",
+    "w-de",
+    "w-daxue",
+    "w-tongxue"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-014",
+   "hant": "新郎新娘要一桌一桌敬酒。",
+   "pinyin": "xīn láng xīn niáng yào yī zhuō yī zhuō jìng jiǔ .",
+   "en": "The bride and groom have to go and toast each table in turn.",
+   "words": [
+    "w-xinlang",
+    "w-xinniang",
+    "w-yao",
+    "w-yi",
+    "w-zhuo",
+    "w-jingjiu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The groom and bride toast table by table."
+   ]
+  },
+  {
+   "id": "s-u36-015",
+   "hant": "紅包要包多少？",
+   "pinyin": "hóng bāo yào bāo duō shǎo ?",
+   "en": "How much should go in the red envelope?",
+   "words": [
+    "w-hongbao",
+    "w-yao",
+    "w-bao1",
+    "w-duoshao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How much should I give in the red envelope?"
+   ]
+  },
+  {
+   "id": "s-u36-016",
+   "hant": "祝你們百年好合！",
+   "pinyin": "zhù nǐ men bǎi nián hǎo hé !",
+   "en": "Wishing you a long and happy marriage!",
+   "words": [
+    "w-zhu4",
+    "w-nimen",
+    "w-bainianhaohe"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "May you have a hundred years of happy union!"
+   ]
+  },
+  {
+   "id": "s-u36-017",
+   "hant": "祝你們早生貴子！",
+   "pinyin": "zhù nǐ men zǎo shēng guì zǐ !",
+   "en": "May you soon have a child!",
+   "words": [
+    "w-zhu4",
+    "w-nimen",
+    "w-zaoshengguizi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Wishing you a baby soon!"
+   ]
+  },
+  {
+   "id": "s-u36-018",
+   "hant": "祝你們永遠幸福。",
+   "pinyin": "zhù nǐ men yǒng yuǎn xìng fú .",
+   "en": "Wishing you happiness forever.",
+   "words": [
+    "w-zhu4",
+    "w-nimen",
+    "w-yongyuan",
+    "w-xingfu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "May you always be happy."
+   ]
+  },
+  {
+   "id": "s-u36-019",
+   "hant": "謝謝大家的祝福。",
+   "pinyin": "xiè xie dà jiā de zhù fú .",
+   "en": "Thank you all for your good wishes.",
+   "words": [
+    "w-xiexie",
+    "w-dajia",
+    "w-de",
+    "w-zhufu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Thank you, everyone, for your blessings."
+   ]
+  },
+  {
+   "id": "s-u36-020",
+   "hant": "我們要先看日子。",
+   "pinyin": "wǒ men yào xiān kàn rì zi .",
+   "en": "We have to pick a lucky date first.",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-xian",
+    "w-kan",
+    "w-rizi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "First we need to choose an auspicious day."
+   ]
+  },
+  {
+   "id": "s-u36-021",
+   "hant": "今天是好日子。",
+   "pinyin": "jīn tiān shì hǎo rì zi .",
+   "en": "Today is a lucky day.",
+   "words": [
+    "w-jintian",
+    "w-shi",
+    "w-hao",
+    "w-rizi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Today is a good day."
+   ]
+  },
+  {
+   "id": "s-u36-022",
+   "hant": "我很幸福。",
+   "pinyin": "wǒ hěn xìng fú .",
+   "en": "I'm very happy.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-xingfu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I feel blessed."
+   ]
+  },
+  {
+   "id": "s-u36-023",
+   "hant": "恭喜！你們的婚禮打算在哪裡辦？",
+   "pinyin": "gōng xǐ ! nǐ men de hūn lǐ dǎ suàn zài nǎ lǐ bàn ?",
+   "en": "Congratulations! Where are you planning to hold your wedding?",
+   "words": [
+    "w-gongxi",
+    "w-nimen",
+    "w-de",
+    "w-hunli",
+    "w-dasuan",
+    "w-zai4",
+    "w-nali",
+    "w-ban4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-024",
+   "hant": "哇，兩次！台灣的喜酒有幾桌？",
+   "pinyin": "wā , liǎng cì ! tái wān de xǐ jiǔ yǒu jǐ zhuō ?",
+   "en": "Wow, twice! How many tables at the banquet in Taiwan?",
+   "words": [
+    "w-wa",
+    "w-liang",
+    "w-ci",
+    "w-taiwan",
+    "w-de",
+    "w-xijiu",
+    "w-you",
+    "w-ji",
+    "w-zhuo"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-025",
+   "hant": "三十桌。她家的親戚很多。",
+   "pinyin": "sān shí zhuō . tā jiā de qīn qī hěn duō .",
+   "en": "Thirty tables. Her family has a lot of relatives.",
+   "words": [
+    "w-san",
+    "w-shi2",
+    "w-zhuo",
+    "w-ta-she",
+    "w-jia",
+    "w-de",
+    "w-qinqi",
+    "w-hen",
+    "w-duo"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-026",
+   "hant": "你會緊張嗎？",
+   "pinyin": "nǐ huì jǐn zhāng ma ?",
+   "en": "Will you be nervous?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-jinzhang",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you nervous?"
+   ]
+  },
+  {
+   "id": "s-u36-027",
+   "hant": "超緊張！我要用中文跟大家敬酒。",
+   "pinyin": "chāo jǐn zhāng ! wǒ yào yòng zhōng wén gēn dà jiā jìng jiǔ .",
+   "en": "Super nervous! I have to toast everyone in Chinese.",
+   "words": [
+    "w-chao",
+    "w-jinzhang",
+    "w-wo",
+    "w-yao",
+    "w-yong",
+    "w-zhongwen",
+    "w-gen",
+    "w-dajia",
+    "w-jingjiu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-028",
+   "hant": "加油！祝你們百年好合！",
+   "pinyin": "jiā yóu ! zhù nǐ men bǎi nián hǎo hé !",
+   "en": "You can do it! Wishing you a long and happy marriage!",
+   "words": [
+    "w-jiayou",
+    "w-zhu4",
+    "w-nimen",
+    "w-bainianhaohe"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-029",
+   "hant": "你們訂婚的日子決定了嗎？",
+   "pinyin": "nǐ men dìng hūn de rì zi jué dìng le ma ?",
+   "en": "Have you decided on the date for the engagement?",
+   "words": [
+    "w-nimen",
+    "w-dinghun",
+    "w-de",
+    "w-rizi",
+    "w-jueding",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-030",
+   "hant": "還沒。伯母覺得什麼時候比較好？",
+   "pinyin": "hái méi . bó mǔ jué de shén me shí hòu bǐ jiào hǎo ?",
+   "en": "Not yet. When do you think would be best, Auntie?",
+   "words": [
+    "w-haimei",
+    "w-bomu",
+    "w-juede",
+    "w-shenme",
+    "w-shihou",
+    "w-bijiao",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u36-031",
+   "hant": "我們要先看日子。明年三月有一個好日子。",
+   "pinyin": "wǒ men yào xiān kàn rì zi . míng nián sān yuè yǒu yī ge hǎo rì zi .",
+   "en": "We have to pick a lucky date first. There's a lucky day next March.",
+   "words": [
+    "w-women",
+    "w-yao",
+    "w-xian",
+    "w-kan",
+    "w-rizi",
+    "w-mingnian",
+    "w-san",
+    "w-yue",
+    "w-you",
+    "w-yi",
+    "w-ge",
+    "w-hao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-032",
+   "hant": "好，我聽伯母的。我父母也會來。",
+   "pinyin": "hǎo , wǒ tīng bó mǔ de . wǒ fù mǔ yě huì lái .",
+   "en": "Good, I'll go with what you say, Auntie. My parents will come too.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-ting",
+    "w-bomu",
+    "w-de",
+    "w-fumu",
+    "w-ye",
+    "w-hui",
+    "w-lai"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u36-033",
+   "hant": "太好了！喜帖我們一起準備。",
+   "pinyin": "tài hǎo le ! xǐ tiě wǒ men yī qǐ zhǔn bèi .",
+   "en": "Wonderful! We'll prepare the invitations together.",
+   "words": [
+    "w-tai",
+    "w-hao",
+    "w-le",
+    "w-xitie",
+    "w-women",
+    "w-yiqi",
+    "w-zhunbei"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u36-034",
+   "hant": "謝謝伯母，辛苦了。",
+   "pinyin": "xiè xie bó mǔ , xīn kǔ le .",
+   "en": "Thank you, Auntie, for all your hard work.",
+   "words": [
+    "w-xiexie",
+    "w-bomu",
+    "w-xinkule"
+   ],
+   "difficulty": 1,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u36-1",
+   "title": "Two weddings",
+   "setting": "A friend has just received your invitation.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u36-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u36-004"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u36-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u36-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u36-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u36-027"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u36-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where will the wedding be held?",
+     "options": [
+      "Only in Taiwan",
+      "Only in his country",
+      "In both places"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is the learner nervous?",
+     "options": [
+      "He has to toast everyone in Chinese",
+      "He has to sing",
+      "He has lost the rings"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u36-2",
+   "title": "Choosing the day",
+   "setting": "{partner}'s mother brings out the traditional calendar.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u36-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u36-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u36-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u36-032"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u36-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u36-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Has the engagement date been decided?",
+     "options": [
+      "Yes, next week",
+      "Not yet",
+      "Yes, in October"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What has to happen first?",
+     "options": [
+      "Booking a restaurant",
+      "Picking a lucky date",
+      "Buying the rings"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u36-1",
+   "title": "Holding an event, with 辦",
+   "pattern": "在 + place + 辦 + event",
+   "explanation": "辦 is the verb for putting on an event: 辦婚禮, 辦聚會. The place comes before it with 在: 在台灣辦. 怎麼辦 uses the same word and means 'what should we do?'.",
+   "examples": [
+    "s-u36-002",
+    "s-u36-003",
+    "s-u36-004"
+   ]
+  },
+  {
+   "id": "g-u36-2",
+   "title": "One by one",
+   "pattern": "一 + measure + 一 + measure",
+   "explanation": "Repeating 一 and a measure word means 'one after another': 一桌一桌 is 'table by table', 一個一個 is 'one by one' and 一天一天 is 'day by day'.",
+   "examples": [
+    "s-u36-014"
+   ]
+  },
+  {
+   "id": "g-u36-3",
+   "title": "Inviting and treating, with 請",
+   "pattern": "請 + person + verb",
+   "explanation": "請 followed by a person and an action means to invite or treat them: 請我們喝喜酒, 我請你吃飯. Whoever does the 請 pays.",
+   "examples": [
+    "s-u36-008"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "The wedding banquet",
+   "body": "The 喜酒 is a ten-course meal at round tables of ten or twelve. Dinner starts later than the time printed on the invitation. Midway through, the couple and their parents go round toasting every table. When the last dish is cleared the guests leave promptly, and the couple stand at the door handing out sweets."
+  },
+  {
+   "title": "The red envelope",
+   "body": "Wedding guests give money in a red envelope, with their name written on it, at a desk by the entrance. The amount should be an even number and should avoid the digit four. Amounts with six or eight are popular. Ask a Taiwanese friend what is usual, because it depends on how close you are."
+  },
+  {
+   "title": "Engagement and lucky days",
+   "body": "Many families hold a separate engagement ceremony, hosted by the bride's side, with gifts and boxes of wedding biscuits for relatives. The dates for both events are chosen from the traditional calendar, and her parents will probably want a say. 我聽伯母的 is the wise answer."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u36-1",
+   "title": "Four-character blessings",
+   "body": "Say 百年好合 and 早生貴子 in two beats of two: bǎi nián, hǎo hé. Keep each tone clear. These phrases are meant to be delivered with confidence.",
+   "examples": [
+    "w-bainianhaohe",
+    "w-zaoshengguizi"
+   ]
+  },
+  {
+   "id": "p-u36-2",
+   "title": "xīn and xìng",
+   "body": "新 in 新郎 and 新娘 ends in n, with the tongue touching behind the teeth. 幸 in 幸福 ends in ng, at the back of the mouth. Taiwan speakers often blur the two, but it helps to aim for the difference.",
+   "examples": [
+    "w-xinlang",
+    "w-xinniang",
+    "w-xingfu"
+   ]
+  }
+ ],
+ "mission": "Learn 謝謝大家的祝福 and one four-character blessing by heart, and say both to {partner} without looking.",
+ "family_focus": [
+  "mother",
+  "father",
+  "partner"
+ ]
+}

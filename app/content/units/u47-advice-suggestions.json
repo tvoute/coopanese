@@ -1,0 +1,1043 @@
+{
+ "id": "u47-advice-suggestions",
+ "level": "level2",
+ "order": 47,
+ "title": "Advice and suggestions",
+ "goal": "I can ask for and give advice, suggest a better plan, warn someone and pass on what I have heard.",
+ "situation": "smalltalk",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-jianyi",
+   "hant": "建議",
+   "pinyin": "jiàn yì",
+   "en": "suggestion, to suggest",
+   "pos": "noun",
+   "en_alt": [
+    "advice",
+    "to advise",
+    "to recommend"
+   ],
+   "hans": "建议",
+   "example": "s-u47-001"
+  },
+  {
+   "id": "w-zhuyi",
+   "hant": "主意",
+   "pinyin": "zhǔ yì",
+   "en": "idea",
+   "pos": "noun",
+   "en_alt": [
+    "plan"
+   ],
+   "note": "Taiwan says zhǔ yì with full tones.",
+   "example": "s-u47-005"
+  },
+  {
+   "id": "w-xiangfa",
+   "hant": "想法",
+   "pinyin": "xiǎng fǎ",
+   "en": "thoughts, opinion",
+   "pos": "noun",
+   "en_alt": [
+    "idea",
+    "view",
+    "what you think"
+   ],
+   "example": "s-u47-006"
+  },
+  {
+   "id": "w-kaolv",
+   "hant": "考慮",
+   "pinyin": "kǎo lǜ",
+   "en": "to think it over, to consider",
+   "pos": "verb",
+   "en_alt": [
+    "to consider",
+    "to think about"
+   ],
+   "hans": "考虑",
+   "example": "s-u47-003"
+  },
+  {
+   "id": "w-xuan",
+   "hant": "選",
+   "pinyin": "xuǎn",
+   "en": "to choose",
+   "pos": "verb",
+   "en_alt": [
+    "to pick",
+    "to select"
+   ],
+   "hans": "选",
+   "example": "s-u47-004"
+  },
+  {
+   "id": "w-tingshuo",
+   "hant": "聽說",
+   "pinyin": "tīng shuō",
+   "en": "I hear that",
+   "pos": "verb",
+   "en_alt": [
+    "to hear that",
+    "apparently",
+    "they say"
+   ],
+   "hans": "听说",
+   "example": "s-u47-015"
+  },
+  {
+   "id": "w-buru",
+   "hant": "不如",
+   "pinyin": "bù rú",
+   "en": "why not, it would be better to",
+   "pos": "other",
+   "en_alt": [
+    "how about",
+    "might as well",
+    "not as good as"
+   ],
+   "example": "s-u47-009"
+  },
+  {
+   "id": "w-buran",
+   "hant": "不然",
+   "pinyin": "bù rán",
+   "en": "otherwise",
+   "pos": "other",
+   "en_alt": [
+    "or else"
+   ],
+   "example": "s-u47-014"
+  },
+  {
+   "id": "w-bie",
+   "hant": "別",
+   "pinyin": "bié",
+   "en": "don't",
+   "pos": "adv",
+   "hans": "别",
+   "example": "s-u47-011"
+  },
+  {
+   "id": "w-qianwan",
+   "hant": "千萬",
+   "pinyin": "qiān wàn",
+   "en": "whatever you do, be sure to",
+   "pos": "adv",
+   "en_alt": [
+    "by all means",
+    "absolutely (don't)"
+   ],
+   "hans": "千万",
+   "example": "s-u47-011"
+  },
+  {
+   "id": "w-bixu",
+   "hant": "必須",
+   "pinyin": "bì xū",
+   "en": "must",
+   "pos": "verb",
+   "en_alt": [
+    "have to",
+    "to need to"
+   ],
+   "hans": "必须",
+   "example": "s-u47-027"
+  },
+  {
+   "id": "w-zhuyi44",
+   "hant": "注意",
+   "pinyin": "zhù yì",
+   "en": "to watch out for, to pay attention",
+   "pos": "verb",
+   "en_alt": [
+    "to be careful about",
+    "to notice",
+    "attention"
+   ],
+   "example": "s-u47-021"
+  },
+  {
+   "id": "w-tixing",
+   "hant": "提醒",
+   "pinyin": "tí xǐng",
+   "en": "to remind",
+   "pos": "verb",
+   "en_alt": [
+    "reminder"
+   ],
+   "example": "s-u47-028"
+  },
+  {
+   "id": "w-zhide",
+   "hant": "值得",
+   "pinyin": "zhí dé",
+   "en": "to be worth",
+   "pos": "verb",
+   "en_alt": [
+    "worth it",
+    "worthwhile"
+   ],
+   "example": "s-u47-017"
+  },
+  {
+   "id": "w-langfei",
+   "hant": "浪費",
+   "pinyin": "làng fèi",
+   "en": "to waste",
+   "pos": "verb",
+   "en_alt": [
+    "wasteful",
+    "a waste"
+   ],
+   "hans": "浪费",
+   "example": "s-u47-032"
+  },
+  {
+   "id": "w-huasuan",
+   "hant": "划算",
+   "pinyin": "huá suàn",
+   "en": "good value",
+   "pos": "adj",
+   "en_alt": [
+    "a good deal",
+    "worth the money",
+    "cost-effective"
+   ],
+   "example": "s-u47-018"
+  },
+  {
+   "id": "w-sheng3",
+   "hant": "省",
+   "pinyin": "shěng",
+   "en": "to save (money or time)",
+   "pos": "verb",
+   "en_alt": [
+    "to save",
+    "to economise"
+   ],
+   "example": "s-u47-019"
+  },
+  {
+   "id": "w-hua",
+   "hant": "花",
+   "pinyin": "huā",
+   "en": "to spend",
+   "pos": "verb",
+   "en_alt": [
+    "to spend (money or time)",
+    "flower"
+   ],
+   "example": "s-u47-020"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u47-001",
+   "hant": "你有什麼建議？",
+   "pinyin": "nǐ yǒu shén me jiàn yì ?",
+   "en": "What do you suggest?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-jianyi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you have any advice?"
+   ]
+  },
+  {
+   "id": "s-u47-002",
+   "hant": "我建議你早一點去。",
+   "pinyin": "wǒ jiàn yì nǐ zǎo yī diǎn qù .",
+   "en": "I suggest you go a bit earlier.",
+   "words": [
+    "w-wo",
+    "w-jianyi",
+    "w-ni",
+    "w-zao",
+    "w-yidian",
+    "w-qu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My advice is to go early."
+   ]
+  },
+  {
+   "id": "s-u47-003",
+   "hant": "我考慮一下。",
+   "pinyin": "wǒ kǎo lǜ yī xià .",
+   "en": "I'll think it over.",
+   "words": [
+    "w-wo",
+    "w-kaolv",
+    "w-yixia"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let me think about it."
+   ]
+  },
+  {
+   "id": "s-u47-004",
+   "hant": "你選吧，我都可以。",
+   "pinyin": "nǐ xuǎn ba , wǒ dōu kě yǐ .",
+   "en": "You choose, I'm happy with anything.",
+   "words": [
+    "w-ni",
+    "w-xuan",
+    "w-ba0",
+    "w-wo",
+    "w-dou",
+    "w-keyi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "You pick. Either is fine with me."
+   ]
+  },
+  {
+   "id": "s-u47-005",
+   "hant": "好主意！",
+   "pinyin": "hǎo zhǔ yì !",
+   "en": "Good idea!",
+   "words": [
+    "w-hao",
+    "w-zhuyi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Great idea!"
+   ]
+  },
+  {
+   "id": "s-u47-006",
+   "hant": "你有什麼想法？",
+   "pinyin": "nǐ yǒu shén me xiǎng fǎ ?",
+   "en": "What are your thoughts?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-xiangfa"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you think?"
+   ]
+  },
+  {
+   "id": "s-u47-007",
+   "hant": "我們還是坐捷運吧。",
+   "pinyin": "wǒ men hái shì zuò jié yùn ba .",
+   "en": "We'd better take the metro after all.",
+   "words": [
+    "w-women",
+    "w-haishi",
+    "w-zuo",
+    "w-jieyun",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Let's take the MRT instead."
+   ]
+  },
+  {
+   "id": "s-u47-008",
+   "hant": "太晚了，我們還是回家吧。",
+   "pinyin": "tài wǎn le , wǒ men hái shì huí jiā ba .",
+   "en": "It's too late. We'd better go home.",
+   "words": [
+    "w-tai",
+    "w-wan3",
+    "w-le",
+    "w-women",
+    "w-haishi",
+    "w-hui2",
+    "w-jia",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-009",
+   "hant": "不如我們明天再去。",
+   "pinyin": "bù rú wǒ men míng tiān zài qù .",
+   "en": "Why don't we go tomorrow instead?",
+   "words": [
+    "w-buru",
+    "w-women",
+    "w-mingtian",
+    "w-zai",
+    "w-qu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It would be better to go tomorrow."
+   ]
+  },
+  {
+   "id": "s-u47-010",
+   "hant": "下雨了，不如在家看電影。",
+   "pinyin": "xià yǔ le , bù rú zài jiā kàn diàn yǐng .",
+   "en": "It's raining, so we might as well watch a film at home.",
+   "words": [
+    "w-xiayu",
+    "w-le",
+    "w-buru",
+    "w-zai4",
+    "w-jia",
+    "w-kan",
+    "w-dianying"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-011",
+   "hant": "你千萬別遲到。",
+   "pinyin": "nǐ qiān wàn bié chí dào .",
+   "en": "Whatever you do, don't be late.",
+   "words": [
+    "w-ni",
+    "w-qianwan",
+    "w-bie",
+    "w-chidao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Make sure you are not late."
+   ]
+  },
+  {
+   "id": "s-u47-012",
+   "hant": "千萬不要忘記帶禮物。",
+   "pinyin": "qiān wàn bù yào wàng jì dài lǐ wù .",
+   "en": "Whatever you do, don't forget to bring a gift.",
+   "words": [
+    "w-qianwan",
+    "w-bu",
+    "w-yao",
+    "w-wangji",
+    "w-dai",
+    "w-liwu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-013",
+   "hant": "別擔心。",
+   "pinyin": "bié dān xīn .",
+   "en": "Don't worry.",
+   "words": [
+    "w-bie",
+    "w-danxin"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-014",
+   "hant": "快一點，不然會遲到。",
+   "pinyin": "kuài yī diǎn , bù rán huì chí dào .",
+   "en": "Hurry up, otherwise we'll be late.",
+   "words": [
+    "w-kuai",
+    "w-yidian",
+    "w-buran",
+    "w-hui",
+    "w-chidao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Be quick or we'll be late."
+   ]
+  },
+  {
+   "id": "s-u47-015",
+   "hant": "聽說台南的東西很好吃。",
+   "pinyin": "tīng shuō tái nán de dōng xi hěn hǎo chī .",
+   "en": "I hear the food in Tainan is delicious.",
+   "words": [
+    "w-tingshuo",
+    "w-tainan",
+    "w-de",
+    "w-dongxi",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Apparently the food in Tainan is very good."
+   ]
+  },
+  {
+   "id": "s-u47-016",
+   "hant": "聽說你要結婚了，恭喜！",
+   "pinyin": "tīng shuō nǐ yào jié hūn le , gōng xǐ !",
+   "en": "I hear you're getting married. Congratulations!",
+   "words": [
+    "w-tingshuo",
+    "w-ni",
+    "w-yao",
+    "w-jiehun",
+    "w-le",
+    "w-gongxi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-017",
+   "hant": "這個地方很值得去。",
+   "pinyin": "zhè ge dì fāng hěn zhí dé qù .",
+   "en": "This place is well worth a visit.",
+   "words": [
+    "w-zhege",
+    "w-difang",
+    "w-hen",
+    "w-zhide",
+    "w-qu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This place is really worth going to."
+   ]
+  },
+  {
+   "id": "s-u47-018",
+   "hant": "買兩個比較划算。",
+   "pinyin": "mǎi liǎng ge bǐ jiào huá suàn .",
+   "en": "Buying two is better value.",
+   "words": [
+    "w-mai",
+    "w-liang",
+    "w-ge",
+    "w-bijiao",
+    "w-huasuan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's a better deal to buy two."
+   ]
+  },
+  {
+   "id": "s-u47-019",
+   "hant": "坐公車比較省錢。",
+   "pinyin": "zuò gōng chē bǐ jiào shěng qián .",
+   "en": "Taking the bus saves money.",
+   "words": [
+    "w-zuo",
+    "w-gongche",
+    "w-bijiao",
+    "w-sheng3",
+    "w-qian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's cheaper to go by bus."
+   ]
+  },
+  {
+   "id": "s-u47-020",
+   "hant": "我這個月花了很多錢。",
+   "pinyin": "wǒ zhè ge yuè huā le hěn duō qián .",
+   "en": "I've spent a lot of money this month.",
+   "words": [
+    "w-wo",
+    "w-zhege",
+    "w-yue",
+    "w-hua",
+    "w-le",
+    "w-hen",
+    "w-duo",
+    "w-qian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-021",
+   "hant": "天氣冷，要注意身體。",
+   "pinyin": "tiān qì lěng , yào zhù yì shēn tǐ .",
+   "en": "It's cold, so look after yourself.",
+   "words": [
+    "w-tianqi",
+    "w-leng",
+    "w-yao",
+    "w-zhuyi44",
+    "w-shenti"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The weather is cold. Take care of your health."
+   ]
+  },
+  {
+   "id": "s-u47-022",
+   "hant": "我想買禮物送{partner}的家人。你有什麼建議？",
+   "pinyin": "wǒ xiǎng mǎi lǐ wù sòng {partner} de jiā rén . nǐ yǒu shén me jiàn yì ?",
+   "en": "I'd like to buy a gift for {partner}'s family. What do you suggest?",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-mai",
+    "w-liwu",
+    "w-song",
+    "w-de",
+    "w-jia",
+    "w-ren",
+    "w-ni",
+    "w-you",
+    "w-shenme",
+    "w-jianyi"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-023",
+   "hant": "聽說她家人喜歡喝茶。不如買茶吧。",
+   "pinyin": "tīng shuō tā jiā rén xǐ huān hē chá . bù rú mǎi chá ba .",
+   "en": "I hear her family like drinking tea. Why not buy tea?",
+   "words": [
+    "w-tingshuo",
+    "w-ta-she",
+    "w-jia",
+    "w-ren",
+    "w-xihuan",
+    "w-he",
+    "w-cha",
+    "w-buru",
+    "w-mai",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-024",
+   "hant": "好主意！買貴一點的比較好嗎？",
+   "pinyin": "hǎo zhǔ yì ! mǎi guì yī diǎn de bǐ jiào hǎo ma ?",
+   "en": "Good idea! Is it better to buy a more expensive one?",
+   "words": [
+    "w-hao",
+    "w-zhuyi",
+    "w-mai",
+    "w-gui",
+    "w-yidian",
+    "w-de",
+    "w-bijiao",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-025",
+   "hant": "不用太貴，可是千萬別買太便宜的。",
+   "pinyin": "bù yòng tài guì , kě shì qiān wàn bié mǎi tài pián yí de .",
+   "en": "It needn't be too expensive, but whatever you do, don't buy one that's too cheap.",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-tai",
+    "w-gui",
+    "w-keshi",
+    "w-qianwan",
+    "w-bie",
+    "w-mai",
+    "w-pianyi",
+    "w-de"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-026",
+   "hant": "還有什麼要注意的嗎？",
+   "pinyin": "hái yǒu shén me yào zhù yì de ma ?",
+   "en": "Is there anything else I should watch out for?",
+   "words": [
+    "w-hai",
+    "w-you",
+    "w-shenme",
+    "w-yao",
+    "w-zhuyi44",
+    "w-de",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-027",
+   "hant": "你必須自己拿給長輩。用兩隻手喔！",
+   "pinyin": "nǐ bì xū zì jǐ ná gěi zhǎng bèi . yòng liǎng zhī shǒu o !",
+   "en": "You must hand it to the elders yourself. With both hands, OK?",
+   "words": [
+    "w-ni",
+    "w-bixu",
+    "w-ziji",
+    "w-na2",
+    "w-gei",
+    "w-zhangbei",
+    "w-yong",
+    "w-liang",
+    "w-zhi1",
+    "w-shou3",
+    "w-o"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-028",
+   "hant": "謝謝你提醒我。",
+   "pinyin": "xiè xie nǐ tí xǐng wǒ .",
+   "en": "Thanks for reminding me.",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-tixing",
+    "w-wo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-029",
+   "hant": "我們明天怎麼去高雄？",
+   "pinyin": "wǒ men míng tiān zěn me qù gāo xióng ?",
+   "en": "How are we getting to Kaohsiung tomorrow?",
+   "words": [
+    "w-women",
+    "w-mingtian",
+    "w-zenme",
+    "w-qu",
+    "w-gaoxiong"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-030",
+   "hant": "坐高鐵比較快，可是很貴。",
+   "pinyin": "zuò gāo tiě bǐ jiào kuài , kě shì hěn guì .",
+   "en": "High-speed rail is faster, but it's expensive.",
+   "words": [
+    "w-zuo",
+    "w-gaotie",
+    "w-bijiao",
+    "w-kuai",
+    "w-keshi",
+    "w-hen",
+    "w-gui"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-031",
+   "hant": "坐火車比較省錢，可是要五個小時。",
+   "pinyin": "zuò huǒ chē bǐ jiào shěng qián , kě shì yào wǔ ge xiǎo shí .",
+   "en": "The train saves money, but it takes five hours.",
+   "words": [
+    "w-zuo",
+    "w-huoche",
+    "w-bijiao",
+    "w-sheng3",
+    "w-qian",
+    "w-keshi",
+    "w-yao",
+    "w-wu",
+    "w-ge",
+    "w-xiaoshi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-032",
+   "hant": "太浪費時間了。我們還是坐高鐵吧。",
+   "pinyin": "tài làng fèi shí jiān le . wǒ men hái shì zuò gāo tiě ba .",
+   "en": "That's too much of a waste of time. We'd better take the high-speed rail after all.",
+   "words": [
+    "w-tai",
+    "w-langfei",
+    "w-shijian",
+    "w-le",
+    "w-women",
+    "w-haishi",
+    "w-zuo",
+    "w-gaotie",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-033",
+   "hant": "好。那我們必須早一點買票，不然會買不到。",
+   "pinyin": "hǎo . nà wǒ men bì xū zǎo yī diǎn mǎi piào , bù rán huì mǎi bù dào .",
+   "en": "OK. Then we must buy tickets early, otherwise we won't be able to get any.",
+   "words": [
+    "w-hao",
+    "w-na4",
+    "w-women",
+    "w-bixu",
+    "w-zao",
+    "w-yidian",
+    "w-mai",
+    "w-piao",
+    "w-buran",
+    "w-hui",
+    "w-bu",
+    "w-dao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u47-034",
+   "hant": "我現在就買。",
+   "pinyin": "wǒ xiàn zài jiù mǎi .",
+   "en": "I'll buy them right now.",
+   "words": [
+    "w-wo",
+    "w-xianzai",
+    "w-jiu4",
+    "w-mai"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u47-1",
+   "title": "A gift for her family",
+   "setting": "You ask a Taiwanese friend for help before an important visit.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u47-022"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u47-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u47-024"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u47-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u47-026"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u47-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u47-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What gift does the friend suggest?",
+     "options": [
+      "Fruit",
+      "Tea",
+      "Wine"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How should he hand it over?",
+     "options": [
+      "With both hands",
+      "Wrapped in white paper",
+      "Through {partner}"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u47-2",
+   "title": "Train or high-speed rail?",
+   "setting": "You and {partner} are planning tomorrow's trip south.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u47-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u47-030"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u47-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u47-032"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u47-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u47-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why do they not take the ordinary train?",
+     "options": [
+      "It is too expensive",
+      "It takes five hours",
+      "It is full"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What must they do?",
+     "options": [
+      "Leave tonight",
+      "Buy tickets early",
+      "Take a taxi"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u47-1",
+   "title": "We had better, with 還是 … 吧",
+   "pattern": "還是 + verb + 吧",
+   "explanation": "After weighing things up, 還是 … 吧 gives the choice you have settled on: 我們還是坐捷運吧. It is gentler than a flat decision.",
+   "examples": [
+    "s-u47-007",
+    "s-u47-008",
+    "s-u47-032"
+   ]
+  },
+  {
+   "id": "g-u47-2",
+   "title": "Why not, with 不如",
+   "pattern": "不如 + suggestion",
+   "explanation": "不如 puts forward a better alternative to what was just said: 不如我們明天再去. It literally means 'not as good as'.",
+   "examples": [
+    "s-u47-009",
+    "s-u47-010"
+   ]
+  },
+  {
+   "id": "g-u47-3",
+   "title": "Whatever you do, don't",
+   "pattern": "千萬 + 別 / 不要 + verb",
+   "explanation": "別 means the same as 不要. 千萬 in front makes the warning emphatic but still friendly: 千萬別遲到.",
+   "examples": [
+    "s-u47-011",
+    "s-u47-012",
+    "s-u47-013"
+   ]
+  },
+  {
+   "id": "g-u47-4",
+   "title": "I hear that",
+   "pattern": "聽說 + sentence",
+   "explanation": "聽說 at the start reports something you were told without saying who told you: 聽說台南的東西很好吃. It is a natural way to open a topic.",
+   "examples": [
+    "s-u47-015",
+    "s-u47-016"
+   ]
+  },
+  {
+   "id": "g-u47-5",
+   "title": "Otherwise",
+   "pattern": "…，不然 …",
+   "explanation": "不然 introduces what will happen if the first part is ignored: 快一點，不然會遲到. 要不然 is a slightly longer form with the same meaning.",
+   "examples": [
+    "s-u47-014",
+    "s-u47-033"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Advice is affection",
+   "body": "Older relatives hand out advice constantly: wear more, drink warm water, sleep earlier, save money. It is how they show they care. The right answer is 好 and 謝謝, whether or not you intend to follow it."
+  },
+  {
+   "title": "Good value",
+   "body": "People love a good deal and compare prices with enthusiasm. 划算 is high praise for a restaurant or a purchase. You will also hear the English letters CP followed by 值, meaning value for money."
+  },
+  {
+   "title": "Rules for gifts",
+   "body": "Give with both hands. Spend enough to show respect without showing off. Avoid clocks, umbrellas, knives and anything in sets of four. Tea, fruit, good biscuits and something from your own country are always safe."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u47-1",
+   "title": "Three words ending in yì",
+   "body": "建議 jiàn yì, 主意 zhǔ yì and 注意 zhù yì all end with a falling yì. 主意 starts low and 注意 starts with a fall, so the tones alone tell 'idea' from 'pay attention'.",
+   "examples": [
+    "w-jianyi",
+    "w-zhuyi",
+    "w-zhuyi44"
+   ]
+  },
+  {
+   "id": "p-u47-2",
+   "title": "ü after l and x",
+   "body": "慮 in 考慮 is lǜ, with rounded lips. 選 xuǎn and 須 xū have the same vowel after x, where Pinyin leaves off the dots.",
+   "examples": [
+    "w-kaolv",
+    "w-xuan",
+    "w-bixu"
+   ]
+  }
+ ],
+ "mission": "Ask {partner}'s relatives for their advice on one real decision, such as a gift, a trip or a restaurant, and report back what each one said.",
+ "family_focus": [
+  "partner",
+  "mother",
+  "father"
+ ]
+}

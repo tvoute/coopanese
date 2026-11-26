@@ -1,0 +1,1054 @@
+{
+ "id": "u58-thanks-toasts",
+ "level": "level2",
+ "order": 58,
+ "title": "Thanks, toasts and a short speech",
+ "goal": "I can thank people properly for what they have done, acknowledge their effort, propose a toast and give a short speech at a family occasion.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-ganxie",
+   "hant": "感謝",
+   "pinyin": "gǎn xiè",
+   "en": "to thank, to be grateful",
+   "pos": "verb",
+   "en_alt": [
+    "to thank",
+    "grateful",
+    "thanks"
+   ],
+   "hans": "感谢",
+   "example": "s-u58-002"
+  },
+  {
+   "id": "w-xinku",
+   "hant": "辛苦",
+   "pinyin": "xīn kǔ",
+   "en": "hard work, to go to a lot of trouble",
+   "pos": "adj",
+   "en_alt": [
+    "hard",
+    "tough",
+    "to work hard"
+   ],
+   "note": "辛苦了 thanks someone for the effort they have made.",
+   "example": "s-u58-006"
+  },
+  {
+   "id": "w-zhaogu",
+   "hant": "照顧",
+   "pinyin": "zhào gù",
+   "en": "to look after",
+   "pos": "verb",
+   "en_alt": [
+    "to take care of",
+    "to care for"
+   ],
+   "hans": "照顾",
+   "example": "s-u58-001"
+  },
+  {
+   "id": "w-pei",
+   "hant": "陪",
+   "pinyin": "péi",
+   "en": "to keep someone company",
+   "pos": "verb",
+   "en_alt": [
+    "to accompany",
+    "to be with",
+    "to go with"
+   ],
+   "example": "s-u58-003"
+  },
+  {
+   "id": "w-gewei",
+   "hant": "各位",
+   "pinyin": "gè wèi",
+   "en": "everybody (when addressing a group)",
+   "pos": "pronoun",
+   "en_alt": [
+    "everyone",
+    "ladies and gentlemen"
+   ],
+   "example": "s-u58-008"
+  },
+  {
+   "id": "w-daibiao",
+   "hant": "代表",
+   "pinyin": "dài biǎo",
+   "en": "on behalf of, to represent",
+   "pos": "verb",
+   "en_alt": [
+    "to represent",
+    "representative"
+   ],
+   "example": "s-u58-009"
+  },
+  {
+   "id": "w-jing",
+   "hant": "敬",
+   "pinyin": "jìng",
+   "en": "to drink a toast to",
+   "pos": "verb",
+   "en_alt": [
+    "to toast",
+    "to offer respectfully"
+   ],
+   "example": "s-u58-010"
+  },
+  {
+   "id": "w-rongxing",
+   "hant": "榮幸",
+   "pinyin": "róng xìng",
+   "en": "honoured",
+   "pos": "adj",
+   "en_alt": [
+    "an honour",
+    "privileged"
+   ],
+   "hans": "荣幸",
+   "example": "s-u58-011"
+  },
+  {
+   "id": "w-shouxian",
+   "hant": "首先",
+   "pinyin": "shǒu xiān",
+   "en": "first of all",
+   "pos": "adv",
+   "en_alt": [
+    "firstly",
+    "to begin with"
+   ],
+   "example": "s-u58-012"
+  },
+  {
+   "id": "w-zuihou",
+   "hant": "最後",
+   "pinyin": "zuì hòu",
+   "en": "finally, last",
+   "pos": "adv",
+   "en_alt": [
+    "lastly",
+    "in the end",
+    "the last"
+   ],
+   "hans": "最后",
+   "example": "s-u58-013"
+  },
+  {
+   "id": "w-tebie",
+   "hant": "特別",
+   "pinyin": "tè bié",
+   "en": "especially, special",
+   "pos": "adv",
+   "en_alt": [
+    "special",
+    "particularly"
+   ],
+   "hans": "特别",
+   "example": "s-u58-014"
+  },
+  {
+   "id": "w-hua4",
+   "hant": "話",
+   "pinyin": "huà",
+   "en": "words, what someone says",
+   "pos": "noun",
+   "en_alt": [
+    "speech",
+    "talk"
+   ],
+   "hans": "话",
+   "example": "s-u58-015"
+  },
+  {
+   "id": "w-ju",
+   "hant": "句",
+   "pinyin": "jù",
+   "en": "(measure word for sentences)",
+   "pos": "measure",
+   "en_alt": [
+    "sentence"
+   ],
+   "example": "s-u58-015"
+  },
+  {
+   "id": "w-guli",
+   "hant": "鼓勵",
+   "pinyin": "gǔ lì",
+   "en": "to encourage",
+   "pos": "verb",
+   "en_alt": [
+    "encouragement"
+   ],
+   "hans": "鼓励",
+   "example": "s-u58-004"
+  },
+  {
+   "id": "w-bangzhu",
+   "hant": "幫助",
+   "pinyin": "bāng zhù",
+   "en": "help, to help",
+   "pos": "noun",
+   "en_alt": [
+    "to help",
+    "assistance"
+   ],
+   "hans": "帮助",
+   "example": "s-u58-005"
+  },
+  {
+   "id": "w-zhenxi",
+   "hant": "珍惜",
+   "pinyin": "zhēn xí",
+   "en": "to treasure",
+   "pos": "verb",
+   "en_alt": [
+    "to cherish",
+    "to value"
+   ],
+   "example": "s-u58-019"
+  },
+  {
+   "id": "w-jiaren",
+   "hant": "家人",
+   "pinyin": "jiā rén",
+   "en": "family, family members",
+   "pos": "noun",
+   "en_alt": [
+    "family",
+    "relatives"
+   ],
+   "example": "s-u58-009"
+  },
+  {
+   "id": "w-wennuan",
+   "hant": "溫暖",
+   "pinyin": "wēn nuǎn",
+   "en": "warm",
+   "pos": "adj",
+   "en_alt": [
+    "warmth",
+    "cosy"
+   ],
+   "hans": "温暖",
+   "example": "s-u58-020"
+  },
+  {
+   "id": "w-naixin",
+   "hant": "耐心",
+   "pinyin": "nài xīn",
+   "en": "patience, patient",
+   "pos": "noun",
+   "en_alt": [
+    "patient"
+   ],
+   "example": "s-u58-021"
+  },
+  {
+   "id": "w-haohao",
+   "hant": "好好",
+   "pinyin": "hǎo hǎo",
+   "en": "properly, well",
+   "pos": "adv",
+   "en_alt": [
+    "carefully",
+    "thoroughly"
+   ],
+   "example": "s-u58-017"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u58-001",
+   "hant": "謝謝你們照顧我。",
+   "pinyin": "xiè xie nǐ men zhào gù wǒ .",
+   "en": "Thank you for looking after me.",
+   "words": [
+    "w-xiexie",
+    "w-nimen",
+    "w-zhaogu",
+    "w-wo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-002",
+   "hant": "感謝大家今天來參加我們的婚禮。",
+   "pinyin": "gǎn xiè dà jiā jīn tiān lái cān jiā wǒ men de hūn lǐ .",
+   "en": "Thank you all for coming to our wedding today.",
+   "words": [
+    "w-ganxie",
+    "w-dajia",
+    "w-jintian",
+    "w-lai",
+    "w-canjia",
+    "w-women",
+    "w-de",
+    "w-hunli"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-003",
+   "hant": "謝謝你一直陪我。",
+   "pinyin": "xiè xie nǐ yī zhí péi wǒ .",
+   "en": "Thank you for always being there with me.",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-yizhi",
+    "w-pei",
+    "w-wo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Thanks for always keeping me company."
+   ]
+  },
+  {
+   "id": "s-u58-004",
+   "hant": "謝謝你鼓勵我學中文。",
+   "pinyin": "xiè xie nǐ gǔ lì wǒ xué zhōng wén .",
+   "en": "Thank you for encouraging me to learn Chinese.",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-guli",
+    "w-wo",
+    "w-xue",
+    "w-zhongwen"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-005",
+   "hant": "謝謝你的幫助。",
+   "pinyin": "xiè xie nǐ de bāng zhù .",
+   "en": "Thank you for your help.",
+   "words": [
+    "w-xiexie",
+    "w-ni",
+    "w-de",
+    "w-bangzhu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-006",
+   "hant": "辛苦了！",
+   "pinyin": "xīn kǔ le !",
+   "en": "Thank you for all your hard work!",
+   "words": [
+    "w-xinku",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "You've worked hard!",
+    "Thanks for your trouble!"
+   ]
+  },
+  {
+   "id": "s-u58-007",
+   "hant": "伯母，煮了這麼多菜，辛苦了。",
+   "pinyin": "bó mǔ , zhǔ le zhè me duō cài , xīn kǔ le .",
+   "en": "Auntie, you've cooked so many dishes. Thank you for all your trouble.",
+   "words": [
+    "w-bomu",
+    "w-zhu3",
+    "w-le",
+    "w-zheme",
+    "w-duo",
+    "w-cai",
+    "w-xinku"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u58-008",
+   "hant": "各位親戚朋友，大家好。",
+   "pinyin": "gè wèi qīn qī péng yǒu , dà jiā hǎo .",
+   "en": "Family and friends, good evening, everyone.",
+   "words": [
+    "w-gewei",
+    "w-qinqi",
+    "w-pengyou",
+    "w-dajia",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Dear relatives and friends, hello everyone."
+   ]
+  },
+  {
+   "id": "s-u58-009",
+   "hant": "我代表我的家人感謝大家。",
+   "pinyin": "wǒ dài biǎo wǒ de jiā rén gǎn xiè dà jiā .",
+   "en": "On behalf of my family, I thank you all.",
+   "words": [
+    "w-wo",
+    "w-daibiao",
+    "w-de",
+    "w-jiaren",
+    "w-ganxie",
+    "w-dajia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-010",
+   "hant": "我敬大家一杯。",
+   "pinyin": "wǒ jìng dà jiā yī bēi .",
+   "en": "A toast to you all.",
+   "words": [
+    "w-wo",
+    "w-jing",
+    "w-dajia",
+    "w-yi",
+    "w-bei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'd like to drink to everyone."
+   ]
+  },
+  {
+   "id": "s-u58-011",
+   "hant": "今天能來這裡，我很榮幸。",
+   "pinyin": "jīn tiān néng lái zhè lǐ , wǒ hěn róng xìng .",
+   "en": "I'm honoured to be able to be here today.",
+   "words": [
+    "w-jintian",
+    "w-neng",
+    "w-lai",
+    "w-zheli",
+    "w-wo",
+    "w-hen",
+    "w-rongxing"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-012",
+   "hant": "首先，我要感謝我的父母。",
+   "pinyin": "shǒu xiān , wǒ yào gǎn xiè wǒ de fù mǔ .",
+   "en": "First of all, I want to thank my parents.",
+   "words": [
+    "w-shouxian",
+    "w-wo",
+    "w-yao",
+    "w-ganxie",
+    "w-de",
+    "w-fumu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-013",
+   "hant": "最後，祝大家身體健康。",
+   "pinyin": "zuì hòu , zhù dà jiā shēn tǐ jiàn kāng .",
+   "en": "Finally, I wish you all good health.",
+   "words": [
+    "w-zuihou",
+    "w-zhu4",
+    "w-dajia",
+    "w-shenti",
+    "w-jiankang"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-014",
+   "hant": "我特別要謝謝{partner}的爸爸媽媽。",
+   "pinyin": "wǒ tè bié yào xiè xie {partner} de bà ba mā ma .",
+   "en": "I especially want to thank {partner}'s mum and dad.",
+   "words": [
+    "w-wo",
+    "w-tebie",
+    "w-yao",
+    "w-xiexie",
+    "w-de",
+    "w-baba",
+    "w-mama"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-015",
+   "hant": "我想說幾句話。",
+   "pinyin": "wǒ xiǎng shuō jǐ jù huà .",
+   "en": "I'd like to say a few words.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-shuo",
+    "w-ji",
+    "w-ju",
+    "w-hua4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-016",
+   "hant": "我的中文不好，說錯了請大家不要笑。",
+   "pinyin": "wǒ de zhōng wén bù hǎo , shuō cuò le qǐng dà jiā bù yào xiào .",
+   "en": "My Chinese isn't good, so please don't laugh if I get something wrong.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-zhongwen",
+    "w-bu",
+    "w-hao",
+    "w-shuo",
+    "w-cuo",
+    "w-le",
+    "w-qing",
+    "w-dajia",
+    "w-yao",
+    "w-xiao4"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u58-017",
+   "hant": "我會好好照顧她。",
+   "pinyin": "wǒ huì hǎo hǎo zhào gù tā .",
+   "en": "I'll take good care of her.",
+   "words": [
+    "w-wo",
+    "w-hui",
+    "w-haohao",
+    "w-zhaogu",
+    "w-ta-she"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-018",
+   "hant": "你要好好休息。",
+   "pinyin": "nǐ yào hǎo hǎo xiū xí .",
+   "en": "You need to get a proper rest.",
+   "words": [
+    "w-ni",
+    "w-yao",
+    "w-haohao",
+    "w-xiuxi"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-019",
+   "hant": "我很珍惜跟你們在一起的時間。",
+   "pinyin": "wǒ hěn zhēn xí gēn nǐ men zài yī qǐ de shí jiān .",
+   "en": "I treasure the time I spend with you.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-zhenxi",
+    "w-gen",
+    "w-nimen",
+    "w-zai4",
+    "w-yiqi",
+    "w-de",
+    "w-shijian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-020",
+   "hant": "你們讓我覺得很溫暖，像回家一樣。",
+   "pinyin": "nǐ men ràng wǒ jué de hěn wēn nuǎn , xiàng huí jiā yī yàng .",
+   "en": "You make me feel so welcome, as if I'd come home.",
+   "words": [
+    "w-nimen",
+    "w-rang",
+    "w-wo",
+    "w-juede",
+    "w-hen",
+    "w-wennuan",
+    "w-xiang4",
+    "w-hui2",
+    "w-jia",
+    "w-yiyang"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-021",
+   "hant": "她對我很有耐心。",
+   "pinyin": "tā duì wǒ hěn yǒu nài xīn .",
+   "en": "She's very patient with me.",
+   "words": [
+    "w-ta-she",
+    "w-dui",
+    "w-wo",
+    "w-hen",
+    "w-you",
+    "w-naixin"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-022",
+   "hant": "婚禮那天你要說幾句話喔。",
+   "pinyin": "hūn lǐ nà tiān nǐ yào shuō jǐ jù huà o .",
+   "en": "You'll have to say a few words on the wedding day, you know.",
+   "words": [
+    "w-hunli",
+    "w-na4",
+    "w-tian",
+    "w-ni",
+    "w-yao",
+    "w-shuo",
+    "w-ji",
+    "w-ju",
+    "w-hua4",
+    "w-o"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-023",
+   "hant": "用中文嗎？我好緊張。",
+   "pinyin": "yòng zhōng wén ma ? wǒ hǎo jǐn zhāng .",
+   "en": "In Chinese? I'm so nervous.",
+   "words": [
+    "w-yong",
+    "w-zhongwen",
+    "w-ma",
+    "w-wo",
+    "w-hao",
+    "w-jinzhang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-024",
+   "hant": "不用怕，我陪你練習。首先說什麼？",
+   "pinyin": "bù yòng pà , wǒ péi nǐ liàn xí . shǒu xiān shuō shén me ?",
+   "en": "No need to be scared, I'll practise with you. What do you say first?",
+   "words": [
+    "w-bu",
+    "w-yong",
+    "w-pa",
+    "w-wo",
+    "w-pei",
+    "w-ni",
+    "w-lianxi",
+    "w-shouxian",
+    "w-shuo",
+    "w-shenme"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-025",
+   "hant": "首先，感謝大家來參加我們的婚禮。",
+   "pinyin": "shǒu xiān , gǎn xiè dà jiā lái cān jiā wǒ men de hūn lǐ .",
+   "en": "First of all, thank you all for coming to our wedding.",
+   "words": [
+    "w-shouxian",
+    "w-ganxie",
+    "w-dajia",
+    "w-lai",
+    "w-canjia",
+    "w-women",
+    "w-de",
+    "w-hunli"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-026",
+   "hant": "很好！然後呢？",
+   "pinyin": "hěn hǎo ! rán hòu ne ?",
+   "en": "Very good! And then?",
+   "words": [
+    "w-hen",
+    "w-hao",
+    "w-ranhou",
+    "w-ne"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-027",
+   "hant": "然後謝謝你的爸爸媽媽，最後敬大家一杯。",
+   "pinyin": "rán hòu xiè xie nǐ de bà ba mā ma , zuì hòu jìng dà jiā yī bēi .",
+   "en": "Then I thank your mum and dad, and finally I drink a toast to everyone.",
+   "words": [
+    "w-ranhou",
+    "w-xiexie",
+    "w-ni",
+    "w-de",
+    "w-baba",
+    "w-mama",
+    "w-zuihou",
+    "w-jing",
+    "w-dajia",
+    "w-yi",
+    "w-bei"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-028",
+   "hant": "太棒了，大家一定會很感動。",
+   "pinyin": "tài bàng le , dà jiā yī dìng huì hěn gǎn dòng .",
+   "en": "Brilliant. Everyone is sure to be very moved.",
+   "words": [
+    "w-tai",
+    "w-bang4",
+    "w-le",
+    "w-dajia",
+    "w-yiding",
+    "w-hui",
+    "w-hen",
+    "w-gandong"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-029",
+   "hant": "各位親戚朋友，大家好。我的中文不好，請大家不要笑。",
+   "pinyin": "gè wèi qīn qī péng yǒu , dà jiā hǎo . wǒ de zhōng wén bù hǎo , qǐng dà jiā bù yào xiào .",
+   "en": "Family and friends, good evening. My Chinese isn't good, so please don't laugh.",
+   "words": [
+    "w-gewei",
+    "w-qinqi",
+    "w-pengyou",
+    "w-dajia",
+    "w-hao",
+    "w-wo",
+    "w-de",
+    "w-zhongwen",
+    "w-bu",
+    "w-qing",
+    "w-yao",
+    "w-xiao4"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u58-030",
+   "hant": "伯父、伯母，謝謝你們照顧我，讓我覺得像回家一樣。",
+   "pinyin": "bó fù , bó mǔ , xiè xie nǐ men zhào gù wǒ , ràng wǒ jué de xiàng huí jiā yī yàng .",
+   "en": "Uncle, Auntie, thank you for looking after me and making me feel as if I'd come home.",
+   "words": [
+    "w-bofu",
+    "w-bomu",
+    "w-xiexie",
+    "w-nimen",
+    "w-zhaogu",
+    "w-wo",
+    "w-rang",
+    "w-juede",
+    "w-xiang4",
+    "w-hui2",
+    "w-jia",
+    "w-yiyang"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u58-031",
+   "hant": "我會好好照顧{partner}。我敬你們一杯。",
+   "pinyin": "wǒ huì hǎo hǎo zhào gù {partner} . wǒ jìng nǐ men yī bēi .",
+   "en": "I'll take good care of {partner}. I drink to you both.",
+   "words": [
+    "w-wo",
+    "w-hui",
+    "w-haohao",
+    "w-zhaogu",
+    "w-jing",
+    "w-nimen",
+    "w-yi",
+    "w-bei"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-032",
+   "hant": "說得很好！以後不要叫伯父了，叫爸爸。",
+   "pinyin": "shuō de hěn hǎo ! yǐ hòu bù yào jiào bó fù le , jiào bà ba .",
+   "en": "Well said! From now on, no more 'Uncle'. Call me Dad.",
+   "words": [
+    "w-shuo",
+    "w-de-complement",
+    "w-hen",
+    "w-hao",
+    "w-yihou",
+    "w-bu",
+    "w-yao",
+    "w-jiao",
+    "w-bofu",
+    "w-le",
+    "w-baba"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u58-033",
+   "hant": "謝謝爸爸！謝謝媽媽！",
+   "pinyin": "xiè xie bà ba ! xiè xie mā ma !",
+   "en": "Thank you, Dad! Thank you, Mum!",
+   "words": [
+    "w-xiexie",
+    "w-baba",
+    "w-mama"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u58-034",
+   "hant": "好，好。來，大家乾杯！",
+   "pinyin": "hǎo , hǎo . lái , dà jiā gān bēi !",
+   "en": "Good, good. Come on, everyone, cheers!",
+   "words": [
+    "w-hao",
+    "w-lai",
+    "w-dajia",
+    "w-ganbei"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u58-1",
+   "title": "Practising the toast",
+   "setting": "The wedding banquet is a month away and {partner} has news for you.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u58-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u58-023"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u58-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u58-025"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u58-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u58-027"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u58-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the learner feel about the speech?",
+     "options": [
+      "Bored",
+      "Nervous",
+      "Angry"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What comes last in his toast?",
+     "options": [
+      "Thanking her parents",
+      "Drinking to everyone",
+      "Singing a song"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u58-2",
+   "title": "The toast",
+   "setting": "At the banquet you stand up, glass in both hands, and face {partner}'s parents.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u58-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u58-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u58-031"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u58-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u58-033"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u58-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner promise?",
+     "options": [
+      "To learn to cook",
+      "To take good care of {partner}",
+      "To move to Taiwan"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does her father ask to be called from now on?",
+     "options": [
+      "Uncle",
+      "Sir",
+      "Dad"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "father",
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u58-1",
+   "title": "Thanking someone for doing something",
+   "pattern": "謝謝 / 感謝 + person + what they did",
+   "explanation": "Chinese needs no word for 'for' here. The person comes straight after 謝謝 and what they did follows: 謝謝你們照顧我, 謝謝你鼓勵我學中文. 感謝 is the more formal word and suits a speech.",
+   "examples": [
+    "s-u58-001",
+    "s-u58-002",
+    "s-u58-003",
+    "s-u58-004"
+   ]
+  },
+  {
+   "id": "g-u58-2",
+   "title": "Proposing a toast",
+   "pattern": "我 + 敬 + person + (一杯)",
+   "explanation": "敬 means to raise your glass to someone out of respect: 我敬大家一杯, 我敬你們. A wish often follows with 祝: 祝大家身體健康.",
+   "examples": [
+    "s-u58-010",
+    "s-u58-031"
+   ]
+  },
+  {
+   "id": "g-u58-3",
+   "title": "Ordering a speech",
+   "pattern": "首先 … 然後 … 最後 …",
+   "explanation": "首先 opens the first point, 然後 moves to the next, and 最後 closes. Each stands at the start of its sentence and is followed by a short pause.",
+   "examples": [
+    "s-u58-012",
+    "s-u58-013",
+    "s-u58-025",
+    "s-u58-027"
+   ]
+  },
+  {
+   "id": "g-u58-4",
+   "title": "Doing something properly, with 好好",
+   "pattern": "好好 + verb",
+   "explanation": "好好 before a verb means to do it with care and all the way through: 好好照顧她, 好好休息, 好好學中文. It makes a promise or a piece of advice sound sincere.",
+   "examples": [
+    "s-u58-017",
+    "s-u58-018"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "辛苦了",
+   "body": "辛苦了 thanks people for effort made on your behalf: the person who cooked, a driver, a colleague at the end of the day, parents who travelled a long way. It recognises the trouble taken and not just the result, and it is often more fitting than 謝謝."
+  },
+  {
+   "title": "Toasting at a banquet",
+   "body": "The couple go from table to table and drink to every group of guests. Hold your glass in both hands and keep its rim lower than an elder's. Tea or juice is perfectly acceptable in place of alcohol. 乾杯 means draining the glass, so sip unless you mean it."
+  },
+  {
+   "title": "Calling them Mum and Dad",
+   "body": "At the wedding the couple begin calling each other's parents 爸爸 and 媽媽, and the parents often mark the first time with a red envelope. Until you are invited to change, 伯父 and 伯母 remain correct."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u58-1",
+   "title": "x in 辛苦 and 耐心",
+   "body": "辛 and 心 are both xīn: tongue tip down behind the lower teeth, lips spread, a thin hiss. Do not let it slide towards English 'sh'.",
+   "examples": [
+    "w-xinku",
+    "w-naixin",
+    "w-rongxing"
+   ]
+  },
+  {
+   "id": "p-u58-2",
+   "title": "The r in 榮幸 and 家人",
+   "body": "The Mandarin r is made with the tongue curled back and no lip rounding, close to the 's' in 'measure'. Practise it in 榮 róng and 人 rén.",
+   "examples": [
+    "w-rongxing",
+    "w-jiaren",
+    "w-ranhou"
+   ]
+  }
+ ],
+ "mission": "Write a four-sentence toast to {partner}'s family in Chinese, practise it aloud with her, and keep it ready for the next family dinner.",
+ "family_focus": [
+  "father",
+  "mother",
+  "partner"
+ ]
+}

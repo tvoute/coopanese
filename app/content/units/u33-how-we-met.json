@@ -1,0 +1,1040 @@
+{
+ "id": "u33-how-we-met",
+ "level": "level2",
+ "order": 33,
+ "title": "How we met",
+ "goal": "I can tell the story of how {partner} and I met, how long we have been together and how I proposed.",
+ "situation": "family",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-jieshao",
+   "hant": "介紹",
+   "pinyin": "jiè shào",
+   "en": "to introduce",
+   "pos": "verb",
+   "en_alt": [
+    "introduction",
+    "to recommend"
+   ],
+   "hans": "介绍",
+   "example": "s-u33-002"
+  },
+  {
+   "id": "w-jianmian",
+   "hant": "見面",
+   "pinyin": "jiàn miàn",
+   "en": "to meet (in person)",
+   "pos": "verb",
+   "en_alt": [
+    "to meet up",
+    "to see each other"
+   ],
+   "hans": "见面",
+   "example": "s-u33-006"
+  },
+  {
+   "id": "w-juhui",
+   "hant": "聚會",
+   "pinyin": "jù huì",
+   "en": "get-together, party",
+   "pos": "noun",
+   "en_alt": [
+    "gathering",
+    "party",
+    "get-together"
+   ],
+   "hans": "聚会",
+   "example": "s-u33-003"
+  },
+  {
+   "id": "w-tongshi",
+   "hant": "同事",
+   "pinyin": "tóng shì",
+   "en": "colleague",
+   "pos": "noun",
+   "en_alt": [
+    "co-worker",
+    "workmate"
+   ],
+   "example": "s-u33-004"
+  },
+  {
+   "id": "w-tongxue",
+   "hant": "同學",
+   "pinyin": "tóng xué",
+   "en": "classmate",
+   "pos": "noun",
+   "en_alt": [
+    "schoolmate",
+    "fellow student"
+   ],
+   "hans": "同学",
+   "example": "s-u33-005"
+  },
+  {
+   "id": "w-nashihou",
+   "hant": "那時候",
+   "pinyin": "nà shí hòu",
+   "en": "at that time, back then",
+   "pos": "noun",
+   "en_alt": [
+    "back then",
+    "at that time",
+    "in those days"
+   ],
+   "hans": "那时候",
+   "example": "s-u33-007"
+  },
+  {
+   "id": "w-benlai",
+   "hant": "本來",
+   "pinyin": "běn lái",
+   "en": "originally, at first",
+   "pos": "adv",
+   "en_alt": [
+    "at first",
+    "originally",
+    "to begin with"
+   ],
+   "hans": "本来",
+   "example": "s-u33-010"
+  },
+  {
+   "id": "w-yizhi",
+   "hant": "一直",
+   "pinyin": "yī zhí",
+   "en": "all along, the whole time",
+   "pos": "adv",
+   "en_alt": [
+    "always",
+    "continuously",
+    "keep (doing)",
+    "straight"
+   ],
+   "example": "s-u33-019"
+  },
+  {
+   "id": "w-zhui",
+   "hant": "追",
+   "pinyin": "zhuī",
+   "en": "to chase, to woo",
+   "pos": "verb",
+   "en_alt": [
+    "to pursue",
+    "to court",
+    "to chase"
+   ],
+   "note": "追 is the everyday word for trying to win someone's heart.",
+   "example": "s-u33-009"
+  },
+  {
+   "id": "w-aishang",
+   "hant": "愛上",
+   "pinyin": "ài shàng",
+   "en": "to fall in love with",
+   "pos": "verb",
+   "en_alt": [
+    "to fall for"
+   ],
+   "hans": "爱上",
+   "example": "s-u33-008"
+  },
+  {
+   "id": "w-yuehui",
+   "hant": "約會",
+   "pinyin": "yuē huì",
+   "en": "a date, to go on a date",
+   "pos": "noun",
+   "en_alt": [
+    "date",
+    "to date"
+   ],
+   "hans": "约会",
+   "example": "s-u33-014"
+  },
+  {
+   "id": "w-jiaowang",
+   "hant": "交往",
+   "pinyin": "jiāo wǎng",
+   "en": "to be going out (as a couple)",
+   "pos": "verb",
+   "en_alt": [
+    "to date",
+    "to be in a relationship",
+    "to go out with"
+   ],
+   "example": "s-u33-012"
+  },
+  {
+   "id": "w-zaiyiqi",
+   "hant": "在一起",
+   "pinyin": "zài yī qǐ",
+   "en": "to be together",
+   "pos": "phrase",
+   "en_alt": [
+    "together",
+    "to be a couple"
+   ],
+   "example": "s-u33-010"
+  },
+  {
+   "id": "w-qiuhun",
+   "hant": "求婚",
+   "pinyin": "qiú hūn",
+   "en": "to propose (marriage)",
+   "pos": "verb",
+   "en_alt": [
+    "to propose",
+    "proposal"
+   ],
+   "example": "s-u33-015"
+  },
+  {
+   "id": "w-jiezhi",
+   "hant": "戒指",
+   "pinyin": "jiè zhǐ",
+   "en": "ring",
+   "pos": "noun",
+   "example": "s-u33-017"
+  },
+  {
+   "id": "w-daying",
+   "hant": "答應",
+   "pinyin": "dā yìng",
+   "en": "to say yes, to agree to",
+   "pos": "verb",
+   "en_alt": [
+    "to agree",
+    "to promise",
+    "to accept"
+   ],
+   "hans": "答应",
+   "example": "s-u33-016"
+  },
+  {
+   "id": "w-gandong",
+   "hant": "感動",
+   "pinyin": "gǎn dòng",
+   "en": "moved, touched",
+   "pos": "adj",
+   "en_alt": [
+    "touched",
+    "to be moved",
+    "moving"
+   ],
+   "hans": "感动",
+   "example": "s-u33-030"
+  },
+  {
+   "id": "w-langman",
+   "hant": "浪漫",
+   "pinyin": "làng màn",
+   "en": "romantic",
+   "pos": "adj",
+   "example": "s-u33-018"
+  },
+  {
+   "id": "w-yuanfen",
+   "hant": "緣分",
+   "pinyin": "yuán fèn",
+   "en": "fate (that brings people together)",
+   "pos": "noun",
+   "en_alt": [
+    "destiny",
+    "fate",
+    "meant to be"
+   ],
+   "note": "Taiwan gives 分 its full falling tone here.",
+   "hans": "缘分",
+   "example": "s-u33-021"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u33-001",
+   "hant": "你們是怎麼認識的？",
+   "pinyin": "nǐ men shì zěn me rèn shì de ?",
+   "en": "How did you two meet?",
+   "words": [
+    "w-nimen",
+    "w-shi",
+    "w-zenme",
+    "w-renshi",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How did you get to know each other?"
+   ]
+  },
+  {
+   "id": "s-u33-002",
+   "hant": "我們是朋友介紹的。",
+   "pinyin": "wǒ men shì péng yǒu jiè shào de .",
+   "en": "We were introduced by a friend.",
+   "words": [
+    "w-women",
+    "w-shi",
+    "w-pengyou",
+    "w-jieshao",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "A friend introduced us."
+   ]
+  },
+  {
+   "id": "s-u33-003",
+   "hant": "我們是在一個聚會認識的。",
+   "pinyin": "wǒ men shì zài yī ge jù huì rèn shì de .",
+   "en": "We met at a party.",
+   "words": [
+    "w-women",
+    "w-shi",
+    "w-zai4",
+    "w-yi",
+    "w-ge",
+    "w-juhui",
+    "w-renshi",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "We got to know each other at a get-together."
+   ]
+  },
+  {
+   "id": "s-u33-004",
+   "hant": "我們以前是同事。",
+   "pinyin": "wǒ men yǐ qián shì tóng shì .",
+   "en": "We used to be colleagues.",
+   "words": [
+    "w-women",
+    "w-yiqian",
+    "w-shi",
+    "w-tongshi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We were co-workers before."
+   ]
+  },
+  {
+   "id": "s-u33-005",
+   "hant": "她是我大學同學的朋友。",
+   "pinyin": "tā shì wǒ dà xué tóng xué de péng yǒu .",
+   "en": "She's a friend of one of my university classmates.",
+   "words": [
+    "w-ta-she",
+    "w-shi",
+    "w-wo",
+    "w-daxue",
+    "w-tongxue",
+    "w-de",
+    "w-pengyou"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "She is my college classmate's friend."
+   ]
+  },
+  {
+   "id": "s-u33-006",
+   "hant": "我們第一次見面是在咖啡店。",
+   "pinyin": "wǒ men dì yī cì jiàn miàn shì zài kā fēi diàn .",
+   "en": "The first time we met was in a coffee shop.",
+   "words": [
+    "w-women",
+    "w-di",
+    "w-yici",
+    "w-jianmian",
+    "w-shi",
+    "w-zai4",
+    "w-kafei",
+    "w-dian4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "We first met at a cafe."
+   ]
+  },
+  {
+   "id": "s-u33-007",
+   "hant": "那時候我很緊張。",
+   "pinyin": "nà shí hòu wǒ hěn jǐn zhāng .",
+   "en": "I was very nervous back then.",
+   "words": [
+    "w-nashihou",
+    "w-wo",
+    "w-hen",
+    "w-jinzhang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "At that time I was really nervous."
+   ]
+  },
+  {
+   "id": "s-u33-008",
+   "hant": "我第一次看到她就愛上她了。",
+   "pinyin": "wǒ dì yī cì kàn dào tā jiù ài shàng tā le .",
+   "en": "I fell in love with her the first time I saw her.",
+   "words": [
+    "w-wo",
+    "w-di",
+    "w-yici",
+    "w-kandao",
+    "w-ta-she",
+    "w-jiu4",
+    "w-aishang",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I fell for her the moment I first saw her."
+   ]
+  },
+  {
+   "id": "s-u33-009",
+   "hant": "我追了她半年。",
+   "pinyin": "wǒ zhuī le tā bàn nián .",
+   "en": "I spent half a year winning her over.",
+   "words": [
+    "w-wo",
+    "w-zhui",
+    "w-le",
+    "w-ta-she",
+    "w-ban",
+    "w-nian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I chased her for six months.",
+    "I pursued her for half a year."
+   ]
+  },
+  {
+   "id": "s-u33-010",
+   "hant": "我們本來只是朋友，後來才在一起。",
+   "pinyin": "wǒ men běn lái zhǐ shì péng yǒu , hòu lái cái zài yī qǐ .",
+   "en": "At first we were just friends, and only later got together.",
+   "words": [
+    "w-women",
+    "w-benlai",
+    "w-zhi",
+    "w-shi",
+    "w-pengyou",
+    "w-houlai",
+    "w-cai2",
+    "w-zaiyiqi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Originally we were only friends. We became a couple later."
+   ]
+  },
+  {
+   "id": "s-u33-011",
+   "hant": "我本來不會說中文。",
+   "pinyin": "wǒ běn lái bù huì shuō zhōng wén .",
+   "en": "I couldn't speak Chinese to begin with.",
+   "words": [
+    "w-wo",
+    "w-benlai",
+    "w-bu",
+    "w-hui",
+    "w-shuo",
+    "w-zhongwen"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Originally I didn't speak Chinese."
+   ]
+  },
+  {
+   "id": "s-u33-012",
+   "hant": "我們交往三年了。",
+   "pinyin": "wǒ men jiāo wǎng sān nián le .",
+   "en": "We've been going out for three years.",
+   "words": [
+    "w-women",
+    "w-jiaowang",
+    "w-san",
+    "w-nian",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We have been together for three years."
+   ]
+  },
+  {
+   "id": "s-u33-013",
+   "hant": "你們在一起多久了？",
+   "pinyin": "nǐ men zài yī qǐ duō jiǔ le ?",
+   "en": "How long have you been together?",
+   "words": [
+    "w-nimen",
+    "w-zaiyiqi",
+    "w-duojiu",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-014",
+   "hant": "我們第一次約會去看電影。",
+   "pinyin": "wǒ men dì yī cì yuē huì qù kàn diàn yǐng .",
+   "en": "On our first date we went to see a film.",
+   "words": [
+    "w-women",
+    "w-di",
+    "w-yici",
+    "w-yuehui",
+    "w-qu",
+    "w-kan",
+    "w-dianying"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "For our first date we went to the movies."
+   ]
+  },
+  {
+   "id": "s-u33-015",
+   "hant": "我去年跟她求婚。",
+   "pinyin": "wǒ qù nián gēn tā qiú hūn .",
+   "en": "I proposed to her last year.",
+   "words": [
+    "w-wo",
+    "w-qunian",
+    "w-gen",
+    "w-ta-she",
+    "w-qiuhun"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Last year I asked her to marry me."
+   ]
+  },
+  {
+   "id": "s-u33-016",
+   "hant": "她答應了！",
+   "pinyin": "tā dā yìng le !",
+   "en": "She said yes!",
+   "words": [
+    "w-ta-she",
+    "w-daying",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "She agreed!"
+   ]
+  },
+  {
+   "id": "s-u33-017",
+   "hant": "她很喜歡那個戒指。",
+   "pinyin": "tā hěn xǐ huān nà ge jiè zhǐ .",
+   "en": "She really likes that ring.",
+   "words": [
+    "w-ta-she",
+    "w-hen",
+    "w-xihuan",
+    "w-nage",
+    "w-jiezhi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She loves that ring."
+   ]
+  },
+  {
+   "id": "s-u33-018",
+   "hant": "我不太浪漫。",
+   "pinyin": "wǒ bù tài làng màn .",
+   "en": "I'm not very romantic.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-tai",
+    "w-langman"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-019",
+   "hant": "我一直很想來台灣。",
+   "pinyin": "wǒ yī zhí hěn xiǎng lái tái wān .",
+   "en": "I've always wanted to come to Taiwan.",
+   "words": [
+    "w-wo",
+    "w-yizhi",
+    "w-hen",
+    "w-xiang",
+    "w-lai",
+    "w-taiwan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I have wanted to come to Taiwan all along."
+   ]
+  },
+  {
+   "id": "s-u33-020",
+   "hant": "我一直記得那天。",
+   "pinyin": "wǒ yī zhí jì de nà tiān .",
+   "en": "I've always remembered that day.",
+   "words": [
+    "w-wo",
+    "w-yizhi",
+    "w-jide",
+    "w-na4",
+    "w-tian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I still remember that day."
+   ]
+  },
+  {
+   "id": "s-u33-021",
+   "hant": "這是緣分。",
+   "pinyin": "zhè shì yuán fèn .",
+   "en": "It was meant to be.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-yuanfen"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It's fate.",
+    "This is fate."
+   ]
+  },
+  {
+   "id": "s-u33-022",
+   "hant": "我想介紹我父母給你們認識。",
+   "pinyin": "wǒ xiǎng jiè shào wǒ fù mǔ gěi nǐ men rèn shì .",
+   "en": "I'd like to introduce my parents to you.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-jieshao",
+    "w-fumu",
+    "w-gei",
+    "w-nimen",
+    "w-renshi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want you to meet my parents."
+   ]
+  },
+  {
+   "id": "s-u33-023",
+   "hant": "我們是朋友介紹的。那時候她在{home_country}工作。",
+   "pinyin": "wǒ men shì péng yǒu jiè shào de . nà shí hòu tā zài {home_country} gōng zuò .",
+   "en": "We were introduced by a friend. She was working in {home_country} back then.",
+   "words": [
+    "w-women",
+    "w-shi",
+    "w-pengyou",
+    "w-jieshao",
+    "w-de",
+    "w-nashihou",
+    "w-ta-she",
+    "w-zai4",
+    "w-gongzuo"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-024",
+   "hant": "你第一次看到她就愛上她了嗎？",
+   "pinyin": "nǐ dì yī cì kàn dào tā jiù ài shàng tā le ma ?",
+   "en": "Did you fall in love with her the first time you saw her?",
+   "words": [
+    "w-ni",
+    "w-di",
+    "w-yici",
+    "w-kandao",
+    "w-ta-she",
+    "w-jiu4",
+    "w-aishang",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-025",
+   "hant": "對！可是她本來不喜歡我。我追了她半年。",
+   "pinyin": "duì ! kě shì tā běn lái bù xǐ huān wǒ . wǒ zhuī le tā bàn nián .",
+   "en": "Yes! But she didn't like me at first. I spent half a year winning her over.",
+   "words": [
+    "w-dui",
+    "w-keshi",
+    "w-ta-she",
+    "w-benlai",
+    "w-bu",
+    "w-xihuan",
+    "w-wo",
+    "w-zhui",
+    "w-le",
+    "w-ban",
+    "w-nian"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-026",
+   "hant": "真的嗎？你們在一起多久了？",
+   "pinyin": "zhēn de ma ? nǐ men zài yī qǐ duō jiǔ le ?",
+   "en": "Really? How long have you been together?",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-nimen",
+    "w-zaiyiqi",
+    "w-duojiu",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-027",
+   "hant": "你是怎麼跟她求婚的？",
+   "pinyin": "nǐ shì zěn me gēn tā qiú hūn de ?",
+   "en": "How did you propose to her?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-zenme",
+    "w-gen",
+    "w-ta-she",
+    "w-qiuhun",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-028",
+   "hant": "我是在海邊跟她求婚的。那天天氣很好。",
+   "pinyin": "wǒ shì zài hǎi biān gēn tā qiú hūn de . nà tiān tiān qì hěn hǎo .",
+   "en": "I proposed to her at the seaside. The weather was lovely that day.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-zai4",
+    "w-haibian",
+    "w-gen",
+    "w-ta-she",
+    "w-qiuhun",
+    "w-de",
+    "w-na4",
+    "w-tian",
+    "w-tianqi",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-029",
+   "hant": "好浪漫！她答應了嗎？",
+   "pinyin": "hǎo làng màn ! tā dā yìng le ma ?",
+   "en": "How romantic! Did she say yes?",
+   "words": [
+    "w-hao",
+    "w-langman",
+    "w-ta-she",
+    "w-daying",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-030",
+   "hant": "她非常感動，然後答應了。",
+   "pinyin": "tā fēi cháng gǎn dòng , rán hòu dā yìng le .",
+   "en": "She was very moved, and then she said yes.",
+   "words": [
+    "w-ta-she",
+    "w-feichang",
+    "w-gandong",
+    "w-ranhou",
+    "w-daying",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-031",
+   "hant": "戒指是你自己買的嗎？",
+   "pinyin": "jiè zhǐ shì nǐ zì jǐ mǎi de ma ?",
+   "en": "Did you buy the ring yourself?",
+   "words": [
+    "w-jiezhi",
+    "w-shi",
+    "w-ni",
+    "w-ziji",
+    "w-mai",
+    "w-de",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u33-032",
+   "hant": "對，是我自己買的。那時候我每個月都存錢。",
+   "pinyin": "duì , shì wǒ zì jǐ mǎi de . nà shí hòu wǒ měi ge yuè dōu cún qián .",
+   "en": "Yes, I bought it myself. I was saving money every month back then.",
+   "words": [
+    "w-dui",
+    "w-shi",
+    "w-wo",
+    "w-ziji",
+    "w-mai",
+    "w-de",
+    "w-nashihou",
+    "w-mei",
+    "w-ge",
+    "w-yue",
+    "w-dou",
+    "w-cunqian"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u33-1",
+   "title": "How did you two meet?",
+   "setting": "A family friend has heard that {partner} is engaged to a foreigner.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u33-001"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u33-023"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u33-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u33-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u33-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u33-012"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did the couple meet?",
+     "options": [
+      "At work",
+      "Through a friend",
+      "At university"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long did it take him to win her over?",
+     "options": [
+      "Half a year",
+      "One year",
+      "Three years"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u33-2",
+   "title": "The proposal",
+   "setting": "Her cousin wants every detail.",
+   "lines": [
+    {
+     "speaker": "Cousin",
+     "sentence": "s-u33-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u33-028"
+    },
+    {
+     "speaker": "Cousin",
+     "sentence": "s-u33-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u33-030"
+    },
+    {
+     "speaker": "Cousin",
+     "sentence": "s-u33-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u33-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where did he propose?",
+     "options": [
+      "In a restaurant",
+      "At the seaside",
+      "On a mountain"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did he afford the ring?",
+     "options": [
+      "His parents paid",
+      "He saved every month",
+      "It was a family ring"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "cousin"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u33-1",
+   "title": "How it happened, with 是 … 的",
+   "pattern": "是 + how / where / who + verb + 的",
+   "explanation": "Stories about how you met are all 是 … 的 sentences, because the meeting is a known fact and the detail is the news: 我們是朋友介紹的, 是在聚會認識的.",
+   "examples": [
+    "s-u33-001",
+    "s-u33-002",
+    "s-u33-003"
+   ]
+  },
+  {
+   "id": "g-u33-2",
+   "title": "All along, with 一直",
+   "pattern": "一直 + verb or adjective",
+   "explanation": "一直 says something has been true the whole time or keeps happening: 我一直很想來台灣. With directions it also means 'straight on'.",
+   "examples": [
+    "s-u33-019",
+    "s-u33-020"
+   ]
+  },
+  {
+   "id": "g-u33-3",
+   "title": "At first … later …",
+   "pattern": "本來 … 後來 …",
+   "explanation": "本來 sets up how things were to begin with, and 後來 brings the change: 本來只是朋友，後來才在一起. 才 adds that it took a while.",
+   "examples": [
+    "s-u33-010",
+    "s-u33-011"
+   ]
+  },
+  {
+   "id": "g-u33-4",
+   "title": "How long so far",
+   "pattern": "verb + (了) + length of time + 了",
+   "explanation": "A length of time followed by 了 means the situation is still going on: 交往三年了 is 'have been going out for three years'. Without the final 了 it is a finished period: 追了她半年.",
+   "examples": [
+    "s-u33-012",
+    "s-u33-013"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "The first question",
+   "body": "你們是怎麼認識的 is the question every relative, neighbour and taxi driver will ask. Have a short version and a long version ready. A little self-mockery, such as 她本來不喜歡我, goes down very well."
+  },
+  {
+   "title": "緣分",
+   "body": "People explain meetings that changed their lives as 緣分, a tie that was somehow meant to happen. Saying 這是緣分 about meeting her is both modest and romantic."
+  },
+  {
+   "title": "Asking the family",
+   "body": "A private proposal is common now, but it is usually followed by a formal visit in which the groom's family calls on the bride's parents to ask for their blessing. Expect her parents to want to meet yours, in person or on a video call."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u33-1",
+   "title": "Taiwan readings: 緣分 and 答應",
+   "body": "緣分 is yuán fèn with a full falling 分. 答應 is dā yìng, with a high level tone on 答, though 回答 has dá.",
+   "examples": [
+    "w-yuanfen",
+    "w-daying"
+   ]
+  },
+  {
+   "id": "p-u33-2",
+   "title": "zh and j",
+   "body": "追 zhuī starts with the tongue curled back. 見面 and 介紹 start with j, where the tongue lies flat. The vowel after zh is 'way', and after j it is 'yen' or 'yeh'.",
+   "examples": [
+    "w-zhui",
+    "w-jianmian",
+    "w-jieshao",
+    "w-jiezhi"
+   ]
+  }
+ ],
+ "mission": "Tell one of {partner}'s relatives the real story of how you two met, in at least five sentences.",
+ "family_focus": [
+  "cousin",
+  "aunt",
+  "uncle",
+  "mother"
+ ]
+}

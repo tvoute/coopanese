@@ -1,0 +1,1056 @@
+{
+ "id": "u31-telling-a-story",
+ "level": "level1",
+ "order": 31,
+ "title": "Telling a story",
+ "goal": "I can tell a short story about something that happened, in order, and react to someone else's story.",
+ "situation": "smalltalk",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-gushi",
+   "hant": "故事",
+   "pinyin": "gù shì",
+   "en": "story",
+   "pos": "noun",
+   "en_alt": [
+    "tale"
+   ],
+   "example": "s-u31-001"
+  },
+  {
+   "id": "w-fasheng",
+   "hant": "發生",
+   "pinyin": "fā shēng",
+   "en": "to happen",
+   "pos": "verb",
+   "en_alt": [
+    "to occur",
+    "to take place"
+   ],
+   "hans": "发生",
+   "example": "s-u31-002"
+  },
+  {
+   "id": "w-turan",
+   "hant": "突然",
+   "pinyin": "tú rán",
+   "en": "suddenly",
+   "pos": "adv",
+   "en_alt": [
+    "all of a sudden"
+   ],
+   "note": "Taiwan says tú rán with a rising first syllable.",
+   "example": "s-u31-011"
+  },
+  {
+   "id": "w-houlai",
+   "hant": "後來",
+   "pinyin": "hòu lái",
+   "en": "later, afterwards",
+   "pos": "adv",
+   "en_alt": [
+    "later on",
+    "afterwards",
+    "after that"
+   ],
+   "note": "Only for things already in the past. For the future, use 以後.",
+   "hans": "后来",
+   "example": "s-u31-006"
+  },
+  {
+   "id": "w-jieguo",
+   "hant": "結果",
+   "pinyin": "jié guǒ",
+   "en": "in the end, as a result",
+   "pos": "adv",
+   "en_alt": [
+    "as a result",
+    "in the end",
+    "it turned out",
+    "result"
+   ],
+   "hans": "结果",
+   "example": "s-u31-014"
+  },
+  {
+   "id": "w-xinghao",
+   "hant": "幸好",
+   "pinyin": "xìng hǎo",
+   "en": "luckily",
+   "pos": "adv",
+   "en_alt": [
+    "fortunately",
+    "thank goodness"
+   ],
+   "example": "s-u31-013"
+  },
+  {
+   "id": "w-faxian",
+   "hant": "發現",
+   "pinyin": "fā xiàn",
+   "en": "to realise, to discover",
+   "pos": "verb",
+   "en_alt": [
+    "to find out",
+    "to notice",
+    "to discover"
+   ],
+   "hans": "发现",
+   "example": "s-u31-011"
+  },
+  {
+   "id": "w-zhaodao",
+   "hant": "找到",
+   "pinyin": "zhǎo dào",
+   "en": "to find",
+   "pos": "verb",
+   "en_alt": [
+    "found"
+   ],
+   "example": "s-u31-006"
+  },
+  {
+   "id": "w-kandao",
+   "hant": "看到",
+   "pinyin": "kàn dào",
+   "en": "to see",
+   "pos": "verb",
+   "en_alt": [
+    "to catch sight of",
+    "saw"
+   ],
+   "example": "s-u31-009"
+  },
+  {
+   "id": "w-tingdao",
+   "hant": "聽到",
+   "pinyin": "tīng dào",
+   "en": "to hear",
+   "pos": "verb",
+   "en_alt": [
+    "heard"
+   ],
+   "hans": "听到",
+   "example": "s-u31-010"
+  },
+  {
+   "id": "w-yudao",
+   "hant": "遇到",
+   "pinyin": "yù dào",
+   "en": "to run into, to meet by chance",
+   "pos": "verb",
+   "en_alt": [
+    "to bump into",
+    "to come across",
+    "to encounter"
+   ],
+   "example": "s-u31-008"
+  },
+  {
+   "id": "w-milu",
+   "hant": "迷路",
+   "pinyin": "mí lù",
+   "en": "to get lost",
+   "pos": "verb",
+   "en_alt": [
+    "to lose your way",
+    "lost"
+   ],
+   "example": "s-u31-012"
+  },
+  {
+   "id": "w-bujianle",
+   "hant": "不見了",
+   "pinyin": "bù jiàn le",
+   "en": "gone, missing",
+   "pos": "phrase",
+   "en_alt": [
+    "has disappeared",
+    "lost",
+    "is missing"
+   ],
+   "hans": "不见了",
+   "example": "s-u31-004"
+  },
+  {
+   "id": "w-qianbao",
+   "hant": "錢包",
+   "pinyin": "qián bāo",
+   "en": "wallet",
+   "pos": "noun",
+   "en_alt": [
+    "purse"
+   ],
+   "hans": "钱包",
+   "example": "s-u31-004"
+  },
+  {
+   "id": "w-jiu4",
+   "hant": "就",
+   "pinyin": "jiù",
+   "en": "as early as, already (sooner than expected)",
+   "pos": "adv",
+   "en_alt": [
+    "already",
+    "as early as",
+    "then",
+    "right away"
+   ],
+   "example": "s-u31-017"
+  },
+  {
+   "id": "w-cai2",
+   "hant": "才",
+   "pinyin": "cái",
+   "en": "not until, only then (later than expected)",
+   "pos": "adv",
+   "en_alt": [
+    "not until",
+    "only",
+    "only then"
+   ],
+   "example": "s-u31-018"
+  },
+  {
+   "id": "w-yibian",
+   "hant": "一邊",
+   "pinyin": "yī biān",
+   "en": "while, at the same time",
+   "pos": "adv",
+   "en_alt": [
+    "at the same time",
+    "while"
+   ],
+   "hans": "一边",
+   "example": "s-u31-015"
+  },
+  {
+   "id": "w-liaotian",
+   "hant": "聊天",
+   "pinyin": "liáo tiān",
+   "en": "to chat",
+   "pos": "verb",
+   "en_alt": [
+    "to have a chat",
+    "to talk"
+   ],
+   "example": "s-u31-015"
+  },
+  {
+   "id": "w-xiao4",
+   "hant": "笑",
+   "pinyin": "xiào",
+   "en": "to laugh, to smile",
+   "pos": "verb",
+   "en_alt": [
+    "to laugh",
+    "to smile",
+    "to laugh at"
+   ],
+   "example": "s-u31-019"
+  },
+  {
+   "id": "w-haoxiao",
+   "hant": "好笑",
+   "pinyin": "hǎo xiào",
+   "en": "funny",
+   "pos": "adj",
+   "en_alt": [
+    "hilarious",
+    "amusing"
+   ],
+   "example": "s-u31-002"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u31-001",
+   "hant": "我說一個故事給你聽。",
+   "pinyin": "wǒ shuō yī ge gù shì gěi nǐ tīng .",
+   "en": "Let me tell you a story.",
+   "words": [
+    "w-wo",
+    "w-shuo",
+    "w-yi",
+    "w-ge",
+    "w-gushi",
+    "w-gei",
+    "w-ni",
+    "w-ting"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'll tell you a story."
+   ]
+  },
+  {
+   "id": "s-u31-002",
+   "hant": "昨天發生了一件很好笑的事。",
+   "pinyin": "zuó tiān fā shēng le yī jiàn hěn hǎo xiào de shì .",
+   "en": "Something really funny happened yesterday.",
+   "words": [
+    "w-zuotian",
+    "w-fasheng",
+    "w-le",
+    "w-yi",
+    "w-jian4",
+    "w-hen",
+    "w-haoxiao",
+    "w-de",
+    "w-shi-matter"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "A very funny thing happened yesterday."
+   ]
+  },
+  {
+   "id": "s-u31-003",
+   "hant": "發生什麼事了？",
+   "pinyin": "fā shēng shén me shì le ?",
+   "en": "What happened?",
+   "words": [
+    "w-fasheng",
+    "w-shenme",
+    "w-shi-matter",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What's happened?"
+   ]
+  },
+  {
+   "id": "s-u31-004",
+   "hant": "我的錢包不見了！",
+   "pinyin": "wǒ de qián bāo bù jiàn le !",
+   "en": "My wallet's gone!",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-qianbao",
+    "w-bujianle"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My wallet is missing!",
+    "I've lost my wallet!"
+   ]
+  },
+  {
+   "id": "s-u31-005",
+   "hant": "我找了一個小時。",
+   "pinyin": "wǒ zhǎo le yī ge xiǎo shí .",
+   "en": "I looked for an hour.",
+   "words": [
+    "w-wo",
+    "w-zhao",
+    "w-le",
+    "w-yi",
+    "w-ge",
+    "w-xiaoshi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I searched for one hour."
+   ]
+  },
+  {
+   "id": "s-u31-006",
+   "hant": "後來找到了嗎？",
+   "pinyin": "hòu lái zhǎo dào le ma ?",
+   "en": "Did you find it in the end?",
+   "words": [
+    "w-houlai",
+    "w-zhaodao",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Did you find it afterwards?"
+   ]
+  },
+  {
+   "id": "s-u31-007",
+   "hant": "我還沒有找到。",
+   "pinyin": "wǒ hái méi yǒu zhǎo dào .",
+   "en": "I still haven't found it.",
+   "words": [
+    "w-wo",
+    "w-hai",
+    "w-meiyou",
+    "w-zhaodao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I haven't found it yet."
+   ]
+  },
+  {
+   "id": "s-u31-008",
+   "hant": "我昨天在夜市遇到你的朋友。",
+   "pinyin": "wǒ zuó tiān zài yè shì yù dào nǐ de péng yǒu .",
+   "en": "I ran into your friend at the night market yesterday.",
+   "words": [
+    "w-wo",
+    "w-zuotian",
+    "w-zai4",
+    "w-yeshi",
+    "w-yudao",
+    "w-ni",
+    "w-de",
+    "w-pengyou"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Yesterday I bumped into your friend at the night market."
+   ]
+  },
+  {
+   "id": "s-u31-009",
+   "hant": "我在捷運站看到她。",
+   "pinyin": "wǒ zài jié yùn zhàn kàn dào tā .",
+   "en": "I saw her at the metro station.",
+   "words": [
+    "w-wo",
+    "w-zai4",
+    "w-jieyun",
+    "w-zhan",
+    "w-kandao",
+    "w-ta-she"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I saw her at the MRT station."
+   ]
+  },
+  {
+   "id": "s-u31-010",
+   "hant": "你聽到了嗎？",
+   "pinyin": "nǐ tīng dào le ma ?",
+   "en": "Did you hear that?",
+   "words": [
+    "w-ni",
+    "w-tingdao",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Did you hear it?"
+   ]
+  },
+  {
+   "id": "s-u31-011",
+   "hant": "我突然發現我沒有帶錢。",
+   "pinyin": "wǒ tú rán fā xiàn wǒ méi yǒu dài qián .",
+   "en": "I suddenly realised I hadn't brought any money.",
+   "words": [
+    "w-wo",
+    "w-turan",
+    "w-faxian",
+    "w-meiyou",
+    "w-dai",
+    "w-qian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Suddenly I noticed I had no money on me."
+   ]
+  },
+  {
+   "id": "s-u31-012",
+   "hant": "我們昨天迷路了。",
+   "pinyin": "wǒ men zuó tiān mí lù le .",
+   "en": "We got lost yesterday.",
+   "words": [
+    "w-women",
+    "w-zuotian",
+    "w-milu",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-013",
+   "hant": "幸好有人幫我們。",
+   "pinyin": "xìng hǎo yǒu rén bāng wǒ men .",
+   "en": "Luckily someone helped us.",
+   "words": [
+    "w-xinghao",
+    "w-you",
+    "w-ren",
+    "w-bang",
+    "w-women"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Fortunately there was someone to help us."
+   ]
+  },
+  {
+   "id": "s-u31-014",
+   "hant": "結果我們遲到了一個小時。",
+   "pinyin": "jié guǒ wǒ men chí dào le yī ge xiǎo shí .",
+   "en": "In the end we were an hour late.",
+   "words": [
+    "w-jieguo",
+    "w-women",
+    "w-chidao",
+    "w-le",
+    "w-yi",
+    "w-ge",
+    "w-xiaoshi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "As a result we arrived an hour late."
+   ]
+  },
+  {
+   "id": "s-u31-015",
+   "hant": "我們一邊喝茶，一邊聊天。",
+   "pinyin": "wǒ men yī biān hē chá , yī biān liáo tiān .",
+   "en": "We chatted over tea.",
+   "words": [
+    "w-women",
+    "w-yibian",
+    "w-he",
+    "w-cha",
+    "w-liaotian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "We drank tea and chatted at the same time.",
+    "We chatted while drinking tea."
+   ]
+  },
+  {
+   "id": "s-u31-016",
+   "hant": "我喜歡跟伯父聊天。",
+   "pinyin": "wǒ xǐ huān gēn bó fù liáo tiān .",
+   "en": "I like chatting with Uncle.",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-gen",
+    "w-bofu",
+    "w-liaotian"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "I enjoy talking with Uncle."
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "s-u31-017",
+   "hant": "我六點就起床了。",
+   "pinyin": "wǒ liù diǎn jiù qǐ chuáng le .",
+   "en": "I was up as early as six.",
+   "words": [
+    "w-wo",
+    "w-liu",
+    "w-dian",
+    "w-jiu4",
+    "w-qichuang",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I got up at six already.",
+    "I got up at six."
+   ]
+  },
+  {
+   "id": "s-u31-018",
+   "hant": "他十點才起床。",
+   "pinyin": "tā shí diǎn cái qǐ chuáng .",
+   "en": "He didn't get up until ten.",
+   "words": [
+    "w-ta",
+    "w-shi2",
+    "w-dian",
+    "w-cai2",
+    "w-qichuang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He only got up at ten."
+   ]
+  },
+  {
+   "id": "s-u31-019",
+   "hant": "大家都笑了。",
+   "pinyin": "dà jiā dōu xiào le .",
+   "en": "Everyone laughed.",
+   "words": [
+    "w-dajia",
+    "w-dou",
+    "w-xiao4",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "They all laughed."
+   ]
+  },
+  {
+   "id": "s-u31-020",
+   "hant": "這個故事很好笑。",
+   "pinyin": "zhè ge gù shì hěn hǎo xiào .",
+   "en": "This story is very funny.",
+   "words": [
+    "w-zhege",
+    "w-gushi",
+    "w-hen",
+    "w-haoxiao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-021",
+   "hant": "你笑什麼？",
+   "pinyin": "nǐ xiào shén me ?",
+   "en": "What are you laughing at?",
+   "words": [
+    "w-ni",
+    "w-xiao4",
+    "w-shenme"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What's so funny?"
+   ]
+  },
+  {
+   "id": "s-u31-022",
+   "hant": "後來呢？",
+   "pinyin": "hòu lái ne ?",
+   "en": "And then what happened?",
+   "words": [
+    "w-houlai",
+    "w-ne"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "And then?",
+    "What happened next?"
+   ]
+  },
+  {
+   "id": "s-u31-023",
+   "hant": "你昨天怎麼沒有來？發生什麼事了？",
+   "pinyin": "nǐ zuó tiān zěn me méi yǒu lái ? fā shēng shén me shì le ?",
+   "en": "How come you didn't come yesterday? What happened?",
+   "words": [
+    "w-ni",
+    "w-zuotian",
+    "w-zenme",
+    "w-meiyou",
+    "w-lai",
+    "w-fasheng",
+    "w-shenme",
+    "w-shi-matter",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-024",
+   "hant": "我的錢包不見了！我找了一個小時。",
+   "pinyin": "wǒ de qián bāo bù jiàn le ! wǒ zhǎo le yī ge xiǎo shí .",
+   "en": "My wallet was gone! I looked for an hour.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-qianbao",
+    "w-bujianle",
+    "w-zhao",
+    "w-le",
+    "w-yi",
+    "w-ge",
+    "w-xiaoshi"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "My wallet went missing! I searched for an hour."
+   ]
+  },
+  {
+   "id": "s-u31-025",
+   "hant": "找到了。我突然發現錢包在家。",
+   "pinyin": "zhǎo dào le . wǒ tú rán fā xiàn qián bāo zài jiā .",
+   "en": "I did. I suddenly realised the wallet was at home.",
+   "words": [
+    "w-zhaodao",
+    "w-le",
+    "w-wo",
+    "w-turan",
+    "w-faxian",
+    "w-qianbao",
+    "w-zai4",
+    "w-jia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-026",
+   "hant": "你太好笑了！",
+   "pinyin": "nǐ tài hǎo xiào le !",
+   "en": "You're too funny!",
+   "words": [
+    "w-ni",
+    "w-tai",
+    "w-haoxiao",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You are hilarious!"
+   ]
+  },
+  {
+   "id": "s-u31-027",
+   "hant": "我知道。{partner}也笑我。",
+   "pinyin": "wǒ zhī dào . {partner} yě xiào wǒ .",
+   "en": "I know. {partner} laughed at me too.",
+   "words": [
+    "w-wo",
+    "w-zhidao",
+    "w-ye",
+    "w-xiao4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-028",
+   "hant": "你們昨天爬山好玩嗎？",
+   "pinyin": "nǐ men zuó tiān pá shān hǎo wán ma ?",
+   "en": "Was your hike fun yesterday?",
+   "words": [
+    "w-nimen",
+    "w-zuotian",
+    "w-pashan",
+    "w-haowan",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-029",
+   "hant": "很好玩，可是我們迷路了。",
+   "pinyin": "hěn hǎo wán , kě shì wǒ men mí lù le .",
+   "en": "It was great fun, but we got lost.",
+   "words": [
+    "w-hen",
+    "w-haowan",
+    "w-keshi",
+    "w-women",
+    "w-milu",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-030",
+   "hant": "真的嗎？後來呢？",
+   "pinyin": "zhēn de ma ? hòu lái ne ?",
+   "en": "Really? And then what happened?",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-houlai",
+    "w-ne"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-031",
+   "hant": "幸好遇到一個阿公，他帶我們下山。",
+   "pinyin": "xìng hǎo yù dào yī ge ā gōng , tā dài wǒ men xià shān .",
+   "en": "Luckily we ran into an old man and he led us down the mountain.",
+   "words": [
+    "w-xinghao",
+    "w-yudao",
+    "w-yi",
+    "w-ge",
+    "w-agong",
+    "w-ta",
+    "w-dai",
+    "w-women",
+    "w-xia",
+    "w-shan"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Fortunately we met a grandpa who took us down the mountain."
+   ]
+  },
+  {
+   "id": "s-u31-032",
+   "hant": "你們幾點回家的？",
+   "pinyin": "nǐ men jǐ diǎn huí jiā de ?",
+   "en": "What time did you get home?",
+   "words": [
+    "w-nimen",
+    "w-ji",
+    "w-dian",
+    "w-hui2",
+    "w-jia",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u31-033",
+   "hant": "晚上九點才回家。太累了！",
+   "pinyin": "wǎn shàng jiǔ diǎn cái huí jiā . tài lèi le !",
+   "en": "We didn't get home until nine at night. So tiring!",
+   "words": [
+    "w-wanshang",
+    "w-jiu",
+    "w-dian",
+    "w-cai2",
+    "w-hui2",
+    "w-jia",
+    "w-tai",
+    "w-lei",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u31-1",
+   "title": "The missing wallet",
+   "setting": "You missed dinner with friends yesterday and one of them wants to know why.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u31-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u31-024"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u31-006"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u31-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u31-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u31-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did the learner miss dinner?",
+     "options": [
+      "He was ill",
+      "He was looking for his wallet",
+      "He got lost"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where was the wallet?",
+     "options": [
+      "At home",
+      "In a taxi",
+      "At the night market"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u31-2",
+   "title": "Lost on the mountain",
+   "setting": "Her brother asks how yesterday's hike went.",
+   "lines": [
+    {
+     "speaker": "Brother",
+     "sentence": "s-u31-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u31-029"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u31-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u31-031"
+    },
+    {
+     "speaker": "Brother",
+     "sentence": "s-u31-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u31-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What went wrong on the hike?",
+     "options": [
+      "It rained",
+      "They got lost",
+      "Someone was hurt"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who helped them?",
+     "options": [
+      "An old man they met",
+      "Her brother",
+      "A taxi driver"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "older_brother",
+    "younger_brother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u31-1",
+   "title": "Getting a result, with 到",
+   "pattern": "verb + 到",
+   "explanation": "到 after a verb shows the action reached its target. 找 is 'to look for' and 找到 is 'to find'. 看 is 'to look' and 看到 is 'to see'. 聽 is 'to listen' and 聽到 is 'to hear'. The negative is 沒有 before the verb: 沒有找到.",
+   "examples": [
+    "s-u31-006",
+    "s-u31-007",
+    "s-u31-008",
+    "s-u31-009",
+    "s-u31-010"
+   ]
+  },
+  {
+   "id": "g-u31-2",
+   "title": "Sooner or later than expected: 就 and 才",
+   "pattern": "time + 就 / 才 + verb",
+   "explanation": "就 after a time says it was early or quick, and usually has 了 at the end: 六點就起床了. 才 says it was late or slow, and never takes 了: 十點才起床.",
+   "examples": [
+    "s-u31-017",
+    "s-u31-018"
+   ]
+  },
+  {
+   "id": "g-u31-3",
+   "title": "Two things at once",
+   "pattern": "一邊 + verb, 一邊 + verb",
+   "explanation": "Put 一邊 before each of two actions done at the same time: 一邊喝茶，一邊聊天.",
+   "examples": [
+    "s-u31-015"
+   ]
+  },
+  {
+   "id": "g-u31-4",
+   "title": "Words that move a story on",
+   "pattern": "先 … 然後 … 後來 … 結果 …",
+   "explanation": "Stories are stitched together with a few adverbs at the start of each sentence: 後來 for 'later', 突然 for 'suddenly', 幸好 for 'luckily' and 結果 for how it all turned out. 後來呢？ asks the teller to go on.",
+   "examples": [
+    "s-u31-014",
+    "s-u31-022"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Being a good listener",
+   "body": "Listeners in Taiwan are not silent. They feed the story with 真的嗎, 後來呢 and plenty of laughter. Staying quiet can look as if you are bored or have not understood."
+  },
+  {
+   "title": "Lost and found",
+   "body": "Lost wallets and phones are handed in surprisingly often, at metro station counters, convenience stores and police boxes. If something goes missing, go back and ask before you give up."
+  },
+  {
+   "title": "Laughing at yourself",
+   "body": "A short story about your own mistake, such as getting lost or ordering the wrong dish, is the easiest way to win over a table of relatives. Being 好笑 is a compliment."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u31-1",
+   "title": "Taiwan reading: 突然",
+   "body": "Taiwan says tú rán, with both syllables rising. Mainland speakers say tūrán with a high, level first syllable.",
+   "examples": [
+    "w-turan",
+    "w-gushi"
+   ]
+  },
+  {
+   "id": "p-u31-2",
+   "title": "jiù, jiǔ and the q in 錢",
+   "body": "就 jiù falls, while 九 jiǔ and 酒 jiǔ dip low. 錢 qián starts with q, which is j plus a puff of air.",
+   "examples": [
+    "w-jiu4",
+    "w-jiu",
+    "w-jiu3",
+    "w-qianbao"
+   ]
+  }
+ ],
+ "mission": "Tell {partner}'s family one funny thing that happened to you in Taiwan, using 後來 and 結果.",
+ "family_focus": [
+  "older_brother",
+  "younger_brother",
+  "partner"
+ ]
+}

@@ -1,0 +1,1042 @@
+{
+ "id": "u28-hometown-family",
+ "level": "level1",
+ "order": 28,
+ "title": "Where I come from",
+ "goal": "I can talk about where I was born and grew up, my own family and how my country differs from Taiwan.",
+ "situation": "family",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-laojia",
+   "hant": "老家",
+   "pinyin": "lǎo jiā",
+   "en": "hometown, family home",
+   "pos": "noun",
+   "en_alt": [
+    "hometown",
+    "home town",
+    "where you are from"
+   ],
+   "example": "s-u28-001"
+  },
+  {
+   "id": "w-chusheng",
+   "hant": "出生",
+   "pinyin": "chū shēng",
+   "en": "to be born",
+   "pos": "verb",
+   "example": "s-u28-003"
+  },
+  {
+   "id": "w-zhangda",
+   "hant": "長大",
+   "pinyin": "zhǎng dà",
+   "en": "to grow up",
+   "pos": "verb",
+   "hans": "长大",
+   "example": "s-u28-004"
+  },
+  {
+   "id": "w-xiaoshihou",
+   "hant": "小時候",
+   "pinyin": "xiǎo shí hòu",
+   "en": "as a child, when I was little",
+   "pos": "noun",
+   "en_alt": [
+    "in childhood",
+    "when young",
+    "as a kid"
+   ],
+   "hans": "小时候",
+   "example": "s-u28-012"
+  },
+  {
+   "id": "w-fumu",
+   "hant": "父母",
+   "pinyin": "fù mǔ",
+   "en": "parents",
+   "pos": "noun",
+   "en_alt": [
+    "mother and father"
+   ],
+   "example": "s-u28-009"
+  },
+  {
+   "id": "w-xiongdijiemei",
+   "hant": "兄弟姊妹",
+   "pinyin": "xiōng dì jiě mèi",
+   "en": "brothers and sisters",
+   "pos": "noun",
+   "en_alt": [
+    "siblings"
+   ],
+   "example": "s-u28-007"
+  },
+  {
+   "id": "w-tuixiu",
+   "hant": "退休",
+   "pinyin": "tuì xiū",
+   "en": "to retire",
+   "pos": "verb",
+   "en_alt": [
+    "retired"
+   ],
+   "example": "s-u28-010"
+  },
+  {
+   "id": "w-daxue",
+   "hant": "大學",
+   "pinyin": "dà xué",
+   "en": "university",
+   "pos": "noun",
+   "en_alt": [
+    "college"
+   ],
+   "hans": "大学",
+   "example": "s-u28-011"
+  },
+  {
+   "id": "w-biye",
+   "hant": "畢業",
+   "pinyin": "bì yè",
+   "en": "to graduate",
+   "pos": "verb",
+   "hans": "毕业",
+   "example": "s-u28-006"
+  },
+  {
+   "id": "w-ban1",
+   "hant": "搬",
+   "pinyin": "bān",
+   "en": "to move",
+   "pos": "verb",
+   "en_alt": [
+    "to move house",
+    "to carry"
+   ],
+   "note": "搬家 is 'to move house'.",
+   "example": "s-u28-014"
+  },
+  {
+   "id": "w-fei",
+   "hant": "飛",
+   "pinyin": "fēi",
+   "en": "to fly",
+   "pos": "verb",
+   "hans": "飞",
+   "example": "s-u28-019"
+  },
+  {
+   "id": "w-shicha",
+   "hant": "時差",
+   "pinyin": "shí chā",
+   "en": "time difference, jet lag",
+   "pos": "noun",
+   "en_alt": [
+    "time difference",
+    "jet lag"
+   ],
+   "hans": "时差",
+   "example": "s-u28-018"
+  },
+  {
+   "id": "w-guojia",
+   "hant": "國家",
+   "pinyin": "guó jiā",
+   "en": "country",
+   "pos": "noun",
+   "en_alt": [
+    "nation"
+   ],
+   "hans": "国家",
+   "example": "s-u28-018"
+  },
+  {
+   "id": "w-wenhua",
+   "hant": "文化",
+   "pinyin": "wén huà",
+   "en": "culture",
+   "pos": "noun",
+   "example": "s-u28-020"
+  },
+  {
+   "id": "w-yuyan",
+   "hant": "語言",
+   "pinyin": "yǔ yán",
+   "en": "language",
+   "pos": "noun",
+   "hans": "语言",
+   "example": "s-u28-022"
+  },
+  {
+   "id": "w-butong",
+   "hant": "不同",
+   "pinyin": "bù tóng",
+   "en": "different",
+   "pos": "adj",
+   "en_alt": [
+    "not the same"
+   ],
+   "example": "s-u28-020"
+  },
+  {
+   "id": "w-gou3",
+   "hant": "狗",
+   "pinyin": "gǒu",
+   "en": "dog",
+   "pos": "noun",
+   "example": "s-u28-015"
+  },
+  {
+   "id": "w-mao",
+   "hant": "貓",
+   "pinyin": "māo",
+   "en": "cat",
+   "pos": "noun",
+   "hans": "猫",
+   "example": "s-u28-016"
+  },
+  {
+   "id": "w-zhi1",
+   "hant": "隻",
+   "pinyin": "zhī",
+   "en": "(measure word for animals)",
+   "pos": "measure",
+   "hans": "只",
+   "example": "s-u28-015"
+  },
+  {
+   "id": "w-yang",
+   "hant": "養",
+   "pinyin": "yǎng",
+   "en": "to keep (a pet), to raise",
+   "pos": "verb",
+   "en_alt": [
+    "to keep",
+    "to raise",
+    "to have (a pet)"
+   ],
+   "hans": "养",
+   "example": "s-u28-015"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u28-001",
+   "hant": "你的老家在哪裡？",
+   "pinyin": "nǐ de lǎo jiā zài nǎ lǐ ?",
+   "en": "Where is your hometown?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-laojia",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Where is your family home?"
+   ]
+  },
+  {
+   "id": "s-u28-002",
+   "hant": "我的老家在{home_country}。",
+   "pinyin": "wǒ de lǎo jiā zài {home_country} .",
+   "en": "My family home is in {home_country}.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-laojia",
+    "w-zai4"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My hometown is in {home_country}."
+   ]
+  },
+  {
+   "id": "s-u28-003",
+   "hant": "我是在{home_country}出生的。",
+   "pinyin": "wǒ shì zài {home_country} chū shēng de .",
+   "en": "I was born in {home_country}.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-zai4",
+    "w-chusheng",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-004",
+   "hant": "你是在哪裡長大的？",
+   "pinyin": "nǐ shì zài nǎ lǐ zhǎng dà de ?",
+   "en": "Where did you grow up?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-zai4",
+    "w-nali",
+    "w-zhangda",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-005",
+   "hant": "我是在鄉下長大的。",
+   "pinyin": "wǒ shì zài xiāng xià zhǎng dà de .",
+   "en": "I grew up in the countryside.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-zai4",
+    "w-xiangxia",
+    "w-zhangda",
+    "w-de"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I grew up in the country."
+   ]
+  },
+  {
+   "id": "s-u28-006",
+   "hant": "她是去年畢業的。",
+   "pinyin": "tā shì qù nián bì yè de .",
+   "en": "She graduated last year.",
+   "words": [
+    "w-ta-she",
+    "w-shi",
+    "w-qunian",
+    "w-biye",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It was last year that she graduated."
+   ]
+  },
+  {
+   "id": "s-u28-007",
+   "hant": "你有兄弟姊妹嗎？",
+   "pinyin": "nǐ yǒu xiōng dì jiě mèi ma ?",
+   "en": "Do you have any brothers or sisters?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-xiongdijiemei",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you have siblings?"
+   ]
+  },
+  {
+   "id": "s-u28-008",
+   "hant": "我沒有兄弟姊妹。",
+   "pinyin": "wǒ méi yǒu xiōng dì jiě mèi .",
+   "en": "I don't have any brothers or sisters.",
+   "words": [
+    "w-wo",
+    "w-meiyou",
+    "w-xiongdijiemei"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I have no siblings."
+   ]
+  },
+  {
+   "id": "s-u28-009",
+   "hant": "你父母住在哪裡？",
+   "pinyin": "nǐ fù mǔ zhù zài nǎ lǐ ?",
+   "en": "Where do your parents live?",
+   "words": [
+    "w-ni",
+    "w-fumu",
+    "w-zhu",
+    "w-zai4",
+    "w-nali"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-010",
+   "hant": "我父母已經退休了。",
+   "pinyin": "wǒ fù mǔ yǐ jīng tuì xiū le .",
+   "en": "My parents have already retired.",
+   "words": [
+    "w-wo",
+    "w-fumu",
+    "w-yijing",
+    "w-tuixiu",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My parents are already retired."
+   ]
+  },
+  {
+   "id": "s-u28-011",
+   "hant": "我大學畢業以後開始工作。",
+   "pinyin": "wǒ dà xué bì yè yǐ hòu kāi shǐ gōng zuò .",
+   "en": "I started working after I graduated from university.",
+   "words": [
+    "w-wo",
+    "w-daxue",
+    "w-biye",
+    "w-yihou",
+    "w-kaishi",
+    "w-gongzuo"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "After graduating from college I began to work."
+   ]
+  },
+  {
+   "id": "s-u28-012",
+   "hant": "我小時候住在鄉下。",
+   "pinyin": "wǒ xiǎo shí hòu zhù zài xiāng xià .",
+   "en": "I lived in the countryside when I was little.",
+   "words": [
+    "w-wo",
+    "w-xiaoshihou",
+    "w-zhu",
+    "w-zai4",
+    "w-xiangxia"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "As a child I lived in the country."
+   ]
+  },
+  {
+   "id": "s-u28-013",
+   "hant": "我小時候很害羞。",
+   "pinyin": "wǒ xiǎo shí hòu hěn hài xiū .",
+   "en": "I was very shy as a child.",
+   "words": [
+    "w-wo",
+    "w-xiaoshihou",
+    "w-hen",
+    "w-haixiu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "When I was little I was shy."
+   ]
+  },
+  {
+   "id": "s-u28-014",
+   "hant": "我十歲的時候，我們搬家了。",
+   "pinyin": "wǒ shí suì de shí hòu , wǒ men bān jiā le .",
+   "en": "When I was ten, we moved house.",
+   "words": [
+    "w-wo",
+    "w-shi2",
+    "w-sui",
+    "w-de",
+    "w-shihou",
+    "w-women",
+    "w-ban1",
+    "w-jia",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "We moved when I was ten years old."
+   ]
+  },
+  {
+   "id": "s-u28-015",
+   "hant": "我小時候養過一隻狗。",
+   "pinyin": "wǒ xiǎo shí hòu yǎng guò yī zhī gǒu .",
+   "en": "I had a dog when I was little.",
+   "words": [
+    "w-wo",
+    "w-xiaoshihou",
+    "w-yang",
+    "w-guo4",
+    "w-yi",
+    "w-zhi1",
+    "w-gou3"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "As a child I once kept a dog."
+   ]
+  },
+  {
+   "id": "s-u28-016",
+   "hant": "你喜歡狗還是貓？",
+   "pinyin": "nǐ xǐ huān gǒu hái shì māo ?",
+   "en": "Do you like dogs or cats?",
+   "words": [
+    "w-ni",
+    "w-xihuan",
+    "w-gou3",
+    "w-haishi",
+    "w-mao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you prefer dogs or cats?"
+   ]
+  },
+  {
+   "id": "s-u28-017",
+   "hant": "我們家有兩隻貓。",
+   "pinyin": "wǒ men jiā yǒu liǎng zhī māo .",
+   "en": "We have two cats at home.",
+   "words": [
+    "w-women",
+    "w-jia",
+    "w-you",
+    "w-liang",
+    "w-zhi1",
+    "w-mao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Our family has two cats."
+   ]
+  },
+  {
+   "id": "s-u28-018",
+   "hant": "台灣跟我的國家有時差。",
+   "pinyin": "tái wān gēn wǒ de guó jiā yǒu shí chā .",
+   "en": "There's a time difference between Taiwan and my country.",
+   "words": [
+    "w-taiwan",
+    "w-gen",
+    "w-wo",
+    "w-de",
+    "w-guojia",
+    "w-you",
+    "w-shicha"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-019",
+   "hant": "飛十個小時很累。",
+   "pinyin": "fēi shí ge xiǎo shí hěn lèi .",
+   "en": "Flying for ten hours is tiring.",
+   "words": [
+    "w-fei",
+    "w-shi2",
+    "w-ge",
+    "w-xiaoshi",
+    "w-hen",
+    "w-lei"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "A ten-hour flight is exhausting."
+   ]
+  },
+  {
+   "id": "s-u28-020",
+   "hant": "這兩個國家的文化很不同。",
+   "pinyin": "zhè liǎng ge guó jiā de wén huà hěn bù tóng .",
+   "en": "The cultures of these two countries are very different.",
+   "words": [
+    "w-zhe",
+    "w-liang",
+    "w-ge",
+    "w-guojia",
+    "w-de",
+    "w-wenhua",
+    "w-hen",
+    "w-butong"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "These two countries have very different cultures."
+   ]
+  },
+  {
+   "id": "s-u28-021",
+   "hant": "台灣的文化跟我們的不一樣。",
+   "pinyin": "tái wān de wén huà gēn wǒ men de bù yī yàng .",
+   "en": "Taiwan's culture is different from ours.",
+   "words": [
+    "w-taiwan",
+    "w-de",
+    "w-wenhua",
+    "w-gen",
+    "w-women",
+    "w-bu",
+    "w-yiyang"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Taiwanese culture is not the same as ours."
+   ]
+  },
+  {
+   "id": "s-u28-022",
+   "hant": "你會說什麼語言？",
+   "pinyin": "nǐ huì shuō shén me yǔ yán ?",
+   "en": "What languages do you speak?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-shuo",
+    "w-shenme",
+    "w-yuyan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Which languages can you speak?"
+   ]
+  },
+  {
+   "id": "s-u28-023",
+   "hant": "你去過幾個國家？",
+   "pinyin": "nǐ qù guò jǐ ge guó jiā ?",
+   "en": "How many countries have you been to?",
+   "words": [
+    "w-ni",
+    "w-qu",
+    "w-guo4",
+    "w-ji",
+    "w-ge",
+    "w-guojia"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "How many countries have you visited?"
+   ]
+  },
+  {
+   "id": "s-u28-024",
+   "hant": "我想帶{partner}回我的老家。",
+   "pinyin": "wǒ xiǎng dài {partner} huí wǒ de lǎo jiā .",
+   "en": "I'd like to take {partner} back to my hometown.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-dai",
+    "w-hui2",
+    "w-de",
+    "w-laojia"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I want to bring {partner} to my family home."
+   ]
+  },
+  {
+   "id": "s-u28-025",
+   "hant": "我是在鄉下長大的。我的老家很安靜。",
+   "pinyin": "wǒ shì zài xiāng xià zhǎng dà de . wǒ de lǎo jiā hěn ān jìng .",
+   "en": "I grew up in the countryside. My hometown is very quiet.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-zai4",
+    "w-xiangxia",
+    "w-zhangda",
+    "w-de",
+    "w-laojia",
+    "w-hen",
+    "w-anjing"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-026",
+   "hant": "你父母還住在那裡嗎？",
+   "pinyin": "nǐ fù mǔ hái zhù zài nà lǐ ma ?",
+   "en": "Do your parents still live there?",
+   "words": [
+    "w-ni",
+    "w-fumu",
+    "w-hai",
+    "w-zhu",
+    "w-zai4",
+    "w-nali43",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-027",
+   "hant": "對，他們已經退休了。",
+   "pinyin": "duì , tā men yǐ jīng tuì xiū le .",
+   "en": "Yes, they've already retired.",
+   "words": [
+    "w-dui",
+    "w-tamen",
+    "w-yijing",
+    "w-tuixiu",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "That's right. They are already retired."
+   ]
+  },
+  {
+   "id": "s-u28-028",
+   "hant": "有一個妹妹。她是去年畢業的，現在在城市工作。",
+   "pinyin": "yǒu yī ge mèi mei . tā shì qù nián bì yè de , xiàn zài zài chéng shì gōng zuò .",
+   "en": "One younger sister. She graduated last year and now works in the city.",
+   "words": [
+    "w-you",
+    "w-yi",
+    "w-ge",
+    "w-meimei",
+    "w-ta-she",
+    "w-shi",
+    "w-qunian",
+    "w-biye",
+    "w-de",
+    "w-xianzai",
+    "w-zai4",
+    "w-chengshi",
+    "w-gongzuo"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-029",
+   "hant": "你的國家很遠嗎？",
+   "pinyin": "nǐ de guó jiā hěn yuǎn ma ?",
+   "en": "Is your country very far away?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-guojia",
+    "w-hen",
+    "w-yuan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-030",
+   "hant": "很遠，要飛十幾個小時。",
+   "pinyin": "hěn yuǎn , yào fēi shí jǐ ge xiǎo shí .",
+   "en": "Very far. It's a flight of more than ten hours.",
+   "words": [
+    "w-hen",
+    "w-yuan",
+    "w-yao",
+    "w-fei",
+    "w-shi2",
+    "w-ji",
+    "w-ge",
+    "w-xiaoshi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's far. You have to fly for over ten hours."
+   ]
+  },
+  {
+   "id": "s-u28-031",
+   "hant": "這麼遠！你父母會來台灣嗎？",
+   "pinyin": "zhè me yuǎn ! nǐ fù mǔ huì lái tái wān ma ?",
+   "en": "So far! Will your parents come to Taiwan?",
+   "words": [
+    "w-zheme",
+    "w-yuan",
+    "w-ni",
+    "w-fumu",
+    "w-hui",
+    "w-lai",
+    "w-taiwan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-032",
+   "hant": "會，他們明年來。他們很想認識大家。",
+   "pinyin": "huì , tā men míng nián lái . tā men hěn xiǎng rèn shì dà jiā .",
+   "en": "Yes, they're coming next year. They'd love to meet everyone.",
+   "words": [
+    "w-hui",
+    "w-tamen",
+    "w-mingnian",
+    "w-lai",
+    "w-hen",
+    "w-xiang",
+    "w-renshi",
+    "w-dajia"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-033",
+   "hant": "好！他們吃過台灣菜嗎？",
+   "pinyin": "hǎo ! tā men chī guò tái wān cài ma ?",
+   "en": "Good! Have they ever eaten Taiwanese food?",
+   "words": [
+    "w-hao",
+    "w-tamen",
+    "w-chi",
+    "w-guo4",
+    "w-taiwan",
+    "w-cai",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u28-034",
+   "hant": "還沒。我想帶他們去夜市。",
+   "pinyin": "hái méi . wǒ xiǎng dài tā men qù yè shì .",
+   "en": "Not yet. I'd like to take them to the night market.",
+   "words": [
+    "w-haimei",
+    "w-wo",
+    "w-xiang",
+    "w-dai",
+    "w-tamen",
+    "w-qu",
+    "w-yeshi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u28-1",
+   "title": "Where did you grow up?",
+   "setting": "A friend of {partner}'s is curious about your background.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u28-004"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u28-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u28-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u28-027"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u28-007"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u28-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where did the learner grow up?",
+     "options": [
+      "In a big city",
+      "In the countryside",
+      "By the sea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is his sister doing now?",
+     "options": [
+      "Studying at university",
+      "Working in the city",
+      "Living with their parents"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u28-2",
+   "title": "Grandma's questions",
+   "setting": "{partner}'s grandmother wants to know about your family.",
+   "lines": [
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u28-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u28-030"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u28-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u28-032"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u28-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u28-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long is the flight?",
+     "options": [
+      "About five hours",
+      "More than ten hours",
+      "Two days"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When are his parents coming?",
+     "options": [
+      "This year",
+      "Next year",
+      "They are not coming"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u28-1",
+   "title": "Where and when it happened, with 是 … 的",
+   "pattern": "是 + place / time + verb + 的",
+   "explanation": "For something already in the past, 是 … 的 picks out where, when or how it happened: 我是在鄉下長大的, 她是去年畢業的. In speech the 是 is often dropped, but the 的 stays.",
+   "examples": [
+    "s-u28-003",
+    "s-u28-004",
+    "s-u28-005",
+    "s-u28-006"
+   ]
+  },
+  {
+   "id": "g-u28-2",
+   "title": "When, with 的時候",
+   "pattern": "… 的時候 / 小時候",
+   "explanation": "Put 的時候 after a phrase to mean 'when': 我十歲的時候 is 'when I was ten' and 放假的時候 is 'when I have time off'. 小時候 is a fixed word for 'when I was little'.",
+   "examples": [
+    "s-u28-012",
+    "s-u28-013",
+    "s-u28-014"
+   ]
+  },
+  {
+   "id": "g-u28-3",
+   "title": "Different from",
+   "pattern": "A + 跟 + B + 不一樣 / 不同",
+   "explanation": "The opposite of 跟 … 一樣 is 跟 … 不一樣. 不同 means the same and is slightly more formal: 文化很不同.",
+   "examples": [
+    "s-u28-020",
+    "s-u28-021"
+   ]
+  },
+  {
+   "id": "g-u28-4",
+   "title": "A finished action with 了",
+   "pattern": "verb + 了",
+   "explanation": "了 after a verb says the action is complete: 退休了, 搬家了, 畢業了. It is about completion, not tense, so it can also describe something that will be finished in the future.",
+   "examples": [
+    "s-u28-010"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Family questions",
+   "body": "Expect direct questions about your parents' jobs and ages, how many siblings you have and whether they are married. These questions place you in a family, which is how people make sense of a newcomer."
+  },
+  {
+   "title": "老家",
+   "body": "Many families in Taipei have a 老家 in the south or the countryside where grandparents live and everyone gathers at New Year. Asking 你的老家在哪裡 is a friendly conversation opener with anyone."
+  },
+  {
+   "title": "Meeting the parents",
+   "body": "When two families meet before a wedding it is a formal occasion with gifts and a meal. Telling her relatives that your parents 很想認識大家 is exactly what they hope to hear."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u28-1",
+   "title": "zhǎng and cháng",
+   "body": "長 is zhǎng in 長大 'to grow up' and cháng when it means 'long'. The character is the same but the word is different.",
+   "examples": [
+    "w-zhangda",
+    "w-chang"
+   ]
+  },
+  {
+   "id": "p-u28-2",
+   "title": "yu sounds",
+   "body": "語 in 語言 is yǔ, the rounded ü: say 'ee' with the lips pushed forward. 語言 needs the lips rounded then spread.",
+   "examples": [
+    "w-yuyan",
+    "w-yu",
+    "w-xiayu"
+   ]
+  }
+ ],
+ "mission": "Show {partner}'s family three photos from home and say one sentence about each: where it is, who is in it and when it was.",
+ "family_focus": [
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "grandfather_paternal",
+  "grandfather_maternal",
+  "father",
+  "mother"
+ ]
+}

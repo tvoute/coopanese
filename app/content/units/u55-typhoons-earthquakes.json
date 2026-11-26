@@ -1,0 +1,1025 @@
+{
+ "id": "u55-typhoons-earthquakes",
+ "level": "level2",
+ "order": 55,
+ "title": "Typhoons and earthquakes",
+ "goal": "I can follow a typhoon warning, get ready, say what happened in an earthquake, and tell worried relatives that we are all right.",
+ "situation": "other",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-dizhen",
+   "hant": "地震",
+   "pinyin": "dì zhèn",
+   "en": "earthquake",
+   "pos": "noun",
+   "example": "s-u55-008"
+  },
+  {
+   "id": "w-yao2",
+   "hant": "搖",
+   "pinyin": "yáo",
+   "en": "to shake",
+   "pos": "verb",
+   "en_alt": [
+    "to sway",
+    "to rock"
+   ],
+   "hans": "摇",
+   "example": "s-u55-009"
+  },
+  {
+   "id": "w-feng",
+   "hant": "風",
+   "pinyin": "fēng",
+   "en": "wind",
+   "pos": "noun",
+   "hans": "风",
+   "example": "s-u55-004"
+  },
+  {
+   "id": "w-yu3",
+   "hant": "雨",
+   "pinyin": "yǔ",
+   "en": "rain",
+   "pos": "noun",
+   "example": "s-u55-004"
+  },
+  {
+   "id": "w-qiang",
+   "hant": "強",
+   "pinyin": "qiáng",
+   "en": "strong",
+   "pos": "adj",
+   "en_alt": [
+    "powerful"
+   ],
+   "hans": "强",
+   "example": "s-u55-021"
+  },
+  {
+   "id": "w-jia4",
+   "hant": "假",
+   "pinyin": "jià",
+   "en": "time off, holiday",
+   "pos": "noun",
+   "en_alt": [
+    "day off",
+    "leave",
+    "holiday"
+   ],
+   "note": "颱風假 is a day when the city tells everyone to stay at home because of a typhoon.",
+   "example": "s-u55-002"
+  },
+  {
+   "id": "w-tingdian",
+   "hant": "停電",
+   "pinyin": "tíng diàn",
+   "en": "power cut",
+   "pos": "verb",
+   "en_alt": [
+    "blackout",
+    "to have a power cut",
+    "the electricity is off"
+   ],
+   "hans": "停电",
+   "example": "s-u55-006"
+  },
+  {
+   "id": "w-yanshui",
+   "hant": "淹水",
+   "pinyin": "yān shuǐ",
+   "en": "to flood",
+   "pos": "verb",
+   "en_alt": [
+    "flooding",
+    "to be flooded"
+   ],
+   "example": "s-u55-007"
+  },
+  {
+   "id": "w-xinwen",
+   "hant": "新聞",
+   "pinyin": "xīn wén",
+   "en": "the news",
+   "pos": "noun",
+   "en_alt": [
+    "news"
+   ],
+   "hans": "新闻",
+   "example": "s-u55-017"
+  },
+  {
+   "id": "w-jingbao",
+   "hant": "警報",
+   "pinyin": "jǐng bào",
+   "en": "alert, warning",
+   "pos": "noun",
+   "en_alt": [
+    "alarm",
+    "warning"
+   ],
+   "hans": "警报",
+   "example": "s-u55-018"
+  },
+  {
+   "id": "w-paomian",
+   "hant": "泡麵",
+   "pinyin": "pào miàn",
+   "en": "instant noodles",
+   "pos": "noun",
+   "en_alt": [
+    "pot noodles",
+    "cup noodles"
+   ],
+   "hans": "泡面",
+   "example": "s-u55-019"
+  },
+  {
+   "id": "w-shoudiantong",
+   "hant": "手電筒",
+   "pinyin": "shǒu diàn tǒng",
+   "en": "torch",
+   "pos": "noun",
+   "en_alt": [
+    "flashlight"
+   ],
+   "hans": "手电筒",
+   "example": "s-u55-019"
+  },
+  {
+   "id": "w-chuanghu",
+   "hant": "窗戶",
+   "pinyin": "chuāng hù",
+   "en": "window",
+   "pos": "noun",
+   "en_alt": [
+    "windows"
+   ],
+   "hans": "窗户",
+   "example": "s-u55-005"
+  },
+  {
+   "id": "w-duo3",
+   "hant": "躲",
+   "pinyin": "duǒ",
+   "en": "to take cover, to hide",
+   "pos": "verb",
+   "en_alt": [
+    "to hide",
+    "to shelter"
+   ],
+   "example": "s-u55-014"
+  },
+  {
+   "id": "w-xiamian",
+   "hant": "下面",
+   "pinyin": "xià miàn",
+   "en": "under, below",
+   "pos": "noun",
+   "en_alt": [
+    "underneath",
+    "beneath",
+    "below"
+   ],
+   "example": "s-u55-014"
+  },
+  {
+   "id": "w-xia4",
+   "hant": "嚇",
+   "pinyin": "xià",
+   "en": "to frighten",
+   "pos": "verb",
+   "en_alt": [
+    "to scare",
+    "to startle"
+   ],
+   "hans": "吓",
+   "example": "s-u55-010"
+  },
+  {
+   "id": "w-kepa",
+   "hant": "可怕",
+   "pinyin": "kě pà",
+   "en": "frightening",
+   "pos": "adj",
+   "en_alt": [
+    "scary",
+    "terrifying",
+    "dreadful"
+   ],
+   "example": "s-u55-020"
+  },
+  {
+   "id": "w-xing",
+   "hant": "醒",
+   "pinyin": "xǐng",
+   "en": "to wake up, awake",
+   "pos": "verb",
+   "en_alt": [
+    "to wake",
+    "awake"
+   ],
+   "example": "s-u55-012"
+  },
+  {
+   "id": "w-banye",
+   "hant": "半夜",
+   "pinyin": "bàn yè",
+   "en": "the middle of the night",
+   "pos": "noun",
+   "en_alt": [
+    "midnight",
+    "in the small hours"
+   ],
+   "example": "s-u55-012"
+  },
+  {
+   "id": "w-meishi",
+   "hant": "沒事",
+   "pinyin": "méi shì",
+   "en": "all right, nothing wrong",
+   "pos": "phrase",
+   "en_alt": [
+    "fine",
+    "it's nothing",
+    "no harm done"
+   ],
+   "hans": "没事",
+   "example": "s-u55-015"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u55-001",
+   "hant": "颱風快要來了。",
+   "pinyin": "tái fēng kuài yào lái le .",
+   "en": "The typhoon is about to arrive.",
+   "words": [
+    "w-taifeng",
+    "w-kuai",
+    "w-yao",
+    "w-lai",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "A typhoon is coming soon."
+   ]
+  },
+  {
+   "id": "s-u55-002",
+   "hant": "明天放不放颱風假？",
+   "pinyin": "míng tiān fàng bù fàng tái fēng jià ?",
+   "en": "Do we get a typhoon day tomorrow?",
+   "words": [
+    "w-mingtian",
+    "w-fang",
+    "w-bu",
+    "w-taifeng",
+    "w-jia4"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Is tomorrow a typhoon day off?"
+   ]
+  },
+  {
+   "id": "s-u55-003",
+   "hant": "明天放颱風假，不用上班。",
+   "pinyin": "míng tiān fàng tái fēng jià , bù yòng shàng bān .",
+   "en": "Tomorrow is a typhoon day, so there's no work.",
+   "words": [
+    "w-mingtian",
+    "w-fang",
+    "w-taifeng",
+    "w-jia4",
+    "w-bu",
+    "w-yong",
+    "w-shangban"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-004",
+   "hant": "外面風很大，雨也很大。",
+   "pinyin": "wài miàn fēng hěn dà , yǔ yě hěn dà .",
+   "en": "It's very windy outside, and the rain is heavy too.",
+   "words": [
+    "w-waimian",
+    "w-feng",
+    "w-hen",
+    "w-da",
+    "w-yu3",
+    "w-ye"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-005",
+   "hant": "把窗戶關起來。",
+   "pinyin": "bǎ chuāng hù guān qǐ lái .",
+   "en": "Close the windows.",
+   "words": [
+    "w-ba3",
+    "w-chuanghu",
+    "w-guan",
+    "w-qilai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Shut the window."
+   ]
+  },
+  {
+   "id": "s-u55-006",
+   "hant": "我們家停電了。",
+   "pinyin": "wǒ men jiā tíng diàn le .",
+   "en": "We've had a power cut at home.",
+   "words": [
+    "w-women",
+    "w-jia",
+    "w-tingdian",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The power is off at our place."
+   ]
+  },
+  {
+   "id": "s-u55-007",
+   "hant": "路上淹水了，車不能走。",
+   "pinyin": "lù shàng yān shuǐ le , chē bù néng zǒu .",
+   "en": "The road is flooded and cars can't get through.",
+   "words": [
+    "w-lu",
+    "w-shang",
+    "w-yanshui",
+    "w-le",
+    "w-che",
+    "w-bu",
+    "w-neng",
+    "w-zou"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-008",
+   "hant": "剛剛有地震，你有感覺嗎？",
+   "pinyin": "gāng gāng yǒu dì zhèn , nǐ yǒu gǎn jué ma ?",
+   "en": "There was an earthquake just now. Did you feel it?",
+   "words": [
+    "w-ganggang",
+    "w-you",
+    "w-dizhen",
+    "w-ni",
+    "w-ganjue",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-009",
+   "hant": "房子搖得很厲害。",
+   "pinyin": "fáng zi yáo de hěn lì hài .",
+   "en": "The building shook really badly.",
+   "words": [
+    "w-fangzi",
+    "w-yao2",
+    "w-de-complement",
+    "w-hen",
+    "w-lihai"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-010",
+   "hant": "嚇死我了！",
+   "pinyin": "xià sǐ wǒ le !",
+   "en": "That scared me to death!",
+   "words": [
+    "w-xia4",
+    "w-si3",
+    "w-wo",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I was scared stiff!"
+   ]
+  },
+  {
+   "id": "s-u55-011",
+   "hant": "停電了，沒有冷氣，熱死了！",
+   "pinyin": "tíng diàn le , méi yǒu lěng qì , rè sǐ le !",
+   "en": "The power's off, there's no air conditioning, and I'm boiling!",
+   "words": [
+    "w-tingdian",
+    "w-le",
+    "w-meiyou",
+    "w-lengqi",
+    "w-re",
+    "w-si3"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-012",
+   "hant": "我半夜被地震搖醒了。",
+   "pinyin": "wǒ bàn yè bèi dì zhèn yáo xǐng le .",
+   "en": "I was shaken awake by an earthquake in the middle of the night.",
+   "words": [
+    "w-wo",
+    "w-banye",
+    "w-bei4",
+    "w-dizhen",
+    "w-yao2",
+    "w-xing",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-013",
+   "hant": "我被樓上的鄰居吵醒了。",
+   "pinyin": "wǒ bèi lóu shàng de lín jū chǎo xǐng le .",
+   "en": "I was woken up by the noisy neighbours upstairs.",
+   "words": [
+    "w-wo",
+    "w-bei4",
+    "w-loushang",
+    "w-de",
+    "w-linju",
+    "w-chao-noisy",
+    "w-xing",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-014",
+   "hant": "地震的時候要躲在桌子下面。",
+   "pinyin": "dì zhèn de shí hòu yào duǒ zài zhuō zi xià miàn .",
+   "en": "In an earthquake you should take cover under a table.",
+   "words": [
+    "w-dizhen",
+    "w-de",
+    "w-shihou",
+    "w-yao",
+    "w-duo3",
+    "w-zai4",
+    "w-zhuozi",
+    "w-xiamian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-015",
+   "hant": "你們那裡沒事吧？",
+   "pinyin": "nǐ men nà lǐ méi shì ba ?",
+   "en": "Are you all right over there?",
+   "words": [
+    "w-nimen",
+    "w-nali43",
+    "w-meishi",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is everything OK where you are?"
+   ]
+  },
+  {
+   "id": "s-u55-016",
+   "hant": "我們都沒事，不用擔心。",
+   "pinyin": "wǒ men dōu méi shì , bù yòng dān xīn .",
+   "en": "We're all fine, there's no need to worry.",
+   "words": [
+    "w-women",
+    "w-dou",
+    "w-meishi",
+    "w-bu",
+    "w-yong",
+    "w-danxin"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-017",
+   "hant": "新聞說明天有大雨。",
+   "pinyin": "xīn wén shuō míng tiān yǒu dà yǔ .",
+   "en": "The news says there'll be heavy rain tomorrow.",
+   "words": [
+    "w-xinwen",
+    "w-shuo",
+    "w-mingtian",
+    "w-you",
+    "w-da",
+    "w-yu3"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-018",
+   "hant": "我的手機收到地震警報了。",
+   "pinyin": "wǒ de shǒu jī shōu dào dì zhèn jǐng bào le .",
+   "en": "My phone got an earthquake alert.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-shouji",
+    "w-shou1",
+    "w-dao",
+    "w-dizhen",
+    "w-jingbao",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-019",
+   "hant": "家裡面要準備泡麵、水跟手電筒。",
+   "pinyin": "jiā lǐ miàn yào zhǔn bèi pào miàn , shuǐ gēn shǒu diàn tǒng .",
+   "en": "You should keep instant noodles, water and a torch at home.",
+   "words": [
+    "w-jia",
+    "w-limian",
+    "w-yao",
+    "w-zhunbei",
+    "w-paomian",
+    "w-shui",
+    "w-gen",
+    "w-shoudiantong"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-020",
+   "hant": "地震比颱風可怕。",
+   "pinyin": "dì zhèn bǐ tái fēng kě pà .",
+   "en": "Earthquakes are more frightening than typhoons.",
+   "words": [
+    "w-dizhen",
+    "w-bi",
+    "w-taifeng",
+    "w-kepa"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-021",
+   "hant": "新聞說颱風明天早上到，風跟雨都很強。",
+   "pinyin": "xīn wén shuō tái fēng míng tiān zǎo shàng dào , fēng gēn yǔ dōu hěn qiáng .",
+   "en": "The news says the typhoon gets here tomorrow morning, with very strong wind and rain.",
+   "words": [
+    "w-xinwen",
+    "w-shuo",
+    "w-taifeng",
+    "w-mingtian",
+    "w-zaoshang",
+    "w-dao",
+    "w-feng",
+    "w-gen",
+    "w-yu3",
+    "w-dou",
+    "w-hen",
+    "w-qiang"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-022",
+   "hant": "晚上才知道。我們先去買東西吧。",
+   "pinyin": "wǎn shàng cái zhī dào . wǒ men xiān qù mǎi dōng xi ba .",
+   "en": "We won't know until tonight. Let's go and buy supplies first.",
+   "words": [
+    "w-wanshang",
+    "w-cai2",
+    "w-zhidao",
+    "w-women",
+    "w-xian",
+    "w-qu",
+    "w-mai",
+    "w-dongxi",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-023",
+   "hant": "要買什麼？",
+   "pinyin": "yào mǎi shén me ?",
+   "en": "What do we need to buy?",
+   "words": [
+    "w-yao",
+    "w-mai",
+    "w-shenme"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-024",
+   "hant": "泡麵、水，還有手電筒。可能會停電。",
+   "pinyin": "pào miàn , shuǐ , hái yǒu shǒu diàn tǒng . kě néng huì tíng diàn .",
+   "en": "Instant noodles, water and a torch as well. There might be a power cut.",
+   "words": [
+    "w-paomian",
+    "w-shui",
+    "w-hai",
+    "w-you",
+    "w-shoudiantong",
+    "w-keneng",
+    "w-hui",
+    "w-tingdian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-025",
+   "hant": "颱風假可以出去玩嗎？",
+   "pinyin": "tái fēng jià kě yǐ chū qù wán ma ?",
+   "en": "Can we go out and have fun on a typhoon day?",
+   "words": [
+    "w-taifeng",
+    "w-jia4",
+    "w-keyi",
+    "w-chuqu",
+    "w-wan2",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-026",
+   "hant": "千萬不可以！外面很危險，在家看電影就好。",
+   "pinyin": "qiān wàn bù kě yǐ ! wài miàn hěn wéi xiǎn , zài jiā kàn diàn yǐng jiù hǎo .",
+   "en": "Absolutely not! It's dangerous outside. We'll just watch a film at home.",
+   "words": [
+    "w-qianwan",
+    "w-bu",
+    "w-keyi",
+    "w-waimian",
+    "w-hen",
+    "w-weixian",
+    "w-zai4",
+    "w-jia",
+    "w-kan",
+    "w-dianying",
+    "w-jiu4",
+    "w-hao"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-027",
+   "hant": "喂，剛剛地震好大，你們那裡沒事吧？",
+   "pinyin": "wéi , gāng gāng dì zhèn hǎo dà , nǐ men nà lǐ méi shì ba ?",
+   "en": "Hello, that was a big earthquake just now. Are you all right over there?",
+   "words": [
+    "w-wei2",
+    "w-ganggang",
+    "w-dizhen",
+    "w-hao",
+    "w-da",
+    "w-nimen",
+    "w-nali43",
+    "w-meishi",
+    "w-ba0"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-028",
+   "hant": "伯母，我們都沒事，可是嚇死我了。",
+   "pinyin": "bó mǔ , wǒ men dōu méi shì , kě shì xià sǐ wǒ le .",
+   "en": "We're all fine, Auntie, but it scared me to death.",
+   "words": [
+    "w-bomu",
+    "w-women",
+    "w-dou",
+    "w-meishi",
+    "w-keshi",
+    "w-xia4",
+    "w-si3",
+    "w-wo",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u55-029",
+   "hant": "你有沒有躲在桌子下面？",
+   "pinyin": "nǐ yǒu méi yǒu duǒ zài zhuō zi xià miàn ?",
+   "en": "Did you take cover under the table?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-meiyou",
+    "w-duo3",
+    "w-zai4",
+    "w-zhuozi",
+    "w-xiamian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-030",
+   "hant": "有。我在睡覺，被地震搖醒了。",
+   "pinyin": "yǒu . wǒ zài shuì jiào , bèi dì zhèn yáo xǐng le .",
+   "en": "I did. I was asleep and the earthquake shook me awake.",
+   "words": [
+    "w-you",
+    "w-wo",
+    "w-zai4",
+    "w-shuijiao44",
+    "w-bei4",
+    "w-dizhen",
+    "w-yao2",
+    "w-xing",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-031",
+   "hant": "台灣常常有地震，住久了就習慣了。",
+   "pinyin": "tái wān cháng cháng yǒu dì zhèn , zhù jiǔ le jiù xí guàn le .",
+   "en": "Taiwan has earthquakes all the time. Once you've lived here a while you get used to them.",
+   "words": [
+    "w-taiwan",
+    "w-changchang",
+    "w-you",
+    "w-dizhen",
+    "w-zhu",
+    "w-jiu-long",
+    "w-le",
+    "w-jiu4",
+    "w-xiguan"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-032",
+   "hant": "你們也沒事嗎？",
+   "pinyin": "nǐ men yě méi shì ma ?",
+   "en": "Are you all right too?",
+   "words": [
+    "w-nimen",
+    "w-ye",
+    "w-meishi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u55-033",
+   "hant": "沒事，放心。早一點睡吧。",
+   "pinyin": "méi shì , fàng xīn . zǎo yī diǎn shuì ba .",
+   "en": "We're fine, don't worry. Get some sleep.",
+   "words": [
+    "w-meishi",
+    "w-fangxin",
+    "w-zao",
+    "w-yidian",
+    "w-shui4",
+    "w-ba0"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u55-1",
+   "title": "Before the typhoon",
+   "setting": "The evening news has a typhoon heading straight for Taiwan.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u55-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u55-002"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u55-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u55-023"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u55-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u55-025"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u55-026"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When will they know whether tomorrow is a day off?",
+     "options": [
+      "Tonight",
+      "Tomorrow morning",
+      "They already know"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do they buy a torch?",
+     "options": [
+      "It is cheap",
+      "There might be a power cut",
+      "Theirs is broken"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u55-2",
+   "title": "After the earthquake",
+   "setting": "Your phone rings a few minutes after a strong earthquake in the night.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u55-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u55-028"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u55-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u55-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u55-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u55-032"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u55-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the learner doing when the earthquake struck?",
+     "options": [
+      "Cooking",
+      "Sleeping",
+      "Watching a film"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Auntie say about earthquakes?",
+     "options": [
+      "They are rare",
+      "You get used to them",
+      "They only happen in summer"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u55-1",
+   "title": "About to happen, with 快要 … 了",
+   "pattern": "快要 / 快 + verb + 了",
+   "explanation": "快要 … 了 says something will happen very soon: 颱風快要來了. You already know the short form in 快到了.",
+   "examples": [
+    "s-u55-001"
+   ]
+  },
+  {
+   "id": "g-u55-2",
+   "title": "Talking about wind and rain",
+   "pattern": "風 / 雨 + 很大 ・ 有 + 大雨 / 地震",
+   "explanation": "Wind and rain are 大 when they are heavy, and 強 when they are fierce: 風很大, 雨也很大. Events are announced with 有: 有大雨, 有地震, 有颱風.",
+   "examples": [
+    "s-u55-004",
+    "s-u55-017"
+   ]
+  },
+  {
+   "id": "g-u55-3",
+   "title": "To death, with 死",
+   "pattern": "adjective / verb + 死 + (person) + 了",
+   "explanation": "死 after a feeling pushes it to the limit: 熱死了 boiling, 累死了 worn out, 嚇死我了 scared to death. It is casual and very common, and nobody takes it literally.",
+   "examples": [
+    "s-u55-010",
+    "s-u55-011",
+    "s-u55-028"
+   ]
+  },
+  {
+   "id": "g-u55-4",
+   "title": "Woken up, with verb + 醒",
+   "pattern": "被 + cause + verb + 醒 + 了",
+   "explanation": "醒 is a result: 搖醒 shaken awake, 吵醒 woken by noise. With 被 you name what woke you: 被地震搖醒了, 被鄰居吵醒了.",
+   "examples": [
+    "s-u55-012",
+    "s-u55-013",
+    "s-u55-030"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Typhoon days",
+   "body": "Typhoons arrive between July and October. Each city decides the evening before whether offices and schools will close, and everybody watches the news to find out. The official advice is to stay at home, although cinemas and KTV fill up when the storm turns out to be mild."
+  },
+  {
+   "title": "Earthquakes",
+   "body": "Taiwan feels small earthquakes every few weeks. Before a strong one, every phone sounds a loud government alert a few seconds ahead. Open the door, shelter beside something solid, and never take the lift. Relatives ring round afterwards to check on each other, and you should too."
+  },
+  {
+   "title": "Stocking up",
+   "body": "Before a typhoon the supermarkets sell out of instant noodles, bread and green vegetables, and vegetable prices jump for a week afterwards. Filling a few bottles with water and charging your phone are part of the routine."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u55-1",
+   "title": "fēng is not fēn",
+   "body": "風 fēng ends in ng, at the back of the mouth. 分 fēn ends with the tongue tip. Some speakers in Taiwan blur the two, but you should keep them apart.",
+   "examples": [
+    "w-feng",
+    "w-fen",
+    "w-xinwen"
+   ]
+  },
+  {
+   "id": "p-u55-2",
+   "title": "Tones in 地震 and 颱風",
+   "body": "地震 dì zhèn falls twice, like two stamps of the foot. 颱風 tái fēng rises and then stays high.",
+   "examples": [
+    "w-dizhen",
+    "w-taifeng",
+    "w-jingbao"
+   ]
+  }
+ ],
+ "mission": "Ask {partner} what her family does when a typhoon is coming, and what they keep at home in case the power goes off.",
+ "family_focus": [
+  "mother",
+  "father",
+  "partner"
+ ]
+}

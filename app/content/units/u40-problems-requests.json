@@ -1,0 +1,1035 @@
+{
+ "id": "u40-problems-requests",
+ "level": "level2",
+ "order": 40,
+ "title": "When things go wrong",
+ "goal": "I can explain that something is broken, lost or stolen, ask to borrow, exchange or return something, and ask for help politely.",
+ "situation": "other",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-bei4",
+   "hant": "被",
+   "pinyin": "bèi",
+   "en": "(marks who or what did it to you)",
+   "pos": "particle",
+   "en_alt": [
+    "by"
+   ],
+   "example": "s-u40-004"
+  },
+  {
+   "id": "w-huai",
+   "hant": "壞",
+   "pinyin": "huài",
+   "en": "broken, bad",
+   "pos": "adj",
+   "en_alt": [
+    "broken",
+    "out of order",
+    "bad",
+    "gone off"
+   ],
+   "hans": "坏",
+   "example": "s-u40-001"
+  },
+  {
+   "id": "w-xiu",
+   "hant": "修",
+   "pinyin": "xiū",
+   "en": "to repair",
+   "pos": "verb",
+   "en_alt": [
+    "to fix",
+    "to mend"
+   ],
+   "example": "s-u40-002"
+  },
+  {
+   "id": "w-jie4",
+   "hant": "借",
+   "pinyin": "jiè",
+   "en": "to borrow, to lend",
+   "pos": "verb",
+   "en_alt": [
+    "to borrow",
+    "to lend"
+   ],
+   "example": "s-u40-009"
+  },
+  {
+   "id": "w-huan-return",
+   "hant": "還",
+   "pinyin": "huán",
+   "en": "to give back",
+   "pos": "verb",
+   "en_alt": [
+    "to return",
+    "to repay"
+   ],
+   "note": "The same character as 還 hái, 'still'. As a verb meaning 'to give back' it is read huán.",
+   "hans": "还",
+   "example": "s-u40-011"
+  },
+  {
+   "id": "w-huan",
+   "hant": "換",
+   "pinyin": "huàn",
+   "en": "to change, to exchange",
+   "pos": "verb",
+   "en_alt": [
+    "to swap",
+    "to exchange",
+    "to change"
+   ],
+   "hans": "换",
+   "example": "s-u40-012"
+  },
+  {
+   "id": "w-tui",
+   "hant": "退",
+   "pinyin": "tuì",
+   "en": "to return (goods), to refund",
+   "pos": "verb",
+   "en_alt": [
+    "to return",
+    "to refund",
+    "to send back"
+   ],
+   "example": "s-u40-013"
+  },
+  {
+   "id": "w-nongdiu",
+   "hant": "弄丟",
+   "pinyin": "nòng diū",
+   "en": "to lose (something)",
+   "pos": "verb",
+   "en_alt": [
+    "to lose",
+    "to misplace"
+   ],
+   "hans": "弄丢",
+   "example": "s-u40-008"
+  },
+  {
+   "id": "w-tou1",
+   "hant": "偷",
+   "pinyin": "tōu",
+   "en": "to steal",
+   "pos": "verb",
+   "example": "s-u40-004"
+  },
+  {
+   "id": "w-xiaotou",
+   "hant": "小偷",
+   "pinyin": "xiǎo tōu",
+   "en": "thief",
+   "pos": "noun",
+   "example": "s-u40-018"
+  },
+  {
+   "id": "w-jingcha",
+   "hant": "警察",
+   "pinyin": "jǐng chá",
+   "en": "police, police officer",
+   "pos": "noun",
+   "en_alt": [
+    "police",
+    "policeman",
+    "police officer"
+   ],
+   "example": "s-u40-017"
+  },
+  {
+   "id": "w-ma4",
+   "hant": "罵",
+   "pinyin": "mà",
+   "en": "to tell off, to scold",
+   "pos": "verb",
+   "en_alt": [
+    "to scold",
+    "to shout at",
+    "to curse"
+   ],
+   "hans": "骂",
+   "example": "s-u40-006"
+  },
+  {
+   "id": "w-yao3",
+   "hant": "咬",
+   "pinyin": "yǎo",
+   "en": "to bite",
+   "pos": "verb",
+   "example": "s-u40-005"
+  },
+  {
+   "id": "w-wenzi",
+   "hant": "蚊子",
+   "pinyin": "wén zi",
+   "en": "mosquito",
+   "pos": "noun",
+   "en_alt": [
+    "mosquitoes"
+   ],
+   "example": "s-u40-005"
+  },
+  {
+   "id": "w-yaoshi",
+   "hant": "鑰匙",
+   "pinyin": "yào shi",
+   "en": "key",
+   "pos": "noun",
+   "en_alt": [
+    "keys"
+   ],
+   "hans": "钥匙",
+   "example": "s-u40-008"
+  },
+  {
+   "id": "w-lengqi",
+   "hant": "冷氣",
+   "pinyin": "lěng qì",
+   "en": "air conditioning",
+   "pos": "noun",
+   "en_alt": [
+    "air conditioner",
+    "AC"
+   ],
+   "note": "The Taiwan word. The mainland says 空調.",
+   "hans": "冷气",
+   "example": "s-u40-001"
+  },
+  {
+   "id": "w-mashang",
+   "hant": "馬上",
+   "pinyin": "mǎ shàng",
+   "en": "right away",
+   "pos": "adv",
+   "en_alt": [
+    "immediately",
+    "at once",
+    "straight away"
+   ],
+   "hans": "马上",
+   "example": "s-u40-016"
+  },
+  {
+   "id": "w-baituo",
+   "hant": "拜託",
+   "pinyin": "bài tuō",
+   "en": "please (I'm begging you)",
+   "pos": "phrase",
+   "en_alt": [
+    "please",
+    "pretty please",
+    "come on"
+   ],
+   "hans": "拜托",
+   "example": "s-u40-014"
+  },
+  {
+   "id": "w-qiguai",
+   "hant": "奇怪",
+   "pinyin": "qí guài",
+   "en": "strange",
+   "pos": "adj",
+   "en_alt": [
+    "odd",
+    "weird"
+   ],
+   "example": "s-u40-019"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u40-001",
+   "hant": "冷氣壞了。",
+   "pinyin": "lěng qì huài le .",
+   "en": "The air conditioning is broken.",
+   "words": [
+    "w-lengqi",
+    "w-huai",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "The AC has broken down."
+   ]
+  },
+  {
+   "id": "s-u40-002",
+   "hant": "這個可以修嗎？",
+   "pinyin": "zhè ge kě yǐ xiū ma ?",
+   "en": "Can this be repaired?",
+   "words": [
+    "w-zhege",
+    "w-keyi",
+    "w-xiu",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can you fix this?"
+   ]
+  },
+  {
+   "id": "s-u40-003",
+   "hant": "修好要多久？",
+   "pinyin": "xiū hǎo yào duō jiǔ ?",
+   "en": "How long will it take to fix?",
+   "words": [
+    "w-xiu",
+    "w-hao",
+    "w-yao",
+    "w-duojiu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How long until it's repaired?"
+   ]
+  },
+  {
+   "id": "s-u40-004",
+   "hant": "我的錢包被偷了！",
+   "pinyin": "wǒ de qián bāo bèi tōu le !",
+   "en": "My wallet's been stolen!",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-qianbao",
+    "w-bei4",
+    "w-tou1",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Someone stole my wallet!"
+   ]
+  },
+  {
+   "id": "s-u40-005",
+   "hant": "我被蚊子咬了。",
+   "pinyin": "wǒ bèi wén zi yǎo le .",
+   "en": "I've been bitten by a mosquito.",
+   "words": [
+    "w-wo",
+    "w-bei4",
+    "w-wenzi",
+    "w-yao3",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "A mosquito bit me."
+   ]
+  },
+  {
+   "id": "s-u40-006",
+   "hant": "他被老闆罵了。",
+   "pinyin": "tā bèi lǎo bǎn mà le .",
+   "en": "He got told off by the boss.",
+   "words": [
+    "w-ta",
+    "w-bei4",
+    "w-laoban",
+    "w-ma4",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He was scolded by his boss."
+   ]
+  },
+  {
+   "id": "s-u40-007",
+   "hant": "蛋餅被我吃完了。",
+   "pinyin": "dàn bǐng bèi wǒ chī wán le .",
+   "en": "The egg crepes have all been eaten, by me.",
+   "words": [
+    "w-danbing",
+    "w-bei4",
+    "w-wo",
+    "w-chi",
+    "w-wan-finish",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I finished all the egg crepes."
+   ]
+  },
+  {
+   "id": "s-u40-008",
+   "hant": "我把鑰匙弄丟了。",
+   "pinyin": "wǒ bǎ yào shi nòng diū le .",
+   "en": "I've lost the keys.",
+   "words": [
+    "w-wo",
+    "w-ba3",
+    "w-yaoshi",
+    "w-nongdiu",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I lost my key."
+   ]
+  },
+  {
+   "id": "s-u40-009",
+   "hant": "可以跟你借雨傘嗎？",
+   "pinyin": "kě yǐ gēn nǐ jiè yǔ sǎn ma ?",
+   "en": "Could I borrow an umbrella from you?",
+   "words": [
+    "w-keyi",
+    "w-gen",
+    "w-ni",
+    "w-jie4",
+    "w-yusan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can I borrow your umbrella?"
+   ]
+  },
+  {
+   "id": "s-u40-010",
+   "hant": "我借給你。",
+   "pinyin": "wǒ jiè gěi nǐ .",
+   "en": "I'll lend it to you.",
+   "words": [
+    "w-wo",
+    "w-jie4",
+    "w-gei",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You can borrow mine."
+   ]
+  },
+  {
+   "id": "s-u40-011",
+   "hant": "我明天還你。",
+   "pinyin": "wǒ míng tiān huán nǐ .",
+   "en": "I'll give it back to you tomorrow.",
+   "words": [
+    "w-wo",
+    "w-mingtian",
+    "w-huan-return",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll return it to you tomorrow."
+   ]
+  },
+  {
+   "id": "s-u40-012",
+   "hant": "這件衣服太小了，可以換嗎？",
+   "pinyin": "zhè jiàn yī fú tài xiǎo le , kě yǐ huàn ma ?",
+   "en": "This top is too small. Can I exchange it?",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-yifu",
+    "w-tai",
+    "w-xiao",
+    "w-le",
+    "w-keyi",
+    "w-huan",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "This is too small, could I change it?"
+   ]
+  },
+  {
+   "id": "s-u40-013",
+   "hant": "不好意思，這個可以退嗎？",
+   "pinyin": "bù hǎo yì si , zhè ge kě yǐ tuì ma ?",
+   "en": "Excuse me, can I return this?",
+   "words": [
+    "w-buhaoyisi",
+    "w-zhege",
+    "w-keyi",
+    "w-tui",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Sorry, is it possible to get a refund on this?"
+   ]
+  },
+  {
+   "id": "s-u40-014",
+   "hant": "拜託，幫我一下！",
+   "pinyin": "bài tuō , bāng wǒ yī xià !",
+   "en": "Please, give me a hand!",
+   "words": [
+    "w-baituo",
+    "w-bang",
+    "w-wo",
+    "w-yixia"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Come on, help me out!"
+   ]
+  },
+  {
+   "id": "s-u40-015",
+   "hant": "你能不能說慢一點？",
+   "pinyin": "nǐ néng bù néng shuō màn yī diǎn ?",
+   "en": "Could you speak a bit more slowly?",
+   "words": [
+    "w-ni",
+    "w-neng",
+    "w-bu",
+    "w-shuo",
+    "w-man",
+    "w-yidian"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can you slow down a little?"
+   ]
+  },
+  {
+   "id": "s-u40-016",
+   "hant": "我馬上來。",
+   "pinyin": "wǒ mǎ shàng lái .",
+   "en": "I'll be right there.",
+   "words": [
+    "w-wo",
+    "w-mashang",
+    "w-lai"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm coming right away."
+   ]
+  },
+  {
+   "id": "s-u40-017",
+   "hant": "請你馬上叫警察。",
+   "pinyin": "qǐng nǐ mǎ shàng jiào jǐng chá .",
+   "en": "Please call the police right away.",
+   "words": [
+    "w-qing",
+    "w-ni",
+    "w-mashang",
+    "w-jiao",
+    "w-jingcha"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Please get the police immediately."
+   ]
+  },
+  {
+   "id": "s-u40-018",
+   "hant": "警察找到小偷了。",
+   "pinyin": "jǐng chá zhǎo dào xiǎo tōu le .",
+   "en": "The police have found the thief.",
+   "words": [
+    "w-jingcha",
+    "w-zhaodao",
+    "w-xiaotou",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The police caught the thief."
+   ]
+  },
+  {
+   "id": "s-u40-019",
+   "hant": "很奇怪，門沒有關。",
+   "pinyin": "hěn qí guài , mén méi yǒu guān .",
+   "en": "That's strange, the door isn't closed.",
+   "words": [
+    "w-hen",
+    "w-qiguai",
+    "w-men",
+    "w-meiyou",
+    "w-guan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How odd, the door was left open."
+   ]
+  },
+  {
+   "id": "s-u40-020",
+   "hant": "怎麼辦？",
+   "pinyin": "zěn me bàn ?",
+   "en": "What shall we do?",
+   "words": [
+    "w-zenme",
+    "w-ban4"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What should I do?",
+    "What now?"
+   ]
+  },
+  {
+   "id": "s-u40-021",
+   "hant": "這裡的蚊子好多！",
+   "pinyin": "zhè lǐ de wén zi hǎo duō !",
+   "en": "There are so many mosquitoes here!",
+   "words": [
+    "w-zheli",
+    "w-de",
+    "w-wenzi",
+    "w-hao",
+    "w-duo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-022",
+   "hant": "不好意思，我房間的冷氣壞了。",
+   "pinyin": "bù hǎo yì si , wǒ fáng jiān de lěng qì huài le .",
+   "en": "Excuse me, the air conditioning in my room is broken.",
+   "words": [
+    "w-buhaoyisi",
+    "w-wo",
+    "w-fangjian",
+    "w-de",
+    "w-lengqi",
+    "w-huai",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u40-023",
+   "hant": "真的嗎？很抱歉。我馬上請人去修。",
+   "pinyin": "zhēn de ma ? hěn bào qiàn . wǒ mǎ shàng qǐng rén qù xiū .",
+   "en": "Really? I'm very sorry. I'll have someone go and fix it right away.",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-hen",
+    "w-baoqian",
+    "w-wo",
+    "w-mashang",
+    "w-qing",
+    "w-ren",
+    "w-qu",
+    "w-xiu"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u40-024",
+   "hant": "修好要多久？今天太熱了。",
+   "pinyin": "xiū hǎo yào duō jiǔ ? jīn tiān tài rè le .",
+   "en": "How long will it take to fix? It's too hot today.",
+   "words": [
+    "w-xiu",
+    "w-hao",
+    "w-yao",
+    "w-duojiu",
+    "w-jintian",
+    "w-tai",
+    "w-re",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-025",
+   "hant": "差不多一個小時。還是你要換房間？",
+   "pinyin": "chà bù duō yī ge xiǎo shí . hái shì nǐ yào huàn fáng jiān ?",
+   "en": "About an hour. Or would you like to change rooms?",
+   "words": [
+    "w-chabuduo",
+    "w-yi",
+    "w-ge",
+    "w-xiaoshi",
+    "w-haishi",
+    "w-ni",
+    "w-yao",
+    "w-huan",
+    "w-fangjian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-026",
+   "hant": "好，我想換房間。",
+   "pinyin": "hǎo , wǒ xiǎng huàn fáng jiān .",
+   "en": "Yes, I'd like to change rooms.",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-xiang",
+    "w-huan",
+    "w-fangjian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-027",
+   "hant": "沒問題，這是新的鑰匙。",
+   "pinyin": "méi wèn tí , zhè shì xīn de yào shi .",
+   "en": "No problem, here's the new key.",
+   "words": [
+    "w-meiwenti",
+    "w-zhe",
+    "w-shi",
+    "w-xin",
+    "w-de",
+    "w-yaoshi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-028",
+   "hant": "糟糕，我把鑰匙弄丟了！",
+   "pinyin": "zāo gāo , wǒ bǎ yào shi nòng diū le !",
+   "en": "Oh no, I've lost the keys!",
+   "words": [
+    "w-zaogao",
+    "w-wo",
+    "w-ba3",
+    "w-yaoshi",
+    "w-nongdiu",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-029",
+   "hant": "真的假的？是不是被偷了？",
+   "pinyin": "zhēn de jiǎ de ? shì bù shì bèi tōu le ?",
+   "en": "Seriously? Were they stolen?",
+   "words": [
+    "w-zhendejiade",
+    "w-shi",
+    "w-bu",
+    "w-bei4",
+    "w-tou1",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-030",
+   "hant": "我不知道。早上出門的時候還在。",
+   "pinyin": "wǒ bù zhī dào . zǎo shàng chū mén de shí hòu hái zài .",
+   "en": "I don't know. They were still there when I left the house this morning.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-zhidao",
+    "w-zaoshang",
+    "w-chumen",
+    "w-de",
+    "w-shihou",
+    "w-hai",
+    "w-zai4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-031",
+   "hant": "你先不要緊張。我有鑰匙，我借給你。",
+   "pinyin": "nǐ xiān bù yào jǐn zhāng . wǒ yǒu yào shi , wǒ jiè gěi nǐ .",
+   "en": "Don't panic for now. I've got keys, I'll lend them to you.",
+   "words": [
+    "w-ni",
+    "w-xian",
+    "w-bu",
+    "w-yao",
+    "w-jinzhang",
+    "w-wo",
+    "w-you",
+    "w-yaoshi",
+    "w-jie4",
+    "w-gei"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-032",
+   "hant": "謝謝！我明天還你。",
+   "pinyin": "xiè xie ! wǒ míng tiān huán nǐ .",
+   "en": "Thanks! I'll give them back to you tomorrow.",
+   "words": [
+    "w-xiexie",
+    "w-wo",
+    "w-mingtian",
+    "w-huan-return",
+    "w-ni"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-033",
+   "hant": "找到了！鑰匙在你的外套裡面。",
+   "pinyin": "zhǎo dào le ! yào shi zài nǐ de wài tào lǐ miàn .",
+   "en": "Found them! The keys are inside your coat.",
+   "words": [
+    "w-zhaodao",
+    "w-le",
+    "w-yaoshi",
+    "w-zai4",
+    "w-ni",
+    "w-de",
+    "w-waitao",
+    "w-limian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u40-034",
+   "hant": "太好了！不好意思，我太緊張了。",
+   "pinyin": "tài hǎo le ! bù hǎo yì si , wǒ tài jǐn zhāng le .",
+   "en": "Thank goodness! Sorry, I got too worked up.",
+   "words": [
+    "w-tai",
+    "w-hao",
+    "w-le",
+    "w-buhaoyisi",
+    "w-wo",
+    "w-jinzhang"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u40-1",
+   "title": "The air conditioner",
+   "setting": "It is thirty-five degrees and the unit in your room has gone silent.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u40-022"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u40-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u40-024"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u40-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u40-026"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u40-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is broken?",
+     "options": [
+      "The door",
+      "The air conditioning",
+      "The shower"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the learner decide to do?",
+     "options": [
+      "Wait an hour",
+      "Change rooms",
+      "Leave"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u40-2",
+   "title": "The lost keys",
+   "setting": "You and {partner} are standing outside the front door.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u40-028"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u40-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u40-030"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u40-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u40-032"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u40-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u40-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What has the learner lost?",
+     "options": [
+      "His wallet",
+      "His keys",
+      "His phone"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where were they in the end?",
+     "options": [
+      "In his coat",
+      "In a taxi",
+      "At the office"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u40-1",
+   "title": "It was done to me, with 被",
+   "pattern": "receiver + 被 + (doer) + verb + 了 or a result",
+   "explanation": "被 turns the sentence round so that the person or thing affected comes first: 我的錢包被偷了, 我被蚊子咬了. The doer can be left out. 被 is mostly used for things you did not want to happen.",
+   "examples": [
+    "s-u40-004",
+    "s-u40-005",
+    "s-u40-006",
+    "s-u40-007",
+    "s-u40-029"
+   ]
+  },
+  {
+   "id": "g-u40-2",
+   "title": "Broken and fixed",
+   "pattern": "壞了 / verb + 好",
+   "explanation": "壞了 after a noun says it has stopped working: 冷氣壞了. 好 after a verb says the action was completed properly: 修好 is 'to fix', 準備好 is 'to get ready' and 做好 is 'to finish making'.",
+   "examples": [
+    "s-u40-001",
+    "s-u40-003"
+   ]
+  },
+  {
+   "id": "g-u40-3",
+   "title": "Borrowing, lending and returning",
+   "pattern": "跟 + person + 借 / 借給 + person / 還 + person",
+   "explanation": "借 covers both directions. Borrowing from someone uses 跟: 跟你借雨傘. Lending to someone uses 給: 借給你. Giving it back is 還, read huán: 我明天還你.",
+   "examples": [
+    "s-u40-009",
+    "s-u40-010",
+    "s-u40-011"
+   ]
+  },
+  {
+   "id": "g-u40-4",
+   "title": "Polite requests",
+   "pattern": "能不能 / 可不可以 + verb … ？",
+   "explanation": "能不能 and 可不可以 are the softest ways to ask someone to do something: 你能不能說慢一點？ Start with 不好意思, and add 拜託 only with friends, because it means 'I'm begging you'.",
+   "examples": [
+    "s-u40-014",
+    "s-u40-015"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Returns and exchanges",
+   "body": "Shops will usually exchange an unworn item if you bring the receipt, the 發票, within a week. Refunds are less common than exchanges, and night market stalls rarely do either. Online orders have a seven-day return period by law."
+  },
+  {
+   "title": "Emergency numbers",
+   "body": "The police are on 110, and the fire brigade and ambulances on 119. Taiwan is very safe, and a lost wallet is far more likely than a stolen one. Every neighbourhood has a small police station where you can report a loss."
+  },
+  {
+   "title": "Mosquitoes",
+   "body": "Summer evenings mean mosquitoes, especially near plants and water. Pharmacies and convenience stores sell repellent and soothing balm. 我被蚊子咬了 will get you both, along with a lot of sympathy."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u40-1",
+   "title": "One character, two readings: 還",
+   "body": "還 is hái when it means 'still' or 'also', and huán when it means 'to give back'. 我還沒還你 uses both: wǒ hái méi huán nǐ, 'I still haven't given it back to you'.",
+   "examples": [
+    "w-hai",
+    "w-huan"
+   ]
+  },
+  {
+   "id": "p-u40-2",
+   "title": "Taiwan reading: 鑰匙",
+   "body": "鑰匙 is yào shi, with a light second syllable. 冷氣 has a low third tone followed by a sharp fall.",
+   "examples": [
+    "w-yaoshi",
+    "w-lengqi",
+    "w-qiguai"
+   ]
+  }
+ ],
+ "mission": "Borrow something small from {partner} or her family using 可以跟你借…嗎, and promise when you will give it back.",
+ "family_focus": [
+  "partner"
+ ]
+}

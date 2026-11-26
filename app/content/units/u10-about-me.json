@@ -1,0 +1,1041 @@
+{
+ "id": "u10-about-me",
+ "level": "novice1",
+ "order": 10,
+ "title": "My 30-second introduction",
+ "goal": "I can introduce myself to her family: my work, what I like and why I am learning Chinese.",
+ "situation": "intro",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-gongzuo",
+   "hant": "工作",
+   "pinyin": "gōng zuò",
+   "en": "work, job",
+   "pos": "noun",
+   "en_alt": [
+    "work",
+    "job",
+    "to work"
+   ],
+   "example": "s-u10-001"
+  },
+  {
+   "id": "w-zuo4",
+   "hant": "做",
+   "pinyin": "zuò",
+   "en": "to do",
+   "pos": "verb",
+   "en_alt": [
+    "to make"
+   ],
+   "example": "s-u10-001"
+  },
+  {
+   "id": "w-shangban",
+   "hant": "上班",
+   "pinyin": "shàng bān",
+   "en": "to go to work",
+   "pos": "verb",
+   "en_alt": [
+    "to be at work",
+    "to work"
+   ],
+   "example": "s-u10-005"
+  },
+  {
+   "id": "w-gongsi",
+   "hant": "公司",
+   "pinyin": "gōng sī",
+   "en": "company",
+   "pos": "noun",
+   "en_alt": [
+    "firm",
+    "office"
+   ],
+   "example": "s-u10-005"
+  },
+  {
+   "id": "w-gongchengshi",
+   "hant": "工程師",
+   "pinyin": "gōng chéng shī",
+   "en": "engineer",
+   "pos": "noun",
+   "hans": "工程师",
+   "example": "s-u10-003"
+  },
+  {
+   "id": "w-laoshi",
+   "hant": "老師",
+   "pinyin": "lǎo shī",
+   "en": "teacher",
+   "pos": "noun",
+   "hans": "老师",
+   "example": "s-u10-003"
+  },
+  {
+   "id": "w-mang",
+   "hant": "忙",
+   "pinyin": "máng",
+   "en": "busy",
+   "pos": "adj",
+   "example": "s-u10-006"
+  },
+  {
+   "id": "w-lei",
+   "hant": "累",
+   "pinyin": "lèi",
+   "en": "tired",
+   "pos": "adj",
+   "example": "s-u10-008"
+  },
+  {
+   "id": "w-nan",
+   "hant": "難",
+   "pinyin": "nán",
+   "en": "difficult",
+   "pos": "adj",
+   "en_alt": [
+    "hard"
+   ],
+   "hans": "难",
+   "example": "s-u10-016"
+  },
+  {
+   "id": "w-ai",
+   "hant": "愛",
+   "pinyin": "ài",
+   "en": "to love",
+   "pos": "verb",
+   "hans": "爱",
+   "example": "s-u10-012"
+  },
+  {
+   "id": "w-kan",
+   "hant": "看",
+   "pinyin": "kàn",
+   "en": "to watch, to look at",
+   "pos": "verb",
+   "en_alt": [
+    "to watch",
+    "to look",
+    "to see",
+    "to read"
+   ],
+   "example": "s-u10-010"
+  },
+  {
+   "id": "w-dianying",
+   "hant": "電影",
+   "pinyin": "diàn yǐng",
+   "en": "film, movie",
+   "pos": "noun",
+   "en_alt": [
+    "movie",
+    "film"
+   ],
+   "hans": "电影",
+   "example": "s-u10-010"
+  },
+  {
+   "id": "w-yinyue",
+   "hant": "音樂",
+   "pinyin": "yīn yuè",
+   "en": "music",
+   "pos": "noun",
+   "hans": "音乐",
+   "example": "s-u10-010"
+  },
+  {
+   "id": "w-xue",
+   "hant": "學",
+   "pinyin": "xué",
+   "en": "to learn",
+   "pos": "verb",
+   "en_alt": [
+    "to study"
+   ],
+   "hans": "学",
+   "example": "s-u10-013"
+  },
+  {
+   "id": "w-juede",
+   "hant": "覺得",
+   "pinyin": "jué de",
+   "en": "to think, to feel",
+   "pos": "verb",
+   "en_alt": [
+    "to think",
+    "to feel"
+   ],
+   "hans": "觉得",
+   "example": "s-u10-016"
+  },
+  {
+   "id": "w-dou",
+   "hant": "都",
+   "pinyin": "dōu",
+   "en": "all, both",
+   "pos": "adv",
+   "en_alt": [
+    "all",
+    "both"
+   ],
+   "example": "s-u10-011"
+  },
+  {
+   "id": "w-yiqi",
+   "hant": "一起",
+   "pinyin": "yī qǐ",
+   "en": "together",
+   "pos": "adv",
+   "example": "s-u10-019"
+  },
+  {
+   "id": "w-weishenme",
+   "hant": "為什麼",
+   "pinyin": "wèi shén me",
+   "en": "why",
+   "pos": "pronoun",
+   "hans": "为什么",
+   "example": "s-u10-013"
+  },
+  {
+   "id": "w-yinwei",
+   "hant": "因為",
+   "pinyin": "yīn wèi",
+   "en": "because",
+   "pos": "other",
+   "hans": "因为",
+   "example": "s-u10-014"
+  },
+  {
+   "id": "w-suoyi",
+   "hant": "所以",
+   "pinyin": "suǒ yǐ",
+   "en": "so, therefore",
+   "pos": "other",
+   "en_alt": [
+    "so",
+    "therefore"
+   ],
+   "example": "s-u10-022"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u10-001",
+   "hant": "你做什麼工作？",
+   "pinyin": "nǐ zuò shén me gōng zuò ?",
+   "en": "What do you do for work?",
+   "words": [
+    "w-ni",
+    "w-zuo4",
+    "w-shenme",
+    "w-gongzuo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What is your job?",
+    "What work do you do?",
+    "What do you do?"
+   ]
+  },
+  {
+   "id": "s-u10-002",
+   "hant": "我是{job}。",
+   "pinyin": "wǒ shì {job} .",
+   "en": "I'm {job}.",
+   "words": [
+    "w-wo",
+    "w-shi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I am {job}.",
+    "I work as {job}."
+   ]
+  },
+  {
+   "id": "s-u10-003",
+   "hant": "她是老師，她哥哥是工程師。",
+   "pinyin": "tā shì lǎo shī , tā gē ge shì gōng chéng shī .",
+   "en": "She is a teacher and her older brother is an engineer.",
+   "words": [
+    "w-ta-she",
+    "w-shi",
+    "w-laoshi",
+    "w-gege",
+    "w-gongchengshi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "She's a teacher, her older brother is an engineer."
+   ]
+  },
+  {
+   "id": "s-u10-004",
+   "hant": "我在{home_country}工作。",
+   "pinyin": "wǒ zài {home_country} gōng zuò .",
+   "en": "I work in {home_country}.",
+   "words": [
+    "w-wo",
+    "w-zai4",
+    "w-gongzuo"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u10-005",
+   "hant": "我在美國公司上班。",
+   "pinyin": "wǒ zài měi guó gōng sī shàng bān .",
+   "en": "I work at an American company.",
+   "words": [
+    "w-wo",
+    "w-zai4",
+    "w-meiguo",
+    "w-gongsi",
+    "w-shangban"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I work for an American company."
+   ]
+  },
+  {
+   "id": "s-u10-006",
+   "hant": "你工作忙嗎？",
+   "pinyin": "nǐ gōng zuò máng ma ?",
+   "en": "Is your work busy?",
+   "words": [
+    "w-ni",
+    "w-gongzuo",
+    "w-mang",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you busy at work?",
+    "Is work busy?"
+   ]
+  },
+  {
+   "id": "s-u10-007",
+   "hant": "我工作很忙。",
+   "pinyin": "wǒ gōng zuò hěn máng .",
+   "en": "My work is very busy.",
+   "words": [
+    "w-wo",
+    "w-gongzuo",
+    "w-hen",
+    "w-mang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm very busy at work.",
+    "Work is very busy."
+   ]
+  },
+  {
+   "id": "s-u10-008",
+   "hant": "我今天很累。",
+   "pinyin": "wǒ jīn tiān hěn lèi .",
+   "en": "I'm very tired today.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-hen",
+    "w-lei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm tired today."
+   ]
+  },
+  {
+   "id": "s-u10-009",
+   "hant": "你喜歡做什麼？",
+   "pinyin": "nǐ xǐ huān zuò shén me ?",
+   "en": "What do you like to do?",
+   "words": [
+    "w-ni",
+    "w-xihuan",
+    "w-zuo4",
+    "w-shenme"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What do you like doing?"
+   ]
+  },
+  {
+   "id": "s-u10-010",
+   "hant": "我喜歡看電影，也喜歡聽音樂。",
+   "pinyin": "wǒ xǐ huān kàn diàn yǐng , yě xǐ huān tīng yīn yuè .",
+   "en": "I like watching films and I also like listening to music.",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-kan",
+    "w-dianying",
+    "w-ye",
+    "w-ting",
+    "w-yinyue"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I like watching movies and also listening to music.",
+    "I like movies and I like music too."
+   ]
+  },
+  {
+   "id": "s-u10-011",
+   "hant": "我們都喜歡吃東西。",
+   "pinyin": "wǒ men dōu xǐ huān chī dōng xi .",
+   "en": "We both love eating.",
+   "words": [
+    "w-women",
+    "w-dou",
+    "w-xihuan",
+    "w-chi",
+    "w-dongxi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We both like to eat.",
+    "We all like eating."
+   ]
+  },
+  {
+   "id": "s-u10-012",
+   "hant": "我愛吃台灣的東西。",
+   "pinyin": "wǒ ài chī tái wān de dōng xi .",
+   "en": "I love eating Taiwanese food.",
+   "words": [
+    "w-wo",
+    "w-ai",
+    "w-chi",
+    "w-taiwan",
+    "w-de",
+    "w-dongxi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I love Taiwanese food.",
+    "I love to eat Taiwanese food."
+   ]
+  },
+  {
+   "id": "s-u10-013",
+   "hant": "你為什麼學中文？",
+   "pinyin": "nǐ wèi shén me xué zhōng wén ?",
+   "en": "Why are you learning Chinese?",
+   "words": [
+    "w-ni",
+    "w-weishenme",
+    "w-xue",
+    "w-zhongwen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Why do you study Chinese?",
+    "Why are you studying Chinese?"
+   ]
+  },
+  {
+   "id": "s-u10-014",
+   "hant": "因為我的未婚妻是台灣人。",
+   "pinyin": "yīn wèi wǒ de wèi hūn qī shì tái wān rén .",
+   "en": "Because my fiancée is Taiwanese.",
+   "words": [
+    "w-yinwei",
+    "w-wo",
+    "w-de",
+    "w-weihunqi",
+    "w-shi",
+    "w-taiwan",
+    "w-ren"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Because my fiancée is from Taiwan."
+   ]
+  },
+  {
+   "id": "s-u10-015",
+   "hant": "因為我想跟她的家人說中文。",
+   "pinyin": "yīn wèi wǒ xiǎng gēn tā de jiā rén shuō zhōng wén .",
+   "en": "Because I want to speak Chinese with her family.",
+   "words": [
+    "w-yinwei",
+    "w-wo",
+    "w-xiang",
+    "w-gen",
+    "w-ta-she",
+    "w-de",
+    "w-jia",
+    "w-ren",
+    "w-shuo",
+    "w-zhongwen"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Because I'd like to speak Chinese with her family."
+   ]
+  },
+  {
+   "id": "s-u10-016",
+   "hant": "我覺得中文很難。",
+   "pinyin": "wǒ jué de zhōng wén hěn nán .",
+   "en": "I think Chinese is very difficult.",
+   "words": [
+    "w-wo",
+    "w-juede",
+    "w-zhongwen",
+    "w-hen",
+    "w-nan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I think Chinese is hard.",
+    "I find Chinese very hard."
+   ]
+  },
+  {
+   "id": "s-u10-017",
+   "hant": "中文不難，你的中文很好！",
+   "pinyin": "zhōng wén bù nán , nǐ de zhōng wén hěn hǎo !",
+   "en": "Chinese isn't hard, and your Chinese is very good!",
+   "words": [
+    "w-zhongwen",
+    "w-bu",
+    "w-nan",
+    "w-ni",
+    "w-de",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Chinese is not difficult. Your Chinese is very good!"
+   ]
+  },
+  {
+   "id": "s-u10-018",
+   "hant": "我在學中文。",
+   "pinyin": "wǒ zài xué zhōng wén .",
+   "en": "I'm learning Chinese.",
+   "words": [
+    "w-wo",
+    "w-zai4",
+    "w-xue",
+    "w-zhongwen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I am studying Chinese."
+   ]
+  },
+  {
+   "id": "s-u10-019",
+   "hant": "我跟{partner}一起看電影。",
+   "pinyin": "wǒ gēn {partner} yī qǐ kàn diàn yǐng .",
+   "en": "I watch films with {partner}.",
+   "words": [
+    "w-wo",
+    "w-gen",
+    "w-yiqi",
+    "w-kan",
+    "w-dianying"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I watch movies together with {partner}.",
+    "{partner} and I watch movies together."
+   ]
+  },
+  {
+   "id": "s-u10-020",
+   "hant": "我們一起去，好嗎？",
+   "pinyin": "wǒ men yī qǐ qù , hǎo ma ?",
+   "en": "Let's go together, OK?",
+   "words": [
+    "w-women",
+    "w-yiqi",
+    "w-qu",
+    "w-hao",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Shall we go together?"
+   ]
+  },
+  {
+   "id": "s-u10-021",
+   "hant": "他們都是台灣人。",
+   "pinyin": "tā men dōu shì tái wān rén .",
+   "en": "They are all Taiwanese.",
+   "words": [
+    "w-tamen",
+    "w-dou",
+    "w-shi",
+    "w-taiwan",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "They're all from Taiwan.",
+    "They are both Taiwanese."
+   ]
+  },
+  {
+   "id": "s-u10-022",
+   "hant": "因為工作很忙，所以我很累。",
+   "pinyin": "yīn wèi gōng zuò hěn máng , suǒ yǐ wǒ hěn lèi .",
+   "en": "Because work is very busy, I'm very tired.",
+   "words": [
+    "w-yinwei",
+    "w-gongzuo",
+    "w-hen",
+    "w-mang",
+    "w-suoyi",
+    "w-wo",
+    "w-lei"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Work is busy, so I'm tired.",
+    "I'm tired because work is very busy."
+   ]
+  },
+  {
+   "id": "s-u10-023",
+   "hant": "你明天要上班嗎？",
+   "pinyin": "nǐ míng tiān yào shàng bān ma ?",
+   "en": "Do you have to work tomorrow?",
+   "words": [
+    "w-ni",
+    "w-mingtian",
+    "w-yao",
+    "w-shangban",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you working tomorrow?",
+    "Do you need to go to work tomorrow?"
+   ]
+  },
+  {
+   "id": "s-u10-024",
+   "hant": "我明天不用上班。",
+   "pinyin": "wǒ míng tiān bù yòng shàng bān .",
+   "en": "I don't have to work tomorrow.",
+   "words": [
+    "w-wo",
+    "w-mingtian",
+    "w-bu",
+    "w-yong",
+    "w-shangban"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't need to go to work tomorrow.",
+    "I'm not working tomorrow."
+   ]
+  },
+  {
+   "id": "s-u10-025",
+   "hant": "我是{job}，我在{home_country}工作。",
+   "pinyin": "wǒ shì {job} , wǒ zài {home_country} gōng zuò .",
+   "en": "I'm {job}. I work in {home_country}.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-zai4",
+    "w-gongzuo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u10-026",
+   "hant": "工作忙嗎？",
+   "pinyin": "gōng zuò máng ma ?",
+   "en": "Is work busy?",
+   "words": [
+    "w-gongzuo",
+    "w-mang",
+    "w-ma"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Is your work busy?",
+    "Are you busy at work?"
+   ]
+  },
+  {
+   "id": "s-u10-027",
+   "hant": "很忙，所以我很累。",
+   "pinyin": "hěn máng , suǒ yǐ wǒ hěn lèi .",
+   "en": "Very busy, so I'm very tired.",
+   "words": [
+    "w-hen",
+    "w-mang",
+    "w-suoyi",
+    "w-wo",
+    "w-lei"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's very busy, so I'm tired."
+   ]
+  },
+  {
+   "id": "s-u10-028",
+   "hant": "因為我想跟您說中文！",
+   "pinyin": "yīn wèi wǒ xiǎng gēn nín shuō zhōng wén !",
+   "en": "Because I want to speak Chinese with you!",
+   "words": [
+    "w-yinwei",
+    "w-wo",
+    "w-xiang",
+    "w-gen",
+    "w-nin",
+    "w-shuo",
+    "w-zhongwen"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Because I'd like to speak Chinese with you!"
+   ]
+  },
+  {
+   "id": "s-u10-029",
+   "hant": "大家好，我叫{learner}。",
+   "pinyin": "dà jiā hǎo , wǒ jiào {learner} .",
+   "en": "Hello everyone, my name is {learner}.",
+   "words": [
+    "w-dajia",
+    "w-hao",
+    "w-wo",
+    "w-jiao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Hi everyone, I'm {learner}."
+   ]
+  },
+  {
+   "id": "s-u10-030",
+   "hant": "我是{home_country}人，今年三十歲。",
+   "pinyin": "wǒ shì {home_country} rén , jīn nián sān shí suì .",
+   "en": "I'm from {home_country} and I'm thirty this year.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-ren",
+    "w-jinnian",
+    "w-san",
+    "w-shi2",
+    "w-sui"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I'm from {home_country}, I'm thirty years old this year."
+   ]
+  },
+  {
+   "id": "s-u10-031",
+   "hant": "我喜歡看電影，也愛吃台灣的東西。",
+   "pinyin": "wǒ xǐ huān kàn diàn yǐng , yě ài chī tái wān de dōng xi .",
+   "en": "I like watching films and I also love eating Taiwanese food.",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-kan",
+    "w-dianying",
+    "w-ye",
+    "w-ai",
+    "w-chi",
+    "w-taiwan",
+    "w-de",
+    "w-dongxi"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I like movies and I love Taiwanese food too."
+   ]
+  },
+  {
+   "id": "s-u10-032",
+   "hant": "我只會說一點中文，請說慢一點。",
+   "pinyin": "wǒ zhǐ huì shuō yī diǎn zhōng wén , qǐng shuō màn yī diǎn .",
+   "en": "I can only speak a little Chinese, so please speak a bit slower.",
+   "words": [
+    "w-wo",
+    "w-zhi",
+    "w-hui",
+    "w-shuo",
+    "w-yidian",
+    "w-zhongwen",
+    "w-qing",
+    "w-man"
+   ],
+   "difficulty": 4,
+   "register": "polite",
+   "en_alt": [
+    "I only speak a little Chinese. Please speak more slowly."
+   ]
+  },
+  {
+   "id": "s-u10-033",
+   "hant": "很高興認識大家！",
+   "pinyin": "hěn gāo xìng rèn shì dà jiā !",
+   "en": "Nice to meet you all!",
+   "words": [
+    "w-hen",
+    "w-gaoxing",
+    "w-renshi",
+    "w-dajia"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm happy to meet everyone!",
+    "Nice to meet everyone!"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u10-1",
+   "title": "The big questions",
+   "setting": "Her father wants to know about your work.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u10-001"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-025"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u10-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-027"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u10-013"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the learner describe his work?",
+     "options": [
+      "Easy",
+      "Busy",
+      "Boring"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does he say he is learning Chinese?",
+     "options": [
+      "For his job",
+      "To speak with her father",
+      "To watch films"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "d-u10-2",
+   "title": "Introducing yourself",
+   "setting": "Everyone at the table turns to you. This is your moment.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u10-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-002"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-032"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u10-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner ask everyone to do?",
+     "options": [
+      "Speak English",
+      "Speak a bit slower",
+      "Repeat everything"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which two things does he say he likes?",
+     "options": [
+      "Films and Taiwanese food",
+      "Music and coffee",
+      "Work and tea"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u10-1",
+   "title": "Where you do something",
+   "pattern": "subject + 在 + place + verb",
+   "explanation": "The place where an action happens goes before the verb, introduced by 在: 我在美國工作. English puts it at the end, so this order needs practice.",
+   "examples": [
+    "s-u10-004",
+    "s-u10-005"
+   ]
+  },
+  {
+   "id": "g-u10-2",
+   "title": "也 and 都 go before the verb",
+   "pattern": "subject + 也 / 都 + verb",
+   "explanation": "也 (also) and 都 (all, both) always sit after the subject and directly before the verb. They can never start or end a sentence the way 'too' and 'all' can in English.",
+   "examples": [
+    "s-u10-010",
+    "s-u10-011",
+    "s-u10-021"
+   ]
+  },
+  {
+   "id": "g-u10-3",
+   "title": "Because and so",
+   "pattern": "因為 A ， 所以 B",
+   "explanation": "Chinese likes to give the reason first and often uses both words together: 因為 for the reason and 所以 for the result. In a short answer to 為什麼, 因為 alone is enough.",
+   "examples": [
+    "s-u10-014",
+    "s-u10-022"
+   ]
+  },
+  {
+   "id": "g-u10-4",
+   "title": "Doing something with someone",
+   "pattern": "A 跟 B (一起) + verb",
+   "explanation": "跟 also means 'with'. The person you do something with comes before the verb, and 一起 can be added for 'together'.",
+   "examples": [
+    "s-u10-015",
+    "s-u10-019"
+   ]
+  },
+  {
+   "id": "g-u10-5",
+   "title": "Something in progress",
+   "pattern": "在 + verb",
+   "explanation": "在 directly before a verb shows that the action is going on now or these days, like '-ing' in English: 我在學中文.",
+   "examples": [
+    "s-u10-018"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "The questions relatives ask",
+   "body": "Expect to be asked about your job, your age, your family and, sooner or later, your salary and when the wedding is. These are a way of showing interest and care, not rudeness. Short, cheerful answers are all that is needed."
+  },
+  {
+   "title": "A prepared introduction",
+   "body": "A short self-introduction in Chinese, delivered at the first family dinner, makes a strong impression. The second dialogue in this unit is that speech. Change the age to yours and learn it by heart."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u10-1",
+   "title": "The ü in 學, 覺 and 樂",
+   "body": "xué, jué and yuè all contain ü followed by 'eh'. Round the lips tightly at the start and then open them.",
+   "examples": [
+    "w-xue",
+    "w-juede",
+    "w-yinyue"
+   ]
+  },
+  {
+   "id": "p-u10-2",
+   "title": "Say it as one phrase",
+   "body": "For your introduction, link the words in each phrase and pause only at commas. A smooth, slightly slow delivery with clear tones is easier to understand than fast, flat speech.",
+   "examples": [
+    "w-yinwei",
+    "w-suoyi",
+    "w-weishenme",
+    "w-yiqi"
+   ]
+  }
+ ],
+ "mission": "Record your full self-introduction, play it to {partner} and ask her to correct one thing.",
+ "family_focus": [
+  "father",
+  "mother",
+  "uncle",
+  "aunt"
+ ]
+}

@@ -1,0 +1,1053 @@
+{
+ "id": "u39-learning-chinese",
+ "level": "level2",
+ "order": 39,
+ "title": "Talking about learning Chinese",
+ "goal": "I can talk about how my Chinese is going, ask to be corrected, and join two ideas with although, not only and apart from.",
+ "situation": "smalltalk",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-suiran",
+   "hant": "雖然",
+   "pinyin": "suī rán",
+   "en": "although",
+   "pos": "other",
+   "en_alt": [
+    "even though",
+    "though"
+   ],
+   "hans": "虽然",
+   "example": "s-u39-001"
+  },
+  {
+   "id": "w-budan",
+   "hant": "不但",
+   "pinyin": "bù dàn",
+   "en": "not only",
+   "pos": "other",
+   "example": "s-u39-003"
+  },
+  {
+   "id": "w-erqie",
+   "hant": "而且",
+   "pinyin": "ér qiě",
+   "en": "but also, and what's more",
+   "pos": "other",
+   "en_alt": [
+    "and also",
+    "moreover",
+    "besides"
+   ],
+   "example": "s-u39-003"
+  },
+  {
+   "id": "w-chule",
+   "hant": "除了",
+   "pinyin": "chú le",
+   "en": "apart from, besides",
+   "pos": "other",
+   "en_alt": [
+    "except",
+    "besides",
+    "other than"
+   ],
+   "example": "s-u39-005"
+  },
+  {
+   "id": "w-yiwai",
+   "hant": "以外",
+   "pinyin": "yǐ wài",
+   "en": "(closes an 'apart from' phrase)",
+   "pos": "other",
+   "en_alt": [
+    "outside",
+    "other than"
+   ],
+   "example": "s-u39-005"
+  },
+  {
+   "id": "w-lianxi",
+   "hant": "練習",
+   "pinyin": "liàn xí",
+   "en": "to practise",
+   "pos": "verb",
+   "en_alt": [
+    "practice",
+    "exercise"
+   ],
+   "hans": "练习",
+   "example": "s-u39-002"
+  },
+  {
+   "id": "w-jinbu",
+   "hant": "進步",
+   "pinyin": "jìn bù",
+   "en": "to improve, progress",
+   "pos": "verb",
+   "en_alt": [
+    "to make progress",
+    "progress",
+    "improvement"
+   ],
+   "hans": "进步",
+   "example": "s-u39-007"
+  },
+  {
+   "id": "w-nuli",
+   "hant": "努力",
+   "pinyin": "nǔ lì",
+   "en": "hard-working, to work hard",
+   "pos": "adj",
+   "en_alt": [
+    "to make an effort",
+    "diligent",
+    "hard"
+   ],
+   "example": "s-u39-008"
+  },
+  {
+   "id": "w-jiao1",
+   "hant": "教",
+   "pinyin": "jiāo",
+   "en": "to teach",
+   "pos": "verb",
+   "example": "s-u39-018"
+  },
+  {
+   "id": "w-cuo",
+   "hant": "錯",
+   "pinyin": "cuò",
+   "en": "wrong",
+   "pos": "adj",
+   "en_alt": [
+    "mistake",
+    "incorrect"
+   ],
+   "hans": "错",
+   "example": "s-u39-014"
+  },
+  {
+   "id": "w-fayin",
+   "hant": "發音",
+   "pinyin": "fā yīn",
+   "en": "pronunciation",
+   "pos": "noun",
+   "hans": "发音",
+   "example": "s-u39-009"
+  },
+  {
+   "id": "w-shengdiao",
+   "hant": "聲調",
+   "pinyin": "shēng diào",
+   "en": "tone (of a syllable)",
+   "pos": "noun",
+   "en_alt": [
+    "tone",
+    "tones"
+   ],
+   "hans": "声调",
+   "example": "s-u39-010"
+  },
+  {
+   "id": "w-kouyin",
+   "hant": "口音",
+   "pinyin": "kǒu yīn",
+   "en": "accent",
+   "pos": "noun",
+   "example": "s-u39-020"
+  },
+  {
+   "id": "w-wenfa",
+   "hant": "文法",
+   "pinyin": "wén fǎ",
+   "en": "grammar",
+   "pos": "noun",
+   "note": "The Taiwan word. The mainland says 語法.",
+   "example": "s-u39-017"
+  },
+  {
+   "id": "w-danzi",
+   "hant": "單字",
+   "pinyin": "dān zì",
+   "en": "vocabulary word",
+   "pos": "noun",
+   "en_alt": [
+    "word",
+    "vocabulary"
+   ],
+   "note": "The Taiwan word for a vocabulary item. The mainland says 單詞.",
+   "hans": "单字",
+   "example": "s-u39-016"
+  },
+  {
+   "id": "w-juzi",
+   "hant": "句子",
+   "pinyin": "jù zi",
+   "en": "sentence",
+   "pos": "noun",
+   "example": "s-u39-013"
+  },
+  {
+   "id": "w-zi",
+   "hant": "字",
+   "pinyin": "zì",
+   "en": "character, written word",
+   "pos": "noun",
+   "en_alt": [
+    "character",
+    "word",
+    "letter"
+   ],
+   "example": "s-u39-011"
+  },
+  {
+   "id": "w-xie",
+   "hant": "寫",
+   "pinyin": "xiě",
+   "en": "to write",
+   "pos": "verb",
+   "hans": "写",
+   "example": "s-u39-012"
+  },
+  {
+   "id": "w-guoyu",
+   "hant": "國語",
+   "pinyin": "guó yǔ",
+   "en": "Mandarin (as it is called in Taiwan)",
+   "pos": "noun",
+   "en_alt": [
+    "Mandarin",
+    "Mandarin Chinese"
+   ],
+   "note": "Literally 'the national language'. 中文 is also fine. 普通話 is the mainland name.",
+   "hans": "国语",
+   "example": "s-u39-003"
+  },
+  {
+   "id": "w-taiyu",
+   "hant": "台語",
+   "pinyin": "tái yǔ",
+   "en": "Taiwanese (Hokkien)",
+   "pos": "noun",
+   "en_alt": [
+    "Taiwanese",
+    "Hokkien"
+   ],
+   "note": "The other everyday language of many families, especially grandparents and people in the south.",
+   "hans": "台语",
+   "example": "s-u39-003"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u39-001",
+   "hant": "雖然中文很難，但是我很喜歡學。",
+   "pinyin": "suī rán zhōng wén hěn nán , dàn shì wǒ hěn xǐ huān xué .",
+   "en": "Although Chinese is hard, I love learning it.",
+   "words": [
+    "w-suiran",
+    "w-zhongwen",
+    "w-hen",
+    "w-nan",
+    "w-danshi",
+    "w-wo",
+    "w-xihuan",
+    "w-xue"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Chinese is difficult, but I really like studying it."
+   ]
+  },
+  {
+   "id": "s-u39-002",
+   "hant": "雖然我說得很慢，但是我每天練習。",
+   "pinyin": "suī rán wǒ shuō de hěn màn , dàn shì wǒ měi tiān liàn xí .",
+   "en": "Although I speak slowly, I practise every day.",
+   "words": [
+    "w-suiran",
+    "w-wo",
+    "w-shuo",
+    "w-de-complement",
+    "w-hen",
+    "w-man",
+    "w-danshi",
+    "w-mei",
+    "w-tian",
+    "w-lianxi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-003",
+   "hant": "他不但會說國語，而且會說台語。",
+   "pinyin": "tā bù dàn huì shuō guó yǔ , ér qiě huì shuō tái yǔ .",
+   "en": "He speaks not only Mandarin but Taiwanese too.",
+   "words": [
+    "w-ta",
+    "w-budan",
+    "w-hui",
+    "w-shuo",
+    "w-guoyu",
+    "w-erqie",
+    "w-taiyu"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "Not only can he speak Mandarin, he can also speak Taiwanese."
+   ]
+  },
+  {
+   "id": "s-u39-004",
+   "hant": "這個菜不但好吃，而且很便宜。",
+   "pinyin": "zhè ge cài bù dàn hǎo chī , ér qiě hěn pián yí .",
+   "en": "This dish is not only tasty but cheap as well.",
+   "words": [
+    "w-zhege",
+    "w-cai",
+    "w-budan",
+    "w-haochi",
+    "w-erqie",
+    "w-hen",
+    "w-pianyi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-005",
+   "hant": "除了中文以外，我還會說英文。",
+   "pinyin": "chú le zhōng wén yǐ wài , wǒ hái huì shuō yīng wén .",
+   "en": "Apart from Chinese, I also speak English.",
+   "words": [
+    "w-chule",
+    "w-zhongwen",
+    "w-yiwai",
+    "w-wo",
+    "w-hai",
+    "w-hui",
+    "w-shuo",
+    "w-yingwen"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Besides Chinese I can speak English too."
+   ]
+  },
+  {
+   "id": "s-u39-006",
+   "hant": "除了臭豆腐以外，我什麼都敢吃。",
+   "pinyin": "chú le chòu dòu fǔ yǐ wài , wǒ shén me dōu gǎn chī .",
+   "en": "Apart from stinky tofu, I'll eat anything.",
+   "words": [
+    "w-chule",
+    "w-choudoufu",
+    "w-yiwai",
+    "w-wo",
+    "w-shenme",
+    "w-dou",
+    "w-gan",
+    "w-chi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I dare to eat everything except stinky tofu."
+   ]
+  },
+  {
+   "id": "s-u39-007",
+   "hant": "你的中文進步很多！",
+   "pinyin": "nǐ de zhōng wén jìn bù hěn duō !",
+   "en": "Your Chinese has improved a lot!",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-zhongwen",
+    "w-jinbu",
+    "w-hen",
+    "w-duo"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Your Chinese has made a lot of progress!"
+   ]
+  },
+  {
+   "id": "s-u39-008",
+   "hant": "他學中文很努力。",
+   "pinyin": "tā xué zhōng wén hěn nǔ lì .",
+   "en": "He works very hard at his Chinese.",
+   "words": [
+    "w-ta",
+    "w-xue",
+    "w-zhongwen",
+    "w-hen",
+    "w-nuli"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He studies Chinese very hard."
+   ]
+  },
+  {
+   "id": "s-u39-009",
+   "hant": "我的發音對嗎？",
+   "pinyin": "wǒ de fā yīn duì ma ?",
+   "en": "Is my pronunciation right?",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-fayin",
+    "w-dui",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Am I pronouncing it correctly?"
+   ]
+  },
+  {
+   "id": "s-u39-010",
+   "hant": "聲調最難。",
+   "pinyin": "shēng diào zuì nán .",
+   "en": "The tones are the hardest part.",
+   "words": [
+    "w-shengdiao",
+    "w-zui",
+    "w-nan"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Tones are the most difficult."
+   ]
+  },
+  {
+   "id": "s-u39-011",
+   "hant": "這個字是什麼意思？",
+   "pinyin": "zhè ge zì shì shén me yì si ?",
+   "en": "What does this character mean?",
+   "words": [
+    "w-zhege",
+    "w-zi",
+    "w-shi",
+    "w-shenme",
+    "w-yisi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What's the meaning of this word?"
+   ]
+  },
+  {
+   "id": "s-u39-012",
+   "hant": "我會看，可是不會寫。",
+   "pinyin": "wǒ huì kàn , kě shì bù huì xiě .",
+   "en": "I can read it, but I can't write it.",
+   "words": [
+    "w-wo",
+    "w-hui",
+    "w-kan",
+    "w-keshi",
+    "w-bu",
+    "w-xie"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I can read but not write."
+   ]
+  },
+  {
+   "id": "s-u39-013",
+   "hant": "這個句子對不對？",
+   "pinyin": "zhè ge jù zi duì bù duì ?",
+   "en": "Is this sentence right?",
+   "words": [
+    "w-zhege",
+    "w-juzi",
+    "w-dui",
+    "w-bu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is this sentence correct or not?"
+   ]
+  },
+  {
+   "id": "s-u39-014",
+   "hant": "不好意思，我說錯了。",
+   "pinyin": "bù hǎo yì si , wǒ shuō cuò le .",
+   "en": "Sorry, I said that wrong.",
+   "words": [
+    "w-buhaoyisi",
+    "w-wo",
+    "w-shuo",
+    "w-cuo",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Sorry, I made a mistake."
+   ]
+  },
+  {
+   "id": "s-u39-015",
+   "hant": "如果我說錯，請告訴我。",
+   "pinyin": "rú guǒ wǒ shuō cuò , qǐng gào sù wǒ .",
+   "en": "If I say something wrong, please tell me.",
+   "words": [
+    "w-ruguo",
+    "w-wo",
+    "w-shuo",
+    "w-cuo",
+    "w-qing",
+    "w-gaosu"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Please tell me if I make a mistake."
+   ]
+  },
+  {
+   "id": "s-u39-016",
+   "hant": "我每天學十個新單字。",
+   "pinyin": "wǒ měi tiān xué shí ge xīn dān zì .",
+   "en": "I learn ten new words every day.",
+   "words": [
+    "w-wo",
+    "w-mei",
+    "w-tian",
+    "w-xue",
+    "w-shi2",
+    "w-ge",
+    "w-xin",
+    "w-danzi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-017",
+   "hant": "中文的文法不太難。",
+   "pinyin": "zhōng wén de wén fǎ bù tài nán .",
+   "en": "Chinese grammar isn't too hard.",
+   "words": [
+    "w-zhongwen",
+    "w-de",
+    "w-wenfa",
+    "w-bu",
+    "w-tai",
+    "w-nan"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "The grammar of Chinese is not very difficult."
+   ]
+  },
+  {
+   "id": "s-u39-018",
+   "hant": "你可以教我台語嗎？",
+   "pinyin": "nǐ kě yǐ jiāo wǒ tái yǔ ma ?",
+   "en": "Could you teach me Taiwanese?",
+   "words": [
+    "w-ni",
+    "w-keyi",
+    "w-jiao1",
+    "w-wo",
+    "w-taiyu",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-019",
+   "hant": "{partner}教我很多中文。",
+   "pinyin": "{partner} jiāo wǒ hěn duō zhōng wén .",
+   "en": "{partner} teaches me a lot of Chinese.",
+   "words": [
+    "w-jiao1",
+    "w-wo",
+    "w-hen",
+    "w-duo",
+    "w-zhongwen"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "{partner} has taught me a lot of Chinese."
+   ]
+  },
+  {
+   "id": "s-u39-020",
+   "hant": "你說國語沒有口音耶！",
+   "pinyin": "nǐ shuō guó yǔ méi yǒu kǒu yīn ye !",
+   "en": "Hey, you speak Mandarin without an accent!",
+   "words": [
+    "w-ni",
+    "w-shuo",
+    "w-guoyu",
+    "w-meiyou",
+    "w-kouyin",
+    "w-ye0"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "You have no accent when you speak Mandarin!"
+   ]
+  },
+  {
+   "id": "s-u39-021",
+   "hant": "阿嬤平常說台語。",
+   "pinyin": "ā mà píng cháng shuō tái yǔ .",
+   "en": "Grandma usually speaks Taiwanese.",
+   "words": [
+    "w-ama",
+    "w-pingchang",
+    "w-shuo",
+    "w-taiyu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Grandma normally talks in Taiwanese."
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  },
+  {
+   "id": "s-u39-022",
+   "hant": "你的國語說得很好耶！學多久了？",
+   "pinyin": "nǐ de guó yǔ shuō de hěn hǎo ye ! xué duō jiǔ le ?",
+   "en": "Hey, you speak Mandarin really well! How long have you been learning?",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-guoyu",
+    "w-shuo",
+    "w-de-complement",
+    "w-hen",
+    "w-hao",
+    "w-ye0",
+    "w-xue",
+    "w-duojiu",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-023",
+   "hant": "學兩年了。雖然我說得很慢，但是我每天練習。",
+   "pinyin": "xué liǎng nián le . suī rán wǒ shuō de hěn màn , dàn shì wǒ měi tiān liàn xí .",
+   "en": "Two years now. Although I speak slowly, I practise every day.",
+   "words": [
+    "w-xue",
+    "w-liang",
+    "w-nian",
+    "w-le",
+    "w-suiran",
+    "w-wo",
+    "w-shuo",
+    "w-de-complement",
+    "w-hen",
+    "w-man",
+    "w-danshi",
+    "w-mei",
+    "w-tian",
+    "w-lianxi"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-024",
+   "hant": "你不但會說，而且沒有口音。",
+   "pinyin": "nǐ bù dàn huì shuō , ér qiě méi yǒu kǒu yīn .",
+   "en": "Not only can you speak it, you don't have an accent either.",
+   "words": [
+    "w-ni",
+    "w-budan",
+    "w-hui",
+    "w-shuo",
+    "w-erqie",
+    "w-meiyou",
+    "w-kouyin"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-025",
+   "hant": "沒有啦！聲調最難。如果我說錯，請告訴我。",
+   "pinyin": "méi yǒu la ! shēng diào zuì nán . rú guǒ wǒ shuō cuò , qǐng gào sù wǒ .",
+   "en": "No, no, not really! The tones are the hardest part. If I say something wrong, please tell me.",
+   "words": [
+    "w-meiyou",
+    "w-la0",
+    "w-shengdiao",
+    "w-zui",
+    "w-nan",
+    "w-ruguo",
+    "w-wo",
+    "w-shuo",
+    "w-cuo",
+    "w-qing",
+    "w-gaosu"
+   ],
+   "difficulty": 5,
+   "register": "polite"
+  },
+  {
+   "id": "s-u39-026",
+   "hant": "你會說台語嗎？",
+   "pinyin": "nǐ huì shuō tái yǔ ma ?",
+   "en": "Can you speak Taiwanese?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-shuo",
+    "w-taiyu",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-027",
+   "hant": "只會一點。{partner}在教我。",
+   "pinyin": "zhǐ huì yī diǎn . {partner} zài jiāo wǒ .",
+   "en": "Only a little. {partner} is teaching me.",
+   "words": [
+    "w-zhi",
+    "w-hui",
+    "w-yidian",
+    "w-zai4",
+    "w-jiao1",
+    "w-wo"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-028",
+   "hant": "阿嬤，不好意思，我聽不懂台語。",
+   "pinyin": "ā mà , bù hǎo yì si , wǒ tīng bù dǒng tái yǔ .",
+   "en": "Sorry, Grandma, I don't understand Taiwanese.",
+   "words": [
+    "w-ama",
+    "w-buhaoyisi",
+    "w-wo",
+    "w-tingbudong",
+    "w-taiyu"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u39-029",
+   "hant": "沒關係，我說國語。你吃飽了嗎？",
+   "pinyin": "méi guān xi , wǒ shuō guó yǔ . nǐ chī bǎo le ma ?",
+   "en": "Never mind, I'll speak Mandarin. Have you eaten?",
+   "words": [
+    "w-meiguanxi",
+    "w-wo",
+    "w-shuo",
+    "w-guoyu",
+    "w-ni",
+    "w-chi",
+    "w-bao",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-030",
+   "hant": "吃飽了。阿嬤可以教我一個台語的句子嗎？",
+   "pinyin": "chī bǎo le . ā mà kě yǐ jiāo wǒ yī ge tái yǔ de jù zi ma ?",
+   "en": "I have. Grandma, could you teach me one sentence in Taiwanese?",
+   "words": [
+    "w-chi",
+    "w-bao",
+    "w-le",
+    "w-ama",
+    "w-keyi",
+    "w-jiao1",
+    "w-wo",
+    "w-yi",
+    "w-ge",
+    "w-taiyu",
+    "w-de",
+    "w-juzi",
+    "w-ma"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-031",
+   "hant": "好啊！你想學什麼？",
+   "pinyin": "hǎo a ! nǐ xiǎng xué shén me ?",
+   "en": "Sure! What would you like to learn?",
+   "words": [
+    "w-hao",
+    "w-a",
+    "w-ni",
+    "w-xiang",
+    "w-xue",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-032",
+   "hant": "我想學怎麼說謝謝。",
+   "pinyin": "wǒ xiǎng xué zěn me shuō xiè xie .",
+   "en": "I'd like to learn how to say thank you.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-xue",
+    "w-zenme",
+    "w-shuo",
+    "w-xiexie"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u39-033",
+   "hant": "你很努力！{partner}小時候也不會說台語。",
+   "pinyin": "nǐ hěn nǔ lì ! {partner} xiǎo shí hòu yě bù huì shuō tái yǔ .",
+   "en": "You work so hard! {partner} couldn't speak Taiwanese either when she was little.",
+   "words": [
+    "w-ni",
+    "w-hen",
+    "w-nuli",
+    "w-xiaoshihou",
+    "w-ye",
+    "w-bu",
+    "w-hui",
+    "w-shuo",
+    "w-taiyu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u39-1",
+   "title": "A chatty driver",
+   "setting": "The taxi driver is impressed that you gave the address in Chinese.",
+   "lines": [
+    {
+     "speaker": "Driver",
+     "sentence": "s-u39-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u39-023"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u39-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u39-025"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u39-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u39-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long has the learner studied Chinese?",
+     "options": [
+      "Two months",
+      "One year",
+      "Two years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does he say is hardest?",
+     "options": [
+      "Grammar",
+      "Tones",
+      "Characters"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u39-2",
+   "title": "Grandma switches language",
+   "setting": "{partner}'s grandmother says something you cannot follow at all.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u39-028"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u39-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u39-030"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u39-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u39-032"
+    },
+    {
+     "speaker": "Grandma",
+     "sentence": "s-u39-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which language does Grandma switch to?",
+     "options": [
+      "English",
+      "Mandarin",
+      "Taiwanese"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the learner want to learn in Taiwanese?",
+     "options": [
+      "How to say thank you",
+      "How to count",
+      "A song"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "grandmother_paternal",
+    "grandmother_maternal"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u39-1",
+   "title": "Although … but",
+   "pattern": "雖然 …，但是 / 可是 …",
+   "explanation": "Unlike English, Chinese uses both halves: 雖然 opens the first clause and 但是 or 可是 opens the second. 雖然中文很難，但是我很喜歡學.",
+   "examples": [
+    "s-u39-001",
+    "s-u39-002"
+   ]
+  },
+  {
+   "id": "g-u39-2",
+   "title": "Not only … but also",
+   "pattern": "不但 …，而且 …",
+   "explanation": "不但 comes after the subject and before the first verb or adjective, and 而且 introduces the extra point: 不但好吃，而且很便宜. 而且 can also be used alone to mean 'and what's more'.",
+   "examples": [
+    "s-u39-003",
+    "s-u39-004"
+   ]
+  },
+  {
+   "id": "g-u39-3",
+   "title": "Apart from",
+   "pattern": "除了 … 以外，… 還 / 都 …",
+   "explanation": "With 還 in the main clause it means 'in addition to': 除了中文以外，我還會說英文. With 都 it means 'except for': 除了臭豆腐以外，我什麼都敢吃. The 以外 is often dropped.",
+   "examples": [
+    "s-u39-005",
+    "s-u39-006"
+   ]
+  },
+  {
+   "id": "g-u39-4",
+   "title": "Teaching someone something",
+   "pattern": "教 + person + thing",
+   "explanation": "Like 告訴 and 問, 教 takes the person first and the subject second with nothing in between: 教我台語, 教我很多中文.",
+   "examples": [
+    "s-u39-018",
+    "s-u39-019"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Two languages at one table",
+   "body": "Many families move between Mandarin and Taiwanese in the same conversation, and grandparents often prefer Taiwanese. Nobody expects you to follow it. Saying 我聽不懂台語 will get you a Mandarin summary, and learning a single Taiwanese phrase will delight the older generation."
+  },
+  {
+   "title": "The inevitable compliment",
+   "body": "Two sentences of Chinese are enough to be told 你的中文很好. It is encouragement, not an assessment. The modest reply is 沒有啦 or 還在學. When people start correcting you, your Chinese really is getting good."
+  },
+  {
+   "title": "Asking to be corrected",
+   "body": "Most people are too polite to point out mistakes. If you want corrections you have to ask for them, and 如果我說錯，請告訴我 gives people permission."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u39-1",
+   "title": "ér in 而且",
+   "body": "而 is ér: the tongue curls back as the vowel is said, as in the American 'her'. It is the only place Taiwan Mandarin regularly uses this r sound, because the -r endings of Beijing speech are not used.",
+   "examples": [
+    "w-erqie",
+    "w-erzi",
+    "w-er"
+   ]
+  },
+  {
+   "id": "p-u39-2",
+   "title": "Fourth tone before fourth tone",
+   "body": "進步, 不但 and 聲調 end on a falling tone, and 進步 and 不但 have two in a row. Drop each one clearly. When 不 comes before another falling tone, many speakers lift it to bú.",
+   "examples": [
+    "w-jinbu",
+    "w-budan",
+    "w-shengdiao",
+    "w-cuo"
+   ]
+  }
+ ],
+ "mission": "Ask one of {partner}'s relatives to correct your Chinese for five minutes, starting with 如果我說錯，請告訴我.",
+ "family_focus": [
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "partner"
+ ]
+}

@@ -1,0 +1,992 @@
+{
+ "id": "u45-food-flavours",
+ "level": "level2",
+ "order": 45,
+ "title": "Tastes and how food is cooked",
+ "goal": "I can describe how food tastes and smells, say how I like it cooked and ask for something to be left out.",
+ "situation": "food",
+ "minutes": 50,
+ "core": true,
+ "words": [
+  {
+   "id": "w-weidao",
+   "hant": "味道",
+   "pinyin": "wèi dào",
+   "en": "taste, smell",
+   "pos": "noun",
+   "en_alt": [
+    "flavour",
+    "taste",
+    "smell"
+   ],
+   "example": "s-u45-001"
+  },
+  {
+   "id": "w-kouwei",
+   "hant": "口味",
+   "pinyin": "kǒu wèi",
+   "en": "taste (what you like), flavour",
+   "pos": "noun",
+   "en_alt": [
+    "flavour",
+    "taste",
+    "palate"
+   ],
+   "example": "s-u45-007"
+  },
+  {
+   "id": "w-wen2",
+   "hant": "聞",
+   "pinyin": "wén",
+   "en": "to smell",
+   "pos": "verb",
+   "en_alt": [
+    "to sniff"
+   ],
+   "hans": "闻",
+   "example": "s-u45-002"
+  },
+  {
+   "id": "w-you4",
+   "hant": "又",
+   "pinyin": "yòu",
+   "en": "both … and (when doubled), again",
+   "pos": "adv",
+   "en_alt": [
+    "both",
+    "and also",
+    "again"
+   ],
+   "example": "s-u45-013"
+  },
+  {
+   "id": "w-xian2",
+   "hant": "鹹",
+   "pinyin": "xián",
+   "en": "salty",
+   "pos": "adj",
+   "en_alt": [
+    "savoury"
+   ],
+   "hans": "咸",
+   "example": "s-u45-004"
+  },
+  {
+   "id": "w-suan",
+   "hant": "酸",
+   "pinyin": "suān",
+   "en": "sour",
+   "pos": "adj",
+   "example": "s-u45-003"
+  },
+  {
+   "id": "w-ku3",
+   "hant": "苦",
+   "pinyin": "kǔ",
+   "en": "bitter",
+   "pos": "adj",
+   "example": "s-u45-006"
+  },
+  {
+   "id": "w-qingdan",
+   "hant": "清淡",
+   "pinyin": "qīng dàn",
+   "en": "light, mild (not oily or salty)",
+   "pos": "adj",
+   "en_alt": [
+    "light",
+    "mild",
+    "plain"
+   ],
+   "example": "s-u45-007"
+  },
+  {
+   "id": "w-you2",
+   "hant": "油",
+   "pinyin": "yóu",
+   "en": "oily, oil",
+   "pos": "adj",
+   "en_alt": [
+    "greasy",
+    "oil",
+    "oily"
+   ],
+   "example": "s-u45-009"
+  },
+  {
+   "id": "w-xinxian",
+   "hant": "新鮮",
+   "pinyin": "xīn xiān",
+   "en": "fresh",
+   "pos": "adj",
+   "hans": "新鲜",
+   "example": "s-u45-010"
+  },
+  {
+   "id": "w-zha",
+   "hant": "炸",
+   "pinyin": "zhá",
+   "en": "to deep-fry",
+   "pos": "verb",
+   "en_alt": [
+    "deep-fried",
+    "to fry"
+   ],
+   "example": "s-u45-011"
+  },
+  {
+   "id": "w-zheng",
+   "hant": "蒸",
+   "pinyin": "zhēng",
+   "en": "to steam",
+   "pos": "verb",
+   "en_alt": [
+    "steamed"
+   ],
+   "example": "s-u45-011"
+  },
+  {
+   "id": "w-kao",
+   "hant": "烤",
+   "pinyin": "kǎo",
+   "en": "to grill, to roast",
+   "pos": "verb",
+   "en_alt": [
+    "to bake",
+    "grilled",
+    "roasted"
+   ],
+   "example": "s-u45-012"
+  },
+  {
+   "id": "w-luroufan",
+   "hant": "滷肉飯",
+   "pinyin": "lǔ ròu fàn",
+   "en": "braised pork rice",
+   "pos": "noun",
+   "note": "Minced pork braised in soy sauce over rice. Taiwan's everyday comfort food.",
+   "hans": "卤肉饭",
+   "example": "s-u45-013"
+  },
+  {
+   "id": "w-jiangyou",
+   "hant": "醬油",
+   "pinyin": "jiàng yóu",
+   "en": "soy sauce",
+   "pos": "noun",
+   "hans": "酱油",
+   "example": "s-u45-015"
+  },
+  {
+   "id": "w-cu",
+   "hant": "醋",
+   "pinyin": "cù",
+   "en": "vinegar",
+   "pos": "noun",
+   "example": "s-u45-016"
+  },
+  {
+   "id": "w-cong1",
+   "hant": "蔥",
+   "pinyin": "cōng",
+   "en": "spring onion",
+   "pos": "noun",
+   "en_alt": [
+    "scallion",
+    "green onion"
+   ],
+   "hans": "葱",
+   "example": "s-u45-018"
+  },
+  {
+   "id": "w-suantou",
+   "hant": "蒜頭",
+   "pinyin": "suàn tóu",
+   "en": "garlic",
+   "pos": "noun",
+   "hans": "蒜头",
+   "example": "s-u45-018"
+  },
+  {
+   "id": "w-xiangcai",
+   "hant": "香菜",
+   "pinyin": "xiāng cài",
+   "en": "coriander",
+   "pos": "noun",
+   "en_alt": [
+    "cilantro"
+   ],
+   "example": "s-u45-017"
+  },
+  {
+   "id": "w-chisu",
+   "hant": "吃素",
+   "pinyin": "chī sù",
+   "en": "to be vegetarian",
+   "pos": "verb",
+   "en_alt": [
+    "to eat vegetarian food",
+    "vegetarian"
+   ],
+   "example": "s-u45-020"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u45-001",
+   "hant": "味道怎麼樣？",
+   "pinyin": "wèi dào zěn me yàng ?",
+   "en": "How does it taste?",
+   "words": [
+    "w-weidao",
+    "w-zenmeyang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "What's the flavour like?"
+   ]
+  },
+  {
+   "id": "s-u45-002",
+   "hant": "聞起來好香！",
+   "pinyin": "wén qǐ lái hǎo xiāng !",
+   "en": "It smells so good!",
+   "words": [
+    "w-wen2",
+    "w-qilai",
+    "w-hao",
+    "w-xiang1"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "That smells wonderful!"
+   ]
+  },
+  {
+   "id": "s-u45-003",
+   "hant": "吃起來有一點酸。",
+   "pinyin": "chī qǐ lái yǒu yī diǎn suān .",
+   "en": "It tastes a little sour.",
+   "words": [
+    "w-chi",
+    "w-qilai",
+    "w-you",
+    "w-yidian",
+    "w-suan"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-004",
+   "hant": "這個湯太鹹了。",
+   "pinyin": "zhè ge tāng tài xián le .",
+   "en": "This soup is too salty.",
+   "words": [
+    "w-zhege",
+    "w-tang1",
+    "w-tai",
+    "w-xian2",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-005",
+   "hant": "這個菜不夠鹹。",
+   "pinyin": "zhè ge cài bù gòu xián .",
+   "en": "This dish isn't salty enough.",
+   "words": [
+    "w-zhege",
+    "w-cai",
+    "w-bu",
+    "w-gou",
+    "w-xian2"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This dish needs more salt."
+   ]
+  },
+  {
+   "id": "s-u45-006",
+   "hant": "這個茶很苦。",
+   "pinyin": "zhè ge chá hěn kǔ .",
+   "en": "This tea is very bitter.",
+   "words": [
+    "w-zhege",
+    "w-cha",
+    "w-hen",
+    "w-ku3"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-007",
+   "hant": "我喜歡清淡一點的口味。",
+   "pinyin": "wǒ xǐ huān qīng dàn yī diǎn de kǒu wèi .",
+   "en": "I like food a bit lighter.",
+   "words": [
+    "w-wo",
+    "w-xihuan",
+    "w-qingdan",
+    "w-yidian",
+    "w-de",
+    "w-kouwei"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I prefer milder flavours."
+   ]
+  },
+  {
+   "id": "s-u45-008",
+   "hant": "台南的口味比較甜。",
+   "pinyin": "tái nán de kǒu wèi bǐ jiào tián .",
+   "en": "Food in Tainan is on the sweet side.",
+   "words": [
+    "w-tainan",
+    "w-de",
+    "w-kouwei",
+    "w-bijiao",
+    "w-tian2"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Tainan flavours are sweeter."
+   ]
+  },
+  {
+   "id": "s-u45-009",
+   "hant": "這個太油了，我吃不下。",
+   "pinyin": "zhè ge tài yóu le , wǒ chī bù xià .",
+   "en": "This is too oily. I can't eat any more.",
+   "words": [
+    "w-zhege",
+    "w-tai",
+    "w-you2",
+    "w-le",
+    "w-wo",
+    "w-chi",
+    "w-bu",
+    "w-xia"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's too greasy, I can't manage it."
+   ]
+  },
+  {
+   "id": "s-u45-010",
+   "hant": "這裡的魚很新鮮。",
+   "pinyin": "zhè lǐ de yú hěn xīn xiān .",
+   "en": "The fish here is very fresh.",
+   "words": [
+    "w-zheli",
+    "w-de",
+    "w-yu",
+    "w-hen",
+    "w-xinxian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-011",
+   "hant": "這個魚是蒸的還是炸的？",
+   "pinyin": "zhè ge yú shì zhēng de hái shì zhá de ?",
+   "en": "Is this fish steamed or deep-fried?",
+   "words": [
+    "w-zhege",
+    "w-yu",
+    "w-shi",
+    "w-zheng",
+    "w-de",
+    "w-haishi",
+    "w-zha"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-012",
+   "hant": "我想吃烤的。",
+   "pinyin": "wǒ xiǎng chī kǎo de .",
+   "en": "I'd like the grilled one.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-chi",
+    "w-kao",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I want something grilled."
+   ]
+  },
+  {
+   "id": "s-u45-013",
+   "hant": "滷肉飯又便宜又好吃。",
+   "pinyin": "lǔ ròu fàn yòu pián yí yòu hǎo chī .",
+   "en": "Braised pork rice is both cheap and tasty.",
+   "words": [
+    "w-luroufan",
+    "w-you4",
+    "w-pianyi",
+    "w-haochi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Braised pork rice is cheap and delicious."
+   ]
+  },
+  {
+   "id": "s-u45-014",
+   "hant": "伯母做的菜又香又好吃。",
+   "pinyin": "bó mǔ zuò de cài yòu xiāng yòu hǎo chī .",
+   "en": "Auntie's cooking smells wonderful and tastes delicious.",
+   "words": [
+    "w-bomu",
+    "w-zuo4",
+    "w-de",
+    "w-cai",
+    "w-you4",
+    "w-xiang1",
+    "w-haochi"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "The food Auntie makes is both fragrant and tasty."
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u45-015",
+   "hant": "要加醬油嗎？",
+   "pinyin": "yào jiā jiàng yóu ma ?",
+   "en": "Does it need soy sauce?",
+   "words": [
+    "w-yao",
+    "w-jia1",
+    "w-jiangyou",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Should I add soy sauce?"
+   ]
+  },
+  {
+   "id": "s-u45-016",
+   "hant": "水餃要加一點醋。",
+   "pinyin": "shuǐ jiǎo yào jiā yī diǎn cù .",
+   "en": "Dumplings need a little vinegar.",
+   "words": [
+    "w-shuijiao",
+    "w-yao",
+    "w-jia1",
+    "w-yidian",
+    "w-cu"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "You should add a bit of vinegar to dumplings."
+   ]
+  },
+  {
+   "id": "s-u45-017",
+   "hant": "我不要香菜。",
+   "pinyin": "wǒ bù yào xiāng cài .",
+   "en": "No coriander for me.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-yao",
+    "w-xiangcai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't want cilantro."
+   ]
+  },
+  {
+   "id": "s-u45-018",
+   "hant": "請不要加蔥跟蒜頭。",
+   "pinyin": "qǐng bù yào jiā cōng gēn suàn tóu .",
+   "en": "Please don't add spring onion or garlic.",
+   "words": [
+    "w-qing",
+    "w-bu",
+    "w-yao",
+    "w-jia1",
+    "w-cong1",
+    "w-gen",
+    "w-suantou"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "No scallions or garlic, please."
+   ]
+  },
+  {
+   "id": "s-u45-019",
+   "hant": "可以少油少鹽嗎？",
+   "pinyin": "kě yǐ shǎo yóu shǎo yán ma ?",
+   "en": "Could you go easy on the oil and salt?",
+   "words": [
+    "w-keyi",
+    "w-shao",
+    "w-you2",
+    "w-yan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Can I have it with less oil and less salt?"
+   ]
+  },
+  {
+   "id": "s-u45-020",
+   "hant": "她吃素，不吃肉。",
+   "pinyin": "tā chī sù , bù chī ròu .",
+   "en": "She's vegetarian and doesn't eat meat.",
+   "words": [
+    "w-ta-she",
+    "w-chisu",
+    "w-bu",
+    "w-chi",
+    "w-rou"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-021",
+   "hant": "你有沒有不吃的東西？",
+   "pinyin": "nǐ yǒu méi yǒu bù chī de dōng xi ?",
+   "en": "Is there anything you don't eat?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-meiyou",
+    "w-bu",
+    "w-chi",
+    "w-de",
+    "w-dongxi"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Are there any foods you don't eat?"
+   ]
+  },
+  {
+   "id": "s-u45-022",
+   "hant": "滷肉飯一碗，還要什麼？",
+   "pinyin": "lǔ ròu fàn yī wǎn , hái yào shén me ?",
+   "en": "One bowl of braised pork rice. Anything else?",
+   "words": [
+    "w-luroufan",
+    "w-yi",
+    "w-wan",
+    "w-hai",
+    "w-yao",
+    "w-shenme"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-023",
+   "hant": "一份青菜。請不要加蒜頭。",
+   "pinyin": "yī fèn qīng cài . qǐng bù yào jiā suàn tóu .",
+   "en": "A portion of vegetables. Please don't add garlic.",
+   "words": [
+    "w-yi",
+    "w-fen4",
+    "w-qingcai",
+    "w-qing",
+    "w-bu",
+    "w-yao",
+    "w-jia1",
+    "w-suantou"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u45-024",
+   "hant": "好。湯呢？我們的魚湯很新鮮。",
+   "pinyin": "hǎo . tāng ne ? wǒ men de yú tāng hěn xīn xiān .",
+   "en": "OK. And soup? Our fish soup is very fresh.",
+   "words": [
+    "w-hao",
+    "w-tang1",
+    "w-ne",
+    "w-women",
+    "w-de",
+    "w-yu",
+    "w-hen",
+    "w-xinxian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-025",
+   "hant": "好，一碗魚湯。可以不要香菜嗎？",
+   "pinyin": "hǎo , yī wǎn yú tāng . kě yǐ bù yào xiāng cài ma ?",
+   "en": "All right, a bowl of fish soup. Could I have it without coriander?",
+   "words": [
+    "w-hao",
+    "w-yi",
+    "w-wan",
+    "w-yu",
+    "w-tang1",
+    "w-keyi",
+    "w-bu",
+    "w-yao",
+    "w-xiangcai",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-026",
+   "hant": "沒問題。味道怎麼樣？",
+   "pinyin": "méi wèn tí . wèi dào zěn me yàng ?",
+   "en": "No problem. How does it taste?",
+   "words": [
+    "w-meiwenti",
+    "w-weidao",
+    "w-zenmeyang"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-027",
+   "hant": "聞起來好香，吃起來也很好吃！",
+   "pinyin": "wén qǐ lái hǎo xiāng , chī qǐ lái yě hěn hǎo chī !",
+   "en": "It smells so good, and it tastes delicious too!",
+   "words": [
+    "w-wen2",
+    "w-qilai",
+    "w-hao",
+    "w-xiang1",
+    "w-chi",
+    "w-ye",
+    "w-hen",
+    "w-haochi"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-028",
+   "hant": "你吃吃看，味道怎麼樣？會不會太鹹？",
+   "pinyin": "nǐ chī chī kàn , wèi dào zěn me yàng ? huì bù huì tài xián ?",
+   "en": "Have a taste. How is it? Is it too salty?",
+   "words": [
+    "w-ni",
+    "w-chi",
+    "w-kan",
+    "w-weidao",
+    "w-zenmeyang",
+    "w-hui",
+    "w-bu",
+    "w-tai",
+    "w-xian2"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-029",
+   "hant": "不會，剛好。",
+   "pinyin": "bù huì , gāng hǎo .",
+   "en": "No, it's just right.",
+   "words": [
+    "w-bu",
+    "w-hui",
+    "w-gang",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-030",
+   "hant": "你們那裡的口味比較清淡嗎？",
+   "pinyin": "nǐ men nà lǐ de kǒu wèi bǐ jiào qīng dàn ma ?",
+   "en": "Is the food lighter where you come from?",
+   "words": [
+    "w-nimen",
+    "w-nali43",
+    "w-de",
+    "w-kouwei",
+    "w-bijiao",
+    "w-qingdan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-031",
+   "hant": "對。可是我越來越喜歡台灣的口味。",
+   "pinyin": "duì . kě shì wǒ yuè lái yuè xǐ huān tái wān de kǒu wèi .",
+   "en": "Yes. But I like Taiwanese flavours more and more.",
+   "words": [
+    "w-dui",
+    "w-keshi",
+    "w-wo",
+    "w-yuelaiyue",
+    "w-xihuan",
+    "w-taiwan",
+    "w-de",
+    "w-kouwei"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u45-032",
+   "hant": "我什麼都吃，只是不太敢吃苦的。",
+   "pinyin": "wǒ shén me dōu chī , zhǐ shì bù tài gǎn chī kǔ de .",
+   "en": "I eat everything, I'm just not very keen on bitter things.",
+   "words": [
+    "w-wo",
+    "w-shenme",
+    "w-dou",
+    "w-chi",
+    "w-zhi",
+    "w-shi",
+    "w-bu",
+    "w-tai",
+    "w-gan",
+    "w-ku3",
+    "w-de"
+   ],
+   "difficulty": 5,
+   "register": "casual",
+   "en_alt": [
+    "I'll eat anything. I just can't really handle bitter food."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u45-1",
+   "title": "A bowl of braised pork rice",
+   "setting": "You have found a tiny restaurant with a queue outside.",
+   "lines": [
+    {
+     "speaker": "Owner",
+     "sentence": "s-u45-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u45-023"
+    },
+    {
+     "speaker": "Owner",
+     "sentence": "s-u45-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u45-025"
+    },
+    {
+     "speaker": "Owner",
+     "sentence": "s-u45-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u45-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner not want in his vegetables?",
+     "options": [
+      "Salt",
+      "Garlic",
+      "Soy sauce"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which soup does he order?",
+     "options": [
+      "Beef soup",
+      "Fish soup",
+      "Vegetable soup"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "d-u45-2",
+   "title": "Is it too salty?",
+   "setting": "{partner}'s mother holds out a spoon for you to taste.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u45-028"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u45-029"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u45-030"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u45-031"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u45-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u45-032"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the learner say about the salt?",
+     "options": [
+      "It is too salty",
+      "It is just right",
+      "It needs more"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What kind of food does he avoid?",
+     "options": [
+      "Sour",
+      "Spicy",
+      "Bitter"
+     ],
+     "answer": 2
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u45-1",
+   "title": "It smells, it tastes",
+   "pattern": "聞起來 / 吃起來 + adjective",
+   "explanation": "The 起來 pattern from 看起來 works for every sense: 聞起來好香 is 'it smells great' and 吃起來有一點酸 is 'it tastes a little sour'. 喝起來 does the same job for drinks.",
+   "examples": [
+    "s-u45-002",
+    "s-u45-003",
+    "s-u45-027"
+   ]
+  },
+  {
+   "id": "g-u45-2",
+   "title": "Not enough",
+   "pattern": "不夠 + adjective",
+   "explanation": "不夠 before an adjective means there is too little of that quality: 不夠鹹, 不夠辣, 不夠熱. Its opposite is 太 … 了.",
+   "examples": [
+    "s-u45-005"
+   ]
+  },
+  {
+   "id": "g-u45-3",
+   "title": "Leaving things out",
+   "pattern": "不要 (加) + ingredient / 少 + ingredient",
+   "explanation": "To leave something out, say 不要 and the ingredient: 不要香菜, 不要加蒜頭. To have less of it, put 少 in front: 少油, 少鹽, 少冰.",
+   "examples": [
+    "s-u45-017",
+    "s-u45-018",
+    "s-u45-019"
+   ]
+  },
+  {
+   "id": "g-u45-4",
+   "title": "Both … and, with 又 … 又",
+   "pattern": "又 + adjective + 又 + adjective",
+   "explanation": "Two 又 link two qualities that are true together: 又便宜又好吃, 又香又好吃. Both must point the same way, both good or both bad.",
+   "examples": [
+    "s-u45-013",
+    "s-u45-014"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Sweet south, salty north",
+   "body": "Flavours change as you travel. Tainan is famous for adding sugar to almost everything, Hakka cooking is saltier and Taipei sits in between. Comparing them is a favourite topic at the table."
+  },
+  {
+   "title": "Vegetarian food",
+   "body": "Many people are vegetarian for Buddhist reasons, some of them only on certain days of the month. Vegetarian restaurants are marked 素 and traditionally avoid garlic and onions as well as meat. Telling a host 我吃素 is fully understood."
+  },
+  {
+   "title": "Coriander and spring onion",
+   "body": "Soups, noodles and snacks are often finished with fresh coriander or chopped spring onion without anyone asking. 不要香菜 is one of the most useful sentences for anyone who dislikes it."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u45-1",
+   "title": "x, s and sh at the table",
+   "body": "鹹 xián and 新鮮 xīn xiān have x, with a flat tongue. 酸 suān, 蒜頭 suàn tóu and 吃素 chī sù have s. Do not let 酸 turn into 'shwan'.",
+   "examples": [
+    "w-xian2",
+    "w-xinxian",
+    "w-suan",
+    "w-suantou",
+    "w-chisu"
+   ]
+  },
+  {
+   "id": "p-u45-2",
+   "title": "c is ts",
+   "body": "醋 cù and 蔥 cōng start with c, a 'ts' with a puff of air, as at the end of 'cats'. It is never a 'k' or an 's'.",
+   "examples": [
+    "w-cu",
+    "w-cong1",
+    "w-xiangcai"
+   ]
+  }
+ ],
+ "mission": "At the next shared meal, describe three dishes to {partner}'s family using 聞起來, 吃起來 and 又…又.",
+ "family_focus": [
+  "mother",
+  "grandmother_paternal",
+  "grandmother_maternal"
+ ]
+}

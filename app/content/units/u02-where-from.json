@@ -1,0 +1,916 @@
+{
+ "id": "u02-where-from",
+ "level": "novice1",
+ "order": 2,
+ "title": "Where I'm from",
+ "goal": "I can say where I am from and that I speak a little Chinese.",
+ "situation": "intro",
+ "minutes": 35,
+ "core": true,
+ "words": [
+  {
+   "id": "w-ta",
+   "hant": "他",
+   "pinyin": "tā",
+   "en": "he",
+   "pos": "pronoun",
+   "en_alt": [
+    "him"
+   ],
+   "example": "s-u02-004"
+  },
+  {
+   "id": "w-ta-she",
+   "hant": "她",
+   "pinyin": "tā",
+   "en": "she",
+   "pos": "pronoun",
+   "en_alt": [
+    "her"
+   ],
+   "note": "他 and 她 sound exactly the same. Only the written character shows the difference.",
+   "example": "s-u02-005"
+  },
+  {
+   "id": "w-women",
+   "hant": "我們",
+   "pinyin": "wǒ men",
+   "en": "we",
+   "pos": "pronoun",
+   "en_alt": [
+    "us"
+   ],
+   "hans": "我们",
+   "example": "s-u02-017"
+  },
+  {
+   "id": "w-nimen",
+   "hant": "你們",
+   "pinyin": "nǐ men",
+   "en": "you (plural)",
+   "pos": "pronoun",
+   "en_alt": [
+    "you all",
+    "you"
+   ],
+   "hans": "你们",
+   "example": "s-u02-016"
+  },
+  {
+   "id": "w-tamen",
+   "hant": "他們",
+   "pinyin": "tā men",
+   "en": "they",
+   "pos": "pronoun",
+   "en_alt": [
+    "them"
+   ],
+   "hans": "他们",
+   "example": "s-u02-008"
+  },
+  {
+   "id": "w-na",
+   "hant": "哪",
+   "pinyin": "nǎ",
+   "en": "which",
+   "pos": "pronoun",
+   "example": "s-u02-001"
+  },
+  {
+   "id": "w-guo",
+   "hant": "國",
+   "pinyin": "guó",
+   "en": "country",
+   "pos": "noun",
+   "hans": "国",
+   "example": "s-u02-001"
+  },
+  {
+   "id": "w-ren",
+   "hant": "人",
+   "pinyin": "rén",
+   "en": "person",
+   "pos": "noun",
+   "en_alt": [
+    "people"
+   ],
+   "example": "s-u02-001"
+  },
+  {
+   "id": "w-nali",
+   "hant": "哪裡",
+   "pinyin": "nǎ lǐ",
+   "en": "where",
+   "pos": "pronoun",
+   "note": "Taiwan says 哪裡. The northern mainland form 哪兒 is not used.",
+   "hans": "哪里",
+   "example": "s-u02-002"
+  },
+  {
+   "id": "w-meiguo",
+   "hant": "美國",
+   "pinyin": "měi guó",
+   "en": "the United States",
+   "pos": "noun",
+   "en_alt": [
+    "America",
+    "USA",
+    "the US"
+   ],
+   "hans": "美国",
+   "example": "s-u02-004"
+  },
+  {
+   "id": "w-taiwan",
+   "hant": "台灣",
+   "pinyin": "tái wān",
+   "en": "Taiwan",
+   "pos": "noun",
+   "hans": "台湾",
+   "example": "s-u02-005"
+  },
+  {
+   "id": "w-bu",
+   "hant": "不",
+   "pinyin": "bù",
+   "en": "not",
+   "pos": "adv",
+   "en_alt": [
+    "no"
+   ],
+   "example": "s-u02-007"
+  },
+  {
+   "id": "w-de",
+   "hant": "的",
+   "pinyin": "de",
+   "en": "(marks possession, like 's)",
+   "pos": "particle",
+   "example": "s-u02-012"
+  },
+  {
+   "id": "w-zhongwen",
+   "hant": "中文",
+   "pinyin": "zhōng wén",
+   "en": "Chinese (language)",
+   "pos": "noun",
+   "en_alt": [
+    "Chinese",
+    "Mandarin"
+   ],
+   "note": "Taiwan says 中文 or 國語 (guó yǔ). The mainland terms 漢語 and 普通話 are not used.",
+   "example": "s-u02-009"
+  },
+  {
+   "id": "w-yingwen",
+   "hant": "英文",
+   "pinyin": "yīng wén",
+   "en": "English (language)",
+   "pos": "noun",
+   "en_alt": [
+    "English"
+   ],
+   "example": "s-u02-014"
+  },
+  {
+   "id": "w-shuo",
+   "hant": "說",
+   "pinyin": "shuō",
+   "en": "to speak",
+   "pos": "verb",
+   "en_alt": [
+    "to say",
+    "to talk"
+   ],
+   "hans": "说",
+   "example": "s-u02-009"
+  },
+  {
+   "id": "w-hui",
+   "hant": "會",
+   "pinyin": "huì",
+   "en": "can, to know how to",
+   "pos": "verb",
+   "en_alt": [
+    "can",
+    "to know how to"
+   ],
+   "hans": "会",
+   "example": "s-u02-009"
+  },
+  {
+   "id": "w-yidian",
+   "hant": "一點",
+   "pinyin": "yī diǎn",
+   "en": "a little",
+   "pos": "adv",
+   "en_alt": [
+    "a bit"
+   ],
+   "note": "Taiwan does not add 兒. You will also hear 一點點 for 'just a tiny bit'.",
+   "hans": "一点",
+   "example": "s-u02-010"
+  },
+  {
+   "id": "w-zhi",
+   "hant": "只",
+   "pinyin": "zhǐ",
+   "en": "only",
+   "pos": "adv",
+   "en_alt": [
+    "just"
+   ],
+   "example": "s-u02-011"
+  },
+  {
+   "id": "w-dui",
+   "hant": "對",
+   "pinyin": "duì",
+   "en": "right, correct",
+   "pos": "adj",
+   "en_alt": [
+    "correct",
+    "right",
+    "yes"
+   ],
+   "hans": "对",
+   "example": "s-u02-018"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u02-001",
+   "hant": "你是哪國人？",
+   "pinyin": "nǐ shì nǎ guó rén ?",
+   "en": "Which country are you from?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-na",
+    "w-guo",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What country are you from?",
+    "What nationality are you?"
+   ]
+  },
+  {
+   "id": "s-u02-002",
+   "hant": "你是哪裡人？",
+   "pinyin": "nǐ shì nǎ lǐ rén ?",
+   "en": "Where are you from?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-nali",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "hant_alt": [
+    "你是哪國人？"
+   ]
+  },
+  {
+   "id": "s-u02-003",
+   "hant": "我是{home_country}人。",
+   "pinyin": "wǒ shì {home_country} rén .",
+   "en": "I'm from {home_country}.",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I am from {home_country}."
+   ]
+  },
+  {
+   "id": "s-u02-004",
+   "hant": "他是美國人。",
+   "pinyin": "tā shì měi guó rén .",
+   "en": "He is American.",
+   "words": [
+    "w-ta",
+    "w-shi",
+    "w-meiguo",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He's American.",
+    "He is from the United States.",
+    "He's from America."
+   ],
+   "hant_alt": [
+    "她是美國人。"
+   ]
+  },
+  {
+   "id": "s-u02-005",
+   "hant": "她是台灣人。",
+   "pinyin": "tā shì tái wān rén .",
+   "en": "She is Taiwanese.",
+   "words": [
+    "w-ta-she",
+    "w-shi",
+    "w-taiwan",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She's Taiwanese.",
+    "She's from Taiwan."
+   ],
+   "hant_alt": [
+    "他是台灣人。"
+   ]
+  },
+  {
+   "id": "s-u02-006",
+   "hant": "你是台灣人嗎？",
+   "pinyin": "nǐ shì tái wān rén ma ?",
+   "en": "Are you Taiwanese?",
+   "words": [
+    "w-ni",
+    "w-shi",
+    "w-taiwan",
+    "w-ren",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you from Taiwan?"
+   ]
+  },
+  {
+   "id": "s-u02-007",
+   "hant": "我不是台灣人。",
+   "pinyin": "wǒ bù shì tái wān rén .",
+   "en": "I'm not Taiwanese.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-shi",
+    "w-taiwan",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I am not Taiwanese.",
+    "I'm not from Taiwan."
+   ]
+  },
+  {
+   "id": "s-u02-008",
+   "hant": "他們也是美國人嗎？",
+   "pinyin": "tā men yě shì měi guó rén ma ?",
+   "en": "Are they American too?",
+   "words": [
+    "w-tamen",
+    "w-ye",
+    "w-shi",
+    "w-meiguo",
+    "w-ren",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Are they also American?",
+    "Are they from the United States too?"
+   ]
+  },
+  {
+   "id": "s-u02-009",
+   "hant": "你會說中文嗎？",
+   "pinyin": "nǐ huì shuō zhōng wén ma ?",
+   "en": "Can you speak Chinese?",
+   "words": [
+    "w-ni",
+    "w-hui",
+    "w-shuo",
+    "w-zhongwen",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you speak Chinese?"
+   ]
+  },
+  {
+   "id": "s-u02-010",
+   "hant": "我會說一點中文。",
+   "pinyin": "wǒ huì shuō yī diǎn zhōng wén .",
+   "en": "I can speak a little Chinese.",
+   "words": [
+    "w-wo",
+    "w-hui",
+    "w-shuo",
+    "w-yidian",
+    "w-zhongwen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I speak a little Chinese.",
+    "I can speak a bit of Chinese."
+   ]
+  },
+  {
+   "id": "s-u02-011",
+   "hant": "我只會說一點。",
+   "pinyin": "wǒ zhǐ huì shuō yī diǎn .",
+   "en": "I can only speak a little.",
+   "words": [
+    "w-wo",
+    "w-zhi",
+    "w-hui",
+    "w-shuo",
+    "w-yidian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I only speak a little."
+   ]
+  },
+  {
+   "id": "s-u02-012",
+   "hant": "我的中文不好。",
+   "pinyin": "wǒ de zhōng wén bù hǎo .",
+   "en": "My Chinese is not good.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-zhongwen",
+    "w-bu",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "My Chinese isn't good.",
+    "My Chinese is bad."
+   ]
+  },
+  {
+   "id": "s-u02-013",
+   "hant": "你的中文很好！",
+   "pinyin": "nǐ de zhōng wén hěn hǎo !",
+   "en": "Your Chinese is very good!",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-zhongwen",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Your Chinese is good!",
+    "Your Chinese is great!"
+   ]
+  },
+  {
+   "id": "s-u02-014",
+   "hant": "她會說英文。",
+   "pinyin": "tā huì shuō yīng wén .",
+   "en": "She can speak English.",
+   "words": [
+    "w-ta-she",
+    "w-hui",
+    "w-shuo",
+    "w-yingwen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She speaks English."
+   ],
+   "hant_alt": [
+    "他會說英文。"
+   ]
+  },
+  {
+   "id": "s-u02-015",
+   "hant": "他不會說英文。",
+   "pinyin": "tā bù huì shuō yīng wén .",
+   "en": "He can't speak English.",
+   "words": [
+    "w-ta",
+    "w-bu",
+    "w-hui",
+    "w-shuo",
+    "w-yingwen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He cannot speak English.",
+    "He doesn't speak English."
+   ],
+   "hant_alt": [
+    "她不會說英文。"
+   ]
+  },
+  {
+   "id": "s-u02-016",
+   "hant": "你們會說英文嗎？",
+   "pinyin": "nǐ men huì shuō yīng wén ma ?",
+   "en": "Can you all speak English?",
+   "words": [
+    "w-nimen",
+    "w-hui",
+    "w-shuo",
+    "w-yingwen",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Can you speak English?",
+    "Do you all speak English?"
+   ],
+   "hant_alt": [
+    "你會說英文嗎？"
+   ]
+  },
+  {
+   "id": "s-u02-017",
+   "hant": "我們說中文，好嗎？",
+   "pinyin": "wǒ men shuō zhōng wén , hǎo ma ?",
+   "en": "Let's speak Chinese, OK?",
+   "words": [
+    "w-women",
+    "w-shuo",
+    "w-zhongwen",
+    "w-hao",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Shall we speak Chinese?",
+    "Let's speak Chinese, all right?"
+   ]
+  },
+  {
+   "id": "s-u02-018",
+   "hant": "對，我是{home_country}人。",
+   "pinyin": "duì , wǒ shì {home_country} rén .",
+   "en": "Right, I'm from {home_country}.",
+   "words": [
+    "w-dui",
+    "w-wo",
+    "w-shi",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Yes, I'm from {home_country}.",
+    "That's right, I'm from {home_country}."
+   ]
+  },
+  {
+   "id": "s-u02-019",
+   "hant": "不對。",
+   "pinyin": "bù duì .",
+   "en": "That's not right.",
+   "words": [
+    "w-bu",
+    "w-dui"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "That's wrong.",
+    "Not right.",
+    "No."
+   ]
+  },
+  {
+   "id": "s-u02-020",
+   "hant": "我的名字是{learner}。",
+   "pinyin": "wǒ de míng zi shì {learner} .",
+   "en": "My name is {learner}.",
+   "words": [
+    "w-wo",
+    "w-de",
+    "w-mingzi",
+    "w-shi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "hant_alt": [
+    "我叫{learner}。"
+   ]
+  },
+  {
+   "id": "s-u02-021",
+   "hant": "她叫什麼名字？",
+   "pinyin": "tā jiào shén me míng zi ?",
+   "en": "What is her name?",
+   "words": [
+    "w-ta-she",
+    "w-jiao",
+    "w-shenme",
+    "w-mingzi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "What's her name?"
+   ],
+   "hant_alt": [
+    "他叫什麼名字？"
+   ]
+  },
+  {
+   "id": "s-u02-022",
+   "hant": "{partner}是台灣人，我是{home_country}人。",
+   "pinyin": "{partner} shì tái wān rén , wǒ shì {home_country} rén .",
+   "en": "{partner} is Taiwanese and I'm from {home_country}.",
+   "words": [
+    "w-shi",
+    "w-taiwan",
+    "w-ren",
+    "w-wo"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "{partner} is from Taiwan and I'm from {home_country}.",
+    "{partner} is Taiwanese, I'm from {home_country}."
+   ]
+  },
+  {
+   "id": "s-u02-023",
+   "hant": "我只會說一點。我的中文不好。",
+   "pinyin": "wǒ zhǐ huì shuō yī diǎn . wǒ de zhōng wén bù hǎo .",
+   "en": "I can only speak a little. My Chinese is not good.",
+   "words": [
+    "w-wo",
+    "w-zhi",
+    "w-hui",
+    "w-shuo",
+    "w-yidian",
+    "w-de",
+    "w-zhongwen",
+    "w-bu",
+    "w-hao"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I only speak a little. My Chinese isn't good."
+   ]
+  },
+  {
+   "id": "s-u02-024",
+   "hant": "謝謝您！",
+   "pinyin": "xiè xie nín !",
+   "en": "Thank you! (to an elder)",
+   "words": [
+    "w-xiexie",
+    "w-nin"
+   ],
+   "difficulty": 1,
+   "register": "polite"
+  },
+  {
+   "id": "s-u02-025",
+   "hant": "我是{home_country}人。你會說英文嗎？",
+   "pinyin": "wǒ shì {home_country} rén . nǐ huì shuō yīng wén ma ?",
+   "en": "I'm from {home_country}. Can you speak English?",
+   "words": [
+    "w-wo",
+    "w-shi",
+    "w-ren",
+    "w-ni",
+    "w-hui",
+    "w-shuo",
+    "w-yingwen",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u02-026",
+   "hant": "我不會說英文。",
+   "pinyin": "wǒ bù huì shuō yīng wén .",
+   "en": "I can't speak English.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-hui",
+    "w-shuo",
+    "w-yingwen"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't speak English."
+   ]
+  },
+  {
+   "id": "s-u02-027",
+   "hant": "好！你的中文很好！",
+   "pinyin": "hǎo ! nǐ de zhōng wén hěn hǎo !",
+   "en": "OK! Your Chinese is very good!",
+   "words": [
+    "w-hao",
+    "w-ni",
+    "w-de",
+    "w-zhongwen",
+    "w-hen"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u02-1",
+   "title": "Small talk at dinner",
+   "setting": "Her father starts with the classic questions.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u02-002"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u02-003"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u02-009"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u02-023"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u02-013"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u02-024"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much Chinese does the learner say he speaks?",
+     "options": [
+      "None",
+      "Only a little",
+      "A lot"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does her father say about his Chinese?",
+     "options": [
+      "It is very good",
+      "It is not good",
+      "He cannot understand it"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  },
+  {
+   "id": "d-u02-2",
+   "title": "In a taxi",
+   "setting": "The driver is curious about you.",
+   "lines": [
+    {
+     "speaker": "Driver",
+     "sentence": "s-u02-001"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u02-025"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u02-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u02-017"
+    },
+    {
+     "speaker": "Driver",
+     "sentence": "s-u02-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Can the driver speak English?",
+     "options": [
+      "Yes",
+      "No",
+      "A little"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which language do they agree to use?",
+     "options": [
+      "English",
+      "Chinese",
+      "Both"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u02-1",
+   "title": "Saying no with 不",
+   "pattern": "不 + verb or adjective",
+   "explanation": "Put 不 directly in front of a verb or adjective to make it negative. The one exception is 有 (to have), which you will meet in the next unit.",
+   "examples": [
+    "s-u02-007",
+    "s-u02-015"
+   ]
+  },
+  {
+   "id": "g-u02-2",
+   "title": "會 for learned skills",
+   "pattern": "會 + verb",
+   "explanation": "會 means you know how to do something you had to learn, such as speaking a language. Put 一點 before the noun to say you can do it a little.",
+   "examples": [
+    "s-u02-009",
+    "s-u02-010"
+   ]
+  },
+  {
+   "id": "g-u02-3",
+   "title": "的 for possession",
+   "pattern": "owner + 的 + thing",
+   "explanation": "的 works like 's in English. 我的 is 'my', 你的 is 'your' and 她的 is 'her'.",
+   "examples": [
+    "s-u02-012",
+    "s-u02-013",
+    "s-u02-020"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Praise for your Chinese",
+   "body": "Say two words and someone will tell you your Chinese is very good. It is friendly encouragement. The modest reply is to deny it gently, as in 我的中文不好, rather than to say thank you and agree."
+  },
+  {
+   "title": "哪裡人",
+   "body": "你是哪裡人 is the natural way to ask where someone is from. Among Taiwanese people it usually asks for a city or county, so your fiancee's relatives might answer with Tainan or Kaohsiung."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u02-1",
+   "title": "不 changes tone",
+   "body": "不 is fourth tone, bù, but before another fourth tone it rises to bú. So 不是, 不會 and 不對 are said bú shì, bú huì and bú duì. The app writes bù everywhere and plays the real sound.",
+   "examples": [
+    "w-bu",
+    "w-shi",
+    "w-hui",
+    "w-dui"
+   ]
+  },
+  {
+   "id": "p-u02-2",
+   "title": "The Taiwan sound of zh, ch, sh",
+   "body": "In Taiwan zh, ch and sh are said with the tongue much flatter than in Beijing, so 中 and 說 sound softer and closer to z and s. Aim for a light version and you will sound local.",
+   "examples": [
+    "w-zhongwen",
+    "w-shuo",
+    "w-shi",
+    "w-shenme"
+   ]
+  }
+ ],
+ "mission": "Tell {partner} where you are from and how much Chinese you speak, then ask her the same questions."
+}

@@ -1,0 +1,1043 @@
+{
+ "id": "u38-feelings",
+ "level": "level2",
+ "order": 38,
+ "title": "How I really feel",
+ "goal": "I can say how I feel and why, comfort someone, and describe how things are changing.",
+ "situation": "smalltalk",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-xinqing",
+   "hant": "心情",
+   "pinyin": "xīn qíng",
+   "en": "mood",
+   "pos": "noun",
+   "en_alt": [
+    "state of mind",
+    "feelings"
+   ],
+   "example": "s-u38-001"
+  },
+  {
+   "id": "w-ganjue",
+   "hant": "感覺",
+   "pinyin": "gǎn jué",
+   "en": "feeling, to feel",
+   "pos": "noun",
+   "en_alt": [
+    "feeling",
+    "sense",
+    "to feel"
+   ],
+   "hans": "感觉",
+   "example": "s-u38-023"
+  },
+  {
+   "id": "w-shengqi",
+   "hant": "生氣",
+   "pinyin": "shēng qì",
+   "en": "angry",
+   "pos": "adj",
+   "en_alt": [
+    "to get angry",
+    "to be mad",
+    "annoyed"
+   ],
+   "hans": "生气",
+   "example": "s-u38-003"
+  },
+  {
+   "id": "w-nanguo",
+   "hant": "難過",
+   "pinyin": "nán guò",
+   "en": "sad, upset",
+   "pos": "adj",
+   "en_alt": [
+    "sad",
+    "upset",
+    "to feel bad"
+   ],
+   "hans": "难过",
+   "example": "s-u38-005"
+  },
+  {
+   "id": "w-pa",
+   "hant": "怕",
+   "pinyin": "pà",
+   "en": "to be afraid of",
+   "pos": "verb",
+   "en_alt": [
+    "to fear",
+    "scared",
+    "to be afraid"
+   ],
+   "example": "s-u38-006"
+  },
+  {
+   "id": "w-ku",
+   "hant": "哭",
+   "pinyin": "kū",
+   "en": "to cry",
+   "pos": "verb",
+   "example": "s-u38-019"
+  },
+  {
+   "id": "w-wuliao",
+   "hant": "無聊",
+   "pinyin": "wú liáo",
+   "en": "bored, boring",
+   "pos": "adj",
+   "en_alt": [
+    "boring",
+    "bored",
+    "dull"
+   ],
+   "hans": "无聊",
+   "example": "s-u38-009"
+  },
+  {
+   "id": "w-jimo",
+   "hant": "寂寞",
+   "pinyin": "jí mò",
+   "en": "lonely",
+   "pos": "adj",
+   "note": "Taiwan says jí mò with a rising first syllable.",
+   "example": "s-u38-010"
+  },
+  {
+   "id": "w-xiangjia",
+   "hant": "想家",
+   "pinyin": "xiǎng jiā",
+   "en": "homesick",
+   "pos": "verb",
+   "en_alt": [
+    "to miss home",
+    "to be homesick"
+   ],
+   "example": "s-u38-004"
+  },
+  {
+   "id": "w-fangxin",
+   "hant": "放心",
+   "pinyin": "fàng xīn",
+   "en": "to feel reassured, don't worry",
+   "pos": "verb",
+   "en_alt": [
+    "to rest assured",
+    "to be at ease",
+    "don't worry"
+   ],
+   "example": "s-u38-011"
+  },
+  {
+   "id": "w-houhui",
+   "hant": "後悔",
+   "pinyin": "hòu huǐ",
+   "en": "to regret",
+   "pos": "verb",
+   "hans": "后悔",
+   "example": "s-u38-012"
+  },
+  {
+   "id": "w-xianmu",
+   "hant": "羨慕",
+   "pinyin": "xiàn mù",
+   "en": "to envy",
+   "pos": "verb",
+   "en_alt": [
+    "to be envious of",
+    "jealous (in a nice way)"
+   ],
+   "hans": "羡慕",
+   "example": "s-u38-013"
+  },
+  {
+   "id": "w-shiwang",
+   "hant": "失望",
+   "pinyin": "shī wàng",
+   "en": "disappointed",
+   "pos": "adj",
+   "en_alt": [
+    "to be disappointed",
+    "let down"
+   ],
+   "example": "s-u38-014"
+  },
+  {
+   "id": "w-fan2",
+   "hant": "煩",
+   "pinyin": "fán",
+   "en": "annoyed, fed up",
+   "pos": "adj",
+   "en_alt": [
+    "annoying",
+    "irritated",
+    "bothered"
+   ],
+   "hans": "烦",
+   "example": "s-u38-015"
+  },
+  {
+   "id": "w-taoyan",
+   "hant": "討厭",
+   "pinyin": "tǎo yàn",
+   "en": "to hate, to dislike",
+   "pos": "verb",
+   "en_alt": [
+    "to dislike",
+    "can't stand",
+    "annoying"
+   ],
+   "hans": "讨厌",
+   "example": "s-u38-017"
+  },
+  {
+   "id": "w-qingsong",
+   "hant": "輕鬆",
+   "pinyin": "qīng sōng",
+   "en": "relaxed, easy-going",
+   "pos": "adj",
+   "en_alt": [
+    "relaxing",
+    "relaxed",
+    "easy"
+   ],
+   "hans": "轻松",
+   "example": "s-u38-018"
+  },
+  {
+   "id": "w-shoubuliao",
+   "hant": "受不了",
+   "pinyin": "shòu bù liǎo",
+   "en": "can't stand it",
+   "pos": "phrase",
+   "en_alt": [
+    "can't bear it",
+    "can't take it"
+   ],
+   "example": "s-u38-020"
+  },
+  {
+   "id": "w-yuelaiyue",
+   "hant": "越來越",
+   "pinyin": "yuè lái yuè",
+   "en": "more and more",
+   "pos": "adv",
+   "en_alt": [
+    "increasingly"
+   ],
+   "hans": "越来越",
+   "example": "s-u38-021"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u38-001",
+   "hant": "你今天心情怎麼樣？",
+   "pinyin": "nǐ jīn tiān xīn qíng zěn me yàng ?",
+   "en": "What kind of mood are you in today?",
+   "words": [
+    "w-ni",
+    "w-jintian",
+    "w-xinqing",
+    "w-zenmeyang"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How are you feeling today?"
+   ]
+  },
+  {
+   "id": "s-u38-002",
+   "hant": "我今天心情很好。",
+   "pinyin": "wǒ jīn tiān xīn qíng hěn hǎo .",
+   "en": "I'm in a good mood today.",
+   "words": [
+    "w-wo",
+    "w-jintian",
+    "w-xinqing",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-003",
+   "hant": "你在生氣嗎？",
+   "pinyin": "nǐ zài shēng qì ma ?",
+   "en": "Are you angry?",
+   "words": [
+    "w-ni",
+    "w-zai4",
+    "w-shengqi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Are you mad?"
+   ]
+  },
+  {
+   "id": "s-u38-004",
+   "hant": "我沒有生氣，只是有一點想家。",
+   "pinyin": "wǒ méi yǒu shēng qì , zhǐ shì yǒu yī diǎn xiǎng jiā .",
+   "en": "I'm not angry, I'm just a little homesick.",
+   "words": [
+    "w-wo",
+    "w-meiyou",
+    "w-shengqi",
+    "w-zhi",
+    "w-shi",
+    "w-you",
+    "w-yidian",
+    "w-xiangjia"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-005",
+   "hant": "不要難過。",
+   "pinyin": "bù yào nán guò .",
+   "en": "Don't be sad.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-nanguo"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Don't be upset."
+   ]
+  },
+  {
+   "id": "s-u38-006",
+   "hant": "不要怕！",
+   "pinyin": "bù yào pà !",
+   "en": "Don't be afraid!",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-pa"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Don't be scared!"
+   ]
+  },
+  {
+   "id": "s-u38-007",
+   "hant": "我怕狗。",
+   "pinyin": "wǒ pà gǒu .",
+   "en": "I'm afraid of dogs.",
+   "words": [
+    "w-wo",
+    "w-pa",
+    "w-gou3"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I'm scared of dogs."
+   ]
+  },
+  {
+   "id": "s-u38-008",
+   "hant": "我很怕說中文的時候大家笑我。",
+   "pinyin": "wǒ hěn pà shuō zhōng wén de shí hòu dà jiā xiào wǒ .",
+   "en": "I'm really afraid everyone will laugh at me when I speak Chinese.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-pa",
+    "w-shuo",
+    "w-zhongwen",
+    "w-de",
+    "w-shihou",
+    "w-dajia",
+    "w-xiao4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-009",
+   "hant": "一個人在家很無聊。",
+   "pinyin": "yī ge rén zài jiā hěn wú liáo .",
+   "en": "Being at home on your own is boring.",
+   "words": [
+    "w-yi",
+    "w-ge",
+    "w-ren",
+    "w-zai4",
+    "w-jia",
+    "w-hen",
+    "w-wuliao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "It's boring being home alone."
+   ]
+  },
+  {
+   "id": "s-u38-010",
+   "hant": "我剛來台灣的時候很寂寞。",
+   "pinyin": "wǒ gāng lái tái wān de shí hòu hěn jí mò .",
+   "en": "I was lonely when I first came to Taiwan.",
+   "words": [
+    "w-wo",
+    "w-gang",
+    "w-lai",
+    "w-taiwan",
+    "w-de",
+    "w-shihou",
+    "w-hen",
+    "w-jimo"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "When I had just arrived in Taiwan I felt lonely."
+   ]
+  },
+  {
+   "id": "s-u38-011",
+   "hant": "你放心，沒問題。",
+   "pinyin": "nǐ fàng xīn , méi wèn tí .",
+   "en": "Don't worry, it'll be fine.",
+   "words": [
+    "w-ni",
+    "w-fangxin",
+    "w-meiwenti"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Rest assured, no problem."
+   ]
+  },
+  {
+   "id": "s-u38-012",
+   "hant": "我很後悔沒有早一點學中文。",
+   "pinyin": "wǒ hěn hòu huǐ méi yǒu zǎo yī diǎn xué zhōng wén .",
+   "en": "I really regret not learning Chinese sooner.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-houhui",
+    "w-meiyou",
+    "w-zao",
+    "w-yidian",
+    "w-xue",
+    "w-zhongwen"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I regret that I didn't study Chinese earlier."
+   ]
+  },
+  {
+   "id": "s-u38-013",
+   "hant": "我很羨慕你會說很多語言。",
+   "pinyin": "wǒ hěn xiàn mù nǐ huì shuō hěn duō yǔ yán .",
+   "en": "I envy you for speaking so many languages.",
+   "words": [
+    "w-wo",
+    "w-hen",
+    "w-xianmu",
+    "w-ni",
+    "w-hui",
+    "w-shuo",
+    "w-duo",
+    "w-yuyan"
+   ],
+   "difficulty": 4,
+   "register": "casual",
+   "en_alt": [
+    "I'm jealous that you can speak many languages."
+   ]
+  },
+  {
+   "id": "s-u38-014",
+   "hant": "我對自己很失望。",
+   "pinyin": "wǒ duì zì jǐ hěn shī wàng .",
+   "en": "I'm disappointed in myself.",
+   "words": [
+    "w-wo",
+    "w-dui",
+    "w-ziji",
+    "w-hen",
+    "w-shiwang"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-015",
+   "hant": "這件事讓我很煩。",
+   "pinyin": "zhè jiàn shì ràng wǒ hěn fán .",
+   "en": "This business is really getting to me.",
+   "words": [
+    "w-zhe",
+    "w-jian4",
+    "w-shi-matter",
+    "w-rang",
+    "w-wo",
+    "w-hen",
+    "w-fan2"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This matter is annoying me.",
+    "This is bothering me a lot."
+   ]
+  },
+  {
+   "id": "s-u38-016",
+   "hant": "他讓我很生氣。",
+   "pinyin": "tā ràng wǒ hěn shēng qì .",
+   "en": "He makes me very angry.",
+   "words": [
+    "w-ta",
+    "w-rang",
+    "w-wo",
+    "w-hen",
+    "w-shengqi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He made me really mad."
+   ]
+  },
+  {
+   "id": "s-u38-017",
+   "hant": "我討厭下雨天。",
+   "pinyin": "wǒ tǎo yàn xià yǔ tiān .",
+   "en": "I hate rainy days.",
+   "words": [
+    "w-wo",
+    "w-taoyan",
+    "w-xiayu",
+    "w-tian"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I can't stand rainy days."
+   ]
+  },
+  {
+   "id": "s-u38-018",
+   "hant": "週末在家很輕鬆。",
+   "pinyin": "zhōu mò zài jiā hěn qīng sōng .",
+   "en": "Weekends at home are relaxing.",
+   "words": [
+    "w-zhoumo",
+    "w-zai4",
+    "w-jia",
+    "w-hen",
+    "w-qingsong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Being at home at the weekend is relaxing."
+   ]
+  },
+  {
+   "id": "s-u38-019",
+   "hant": "她看電影的時候哭了。",
+   "pinyin": "tā kàn diàn yǐng de shí hòu kū le .",
+   "en": "She cried during the film.",
+   "words": [
+    "w-ta-she",
+    "w-kan",
+    "w-dianying",
+    "w-de",
+    "w-shihou",
+    "w-ku",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "She cried while watching the movie."
+   ]
+  },
+  {
+   "id": "s-u38-020",
+   "hant": "太熱了，我受不了！",
+   "pinyin": "tài rè le , wǒ shòu bù liǎo !",
+   "en": "It's too hot, I can't stand it!",
+   "words": [
+    "w-tai",
+    "w-re",
+    "w-le",
+    "w-wo",
+    "w-shoubuliao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's too hot. I can't take it!"
+   ]
+  },
+  {
+   "id": "s-u38-021",
+   "hant": "天氣越來越冷了。",
+   "pinyin": "tiān qì yuè lái yuè lěng le .",
+   "en": "The weather is getting colder and colder.",
+   "words": [
+    "w-tianqi",
+    "w-yuelaiyue",
+    "w-leng",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "It's getting colder."
+   ]
+  },
+  {
+   "id": "s-u38-022",
+   "hant": "我越來越喜歡台灣。",
+   "pinyin": "wǒ yuè lái yuè xǐ huān tái wān .",
+   "en": "I like Taiwan more and more.",
+   "words": [
+    "w-wo",
+    "w-yuelaiyue",
+    "w-xihuan",
+    "w-taiwan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'm growing fonder and fonder of Taiwan."
+   ]
+  },
+  {
+   "id": "s-u38-023",
+   "hant": "回家的感覺很好。",
+   "pinyin": "huí jiā de gǎn jué hěn hǎo .",
+   "en": "It feels good to be home.",
+   "words": [
+    "w-hui2",
+    "w-jia",
+    "w-de",
+    "w-ganjue",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Coming home feels great."
+   ]
+  },
+  {
+   "id": "s-u38-024",
+   "hant": "你怎麼了？你在生氣嗎？",
+   "pinyin": "nǐ zěn me le ? nǐ zài shēng qì ma ?",
+   "en": "What's wrong? Are you angry?",
+   "words": [
+    "w-ni",
+    "w-zenme",
+    "w-le",
+    "w-zai4",
+    "w-shengqi",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-025",
+   "hant": "你想你父母嗎？",
+   "pinyin": "nǐ xiǎng nǐ fù mǔ ma ?",
+   "en": "Do you miss your parents?",
+   "words": [
+    "w-ni",
+    "w-xiang",
+    "w-fumu",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-026",
+   "hant": "對。我也很怕說中文的時候大家笑我。",
+   "pinyin": "duì . wǒ yě hěn pà shuō zhōng wén de shí hòu dà jiā xiào wǒ .",
+   "en": "Yes. And I'm also really afraid everyone will laugh at me when I speak Chinese.",
+   "words": [
+    "w-dui",
+    "w-wo",
+    "w-ye",
+    "w-hen",
+    "w-pa",
+    "w-shuo",
+    "w-zhongwen",
+    "w-de",
+    "w-shihou",
+    "w-dajia",
+    "w-xiao4"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-027",
+   "hant": "不要怕！你的中文越來越好了。大家都很喜歡你。",
+   "pinyin": "bù yào pà ! nǐ de zhōng wén yuè lái yuè hǎo le . dà jiā dōu hěn xǐ huān nǐ .",
+   "en": "Don't be afraid! Your Chinese is getting better and better. Everyone really likes you.",
+   "words": [
+    "w-bu",
+    "w-yao",
+    "w-pa",
+    "w-ni",
+    "w-de",
+    "w-zhongwen",
+    "w-yuelaiyue",
+    "w-hao",
+    "w-le",
+    "w-dajia",
+    "w-dou",
+    "w-hen",
+    "w-xihuan"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-028",
+   "hant": "真的嗎？謝謝你。我現在心情好多了。",
+   "pinyin": "zhēn de ma ? xiè xie nǐ . wǒ xiàn zài xīn qíng hǎo duō le .",
+   "en": "Really? Thank you. I'm in a much better mood now.",
+   "words": [
+    "w-zhende",
+    "w-ma",
+    "w-xiexie",
+    "w-ni",
+    "w-wo",
+    "w-xianzai",
+    "w-xinqing",
+    "w-hao",
+    "w-duo",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-029",
+   "hant": "你剛來台灣的時候，我有一點擔心。",
+   "pinyin": "nǐ gāng lái tái wān de shí hòu , wǒ yǒu yī diǎn dān xīn .",
+   "en": "When you first came to Taiwan, I was a little worried.",
+   "words": [
+    "w-ni",
+    "w-gang",
+    "w-lai",
+    "w-taiwan",
+    "w-de",
+    "w-shihou",
+    "w-wo",
+    "w-you",
+    "w-yidian",
+    "w-danxin"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-030",
+   "hant": "我知道。那時候我也很緊張。",
+   "pinyin": "wǒ zhī dào . nà shí hòu wǒ yě hěn jǐn zhāng .",
+   "en": "I know. I was very nervous back then too.",
+   "words": [
+    "w-wo",
+    "w-zhidao",
+    "w-nashihou",
+    "w-ye",
+    "w-hen",
+    "w-jinzhang"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-031",
+   "hant": "現在我很放心。你對{partner}很好。",
+   "pinyin": "xiàn zài wǒ hěn fàng xīn . nǐ duì {partner} hěn hǎo .",
+   "en": "Now my mind is at rest. You're very good to {partner}.",
+   "words": [
+    "w-xianzai",
+    "w-wo",
+    "w-hen",
+    "w-fangxin",
+    "w-ni",
+    "w-dui",
+    "w-hao"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-032",
+   "hant": "謝謝伯父。我會讓她幸福。",
+   "pinyin": "xiè xie bó fù . wǒ huì ràng tā xìng fú .",
+   "en": "Thank you, Uncle. I'll make her happy.",
+   "words": [
+    "w-xiexie",
+    "w-bofu",
+    "w-wo",
+    "w-hui",
+    "w-rang",
+    "w-ta-she",
+    "w-xingfu"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u38-033",
+   "hant": "如果你讓她難過，我會生氣喔！",
+   "pinyin": "rú guǒ nǐ ràng tā nán guò , wǒ huì shēng qì o !",
+   "en": "If you make her sad, I'll be angry, you know!",
+   "words": [
+    "w-ruguo",
+    "w-ni",
+    "w-rang",
+    "w-ta-she",
+    "w-nanguo",
+    "w-wo",
+    "w-hui",
+    "w-shengqi",
+    "w-o"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u38-034",
+   "hant": "您放心，不會的。",
+   "pinyin": "nín fàng xīn , bù huì de .",
+   "en": "Don't worry, that won't happen.",
+   "words": [
+    "w-nin",
+    "w-fangxin",
+    "w-bu",
+    "w-hui",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "Rest assured, I won't."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u38-1",
+   "title": "A bad day",
+   "setting": "{partner} can tell that something is wrong.",
+   "lines": [
+    {
+     "speaker": "Partner",
+     "sentence": "s-u38-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u38-004"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u38-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u38-026"
+    },
+    {
+     "speaker": "Partner",
+     "sentence": "s-u38-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u38-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How is the learner feeling?",
+     "options": [
+      "Angry",
+      "Homesick",
+      "Bored"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is he afraid of?",
+     "options": [
+      "Being laughed at when he speaks Chinese",
+      "Flying home",
+      "Her father"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u38-2",
+   "title": "Her father's blessing",
+   "setting": "Late in the evening {partner}'s father speaks more openly than usual.",
+   "lines": [
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u38-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u38-030"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u38-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u38-032"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u38-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u38-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did her father feel at first?",
+     "options": [
+      "Angry",
+      "A little worried",
+      "Delighted"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the learner promise?",
+     "options": [
+      "To learn Chinese faster",
+      "To make her happy",
+      "To move to Taiwan"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u38-1",
+   "title": "More and more, with 越來越",
+   "pattern": "越來越 + adjective or feeling verb (+ 了)",
+   "explanation": "越來越 says something keeps increasing: 越來越冷, 越來越好, 越來越喜歡. A 了 at the end underlines the change.",
+   "examples": [
+    "s-u38-021",
+    "s-u38-022",
+    "s-u38-027"
+   ]
+  },
+  {
+   "id": "g-u38-2",
+   "title": "Making someone feel",
+   "pattern": "讓 + person + (很) + feeling",
+   "explanation": "讓 with a feeling means to make someone feel that way: 他讓我很生氣, 我會讓她幸福. The cause comes first, then 讓, then the person.",
+   "examples": [
+    "s-u38-015",
+    "s-u38-016",
+    "s-u38-032"
+   ]
+  },
+  {
+   "id": "g-u38-3",
+   "title": "Afraid of, with 怕",
+   "pattern": "怕 + thing or situation",
+   "explanation": "怕 takes whatever frightens you directly: 怕狗, 怕遲到. A whole situation can follow it too: 怕大家笑我.",
+   "examples": [
+    "s-u38-007",
+    "s-u38-008"
+   ]
+  },
+  {
+   "id": "g-u38-4",
+   "title": "Don't, with 不要",
+   "pattern": "不要 + verb or feeling",
+   "explanation": "不要 before a verb or feeling tells someone not to do or feel it: 不要怕, 不要難過, 不要擔心. Adding 啦 or 喔 at the end keeps it gentle.",
+   "examples": [
+    "s-u38-005",
+    "s-u38-006"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Feelings shown through actions",
+   "body": "Parents in Taiwan rarely say 我愛你 to their grown children, and may never say it to you. Affection is shown by cutting fruit for you, asking whether you have eaten and worrying about your jacket. A father saying 我很放心 is about as emotional as it gets."
+  },
+  {
+   "title": "放心",
+   "body": "放心 literally means 'put your heart down'. Telling an elder 您放心 is a promise that you will look after things. It is the word her parents most want to hear from you."
+  },
+  {
+   "title": "Complaining together",
+   "body": "Mild complaints about the heat, the rain or being tired are a friendly way to bond. 好熱，我受不了 said with a smile invites sympathy and usually a cold drink."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u38-1",
+   "title": "Taiwan reading: 寂寞",
+   "body": "Taiwan says jí mò, rising then falling. Mainland speakers say jìmò with two falling tones.",
+   "examples": [
+    "w-jimo",
+    "w-wuliao",
+    "w-nanguo"
+   ]
+  },
+  {
+   "id": "p-u38-2",
+   "title": "yuè lái yuè",
+   "body": "越 is yuè: round the lips for ü, then open to 'eh', with a sharp fall. The middle 來 is lighter. Say the three syllables as one smooth unit.",
+   "examples": [
+    "w-yuelaiyue",
+    "w-yinyue",
+    "w-yue"
+   ]
+  }
+ ],
+ "mission": "Tell {partner} in Chinese how you felt on your first visit to her family and how you feel now, using 越來越.",
+ "family_focus": [
+  "partner",
+  "father"
+ ]
+}

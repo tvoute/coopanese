@@ -1,0 +1,907 @@
+{
+ "id": "u03-family",
+ "level": "novice1",
+ "order": 3,
+ "title": "Her family and mine",
+ "goal": "I can name family members, greet her elders with the right title and say who someone is.",
+ "situation": "family",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-zhe",
+   "hant": "這",
+   "pinyin": "zhè",
+   "en": "this",
+   "pos": "pronoun",
+   "hans": "这",
+   "example": "s-u03-001"
+  },
+  {
+   "id": "w-na4",
+   "hant": "那",
+   "pinyin": "nà",
+   "en": "that",
+   "pos": "pronoun",
+   "example": "s-u03-003"
+  },
+  {
+   "id": "w-shei",
+   "hant": "誰",
+   "pinyin": "shéi",
+   "en": "who",
+   "pos": "pronoun",
+   "hans": "谁",
+   "example": "s-u03-001"
+  },
+  {
+   "id": "w-baba",
+   "hant": "爸爸",
+   "pinyin": "bà ba",
+   "en": "dad",
+   "pos": "noun",
+   "en_alt": [
+    "father"
+   ],
+   "example": "s-u03-002"
+  },
+  {
+   "id": "w-mama",
+   "hant": "媽媽",
+   "pinyin": "mā ma",
+   "en": "mum",
+   "pos": "noun",
+   "en_alt": [
+    "mom",
+    "mother"
+   ],
+   "hans": "妈妈",
+   "example": "s-u03-003"
+  },
+  {
+   "id": "w-gege",
+   "hant": "哥哥",
+   "pinyin": "gē ge",
+   "en": "older brother",
+   "pos": "noun",
+   "en_alt": [
+    "big brother"
+   ],
+   "example": "s-u03-009"
+  },
+  {
+   "id": "w-jiejie",
+   "hant": "姊姊",
+   "pinyin": "jiě jie",
+   "en": "older sister",
+   "pos": "noun",
+   "en_alt": [
+    "big sister"
+   ],
+   "note": "Taiwan usually writes 姊姊. The form 姐姐 is the same word.",
+   "example": "s-u03-012"
+  },
+  {
+   "id": "w-didi",
+   "hant": "弟弟",
+   "pinyin": "dì di",
+   "en": "younger brother",
+   "pos": "noun",
+   "en_alt": [
+    "little brother"
+   ],
+   "example": "s-u03-011"
+  },
+  {
+   "id": "w-meimei",
+   "hant": "妹妹",
+   "pinyin": "mèi mei",
+   "en": "younger sister",
+   "pos": "noun",
+   "en_alt": [
+    "little sister"
+   ],
+   "example": "s-u03-010"
+  },
+  {
+   "id": "w-jia",
+   "hant": "家",
+   "pinyin": "jiā",
+   "en": "home, family",
+   "pos": "noun",
+   "en_alt": [
+    "home",
+    "family",
+    "house"
+   ],
+   "example": "s-u03-016"
+  },
+  {
+   "id": "w-you",
+   "hant": "有",
+   "pinyin": "yǒu",
+   "en": "to have",
+   "pos": "verb",
+   "en_alt": [
+    "there is",
+    "there are"
+   ],
+   "example": "s-u03-009"
+  },
+  {
+   "id": "w-meiyou",
+   "hant": "沒有",
+   "pinyin": "méi yǒu",
+   "en": "to not have",
+   "pos": "verb",
+   "en_alt": [
+    "don't have",
+    "there isn't"
+   ],
+   "hans": "没有",
+   "example": "s-u03-011"
+  },
+  {
+   "id": "w-gen",
+   "hant": "跟",
+   "pinyin": "gēn",
+   "en": "and, with",
+   "pos": "other",
+   "en_alt": [
+    "and",
+    "with"
+   ],
+   "note": "跟 is the everyday spoken word for 'and' between nouns. 和 (hàn in Taiwan, also hé) means the same.",
+   "example": "s-u03-010"
+  },
+  {
+   "id": "w-pengyou",
+   "hant": "朋友",
+   "pinyin": "péng yǒu",
+   "en": "friend",
+   "pos": "noun",
+   "note": "Taiwan keeps the full third tone on 友.",
+   "example": "s-u03-015"
+  },
+  {
+   "id": "w-nvpengyou",
+   "hant": "女朋友",
+   "pinyin": "nǚ péng yǒu",
+   "en": "girlfriend",
+   "pos": "noun",
+   "example": "s-u03-005"
+  },
+  {
+   "id": "w-weihunqi",
+   "hant": "未婚妻",
+   "pinyin": "wèi hūn qī",
+   "en": "fiancée",
+   "pos": "noun",
+   "example": "s-u03-004"
+  },
+  {
+   "id": "w-bofu",
+   "hant": "伯父",
+   "pinyin": "bó fù",
+   "en": "uncle (polite title for her father)",
+   "pos": "noun",
+   "en_alt": [
+    "uncle"
+   ],
+   "note": "The polite way to address your partner's father before you are married.",
+   "example": "s-u03-007"
+  },
+  {
+   "id": "w-bomu",
+   "hant": "伯母",
+   "pinyin": "bó mǔ",
+   "en": "auntie (polite title for her mother)",
+   "pos": "noun",
+   "en_alt": [
+    "auntie",
+    "aunt"
+   ],
+   "note": "The polite way to address your partner's mother before you are married.",
+   "example": "s-u03-007"
+  },
+  {
+   "id": "w-agong",
+   "hant": "阿公",
+   "pinyin": "ā gōng",
+   "en": "grandpa",
+   "pos": "noun",
+   "en_alt": [
+    "grandfather"
+   ],
+   "note": "The usual word in Taiwan for either grandfather. Textbooks teach 爺爺 and 外公.",
+   "example": "s-u03-008"
+  },
+  {
+   "id": "w-ama",
+   "hant": "阿嬤",
+   "pinyin": "ā mà",
+   "en": "grandma",
+   "pos": "noun",
+   "en_alt": [
+    "grandmother"
+   ],
+   "note": "The usual word in Taiwan for either grandmother. Textbooks teach 奶奶 and 外婆.",
+   "hans": "阿嬷",
+   "example": "s-u03-008"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u03-001",
+   "hant": "這是誰？",
+   "pinyin": "zhè shì shéi ?",
+   "en": "Who is this?",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-shei"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-002",
+   "hant": "這是我爸爸。",
+   "pinyin": "zhè shì wǒ bà ba .",
+   "en": "This is my dad.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-baba"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is my father."
+   ],
+   "hant_alt": [
+    "這是我的爸爸。"
+   ]
+  },
+  {
+   "id": "s-u03-003",
+   "hant": "那是我媽媽。",
+   "pinyin": "nà shì wǒ mā ma .",
+   "en": "That is my mum.",
+   "words": [
+    "w-na4",
+    "w-shi",
+    "w-wo",
+    "w-mama"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "That's my mom.",
+    "That is my mother."
+   ],
+   "hant_alt": [
+    "那是我的媽媽。"
+   ]
+  },
+  {
+   "id": "s-u03-004",
+   "hant": "{partner}是我的未婚妻。",
+   "pinyin": "{partner} shì wǒ de wèi hūn qī .",
+   "en": "{partner} is my fiancée.",
+   "words": [
+    "w-shi",
+    "w-wo",
+    "w-de",
+    "w-weihunqi"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-005",
+   "hant": "她是我女朋友。",
+   "pinyin": "tā shì wǒ nǚ péng yǒu .",
+   "en": "She is my girlfriend.",
+   "words": [
+    "w-ta-she",
+    "w-shi",
+    "w-wo",
+    "w-nvpengyou"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She's my girlfriend."
+   ],
+   "hant_alt": [
+    "她是我的女朋友。"
+   ]
+  },
+  {
+   "id": "s-u03-006",
+   "hant": "這是{partner}的媽媽。",
+   "pinyin": "zhè shì {partner} de mā ma .",
+   "en": "This is {partner}'s mum.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-de",
+    "w-mama"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is {partner}'s mom.",
+    "This is {partner}'s mother."
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u03-007",
+   "hant": "伯父好！伯母好！",
+   "pinyin": "bó fù hǎo ! bó mǔ hǎo !",
+   "en": "Hello, Uncle! Hello, Auntie!",
+   "words": [
+    "w-bofu",
+    "w-hao",
+    "w-bomu"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "requires": [
+    "father",
+    "mother"
+   ]
+  },
+  {
+   "id": "s-u03-008",
+   "hant": "阿公好！阿嬤好！",
+   "pinyin": "ā gōng hǎo ! ā mà hǎo !",
+   "en": "Hello, Grandpa! Hello, Grandma!",
+   "words": [
+    "w-agong",
+    "w-hao",
+    "w-ama"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-009",
+   "hant": "你有哥哥嗎？",
+   "pinyin": "nǐ yǒu gē ge ma ?",
+   "en": "Do you have an older brother?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-gege",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you have a big brother?",
+    "Do you have any older brothers?"
+   ]
+  },
+  {
+   "id": "s-u03-010",
+   "hant": "我有哥哥跟妹妹。",
+   "pinyin": "wǒ yǒu gē ge gēn mèi mei .",
+   "en": "I have an older brother and a younger sister.",
+   "words": [
+    "w-wo",
+    "w-you",
+    "w-gege",
+    "w-gen",
+    "w-meimei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I have a big brother and a little sister."
+   ]
+  },
+  {
+   "id": "s-u03-011",
+   "hant": "我沒有弟弟。",
+   "pinyin": "wǒ méi yǒu dì di .",
+   "en": "I don't have a younger brother.",
+   "words": [
+    "w-wo",
+    "w-meiyou",
+    "w-didi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "I have no younger brother.",
+    "I don't have a little brother."
+   ]
+  },
+  {
+   "id": "s-u03-012",
+   "hant": "她有姊姊，沒有妹妹。",
+   "pinyin": "tā yǒu jiě jie , méi yǒu mèi mei .",
+   "en": "She has an older sister but no younger sister.",
+   "words": [
+    "w-ta-she",
+    "w-you",
+    "w-jiejie",
+    "w-meiyou",
+    "w-meimei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "She has an older sister, no younger sister.",
+    "She has a big sister but no little sister."
+   ]
+  },
+  {
+   "id": "s-u03-013",
+   "hant": "他是我弟弟。",
+   "pinyin": "tā shì wǒ dì di .",
+   "en": "He is my younger brother.",
+   "words": [
+    "w-ta",
+    "w-shi",
+    "w-wo",
+    "w-didi"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He's my little brother."
+   ],
+   "hant_alt": [
+    "他是我的弟弟。"
+   ]
+  },
+  {
+   "id": "s-u03-014",
+   "hant": "那是你姊姊嗎？",
+   "pinyin": "nà shì nǐ jiě jie ma ?",
+   "en": "Is that your older sister?",
+   "words": [
+    "w-na4",
+    "w-shi",
+    "w-ni",
+    "w-jiejie",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is that your big sister?"
+   ],
+   "hant_alt": [
+    "那是你的姊姊嗎？"
+   ]
+  },
+  {
+   "id": "s-u03-015",
+   "hant": "不是，那是我朋友。",
+   "pinyin": "bù shì , nà shì wǒ péng yǒu .",
+   "en": "No, that's my friend.",
+   "words": [
+    "w-bu",
+    "w-shi",
+    "w-na4",
+    "w-wo",
+    "w-pengyou"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "No, that is my friend."
+   ],
+   "hant_alt": [
+    "不是，那是我的朋友。"
+   ]
+  },
+  {
+   "id": "s-u03-016",
+   "hant": "她的家人很好。",
+   "pinyin": "tā de jiā rén hěn hǎo .",
+   "en": "Her family is very nice.",
+   "words": [
+    "w-ta-she",
+    "w-de",
+    "w-jia",
+    "w-ren",
+    "w-hen",
+    "w-hao"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Her family are very nice.",
+    "Her family is lovely."
+   ]
+  },
+  {
+   "id": "s-u03-017",
+   "hant": "你家有誰？",
+   "pinyin": "nǐ jiā yǒu shéi ?",
+   "en": "Who is in your family?",
+   "words": [
+    "w-ni",
+    "w-jia",
+    "w-you",
+    "w-shei"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Who's in your family?"
+   ]
+  },
+  {
+   "id": "s-u03-018",
+   "hant": "我家有爸爸、媽媽跟哥哥。",
+   "pinyin": "wǒ jiā yǒu bà ba , mā ma gēn gē ge .",
+   "en": "In my family there's my dad, my mum and my older brother.",
+   "words": [
+    "w-wo",
+    "w-jia",
+    "w-you",
+    "w-baba",
+    "w-mama",
+    "w-gen",
+    "w-gege"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "My family is my dad, my mom and my older brother.",
+    "There's my dad, mum and big brother in my family."
+   ]
+  },
+  {
+   "id": "s-u03-019",
+   "hant": "你爸爸媽媽好嗎？",
+   "pinyin": "nǐ bà ba mā ma hǎo ma ?",
+   "en": "How are your mum and dad?",
+   "words": [
+    "w-ni",
+    "w-baba",
+    "w-mama",
+    "w-hao",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "How are your parents?"
+   ]
+  },
+  {
+   "id": "s-u03-020",
+   "hant": "他們很好，謝謝。",
+   "pinyin": "tā men hěn hǎo , xiè xie .",
+   "en": "They're fine, thank you.",
+   "words": [
+    "w-tamen",
+    "w-hen",
+    "w-hao",
+    "w-xiexie"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "They are well, thanks."
+   ]
+  },
+  {
+   "id": "s-u03-021",
+   "hant": "誰是你哥哥？",
+   "pinyin": "shéi shì nǐ gē ge ?",
+   "en": "Which one is your older brother?",
+   "words": [
+    "w-shei",
+    "w-shi",
+    "w-ni",
+    "w-gege"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Who is your older brother?"
+   ]
+  },
+  {
+   "id": "s-u03-022",
+   "hant": "這是我爸爸，那是我媽媽。",
+   "pinyin": "zhè shì wǒ bà ba , nà shì wǒ mā ma .",
+   "en": "This is my dad and that is my mum.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-baba",
+    "w-na4",
+    "w-mama"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "This is my dad, that's my mom."
+   ]
+  },
+  {
+   "id": "s-u03-023",
+   "hant": "有，我有哥哥跟妹妹。",
+   "pinyin": "yǒu , wǒ yǒu gē ge gēn mèi mei .",
+   "en": "Yes, I have an older brother and a younger sister.",
+   "words": [
+    "w-you",
+    "w-wo",
+    "w-gege",
+    "w-gen",
+    "w-meimei"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-024",
+   "hant": "那是你妹妹嗎？",
+   "pinyin": "nà shì nǐ mèi mei ma ?",
+   "en": "Is that your younger sister?",
+   "words": [
+    "w-na4",
+    "w-shi",
+    "w-ni",
+    "w-meimei",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-025",
+   "hant": "這是我家人。",
+   "pinyin": "zhè shì wǒ jiā rén .",
+   "en": "This is my family.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-jia",
+    "w-ren"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-026",
+   "hant": "這是我阿嬤。那是我哥哥。",
+   "pinyin": "zhè shì wǒ ā mà . nà shì wǒ gē ge .",
+   "en": "This is my grandma. That is my older brother.",
+   "words": [
+    "w-zhe",
+    "w-shi",
+    "w-wo",
+    "w-ama",
+    "w-na4",
+    "w-gege"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-027",
+   "hant": "你有弟弟嗎？",
+   "pinyin": "nǐ yǒu dì di ma ?",
+   "en": "Do you have a younger brother?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-didi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u03-028",
+   "hant": "沒有，我只有哥哥。",
+   "pinyin": "méi yǒu , wǒ zhǐ yǒu gē ge .",
+   "en": "No, I only have an older brother.",
+   "words": [
+    "w-meiyou",
+    "w-wo",
+    "w-zhi",
+    "w-you",
+    "w-gege"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u03-1",
+   "title": "Family photos",
+   "setting": "Her mother asks about the photos on your phone.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u03-001"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u03-022"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u03-009"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u03-023"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u03-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u03-015"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which siblings does the learner have?",
+     "options": [
+      "An older brother and a younger sister",
+      "Two younger brothers",
+      "An older sister only"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is the last person in the photo?",
+     "options": [
+      "His younger sister",
+      "His friend",
+      "His mum"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  },
+  {
+   "id": "d-u03-2",
+   "title": "Who is who",
+   "setting": "A friend shows you a photo of her own family.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u03-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u03-001"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u03-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u03-027"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u03-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who does the friend point to first?",
+     "options": [
+      "Her grandma",
+      "Her mum",
+      "Her older sister"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Does the friend have a younger brother?",
+     "options": [
+      "Yes",
+      "No",
+      "She does not say"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u03-1",
+   "title": "Dropping 的 with close family",
+   "pattern": "我 + family member",
+   "explanation": "With close relatives and friends you usually leave 的 out: 我媽媽, 你哥哥, 我朋友. Keeping 的 is also correct and sounds a little more careful.",
+   "examples": [
+    "s-u03-002",
+    "s-u03-003"
+   ]
+  },
+  {
+   "id": "g-u03-2",
+   "title": "Having and not having",
+   "pattern": "有 / 沒有",
+   "explanation": "有 means to have. Its negative is always 沒有 and never 不有. To answer yes or no, just repeat the verb: 有 or 沒有.",
+   "examples": [
+    "s-u03-009",
+    "s-u03-011"
+   ]
+  },
+  {
+   "id": "g-u03-3",
+   "title": "Joining nouns with 跟",
+   "pattern": "A 跟 B",
+   "explanation": "跟 joins two nouns, like 'and'. It cannot join two sentences. In a list, separate the earlier items with the pause mark 、 and put 跟 before the last one.",
+   "examples": [
+    "s-u03-010",
+    "s-u03-018"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "What to call her parents",
+   "body": "Before the wedding, greet her father as 伯父 and her mother as 伯母, followed by 好. Some families prefer the warmer 叔叔 and 阿姨, so ask {partner}. After the wedding you will be expected to call them 爸 and 媽."
+  },
+  {
+   "title": "Older or younger matters",
+   "body": "Chinese has no single word for brother or sister. You always say whether they are older or younger than you, and people may ask your age to work out what to call you."
+  },
+  {
+   "title": "阿公 and 阿嬤",
+   "body": "These two words come from Taiwanese but everyone uses them in Mandarin too. Greeting her grandparents with 阿公好 and 阿嬤好 will delight them."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u03-1",
+   "title": "The neutral tone",
+   "body": "The second syllable of 爸爸, 媽媽, 哥哥 and the other doubled family words is neutral: short, light and without its own pitch shape.",
+   "examples": [
+    "w-baba",
+    "w-mama",
+    "w-gege",
+    "w-meimei"
+   ]
+  },
+  {
+   "id": "p-u03-2",
+   "title": "The sound of 女",
+   "body": "The ü in nǚ is said with the tongue in the position for 'ee' and the lips rounded as for 'oo'. It is not the same as the u in bù.",
+   "examples": [
+    "w-nvpengyou",
+    "w-bu"
+   ]
+  }
+ ],
+ "mission": "Look at a family photo with {partner} and say who each person is in Chinese.",
+ "family_focus": [
+  "mother",
+  "father",
+  "grandmother_paternal",
+  "grandmother_maternal",
+  "grandfather_paternal",
+  "grandfather_maternal"
+ ]
+}

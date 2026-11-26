@@ -1,0 +1,1000 @@
+{
+ "id": "u34-taiwan-particles",
+ "level": "level2",
+ "order": 34,
+ "title": "Sounding Taiwanese: 喔, 啦, 耶",
+ "goal": "I can understand and use the little words at the end of Taiwanese sentences that make speech sound warm and natural.",
+ "situation": "smalltalk",
+ "minutes": 40,
+ "core": true,
+ "words": [
+  {
+   "id": "w-o",
+   "hant": "喔",
+   "pinyin": "o",
+   "en": "(softens a sentence, or shows you have just learned something)",
+   "pos": "particle",
+   "en_alt": [
+    "oh",
+    "OK?"
+   ],
+   "note": "The most typical Taiwan particle. It turns an order into a friendly reminder.",
+   "example": "s-u34-001"
+  },
+  {
+   "id": "w-la0",
+   "hant": "啦",
+   "pinyin": "la",
+   "en": "(insists, reassures or brushes something off)",
+   "pos": "particle",
+   "en_alt": [
+    "come on"
+   ],
+   "example": "s-u34-004"
+  },
+  {
+   "id": "w-ye0",
+   "hant": "耶",
+   "pinyin": "ye",
+   "en": "(shows surprise, delight or hesitation)",
+   "pos": "particle",
+   "en_alt": [
+    "hey",
+    "wow"
+   ],
+   "example": "s-u34-007"
+  },
+  {
+   "id": "w-a",
+   "hant": "啊",
+   "pinyin": "a",
+   "en": "(adds warmth or obviousness)",
+   "pos": "particle",
+   "en_alt": [
+    "ah"
+   ],
+   "example": "s-u34-010"
+  },
+  {
+   "id": "w-duia",
+   "hant": "對啊",
+   "pinyin": "duì a",
+   "en": "yeah, that's right",
+   "pos": "phrase",
+   "en_alt": [
+    "yes",
+    "exactly",
+    "that's right"
+   ],
+   "hans": "对啊",
+   "example": "s-u34-009"
+  },
+  {
+   "id": "w-ma-obviously",
+   "hant": "嘛",
+   "pinyin": "ma",
+   "en": "(says something is obvious, or coaxes)",
+   "pos": "particle",
+   "en_alt": [
+    "after all",
+    "come on"
+   ],
+   "example": "s-u34-011"
+  },
+  {
+   "id": "w-luo",
+   "hant": "囉",
+   "pinyin": "luo",
+   "en": "(announces that something is starting or done)",
+   "pos": "particle",
+   "en_alt": [
+    "here we go"
+   ],
+   "hans": "啰",
+   "example": "s-u34-012"
+  },
+  {
+   "id": "w-ei",
+   "hant": "欸",
+   "pinyin": "èi",
+   "en": "hey",
+   "pos": "phrase",
+   "en_alt": [
+    "eh",
+    "hey"
+   ],
+   "note": "Gets someone's attention. Friendly among equals, too casual for elders.",
+   "example": "s-u34-013"
+  },
+  {
+   "id": "w-wa",
+   "hant": "哇",
+   "pinyin": "wā",
+   "en": "wow",
+   "pos": "phrase",
+   "example": "s-u34-014"
+  },
+  {
+   "id": "w-chao",
+   "hant": "超",
+   "pinyin": "chāo",
+   "en": "super, really",
+   "pos": "adv",
+   "en_alt": [
+    "super",
+    "extremely",
+    "so"
+   ],
+   "example": "s-u34-015"
+  },
+  {
+   "id": "w-man2",
+   "hant": "蠻",
+   "pinyin": "mán",
+   "en": "pretty, quite",
+   "pos": "adv",
+   "en_alt": [
+    "quite",
+    "rather",
+    "fairly"
+   ],
+   "note": "Also written 滿. Usually followed by an adjective and 的.",
+   "hans": "蛮",
+   "example": "s-u34-016"
+  },
+  {
+   "id": "w-bang4",
+   "hant": "棒",
+   "pinyin": "bàng",
+   "en": "great, excellent",
+   "pos": "adj",
+   "en_alt": [
+    "awesome",
+    "wonderful"
+   ],
+   "example": "s-u34-018"
+  },
+  {
+   "id": "w-lihai",
+   "hant": "厲害",
+   "pinyin": "lì hài",
+   "en": "amazing, impressive",
+   "pos": "adj",
+   "en_alt": [
+    "awesome",
+    "skilled",
+    "incredible",
+    "formidable"
+   ],
+   "note": "Taiwan gives 害 its full falling tone.",
+   "hans": "厉害",
+   "example": "s-u34-017"
+  },
+  {
+   "id": "w-kuazhang",
+   "hant": "誇張",
+   "pinyin": "kuā zhāng",
+   "en": "over the top, ridiculous",
+   "pos": "adj",
+   "en_alt": [
+    "exaggerated",
+    "outrageous",
+    "too much"
+   ],
+   "hans": "夸张",
+   "example": "s-u34-019"
+  },
+  {
+   "id": "w-jiayou",
+   "hant": "加油",
+   "pinyin": "jiā yóu",
+   "en": "you can do it, keep going",
+   "pos": "phrase",
+   "en_alt": [
+    "go for it",
+    "come on",
+    "good luck",
+    "to refuel"
+   ],
+   "example": "s-u34-020"
+  },
+  {
+   "id": "w-zaogao",
+   "hant": "糟糕",
+   "pinyin": "zāo gāo",
+   "en": "oh no, that's bad",
+   "pos": "adj",
+   "en_alt": [
+    "oh no",
+    "terrible",
+    "uh-oh"
+   ],
+   "example": "s-u34-021"
+  },
+  {
+   "id": "w-meicha",
+   "hant": "沒差",
+   "pinyin": "méi chā",
+   "en": "it makes no difference",
+   "pos": "phrase",
+   "en_alt": [
+    "either way",
+    "it doesn't matter",
+    "no difference"
+   ],
+   "note": "Casual Taiwan speech. With elders, say 都可以.",
+   "hans": "没差",
+   "example": "s-u34-022"
+  },
+  {
+   "id": "w-zhendejiade",
+   "hant": "真的假的",
+   "pinyin": "zhēn de jiǎ de",
+   "en": "seriously?",
+   "pos": "phrase",
+   "en_alt": [
+    "really?",
+    "no way",
+    "are you serious?"
+   ],
+   "example": "s-u34-023"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u34-001",
+   "hant": "小心喔！",
+   "pinyin": "xiǎo xīn o !",
+   "en": "Be careful, OK?",
+   "words": [
+    "w-xiaoxin",
+    "w-o"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Take care!",
+    "Careful now!"
+   ]
+  },
+  {
+   "id": "s-u34-002",
+   "hant": "我先走喔。",
+   "pinyin": "wǒ xiān zǒu o .",
+   "en": "I'm heading off now, OK?",
+   "words": [
+    "w-wo",
+    "w-xian",
+    "w-zou",
+    "w-o"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I'll be going first.",
+    "I'm off now."
+   ]
+  },
+  {
+   "id": "s-u34-003",
+   "hant": "是喔？",
+   "pinyin": "shì o ?",
+   "en": "Oh, really?",
+   "words": [
+    "w-shi",
+    "w-o"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Is that so?",
+    "Oh?"
+   ]
+  },
+  {
+   "id": "s-u34-004",
+   "hant": "好啦！",
+   "pinyin": "hǎo la !",
+   "en": "All right, all right!",
+   "words": [
+    "w-hao",
+    "w-la0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "OK, fine!",
+    "Okay then!"
+   ]
+  },
+  {
+   "id": "s-u34-005",
+   "hant": "不會啦！",
+   "pinyin": "bù huì la !",
+   "en": "Not at all!",
+   "words": [
+    "w-bu",
+    "w-hui",
+    "w-la0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Don't mention it!",
+    "It's nothing!"
+   ]
+  },
+  {
+   "id": "s-u34-006",
+   "hant": "沒有啦！",
+   "pinyin": "méi yǒu la !",
+   "en": "No, no, not really!",
+   "words": [
+    "w-meiyou",
+    "w-la0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Oh, not at all!",
+    "No way!"
+   ]
+  },
+  {
+   "id": "s-u34-007",
+   "hant": "真的很好吃耶！",
+   "pinyin": "zhēn de hěn hǎo chī ye !",
+   "en": "Hey, it really is delicious!",
+   "words": [
+    "w-zhende",
+    "w-hen",
+    "w-haochi",
+    "w-ye0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Wow, it's really tasty!"
+   ]
+  },
+  {
+   "id": "s-u34-008",
+   "hant": "我不知道耶。",
+   "pinyin": "wǒ bù zhī dào ye .",
+   "en": "Hmm, I'm not sure.",
+   "words": [
+    "w-wo",
+    "w-bu",
+    "w-zhidao",
+    "w-ye0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I don't really know.",
+    "I don't know, actually."
+   ]
+  },
+  {
+   "id": "s-u34-009",
+   "hant": "對啊！",
+   "pinyin": "duì a !",
+   "en": "Yeah!",
+   "words": [
+    "w-duia"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "That's right!",
+    "Exactly!"
+   ]
+  },
+  {
+   "id": "s-u34-010",
+   "hant": "好啊！",
+   "pinyin": "hǎo a !",
+   "en": "Sure!",
+   "words": [
+    "w-hao",
+    "w-a"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Sounds good!",
+    "OK!"
+   ]
+  },
+  {
+   "id": "s-u34-011",
+   "hant": "慢慢來嘛。",
+   "pinyin": "màn màn lái ma .",
+   "en": "Take your time, there's no rush.",
+   "words": [
+    "w-manman",
+    "w-lai",
+    "w-ma-obviously"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Come on, take it slowly."
+   ]
+  },
+  {
+   "id": "s-u34-012",
+   "hant": "開動囉！",
+   "pinyin": "kāi dòng luo !",
+   "en": "Time to eat!",
+   "words": [
+    "w-kaidong",
+    "w-luo"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let's dig in!",
+    "Let's start eating!"
+   ]
+  },
+  {
+   "id": "s-u34-013",
+   "hant": "欸，你看！",
+   "pinyin": "èi , nǐ kàn !",
+   "en": "Hey, look!",
+   "words": [
+    "w-ei",
+    "w-ni",
+    "w-kan"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-014",
+   "hant": "哇，好漂亮！",
+   "pinyin": "wā , hǎo piào liàng !",
+   "en": "Wow, how pretty!",
+   "words": [
+    "w-wa",
+    "w-hao",
+    "w-piaoliang"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Wow, so beautiful!"
+   ]
+  },
+  {
+   "id": "s-u34-015",
+   "hant": "這個超好吃。",
+   "pinyin": "zhè ge chāo hǎo chī .",
+   "en": "This is super tasty.",
+   "words": [
+    "w-zhege",
+    "w-chao",
+    "w-haochi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "This one is really delicious."
+   ]
+  },
+  {
+   "id": "s-u34-016",
+   "hant": "今天蠻冷的。",
+   "pinyin": "jīn tiān mán lěng de .",
+   "en": "It's pretty cold today.",
+   "words": [
+    "w-jintian",
+    "w-man2",
+    "w-leng",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Today is quite cold."
+   ]
+  },
+  {
+   "id": "s-u34-017",
+   "hant": "你好厲害！",
+   "pinyin": "nǐ hǎo lì hài !",
+   "en": "You're amazing!",
+   "words": [
+    "w-ni",
+    "w-hao",
+    "w-lihai"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "You're so good!",
+    "Impressive!"
+   ]
+  },
+  {
+   "id": "s-u34-018",
+   "hant": "太棒了！",
+   "pinyin": "tài bàng le !",
+   "en": "That's great!",
+   "words": [
+    "w-tai",
+    "w-bang4",
+    "w-le"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Awesome!",
+    "Wonderful!"
+   ]
+  },
+  {
+   "id": "s-u34-019",
+   "hant": "太誇張了吧！",
+   "pinyin": "tài kuā zhāng le ba !",
+   "en": "That's way over the top!",
+   "words": [
+    "w-tai",
+    "w-kuazhang",
+    "w-le",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "That's ridiculous!",
+    "You've got to be kidding!"
+   ]
+  },
+  {
+   "id": "s-u34-020",
+   "hant": "加油！",
+   "pinyin": "jiā yóu !",
+   "en": "You can do it!",
+   "words": [
+    "w-jiayou"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Go for it!",
+    "Keep going!",
+    "Good luck!"
+   ]
+  },
+  {
+   "id": "s-u34-021",
+   "hant": "糟糕，我忘記帶錢包了！",
+   "pinyin": "zāo gāo , wǒ wàng jì dài qián bāo le !",
+   "en": "Oh no, I forgot to bring my wallet!",
+   "words": [
+    "w-zaogao",
+    "w-wo",
+    "w-wangji",
+    "w-dai",
+    "w-qianbao",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Uh-oh, I forgot my wallet!"
+   ]
+  },
+  {
+   "id": "s-u34-022",
+   "hant": "沒差，都可以。",
+   "pinyin": "méi chā , dōu kě yǐ .",
+   "en": "Either way, anything's fine.",
+   "words": [
+    "w-meicha",
+    "w-dou",
+    "w-keyi"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "It makes no difference, either is OK."
+   ]
+  },
+  {
+   "id": "s-u34-023",
+   "hant": "真的假的？",
+   "pinyin": "zhēn de jiǎ de ?",
+   "en": "Seriously?",
+   "words": [
+    "w-zhendejiade"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Really?",
+    "No way!",
+    "Are you serious?"
+   ]
+  },
+  {
+   "id": "s-u34-024",
+   "hant": "欸，你看！這個超好吃。",
+   "pinyin": "èi , nǐ kàn ! zhè ge chāo hǎo chī .",
+   "en": "Hey, look! This is super tasty.",
+   "words": [
+    "w-ei",
+    "w-ni",
+    "w-kan",
+    "w-zhege",
+    "w-chao",
+    "w-haochi"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-025",
+   "hant": "哇，好香！是臭豆腐嗎？",
+   "pinyin": "wā , hǎo xiāng ! shì chòu dòu fǔ ma ?",
+   "en": "Wow, it smells great! Is it stinky tofu?",
+   "words": [
+    "w-wa",
+    "w-hao",
+    "w-xiang1",
+    "w-shi",
+    "w-choudoufu",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-026",
+   "hant": "對啊！你敢吃嗎？",
+   "pinyin": "duì a ! nǐ gǎn chī ma ?",
+   "en": "Yeah! Do you dare to eat it?",
+   "words": [
+    "w-duia",
+    "w-ni",
+    "w-gan",
+    "w-chi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-027",
+   "hant": "吃吃看嘛！",
+   "pinyin": "chī chī kàn ma !",
+   "en": "Go on, have a taste!",
+   "words": [
+    "w-chi",
+    "w-kan",
+    "w-ma-obviously"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Come on, just try it!"
+   ]
+  },
+  {
+   "id": "s-u34-028",
+   "hant": "好啦！真的很好吃耶！",
+   "pinyin": "hǎo la ! zhēn de hěn hǎo chī ye !",
+   "en": "All right, all right! Hey, it really is delicious!",
+   "words": [
+    "w-hao",
+    "w-la0",
+    "w-zhende",
+    "w-hen",
+    "w-haochi",
+    "w-ye0"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-029",
+   "hant": "你的中文蠻好的耶！",
+   "pinyin": "nǐ de zhōng wén mán hǎo de ye !",
+   "en": "Hey, your Chinese is pretty good!",
+   "words": [
+    "w-ni",
+    "w-de",
+    "w-zhongwen",
+    "w-man2",
+    "w-hao",
+    "w-ye0"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-030",
+   "hant": "沒有啦！我還在學。",
+   "pinyin": "méi yǒu la ! wǒ hái zài xué .",
+   "en": "No, no, not really! I'm still learning.",
+   "words": [
+    "w-meiyou",
+    "w-la0",
+    "w-wo",
+    "w-hai",
+    "w-zai4",
+    "w-xue"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-031",
+   "hant": "你好厲害！加油！",
+   "pinyin": "nǐ hǎo lì hài ! jiā yóu !",
+   "en": "You're amazing! Keep going!",
+   "words": [
+    "w-ni",
+    "w-hao",
+    "w-lihai",
+    "w-jiayou"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-032",
+   "hant": "謝謝伯母。伯母的菜超好吃。",
+   "pinyin": "xiè xie bó mǔ . bó mǔ de cài chāo hǎo chī .",
+   "en": "Thank you, Auntie. Your food is super tasty.",
+   "words": [
+    "w-xiexie",
+    "w-bomu",
+    "w-de",
+    "w-cai",
+    "w-chao",
+    "w-haochi"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u34-033",
+   "hant": "不會啦！多吃一點喔。",
+   "pinyin": "bù huì la ! duō chī yī diǎn o .",
+   "en": "Not at all! Have some more, OK?",
+   "words": [
+    "w-bu",
+    "w-hui",
+    "w-la0",
+    "w-duo",
+    "w-chi",
+    "w-yidian",
+    "w-o"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u34-034",
+   "hant": "好，開動囉！",
+   "pinyin": "hǎo , kāi dòng luo !",
+   "en": "OK, time to eat!",
+   "words": [
+    "w-hao",
+    "w-kaidong",
+    "w-luo"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u34-1",
+   "title": "Stinky tofu again",
+   "setting": "A friend stops at a stall in the night market.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u34-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u34-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u34-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u34-008"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u34-027"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u34-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the friend pointing at?",
+     "options": [
+      "Bubble tea",
+      "Stinky tofu",
+      "A lantern"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the learner think after trying it?",
+     "options": [
+      "It is delicious",
+      "It is too spicy",
+      "He cannot finish it"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u34-2",
+   "title": "Praise at the table",
+   "setting": "{partner}'s mother has noticed your progress.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u34-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u34-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u34-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u34-032"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u34-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u34-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the learner answer the praise?",
+     "options": [
+      "He agrees",
+      "He brushes it off modestly",
+      "He changes the subject"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Auntie want him to do?",
+     "options": [
+      "Eat more",
+      "Speak more slowly",
+      "Help in the kitchen"
+     ],
+     "answer": 0
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u34-1",
+   "title": "Softening with 喔",
+   "pattern": "sentence + 喔",
+   "explanation": "喔 at the end makes a reminder or announcement friendly and not bossy: 小心喔, 我先走喔. On its own after 是, as in 是喔, it means 'oh, I see' or 'oh, really?'.",
+   "examples": [
+    "s-u34-001",
+    "s-u34-002",
+    "s-u34-003"
+   ]
+  },
+  {
+   "id": "g-u34-2",
+   "title": "Insisting or brushing off with 啦",
+   "pattern": "sentence + 啦",
+   "explanation": "啦 adds a push. It can mean 'fine, I give in' (好啦), 'really, it's nothing' (不會啦) or 'oh, stop it' (沒有啦, the modest answer to praise).",
+   "examples": [
+    "s-u34-004",
+    "s-u34-005",
+    "s-u34-006"
+   ]
+  },
+  {
+   "id": "g-u34-3",
+   "title": "Surprise or hesitation with 耶",
+   "pattern": "sentence + 耶",
+   "explanation": "耶 marks something as a little unexpected. After good news it is delight: 很好吃耶. After 不知道 it softens the answer: 我不知道耶.",
+   "examples": [
+    "s-u34-007",
+    "s-u34-008"
+   ]
+  },
+  {
+   "id": "g-u34-4",
+   "title": "啊, 嘛 and 囉",
+   "pattern": "sentence + 啊 / 嘛 / 囉",
+   "explanation": "啊 adds warmth to agreement: 好啊, 對啊. 嘛 says 'obviously' or coaxes someone: 慢慢來嘛. 囉 announces that something is starting: 開動囉, 走囉.",
+   "examples": [
+    "s-u34-009",
+    "s-u34-010",
+    "s-u34-011",
+    "s-u34-012"
+   ]
+  },
+  {
+   "id": "g-u34-5",
+   "title": "Super and pretty",
+   "pattern": "超 + adjective / 蠻 + adjective + 的",
+   "explanation": "超 is the casual word for 'really': 超好吃, 超累. 蠻 is a milder 'pretty' and usually takes 的 at the end: 蠻冷的, 蠻好的.",
+   "examples": [
+    "s-u34-015",
+    "s-u34-016"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Why these little words matter",
+   "body": "Sentence-final particles carry the warmth in Taiwan Mandarin. A sentence without one can sound abrupt, as if read from a textbook. One 喔 or 啦 in the right place makes people relax and say your Chinese sounds Taiwanese."
+  },
+  {
+   "title": "Who to use them with",
+   "body": "喔 is safe with anyone. 啦, 嘛 and 耶 are for friends, her siblings and relaxed family talk. 欸, 沒差 and 真的假的 are casual, so keep them away from grandparents and formal occasions."
+  },
+  {
+   "title": "加油",
+   "body": "加油 literally means 'add oil'. It is shouted at sports matches, written to friends before exams and said to anyone facing something hard, including a foreigner learning Chinese."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u34-1",
+   "title": "Particles have no tone",
+   "body": "喔, 啦, 耶, 啊 and 嘛 are short and light, and ride on the melody of the sentence. In Taiwan 喔 and 耶 are often stretched a little and drift upward.",
+   "examples": [
+    "w-o",
+    "w-la0",
+    "w-ye0",
+    "w-a",
+    "w-ma-obviously"
+   ]
+  },
+  {
+   "id": "p-u34-2",
+   "title": "Taiwan reading: 厲害",
+   "body": "Taiwan says lì hài, with two full falling tones. Mainland speakers say lìhai.",
+   "examples": [
+    "w-lihai",
+    "w-kuazhang",
+    "w-zaogao"
+   ]
+  }
+ ],
+ "mission": "Listen to {partner} on the phone with her family for five minutes and count how many times you hear 喔, 啦 and 耶.",
+ "family_focus": [
+  "mother",
+  "partner"
+ ]
+}

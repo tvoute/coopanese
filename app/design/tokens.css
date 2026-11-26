@@ -1,0 +1,199 @@
+/* Coopanese design tokens, v2: "Porcelain and Seal".
+   Same values as tokens.json. Light is the default; dark follows the phone,
+   and [data-theme] on <html> forces either one from Settings.
+   No webfonts: SF Pro and PingFang TC are the iPhone system fonts. */
+
+:root {
+  color-scheme: light dark;
+
+  /* colour */
+  --background: #F3F5FA;
+  --surface: #FFFFFF;
+  --surface-raised: #FFFFFF;
+  --text-primary: #101B3D;
+  --text-secondary: #56607A;
+  --text-on-accent: #FFFFFF;
+  --text-on-accent-muted: #C8D3F5;
+  --accent: #2145C7;
+  --accent-pressed: #1A37A3;
+  --accent-soft: #E6ECFC;
+  --text-on-accent-soft: #2145C7;
+  --hero: #2145C7;
+  --hero-gradient: radial-gradient(120% 100% at 100% 0%, #3B60E4 0%, #2145C7 52%, #1B3AAE 100%);
+  --text-on-hero: #FFFFFF;
+  --text-on-hero-muted: #C8D3F5;
+  --secondary: #C7281E;            /* seal red: microphone and brand mark only */
+  --text-on-secondary: #FFFFFF;
+  --secondary-soft: #FBE9E6;
+  --success: #0F7F5C;
+  --success-soft: #E2F4EC;
+  --text-on-success-soft: #0B6B4D;
+  --warning: #8A5A00;
+  --warning-soft: #FDF0D2;
+  --text-on-warning-soft: #7A4F00;
+  --error: #B4234A;
+  --error-soft: #FBE9EE;
+  --separator: #E3E7F0;
+  --fill: #E3E7F0;                 /* segmented track, progress track, used slot */
+  --fill-disabled: #D7DDEA;
+  --outline: #C3CBDD;              /* empty radio ring, dashed slot, switch off */
+  --glass: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.9);
+
+  /* the five tones: 1 high, 2 rising, 3 dipping, 4 falling, 5 neutral */
+  --tone-1: #CE1F4A;
+  --tone-2: #946300;
+  --tone-3: #0F7F5C;
+  --tone-4: #2145C7;
+  --tone-5: #4F5B6B;
+
+  /* type */
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, Inter, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, Inter, sans-serif;
+  --font-hanzi: "PingFang TC", -apple-system, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --font-pinyin: var(--font-body);
+
+  --type-hanzi-hero: 600 104px/112px var(--font-hanzi);
+  --type-hanzi-card: 600 38px/46px var(--font-hanzi);
+  --type-hanzi-sentence: 600 26px/36px var(--font-hanzi);
+  --type-hanzi-body: 500 20px/28px var(--font-hanzi);
+  --type-numeral: 700 40px/40px var(--font-display);      /* letter-spacing -0.03em, tabular-nums */
+  --type-large-title: 700 34px/41px var(--font-display);  /* letter-spacing -0.02em */
+  --type-title: 700 22px/28px var(--font-display);        /* letter-spacing -0.01em */
+  --type-headline: 600 17px/22px var(--font-body);
+  --type-body: 400 17px/22px var(--font-body);
+  --type-subhead: 400 15px/20px var(--font-body);
+  --type-pinyin: 500 20px/26px var(--font-pinyin);
+  --type-caption: 400 13px/18px var(--font-body);
+  --type-tab: 500 11px/13px var(--font-body);
+
+  /* space, radius */
+  --space-xs: 4px; --space-sm: 8px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-xxl: 48px;
+  --screen-margin: 20px; --card-padding: 20px; --stack-gap: 14px;
+  --radius-sm: 8px; --radius-md: 16px; --radius-lg: 24px;
+  --radius-tile: 16px; --radius-option: 20px; --radius-card: 24px; --radius-hero: 28px; --radius-sheet: 32px; --radius-segment: 11px; --radius-pill: 999px;
+
+  /* elevation: no borders on cards, a whisper of shadow */
+  --shadow-card: 0 1px 2px rgba(16, 27, 61, 0.04), 0 8px 24px rgba(16, 27, 61, 0.05);
+  --shadow-hero: 0 16px 32px rgba(33, 69, 199, 0.24);
+  --shadow-mic: 0 0 0 8px rgba(199, 40, 30, 0.10), 0 12px 24px rgba(199, 40, 30, 0.28);
+  --shadow-raised: 0 10px 32px rgba(16, 27, 61, 0.14), 0 1px 2px rgba(16, 27, 61, 0.06);
+  --shadow-sheet: 0 -10px 30px rgba(16, 27, 61, 0.10);
+
+  /* motion */
+  --motion-quick: 180ms;
+  --motion-standard: 350ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* layout */
+  --tab-bar-height: 64px; --tab-bar-inset-x: 20px; --tab-bar-inset-bottom: 26px;
+  --touch-min: 44px; --button-height: 54px; --mic-size: 80px; --content-max: 430px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --background: #0B1124;
+    --surface: #151D38;
+    --surface-raised: #1D2748;
+    --text-primary: #F1F4FB;
+    --text-secondary: #A3ADC6;
+    --text-on-accent: #0B1124;
+    --text-on-accent-muted: #0B1124;
+    --accent: #7C97FF;
+    --accent-pressed: #93AAFF;
+    --accent-soft: #1C2A5C;
+    --text-on-accent-soft: #C9D4FF;
+    --secondary: #FF6B5E;
+    --text-on-secondary: #0B1124;
+    --secondary-soft: #3A1C22;
+    --success: #3EE0A8;
+    --success-soft: #0F3A30;
+    --text-on-success-soft: #8FF0CF;
+    --warning: #F4C84A;
+    --warning-soft: #3D3010;
+    --text-on-warning-soft: #F9DD8C;
+    --error: #FF7A93;
+    --error-soft: #3A1525;
+    --separator: #2A3558;
+    --fill: #2A3558;
+    --fill-disabled: #2A3558;
+    --outline: #3A4670;
+    --glass: rgba(29, 39, 72, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --tone-1: #FF6B5E;
+    --tone-2: #F4C84A;
+    --tone-3: #3EE0A8;
+    --tone-4: #7C97FF;
+    --tone-5: #A9B0C4;
+    --shadow-card: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+    --shadow-hero: 0 16px 32px rgba(0, 0, 0, 0.4);
+    --shadow-mic: 0 0 0 8px rgba(255, 107, 94, 0.14), 0 12px 28px rgba(255, 107, 94, 0.25);
+    --shadow-raised: 0 10px 32px rgba(0, 0, 0, 0.5);
+    --shadow-sheet: 0 -10px 30px rgba(0, 0, 0, 0.5);
+  }
+}
+
+:root[data-theme="dark"] {
+  --background: #0B1124;
+  --surface: #151D38;
+  --surface-raised: #1D2748;
+  --text-primary: #F1F4FB;
+  --text-secondary: #A3ADC6;
+  --text-on-accent: #0B1124;
+  --text-on-accent-muted: #0B1124;
+  --accent: #7C97FF;
+  --accent-pressed: #93AAFF;
+  --accent-soft: #1C2A5C;
+  --text-on-accent-soft: #C9D4FF;
+  --secondary: #FF6B5E;
+  --text-on-secondary: #0B1124;
+  --secondary-soft: #3A1C22;
+  --success: #3EE0A8;
+  --success-soft: #0F3A30;
+  --text-on-success-soft: #8FF0CF;
+  --warning: #F4C84A;
+  --warning-soft: #3D3010;
+  --text-on-warning-soft: #F9DD8C;
+  --error: #FF7A93;
+  --error-soft: #3A1525;
+  --separator: #2A3558;
+  --fill: #2A3558;
+  --fill-disabled: #2A3558;
+  --outline: #3A4670;
+  --glass: rgba(29, 39, 72, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --tone-1: #FF6B5E;
+  --tone-2: #F4C84A;
+  --tone-3: #3EE0A8;
+  --tone-4: #7C97FF;
+  --tone-5: #A9B0C4;
+  --shadow-card: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-hero: 0 16px 32px rgba(0, 0, 0, 0.4);
+  --shadow-mic: 0 0 0 8px rgba(255, 107, 94, 0.14), 0 12px 28px rgba(255, 107, 94, 0.25);
+  --shadow-raised: 0 10px 32px rgba(0, 0, 0, 0.5);
+  --shadow-sheet: 0 -10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* v1 names kept so nothing built on the first tokens breaks. Prefer the v2 names above. */
+:root {
+  --font-hanzi-display: var(--font-hanzi);
+  --type-hanzi-sentence-v1: var(--type-hanzi-sentence);
+  --type-label: 600 13px/18px var(--font-body);
+  --card-border: 0 solid transparent;
+  --text-on-secondary-soft: #9B2018;
+  --radius-seal: 14px;
+}
+
+/* Base, so a bare page already looks like Coopanese */
+html { background: var(--background); color: var(--text-primary); font: var(--type-body); -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body { margin: 0; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+:lang(zh-Hant) { font-family: var(--font-hanzi); }
+.tone-1 { color: var(--tone-1); } .tone-2 { color: var(--tone-2); } .tone-3 { color: var(--tone-3); } .tone-4 { color: var(--tone-4); } .tone-5 { color: var(--tone-5); }
+.icon { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.card { background: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--card-padding); }
+.hero { background: var(--hero-gradient); color: var(--text-on-hero); border-radius: var(--radius-hero); box-shadow: var(--shadow-hero); padding: 22px; }
+.button { height: var(--button-height); border: 0; border-radius: var(--radius-pill); background: var(--accent); color: var(--text-on-accent); font: var(--type-headline); }
+.button.tinted { background: var(--accent-soft); color: var(--text-on-accent-soft); }
+.tab-bar { position: fixed; left: var(--tab-bar-inset-x); right: var(--tab-bar-inset-x); bottom: calc(var(--tab-bar-inset-bottom) - 34px + env(safe-area-inset-bottom)); height: var(--tab-bar-height); padding: 5px; box-sizing: border-box; border-radius: var(--radius-pill); background: var(--glass); border: 1px solid var(--glass-border); -webkit-backdrop-filter: blur(24px) saturate(180%); backdrop-filter: blur(24px) saturate(180%); box-shadow: var(--shadow-raised); }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: 1ms !important; transition-duration: 1ms !important; } }

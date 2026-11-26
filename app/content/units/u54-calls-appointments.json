@@ -1,0 +1,1055 @@
+{
+ "id": "u54-calls-appointments",
+ "level": "level2",
+ "order": 54,
+ "title": "Phone calls and appointments",
+ "goal": "I can ask for someone on the phone, leave a message, book, move and cancel an appointment, and cope with a bad line.",
+ "situation": "phone",
+ "minutes": 45,
+ "core": false,
+ "words": [
+  {
+   "id": "w-yuyue",
+   "hant": "預約",
+   "pinyin": "yù yuē",
+   "en": "to book, appointment",
+   "pos": "verb",
+   "en_alt": [
+    "to make an appointment",
+    "booking",
+    "appointment"
+   ],
+   "hans": "预约",
+   "example": "s-u54-007"
+  },
+  {
+   "id": "w-quxiao",
+   "hant": "取消",
+   "pinyin": "qǔ xiāo",
+   "en": "to cancel",
+   "pos": "verb",
+   "example": "s-u54-008"
+  },
+  {
+   "id": "w-queren",
+   "hant": "確認",
+   "pinyin": "què rèn",
+   "en": "to confirm",
+   "pos": "verb",
+   "en_alt": [
+    "to check",
+    "to make sure"
+   ],
+   "hans": "确认",
+   "example": "s-u54-011"
+  },
+  {
+   "id": "w-liuyan",
+   "hant": "留言",
+   "pinyin": "liú yán",
+   "en": "to leave a message",
+   "pos": "verb",
+   "en_alt": [
+    "message",
+    "voicemail"
+   ],
+   "example": "s-u54-003"
+  },
+  {
+   "id": "w-shaodeng",
+   "hant": "稍等",
+   "pinyin": "shāo děng",
+   "en": "one moment, please",
+   "pos": "phrase",
+   "en_alt": [
+    "please hold",
+    "just a moment",
+    "wait a moment"
+   ],
+   "note": "The polite, professional form of 等一下.",
+   "example": "s-u54-004"
+  },
+  {
+   "id": "w-gua",
+   "hant": "掛",
+   "pinyin": "guà",
+   "en": "to hang up",
+   "pos": "verb",
+   "en_alt": [
+    "to hang",
+    "to ring off"
+   ],
+   "hans": "挂",
+   "example": "s-u54-020"
+  },
+  {
+   "id": "w-qingchu",
+   "hant": "清楚",
+   "pinyin": "qīng chǔ",
+   "en": "clear, clearly",
+   "pos": "adj",
+   "en_alt": [
+    "clear",
+    "distinct"
+   ],
+   "example": "s-u54-014"
+  },
+  {
+   "id": "w-shouxun",
+   "hant": "收訊",
+   "pinyin": "shōu xùn",
+   "en": "phone reception",
+   "pos": "noun",
+   "en_alt": [
+    "signal",
+    "reception"
+   ],
+   "hans": "收讯",
+   "example": "s-u54-014"
+  },
+  {
+   "id": "w-zhuan",
+   "hant": "轉",
+   "pinyin": "zhuǎn",
+   "en": "to put through, to pass on",
+   "pos": "verb",
+   "en_alt": [
+    "to transfer",
+    "to turn"
+   ],
+   "hans": "转",
+   "example": "s-u54-004"
+  },
+  {
+   "id": "w-kefu",
+   "hant": "客服",
+   "pinyin": "kè fú",
+   "en": "customer service",
+   "pos": "noun",
+   "en_alt": [
+    "helpline",
+    "customer support"
+   ],
+   "example": "s-u54-017"
+  },
+  {
+   "id": "w-linshi",
+   "hant": "臨時",
+   "pinyin": "lín shí",
+   "en": "at the last minute",
+   "pos": "adv",
+   "en_alt": [
+    "at short notice",
+    "unexpectedly",
+    "temporary"
+   ],
+   "hans": "临时",
+   "example": "s-u54-012"
+  },
+  {
+   "id": "w-tizao",
+   "hant": "提早",
+   "pinyin": "tí zǎo",
+   "en": "earlier than planned",
+   "pos": "adv",
+   "en_alt": [
+    "to bring forward",
+    "ahead of time",
+    "early"
+   ],
+   "example": "s-u54-010"
+  },
+  {
+   "id": "w-dagai",
+   "hant": "大概",
+   "pinyin": "dà gài",
+   "en": "roughly, probably",
+   "pos": "adv",
+   "en_alt": [
+    "about",
+    "approximately",
+    "probably"
+   ],
+   "example": "s-u54-013"
+  },
+  {
+   "id": "w-lianluo",
+   "hant": "聯絡",
+   "pinyin": "lián luò",
+   "en": "to get in touch",
+   "pos": "verb",
+   "en_alt": [
+    "to contact",
+    "to keep in touch"
+   ],
+   "hans": "联络",
+   "example": "s-u54-018"
+  },
+  {
+   "id": "w-tongzhi",
+   "hant": "通知",
+   "pinyin": "tōng zhī",
+   "en": "to let know, to notify",
+   "pos": "verb",
+   "en_alt": [
+    "to notify",
+    "to inform",
+    "notice"
+   ],
+   "example": "s-u54-019"
+  },
+  {
+   "id": "w-shengyin",
+   "hant": "聲音",
+   "pinyin": "shēng yīn",
+   "en": "voice, sound",
+   "pos": "noun",
+   "en_alt": [
+    "sound",
+    "voice"
+   ],
+   "hans": "声音",
+   "example": "s-u54-029"
+  },
+  {
+   "id": "w-ganggang",
+   "hant": "剛剛",
+   "pinyin": "gāng gāng",
+   "en": "just now",
+   "pos": "adv",
+   "en_alt": [
+    "a moment ago",
+    "just"
+   ],
+   "hans": "刚刚",
+   "example": "s-u54-005"
+  },
+  {
+   "id": "w-jiu-long",
+   "hant": "久",
+   "pinyin": "jiǔ",
+   "en": "long (in time)",
+   "pos": "adj",
+   "en_alt": [
+    "a long time",
+    "for long"
+   ],
+   "example": "s-u54-015"
+  },
+  {
+   "id": "w-laibuji",
+   "hant": "來不及",
+   "pinyin": "lái bù jí",
+   "en": "to be too late for, not to make it",
+   "pos": "phrase",
+   "en_alt": [
+    "there isn't time",
+    "too late",
+    "can't make it in time"
+   ],
+   "hans": "来不及",
+   "example": "s-u54-016"
+  },
+  {
+   "id": "w-shangwu",
+   "hant": "上午",
+   "pinyin": "shàng wǔ",
+   "en": "morning (before noon)",
+   "pos": "noun",
+   "en_alt": [
+    "a.m.",
+    "in the morning"
+   ],
+   "example": "s-u54-007"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u54-001",
+   "hant": "喂，請問{partner}在嗎？",
+   "pinyin": "wéi , qǐng wèn {partner} zài ma ?",
+   "en": "Hello, is {partner} there, please?",
+   "words": [
+    "w-wei2",
+    "w-qingwen",
+    "w-zai4",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-002",
+   "hant": "請問是哪位？",
+   "pinyin": "qǐng wèn shì nǎ wèi ?",
+   "en": "Who's calling, please?",
+   "words": [
+    "w-qingwen",
+    "w-shi",
+    "w-na",
+    "w-wei4"
+   ],
+   "difficulty": 2,
+   "register": "polite",
+   "en_alt": [
+    "May I ask who is speaking?"
+   ]
+  },
+  {
+   "id": "s-u54-003",
+   "hant": "他現在不在，你要留言嗎？",
+   "pinyin": "tā xiàn zài bù zài , nǐ yào liú yán ma ?",
+   "en": "He isn't here at the moment. Would you like to leave a message?",
+   "words": [
+    "w-ta",
+    "w-xianzai",
+    "w-bu",
+    "w-zai4",
+    "w-ni",
+    "w-yao",
+    "w-liuyan",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-004",
+   "hant": "請稍等，我幫你轉給他。",
+   "pinyin": "qǐng shāo děng , wǒ bāng nǐ zhuǎn gěi tā .",
+   "en": "One moment, please. I'll put you through to him.",
+   "words": [
+    "w-qing",
+    "w-shaodeng",
+    "w-wo",
+    "w-bang",
+    "w-ni",
+    "w-zhuan",
+    "w-gei",
+    "w-ta"
+   ],
+   "difficulty": 3,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-005",
+   "hant": "他剛剛出去了。",
+   "pinyin": "tā gāng gāng chū qù le .",
+   "en": "He's just gone out.",
+   "words": [
+    "w-ta",
+    "w-ganggang",
+    "w-chuqu",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "He went out a moment ago."
+   ]
+  },
+  {
+   "id": "s-u54-006",
+   "hant": "她正在開會，不方便接電話。",
+   "pinyin": "tā zhèng zài kāi huì , bù fāng biàn jiē diàn huà .",
+   "en": "She's in a meeting and can't take the call.",
+   "words": [
+    "w-ta-she",
+    "w-zhengzai",
+    "w-kaihui",
+    "w-bu",
+    "w-fangbian",
+    "w-jie",
+    "w-dianhua"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-007",
+   "hant": "我想預約星期五上午十點。",
+   "pinyin": "wǒ xiǎng yù yuē xīng qí wǔ shàng wǔ shí diǎn .",
+   "en": "I'd like to book Friday at ten in the morning.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-yuyue",
+    "w-xingqi",
+    "w-wu",
+    "w-shangwu",
+    "w-shi2",
+    "w-dian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-008",
+   "hant": "我想取消明天的預約。",
+   "pinyin": "wǒ xiǎng qǔ xiāo míng tiān de yù yuē .",
+   "en": "I'd like to cancel tomorrow's appointment.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-quxiao",
+    "w-mingtian",
+    "w-de",
+    "w-yuyue"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-009",
+   "hant": "可以改到下個禮拜嗎？",
+   "pinyin": "kě yǐ gǎi dào xià ge lǐ bài ma ?",
+   "en": "Could we move it to next week?",
+   "words": [
+    "w-keyi",
+    "w-gai",
+    "w-dao",
+    "w-xia",
+    "w-ge",
+    "w-libai",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-010",
+   "hant": "可以提早半個小時嗎？",
+   "pinyin": "kě yǐ tí zǎo bàn ge xiǎo shí ma ?",
+   "en": "Could we make it half an hour earlier?",
+   "words": [
+    "w-keyi",
+    "w-tizao",
+    "w-ban",
+    "w-ge",
+    "w-xiaoshi",
+    "w-ma"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-011",
+   "hant": "我打電話來確認時間。",
+   "pinyin": "wǒ dǎ diàn huà lái què rèn shí jiān .",
+   "en": "I'm calling to confirm the time.",
+   "words": [
+    "w-wo",
+    "w-da3",
+    "w-dianhua",
+    "w-lai",
+    "w-queren",
+    "w-shijian"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-012",
+   "hant": "不好意思，我臨時有事，不能去了。",
+   "pinyin": "bù hǎo yì si , wǒ lín shí yǒu shì , bù néng qù le .",
+   "en": "I'm sorry, something has come up at the last minute and I can't come.",
+   "words": [
+    "w-buhaoyisi",
+    "w-wo",
+    "w-linshi",
+    "w-you",
+    "w-shi-matter",
+    "w-bu",
+    "w-neng",
+    "w-qu",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-013",
+   "hant": "我大概十分鐘以後到。",
+   "pinyin": "wǒ dà gài shí fēn zhōng yǐ hòu dào .",
+   "en": "I'll be there in about ten minutes.",
+   "words": [
+    "w-wo",
+    "w-dagai",
+    "w-shi2",
+    "w-fenzhong",
+    "w-yihou",
+    "w-dao"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-014",
+   "hant": "這裡收訊不好，我聽不清楚。",
+   "pinyin": "zhè lǐ shōu xùn bù hǎo , wǒ tīng bù qīng chǔ .",
+   "en": "The reception is bad here. I can't hear you clearly.",
+   "words": [
+    "w-zheli",
+    "w-shouxun",
+    "w-bu",
+    "w-hao",
+    "w-wo",
+    "w-ting",
+    "w-qingchu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-015",
+   "hant": "不好意思，讓你久等了。",
+   "pinyin": "bù hǎo yì si , ràng nǐ jiǔ děng le .",
+   "en": "I'm sorry to have kept you waiting.",
+   "words": [
+    "w-buhaoyisi",
+    "w-rang",
+    "w-ni",
+    "w-jiu-long",
+    "w-deng",
+    "w-le"
+   ],
+   "difficulty": 3,
+   "register": "polite",
+   "en_alt": [
+    "Sorry for the long wait."
+   ]
+  },
+  {
+   "id": "s-u54-016",
+   "hant": "現在去已經來不及了。",
+   "pinyin": "xiàn zài qù yǐ jīng lái bù jí le .",
+   "en": "It's already too late to go now.",
+   "words": [
+    "w-xianzai",
+    "w-qu",
+    "w-yijing",
+    "w-laibuji",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "There's no time to get there now."
+   ]
+  },
+  {
+   "id": "s-u54-017",
+   "hant": "有問題可以打給客服。",
+   "pinyin": "yǒu wèn tí kě yǐ dǎ gěi kè fú .",
+   "en": "If there's a problem you can ring customer service.",
+   "words": [
+    "w-you",
+    "w-wenti",
+    "w-keyi",
+    "w-da3",
+    "w-gei",
+    "w-kefu"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-018",
+   "hant": "我們用LINE聯絡吧。",
+   "pinyin": "wǒ men yòng LINE lián luò ba .",
+   "en": "Let's keep in touch on LINE.",
+   "words": [
+    "w-women",
+    "w-yong",
+    "w-lianluo",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-019",
+   "hant": "時間改了我會通知你。",
+   "pinyin": "shí jiān gǎi le wǒ huì tōng zhī nǐ .",
+   "en": "I'll let you know if the time changes.",
+   "words": [
+    "w-shijian",
+    "w-gai",
+    "w-le",
+    "w-wo",
+    "w-hui",
+    "w-tongzhi",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-020",
+   "hant": "我先掛了，掰掰！",
+   "pinyin": "wǒ xiān guà le , bāi bāi !",
+   "en": "I'll hang up now. Bye!",
+   "words": [
+    "w-wo",
+    "w-xian",
+    "w-gua",
+    "w-le",
+    "w-baibai"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "I've got to go, bye-bye!"
+   ]
+  },
+  {
+   "id": "s-u54-021",
+   "hant": "牙醫診所，您好。",
+   "pinyin": "yá yī zhěn suǒ , nín hǎo .",
+   "en": "Dental clinic, good morning.",
+   "words": [
+    "w-yayi",
+    "w-zhensuo",
+    "w-nin",
+    "w-hao"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-022",
+   "hant": "你好，我想改預約的時間。我明天臨時有事。",
+   "pinyin": "nǐ hǎo , wǒ xiǎng gǎi yù yuē de shí jiān . wǒ míng tiān lín shí yǒu shì .",
+   "en": "Hello, I'd like to change the time of my appointment. Something has come up for tomorrow.",
+   "words": [
+    "w-ni",
+    "w-hao",
+    "w-wo",
+    "w-xiang",
+    "w-gai",
+    "w-yuyue",
+    "w-de",
+    "w-shijian",
+    "w-mingtian",
+    "w-linshi",
+    "w-you",
+    "w-shi-matter"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-023",
+   "hant": "好的，請稍等。請問您叫什麼名字？",
+   "pinyin": "hǎo de , qǐng shāo děng . qǐng wèn nín jiào shén me míng zi ?",
+   "en": "Certainly, one moment, please. May I have your name?",
+   "words": [
+    "w-hao",
+    "w-de",
+    "w-qing",
+    "w-shaodeng",
+    "w-qingwen",
+    "w-nin",
+    "w-jiao",
+    "w-shenme",
+    "w-mingzi"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-024",
+   "hant": "我叫{learner}。可以改到下個禮拜嗎？",
+   "pinyin": "wǒ jiào {learner} . kě yǐ gǎi dào xià ge lǐ bài ma ?",
+   "en": "My name is {learner}. Could we move it to next week?",
+   "words": [
+    "w-wo",
+    "w-jiao",
+    "w-keyi",
+    "w-gai",
+    "w-dao",
+    "w-xia",
+    "w-ge",
+    "w-libai",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-025",
+   "hant": "下個禮拜三下午四點，方便嗎？",
+   "pinyin": "xià ge lǐ bài sān xià wǔ sì diǎn , fāng biàn ma ?",
+   "en": "Next Wednesday at four in the afternoon. Would that suit you?",
+   "words": [
+    "w-xia",
+    "w-ge",
+    "w-libai",
+    "w-san",
+    "w-xiawu",
+    "w-si",
+    "w-dian",
+    "w-fangbian",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-026",
+   "hant": "可以提早半個小時嗎？我五點要開會。",
+   "pinyin": "kě yǐ tí zǎo bàn ge xiǎo shí ma ? wǒ wǔ diǎn yào kāi huì .",
+   "en": "Could we make it half an hour earlier? I have a meeting at five.",
+   "words": [
+    "w-keyi",
+    "w-tizao",
+    "w-ban",
+    "w-ge",
+    "w-xiaoshi",
+    "w-ma",
+    "w-wo",
+    "w-wu",
+    "w-dian",
+    "w-yao",
+    "w-kaihui"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-027",
+   "hant": "沒問題，三點半。我們會再打電話提醒您。",
+   "pinyin": "méi wèn tí , sān diǎn bàn . wǒ men huì zài dǎ diàn huà tí xǐng nín .",
+   "en": "No problem, half past three. We'll ring again to remind you.",
+   "words": [
+    "w-meiwenti",
+    "w-san",
+    "w-dian",
+    "w-ban",
+    "w-women",
+    "w-hui",
+    "w-zai",
+    "w-da3",
+    "w-dianhua",
+    "w-tixing",
+    "w-nin"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-028",
+   "hant": "喂，伯父好，我是{learner}。請問{partner}在嗎？",
+   "pinyin": "wéi , bó fù hǎo , wǒ shì {learner} . qǐng wèn {partner} zài ma ?",
+   "en": "Hello, Uncle, it's {learner}. Is {partner} there, please?",
+   "words": [
+    "w-wei2",
+    "w-bofu",
+    "w-hao",
+    "w-wo",
+    "w-shi",
+    "w-qingwen",
+    "w-zai4",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-029",
+   "hant": "喂？你的聲音很小，我聽不清楚。",
+   "pinyin": "wéi ? nǐ de shēng yīn hěn xiǎo , wǒ tīng bù qīng chǔ .",
+   "en": "Hello? Your voice is very faint. I can't hear you clearly.",
+   "words": [
+    "w-wei2",
+    "w-ni",
+    "w-de",
+    "w-shengyin",
+    "w-hen",
+    "w-xiao",
+    "w-wo",
+    "w-ting",
+    "w-bu",
+    "w-qingchu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-030",
+   "hant": "不好意思，這裡收訊不好。現在聽得清楚嗎？",
+   "pinyin": "bù hǎo yì si , zhè lǐ shōu xùn bù hǎo . xiàn zài tīng de qīng chǔ ma ?",
+   "en": "Sorry, the reception is bad here. Can you hear me clearly now?",
+   "words": [
+    "w-buhaoyisi",
+    "w-zheli",
+    "w-shouxun",
+    "w-bu",
+    "w-hao",
+    "w-xianzai",
+    "w-ting",
+    "w-de-complement",
+    "w-qingchu",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-031",
+   "hant": "可以了。她剛剛出去買東西，手機沒有帶。",
+   "pinyin": "kě yǐ le . tā gāng gāng chū qù mǎi dōng xi , shǒu jī méi yǒu dài .",
+   "en": "That's fine now. She's just gone out shopping and didn't take her phone.",
+   "words": [
+    "w-keyi",
+    "w-le",
+    "w-ta-she",
+    "w-ganggang",
+    "w-chuqu",
+    "w-mai",
+    "w-dongxi",
+    "w-shouji",
+    "w-meiyou",
+    "w-dai"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u54-032",
+   "hant": "沒關係。她回來以後，可以請她打給我嗎？",
+   "pinyin": "méi guān xi . tā huí lái yǐ hòu , kě yǐ qǐng tā dǎ gěi wǒ ma ?",
+   "en": "Never mind. When she gets back, could you ask her to ring me?",
+   "words": [
+    "w-meiguanxi",
+    "w-ta-she",
+    "w-huilai",
+    "w-yihou",
+    "w-keyi",
+    "w-qing",
+    "w-da3",
+    "w-gei",
+    "w-wo",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u54-033",
+   "hant": "好，我跟她說。你吃飯了嗎？",
+   "pinyin": "hǎo , wǒ gēn tā shuō . nǐ chī fàn le ma ?",
+   "en": "All right, I'll tell her. Have you eaten?",
+   "words": [
+    "w-hao",
+    "w-wo",
+    "w-gen",
+    "w-ta-she",
+    "w-shuo",
+    "w-ni",
+    "w-chi",
+    "w-fan",
+    "w-le",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u54-1",
+   "title": "Moving the dentist",
+   "setting": "Something has come up and you ring the dental clinic.",
+   "lines": [
+    {
+     "speaker": "Staff",
+     "sentence": "s-u54-021"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u54-022"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u54-023"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u54-024"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u54-025"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u54-026"
+    },
+    {
+     "speaker": "Staff",
+     "sentence": "s-u54-027"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the learner ringing?",
+     "options": [
+      "To book a first visit",
+      "To change his appointment",
+      "To complain"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What time is the new appointment?",
+     "options": [
+      "Three thirty",
+      "Four o'clock",
+      "Five o'clock"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u54-2",
+   "title": "A bad line",
+   "setting": "You ring {partner}'s parents' home and her father picks up.",
+   "lines": [
+    {
+     "speaker": "You",
+     "sentence": "s-u54-028"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u54-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u54-030"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u54-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u54-032"
+    },
+    {
+     "speaker": "Uncle",
+     "sentence": "s-u54-033"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why can Uncle not hear at first?",
+     "options": [
+      "The television is on",
+      "The reception is bad",
+      "The learner is whispering"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is {partner}?",
+     "options": [
+      "Asleep",
+      "Out shopping",
+      "At work"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "father"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u54-1",
+   "title": "Asking for someone on the phone",
+   "pattern": "請問 + name + 在嗎？ / 請問是哪位？",
+   "explanation": "Ask for a person with 請問 … 在嗎？ The person answering finds out who you are with 請問是哪位？ Answer with 我是 and your name, never 我叫.",
+   "examples": [
+    "s-u54-001",
+    "s-u54-002"
+   ]
+  },
+  {
+   "id": "g-u54-2",
+   "title": "Moving a time",
+   "pattern": "改到 + new time / 提早 + amount",
+   "explanation": "改到 moves something to a new time: 改到下個禮拜, 改到三點半. 提早 brings it forward by an amount: 提早半個小時.",
+   "examples": [
+    "s-u54-009",
+    "s-u54-010",
+    "s-u54-024"
+   ]
+  },
+  {
+   "id": "g-u54-3",
+   "title": "Just now and right now",
+   "pattern": "剛剛 + verb / 正在 + verb",
+   "explanation": "剛剛 says something happened a moment ago: 他剛剛出去了. 正在 says it is going on at this moment: 她正在開會. Between them they explain why someone cannot come to the phone.",
+   "examples": [
+    "s-u54-005",
+    "s-u54-006"
+   ]
+  },
+  {
+   "id": "g-u54-4",
+   "title": "Clearly, and in time",
+   "pattern": "聽 / 看 / 說 + 得 / 不 + 清楚 ・ 來不及",
+   "explanation": "清楚 is a result that follows 聽, 看 and 說: 聽不清楚 cannot hear clearly, 聽得清楚 can. 來不及 is a fixed phrase of the same kind and means there is not enough time. Its opposite is 來得及.",
+   "examples": [
+    "s-u54-014",
+    "s-u54-016",
+    "s-u54-030"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Phone manners",
+   "body": "People answer with 喂, said with a rising tone, and businesses answer with their name and 您好. Calls end quickly: 好，那先這樣, 掰掰. Nobody finds a short call rude."
+  },
+  {
+   "title": "LINE first",
+   "body": "Friends and family message on LINE far more than they ring, and many clinics, hairdressers and restaurants take bookings through LINE too. A phone call is for something urgent or for older relatives."
+  },
+  {
+   "title": "Have you eaten?",
+   "body": "An older relative on the phone will almost always ask whether you have eaten. It is a way of showing care, not an invitation. Answer 吃了 or 還沒, and ask the same question back."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u54-1",
+   "title": "yù yuē",
+   "body": "Both syllables of 預約 begin with rounded lips. 預 yù is a plain ü that falls. 約 yuē glides from ü to 'eh' and stays high.",
+   "examples": [
+    "w-yuyue",
+    "w-yue1",
+    "w-yue-more"
+   ]
+  },
+  {
+   "id": "p-u54-2",
+   "title": "Tones in 取消 and 確認",
+   "body": "取消 qǔ xiāo dips and then stays high. 確認 què rèn falls twice. Booking, cancelling and confirming are easy to mix up on a noisy line, so make the tones firm.",
+   "examples": [
+    "w-quxiao",
+    "w-queren",
+    "w-yuyue"
+   ]
+  }
+ ],
+ "mission": "Make one real booking by phone in Chinese this month: a restaurant table, a haircut or a clinic visit.",
+ "family_focus": [
+  "father",
+  "mother"
+ ]
+}

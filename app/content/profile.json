@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "defaults": {
+  "home_country": "us",
+  "job": "engineer"
+ },
+ "home_country": [
+  {
+   "id": "us",
+   "hant": "美國",
+   "pinyin": "měi guó",
+   "en": "the United States"
+  },
+  {
+   "id": "uk",
+   "hant": "英國",
+   "pinyin": "yīng guó",
+   "en": "the United Kingdom"
+  },
+  {
+   "id": "ca",
+   "hant": "加拿大",
+   "pinyin": "jiā ná dà",
+   "en": "Canada"
+  },
+  {
+   "id": "au",
+   "hant": "澳洲",
+   "pinyin": "ào zhōu",
+   "en": "Australia"
+  },
+  {
+   "id": "nz",
+   "hant": "紐西蘭",
+   "pinyin": "niǔ xī lán",
+   "en": "New Zealand"
+  },
+  {
+   "id": "ie",
+   "hant": "愛爾蘭",
+   "pinyin": "ài ěr lán",
+   "en": "Ireland"
+  },
+  {
+   "id": "za",
+   "hant": "南非",
+   "pinyin": "nán fēi",
+   "en": "South Africa"
+  },
+  {
+   "id": "sg",
+   "hant": "新加坡",
+   "pinyin": "xīn jiā pō",
+   "en": "Singapore"
+  },
+  {
+   "id": "in",
+   "hant": "印度",
+   "pinyin": "yìn dù",
+   "en": "India"
+  },
+  {
+   "id": "ph",
+   "hant": "菲律賓",
+   "pinyin": "fēi lǜ bīn",
+   "en": "the Philippines"
+  },
+  {
+   "id": "de",
+   "hant": "德國",
+   "pinyin": "dé guó",
+   "en": "Germany"
+  },
+  {
+   "id": "fr",
+   "hant": "法國",
+   "pinyin": "fà guó",
+   "en": "France"
+  },
+  {
+   "id": "nl",
+   "hant": "荷蘭",
+   "pinyin": "hé lán",
+   "en": "the Netherlands"
+  },
+  {
+   "id": "es",
+   "hant": "西班牙",
+   "pinyin": "xī bān yá",
+   "en": "Spain"
+  },
+  {
+   "id": "it",
+   "hant": "義大利",
+   "pinyin": "yì dà lì",
+   "en": "Italy"
+  },
+  {
+   "id": "se",
+   "hant": "瑞典",
+   "pinyin": "ruì diǎn",
+   "en": "Sweden"
+  },
+  {
+   "id": "jp",
+   "hant": "日本",
+   "pinyin": "rì běn",
+   "en": "Japan"
+  },
+  {
+   "id": "kr",
+   "hant": "韓國",
+   "pinyin": "hán guó",
+   "en": "South Korea"
+  },
+  {
+   "id": "mx",
+   "hant": "墨西哥",
+   "pinyin": "mò xī gē",
+   "en": "Mexico"
+  },
+  {
+   "id": "br",
+   "hant": "巴西",
+   "pinyin": "bā xī",
+   "en": "Brazil"
+  }
+ ],
+ "job": [
+  {
+   "id": "engineer",
+   "hant": "工程師",
+   "pinyin": "gōng chéng shī",
+   "en": "an engineer"
+  },
+  {
+   "id": "software-engineer",
+   "hant": "軟體工程師",
+   "pinyin": "ruǎn tǐ gōng chéng shī",
+   "en": "a software engineer"
+  },
+  {
+   "id": "office-worker",
+   "hant": "上班族",
+   "pinyin": "shàng bān zú",
+   "en": "an office worker"
+  },
+  {
+   "id": "teacher",
+   "hant": "老師",
+   "pinyin": "lǎo shī",
+   "en": "a teacher"
+  },
+  {
+   "id": "student",
+   "hant": "學生",
+   "pinyin": "xué shēng",
+   "en": "a student"
+  },
+  {
+   "id": "doctor",
+   "hant": "醫生",
+   "pinyin": "yī shēng",
+   "en": "a doctor"
+  },
+  {
+   "id": "nurse",
+   "hant": "護理師",
+   "pinyin": "hù lǐ shī",
+   "en": "a nurse"
+  },
+  {
+   "id": "dentist",
+   "hant": "牙醫",
+   "pinyin": "yá yī",
+   "en": "a dentist"
+  },
+  {
+   "id": "pharmacist",
+   "hant": "藥師",
+   "pinyin": "yào shī",
+   "en": "a pharmacist"
+  },
+  {
+   "id": "lawyer",
+   "hant": "律師",
+   "pinyin": "lǜ shī",
+   "en": "a lawyer"
+  },
+  {
+   "id": "accountant",
+   "hant": "會計師",
+   "pinyin": "kuài jì shī",
+   "en": "an accountant"
+  },
+  {
+   "id": "designer",
+   "hant": "設計師",
+   "pinyin": "shè jì shī",
+   "en": "a designer"
+  },
+  {
+   "id": "architect",
+   "hant": "建築師",
+   "pinyin": "jiàn zhú shī",
+   "en": "an architect"
+  },
+  {
+   "id": "manager",
+   "hant": "經理",
+   "pinyin": "jīng lǐ",
+   "en": "a manager"
+  },
+  {
+   "id": "product-manager",
+   "hant": "產品經理",
+   "pinyin": "chǎn pǐn jīng lǐ",
+   "en": "a product manager"
+  },
+  {
+   "id": "sales",
+   "hant": "業務",
+   "pinyin": "yè wù",
+   "en": "a sales rep"
+  },
+  {
+   "id": "consultant",
+   "hant": "顧問",
+   "pinyin": "gù wèn",
+   "en": "a consultant"
+  },
+  {
+   "id": "business-owner",
+   "hant": "老闆",
+   "pinyin": "lǎo bǎn",
+   "en": "a business owner"
+  },
+  {
+   "id": "civil-servant",
+   "hant": "公務員",
+   "pinyin": "gōng wù yuán",
+   "en": "a civil servant"
+  },
+  {
+   "id": "researcher",
+   "hant": "研究員",
+   "pinyin": "yán jiū yuán",
+   "en": "a researcher"
+  },
+  {
+   "id": "scientist",
+   "hant": "科學家",
+   "pinyin": "kē xué jiā",
+   "en": "a scientist"
+  },
+  {
+   "id": "chef",
+   "hant": "廚師",
+   "pinyin": "chú shī",
+   "en": "a chef"
+  },
+  {
+   "id": "police-officer",
+   "hant": "警察",
+   "pinyin": "jǐng chá",
+   "en": "a police officer"
+  },
+  {
+   "id": "firefighter",
+   "hant": "消防員",
+   "pinyin": "xiāo fáng yuán",
+   "en": "a firefighter"
+  },
+  {
+   "id": "soldier",
+   "hant": "軍人",
+   "pinyin": "jūn rén",
+   "en": "a soldier"
+  },
+  {
+   "id": "pilot",
+   "hant": "機師",
+   "pinyin": "jī shī",
+   "en": "a pilot"
+  },
+  {
+   "id": "driver",
+   "hant": "司機",
+   "pinyin": "sī jī",
+   "en": "a driver"
+  },
+  {
+   "id": "mechanic",
+   "hant": "技師",
+   "pinyin": "jì shī",
+   "en": "a mechanic"
+  },
+  {
+   "id": "electrician",
+   "hant": "水電工",
+   "pinyin": "shuǐ diàn gōng",
+   "en": "an electrician"
+  },
+  {
+   "id": "farmer",
+   "hant": "農夫",
+   "pinyin": "nóng fū",
+   "en": "a farmer"
+  },
+  {
+   "id": "writer",
+   "hant": "作家",
+   "pinyin": "zuò jiā",
+   "en": "a writer"
+  },
+  {
+   "id": "artist",
+   "hant": "藝術家",
+   "pinyin": "yì shù jiā",
+   "en": "an artist"
+  },
+  {
+   "id": "musician",
+   "hant": "音樂家",
+   "pinyin": "yīn yuè jiā",
+   "en": "a musician"
+  },
+  {
+   "id": "photographer",
+   "hant": "攝影師",
+   "pinyin": "shè yǐng shī",
+   "en": "a photographer"
+  },
+  {
+   "id": "estate-agent",
+   "hant": "房仲",
+   "pinyin": "fáng zhòng",
+   "en": "an estate agent"
+  },
+  {
+   "id": "freelancer",
+   "hant": "自由工作者",
+   "pinyin": "zì yóu gōng zuò zhě",
+   "en": "a freelancer"
+  }
+ ]
+}

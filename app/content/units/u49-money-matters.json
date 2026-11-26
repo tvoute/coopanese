@@ -1,0 +1,1017 @@
+{
+ "id": "u49-money-matters",
+ "level": "level2",
+ "order": 49,
+ "title": "Money matters",
+ "goal": "I can sort out who pays, get cash, talk about saving and rising prices, and say 'even' and 'only'.",
+ "situation": "shopping",
+ "minutes": 45,
+ "core": true,
+ "words": [
+  {
+   "id": "w-fu",
+   "hant": "付",
+   "pinyin": "fù",
+   "en": "to pay",
+   "pos": "verb",
+   "example": "s-u49-001"
+  },
+  {
+   "id": "w-gefugede",
+   "hant": "各付各的",
+   "pinyin": "gè fù gè de",
+   "en": "to each pay for ourselves",
+   "pos": "phrase",
+   "en_alt": [
+    "to split the bill",
+    "to go Dutch",
+    "separate bills"
+   ],
+   "example": "s-u49-003"
+  },
+  {
+   "id": "w-xinyongka",
+   "hant": "信用卡",
+   "pinyin": "xìn yòng kǎ",
+   "en": "credit card",
+   "pos": "noun",
+   "example": "s-u49-004"
+  },
+  {
+   "id": "w-yinhang",
+   "hant": "銀行",
+   "pinyin": "yín háng",
+   "en": "bank",
+   "pos": "noun",
+   "hans": "银行",
+   "example": "s-u49-006"
+  },
+  {
+   "id": "w-zhanghu",
+   "hant": "帳戶",
+   "pinyin": "zhàng hù",
+   "en": "bank account",
+   "pos": "noun",
+   "en_alt": [
+    "account"
+   ],
+   "hans": "帐户",
+   "example": "s-u49-006"
+  },
+  {
+   "id": "w-tikuanji",
+   "hant": "提款機",
+   "pinyin": "tí kuǎn jī",
+   "en": "cash machine",
+   "pos": "noun",
+   "en_alt": [
+    "ATM",
+    "cashpoint"
+   ],
+   "note": "The Taiwan word. Every convenience store has one.",
+   "hans": "提款机",
+   "example": "s-u49-005"
+  },
+  {
+   "id": "w-lingqian32",
+   "hant": "領錢",
+   "pinyin": "lǐng qián",
+   "en": "to take out cash",
+   "pos": "verb",
+   "en_alt": [
+    "to withdraw money",
+    "to get cash"
+   ],
+   "hans": "领钱",
+   "example": "s-u49-026"
+  },
+  {
+   "id": "w-cun",
+   "hant": "存",
+   "pinyin": "cún",
+   "en": "to save, to deposit",
+   "pos": "verb",
+   "en_alt": [
+    "to save up",
+    "to put in the bank"
+   ],
+   "example": "s-u49-007"
+  },
+  {
+   "id": "w-taibi",
+   "hant": "台幣",
+   "pinyin": "tái bì",
+   "en": "Taiwan dollars",
+   "pos": "noun",
+   "en_alt": [
+    "New Taiwan dollars",
+    "NT dollars"
+   ],
+   "hans": "台币",
+   "example": "s-u49-009"
+  },
+  {
+   "id": "w-huilv",
+   "hant": "匯率",
+   "pinyin": "huì lǜ",
+   "en": "exchange rate",
+   "pos": "noun",
+   "hans": "汇率",
+   "example": "s-u49-008"
+  },
+  {
+   "id": "w-wujia",
+   "hant": "物價",
+   "pinyin": "wù jià",
+   "en": "prices, the cost of living",
+   "pos": "noun",
+   "en_alt": [
+    "prices",
+    "cost of living"
+   ],
+   "hans": "物价",
+   "example": "s-u49-010"
+  },
+  {
+   "id": "w-zhang3",
+   "hant": "漲",
+   "pinyin": "zhǎng",
+   "en": "to go up (in price)",
+   "pos": "verb",
+   "en_alt": [
+    "to rise",
+    "to increase"
+   ],
+   "hans": "涨",
+   "example": "s-u49-011"
+  },
+  {
+   "id": "w-mianfei",
+   "hant": "免費",
+   "pinyin": "miǎn fèi",
+   "en": "free of charge",
+   "pos": "adj",
+   "en_alt": [
+    "free",
+    "at no cost"
+   ],
+   "hans": "免费",
+   "example": "s-u49-014"
+  },
+  {
+   "id": "w-yusuan",
+   "hant": "預算",
+   "pinyin": "yù suàn",
+   "en": "budget",
+   "pos": "noun",
+   "hans": "预算",
+   "example": "s-u49-016"
+  },
+  {
+   "id": "w-daikuan",
+   "hant": "貸款",
+   "pinyin": "dài kuǎn",
+   "en": "loan, mortgage",
+   "pos": "noun",
+   "en_alt": [
+    "mortgage",
+    "to take out a loan"
+   ],
+   "hans": "贷款",
+   "example": "s-u49-017"
+  },
+  {
+   "id": "w-touzi",
+   "hant": "投資",
+   "pinyin": "tóu zī",
+   "en": "to invest",
+   "pos": "verb",
+   "en_alt": [
+    "investment"
+   ],
+   "hans": "投资",
+   "example": "s-u49-018"
+  },
+  {
+   "id": "w-qian4",
+   "hant": "欠",
+   "pinyin": "qiàn",
+   "en": "to owe",
+   "pos": "verb",
+   "example": "s-u49-019"
+  },
+  {
+   "id": "w-youqian",
+   "hant": "有錢",
+   "pinyin": "yǒu qián",
+   "en": "rich",
+   "pos": "adj",
+   "en_alt": [
+    "wealthy",
+    "well-off"
+   ],
+   "hans": "有钱",
+   "example": "s-u49-020"
+  },
+  {
+   "id": "w-qiong",
+   "hant": "窮",
+   "pinyin": "qióng",
+   "en": "poor, broke",
+   "pos": "adj",
+   "en_alt": [
+    "poor",
+    "broke",
+    "hard up"
+   ],
+   "hans": "穷",
+   "example": "s-u49-021"
+  },
+  {
+   "id": "w-lian",
+   "hant": "連",
+   "pinyin": "lián",
+   "en": "even",
+   "pos": "other",
+   "hans": "连",
+   "example": "s-u49-011"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-u49-001",
+   "hant": "我來付。",
+   "pinyin": "wǒ lái fù .",
+   "en": "I'll pay.",
+   "words": [
+    "w-wo",
+    "w-lai",
+    "w-fu"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let me get this."
+   ]
+  },
+  {
+   "id": "s-u49-002",
+   "hant": "這次我付，下次你付。",
+   "pinyin": "zhè cì wǒ fù , xià cì nǐ fù .",
+   "en": "I'll pay this time and you pay next time.",
+   "words": [
+    "w-zhe",
+    "w-ci",
+    "w-wo",
+    "w-fu",
+    "w-xiaci",
+    "w-ni"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-003",
+   "hant": "我們各付各的吧。",
+   "pinyin": "wǒ men gè fù gè de ba .",
+   "en": "Let's each pay for ourselves.",
+   "words": [
+    "w-women",
+    "w-gefugede",
+    "w-ba0"
+   ],
+   "difficulty": 1,
+   "register": "casual",
+   "en_alt": [
+    "Let's split the bill."
+   ]
+  },
+  {
+   "id": "s-u49-004",
+   "hant": "可以用信用卡付嗎？",
+   "pinyin": "kě yǐ yòng xìn yòng kǎ fù ma ?",
+   "en": "Can I pay by credit card?",
+   "words": [
+    "w-keyi",
+    "w-yong",
+    "w-xinyongka",
+    "w-fu",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-005",
+   "hant": "附近有提款機嗎？",
+   "pinyin": "fù jìn yǒu tí kuǎn jī ma ?",
+   "en": "Is there a cash machine nearby?",
+   "words": [
+    "w-fujin",
+    "w-you",
+    "w-tikuanji",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Is there an ATM near here?"
+   ]
+  },
+  {
+   "id": "s-u49-006",
+   "hant": "我想在台灣的銀行開一個帳戶。",
+   "pinyin": "wǒ xiǎng zài tái wān de yín háng kāi yī ge zhàng hù .",
+   "en": "I'd like to open an account at a bank in Taiwan.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-zai4",
+    "w-taiwan",
+    "w-de",
+    "w-yinhang",
+    "w-kai",
+    "w-yi",
+    "w-ge",
+    "w-zhanghu"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-007",
+   "hant": "我每個月存一萬塊。",
+   "pinyin": "wǒ měi ge yuè cún yī wàn kuài .",
+   "en": "I save ten thousand dollars every month.",
+   "words": [
+    "w-wo",
+    "w-mei",
+    "w-ge",
+    "w-yue",
+    "w-cun",
+    "w-yi",
+    "w-wan4",
+    "w-kuai4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-008",
+   "hant": "今天的匯率是多少？",
+   "pinyin": "jīn tiān de huì lǜ shì duō shǎo ?",
+   "en": "What's the exchange rate today?",
+   "words": [
+    "w-jintian",
+    "w-de",
+    "w-huilv",
+    "w-shi",
+    "w-duoshao"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-009",
+   "hant": "我想換台幣。",
+   "pinyin": "wǒ xiǎng huàn tái bì .",
+   "en": "I'd like to change money into Taiwan dollars.",
+   "words": [
+    "w-wo",
+    "w-xiang",
+    "w-huan",
+    "w-taibi"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-010",
+   "hant": "台北的物價越來越高。",
+   "pinyin": "tái běi de wù jià yuè lái yuè gāo .",
+   "en": "Prices in Taipei are getting higher and higher.",
+   "words": [
+    "w-taibei",
+    "w-de",
+    "w-wujia",
+    "w-yuelaiyue",
+    "w-gao"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "The cost of living in Taipei keeps going up."
+   ]
+  },
+  {
+   "id": "s-u49-011",
+   "hant": "連便當都漲了。",
+   "pinyin": "lián biàn dāng dōu zhǎng le .",
+   "en": "Even lunchboxes have gone up.",
+   "words": [
+    "w-lian",
+    "w-biandang",
+    "w-dou",
+    "w-zhang3",
+    "w-le"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-012",
+   "hant": "我連一塊錢都沒有。",
+   "pinyin": "wǒ lián yī kuài qián dōu méi yǒu .",
+   "en": "I don't have even a single dollar.",
+   "words": [
+    "w-wo",
+    "w-lian",
+    "w-yi",
+    "w-kuai4",
+    "w-qian",
+    "w-dou",
+    "w-meiyou"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "I haven't got a penny."
+   ]
+  },
+  {
+   "id": "s-u49-013",
+   "hant": "什麼都漲，只有薪水不漲。",
+   "pinyin": "shén me dōu zhǎng , zhǐ yǒu xīn shuǐ bù zhǎng .",
+   "en": "Everything goes up except salaries.",
+   "words": [
+    "w-shenme",
+    "w-dou",
+    "w-zhang3",
+    "w-zhi",
+    "w-you",
+    "w-xinshui",
+    "w-bu"
+   ],
+   "difficulty": 3,
+   "register": "casual",
+   "en_alt": [
+    "Everything is rising. Only pay isn't."
+   ]
+  },
+  {
+   "id": "s-u49-014",
+   "hant": "這個是免費的。",
+   "pinyin": "zhè ge shì miǎn fèi de .",
+   "en": "This one is free.",
+   "words": [
+    "w-zhege",
+    "w-shi",
+    "w-mianfei",
+    "w-de"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "This is free of charge."
+   ]
+  },
+  {
+   "id": "s-u49-015",
+   "hant": "這個才一百塊，很划算。",
+   "pinyin": "zhè ge cái yī bǎi kuài , hěn huá suàn .",
+   "en": "This is only a hundred dollars. It's good value.",
+   "words": [
+    "w-zhege",
+    "w-cai2",
+    "w-yi",
+    "w-bai",
+    "w-kuai4",
+    "w-hen",
+    "w-huasuan"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-016",
+   "hant": "我們的預算不多。",
+   "pinyin": "wǒ men de yù suàn bù duō .",
+   "en": "Our budget isn't large.",
+   "words": [
+    "w-women",
+    "w-de",
+    "w-yusuan",
+    "w-bu",
+    "w-duo"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "We don't have a big budget."
+   ]
+  },
+  {
+   "id": "s-u49-017",
+   "hant": "買房子要貸款。",
+   "pinyin": "mǎi fáng zi yào dài kuǎn .",
+   "en": "You need a mortgage to buy a home.",
+   "words": [
+    "w-mai",
+    "w-fangzi",
+    "w-yao",
+    "w-daikuan"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Buying a house means taking out a loan."
+   ]
+  },
+  {
+   "id": "s-u49-018",
+   "hant": "你有投資嗎？",
+   "pinyin": "nǐ yǒu tóu zī ma ?",
+   "en": "Do you have any investments?",
+   "words": [
+    "w-ni",
+    "w-you",
+    "w-touzi",
+    "w-ma"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "Do you invest?"
+   ]
+  },
+  {
+   "id": "s-u49-019",
+   "hant": "我還欠你五百塊。",
+   "pinyin": "wǒ hái qiàn nǐ wǔ bǎi kuài .",
+   "en": "I still owe you five hundred dollars.",
+   "words": [
+    "w-wo",
+    "w-hai",
+    "w-qian4",
+    "w-ni",
+    "w-wu",
+    "w-bai",
+    "w-kuai4"
+   ],
+   "difficulty": 3,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-020",
+   "hant": "他家很有錢。",
+   "pinyin": "tā jiā hěn yǒu qián .",
+   "en": "His family is very rich.",
+   "words": [
+    "w-ta",
+    "w-jia",
+    "w-hen",
+    "w-youqian"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-021",
+   "hant": "結婚以後我很窮。",
+   "pinyin": "jié hūn yǐ hòu wǒ hěn qióng .",
+   "en": "I've been broke since the wedding.",
+   "words": [
+    "w-jiehun",
+    "w-yihou",
+    "w-wo",
+    "w-hen",
+    "w-qiong"
+   ],
+   "difficulty": 2,
+   "register": "casual",
+   "en_alt": [
+    "After getting married I'm very poor."
+   ]
+  },
+  {
+   "id": "s-u49-022",
+   "hant": "買單！今天我來付。",
+   "pinyin": "mǎi dān ! jīn tiān wǒ lái fù .",
+   "en": "The bill, please! I'll pay today.",
+   "words": [
+    "w-maidan",
+    "w-jintian",
+    "w-wo",
+    "w-lai",
+    "w-fu"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-023",
+   "hant": "不可以，上次是你付的。這次我來。",
+   "pinyin": "bù kě yǐ , shàng cì shì nǐ fù de . zhè cì wǒ lái .",
+   "en": "No way, you paid last time. This one's on me.",
+   "words": [
+    "w-bu",
+    "w-keyi",
+    "w-shang",
+    "w-ci",
+    "w-shi",
+    "w-ni",
+    "w-fu",
+    "w-de",
+    "w-zhe",
+    "w-wo",
+    "w-lai"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-024",
+   "hant": "那我們各付各的吧。",
+   "pinyin": "nà wǒ men gè fù gè de ba .",
+   "en": "Then let's each pay for ourselves.",
+   "words": [
+    "w-na4",
+    "w-women",
+    "w-gefugede",
+    "w-ba0"
+   ],
+   "difficulty": 2,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-025",
+   "hant": "好。糟糕，我沒有帶現金。可以用信用卡付嗎？",
+   "pinyin": "hǎo . zāo gāo , wǒ méi yǒu dài xiàn jīn . kě yǐ yòng xìn yòng kǎ fù ma ?",
+   "en": "OK. Oh no, I didn't bring any cash. Can I pay by credit card?",
+   "words": [
+    "w-hao",
+    "w-zaogao",
+    "w-wo",
+    "w-meiyou",
+    "w-dai",
+    "w-xianjin",
+    "w-keyi",
+    "w-yong",
+    "w-xinyongka",
+    "w-fu",
+    "w-ma"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-026",
+   "hant": "這裡只收現金。附近有提款機，你可以去領錢。",
+   "pinyin": "zhè lǐ zhǐ shōu xiàn jīn . fù jìn yǒu tí kuǎn jī , nǐ kě yǐ qù lǐng qián .",
+   "en": "They only take cash here. There's a cash machine nearby, so you can go and take some out.",
+   "words": [
+    "w-zheli",
+    "w-zhi",
+    "w-shou1",
+    "w-xianjin",
+    "w-fujin",
+    "w-you",
+    "w-tikuanji",
+    "w-ni",
+    "w-keyi",
+    "w-qu",
+    "w-lingqian32"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-027",
+   "hant": "不好意思，你先幫我付，我明天還你。",
+   "pinyin": "bù hǎo yì si , nǐ xiān bāng wǒ fù , wǒ míng tiān huán nǐ .",
+   "en": "Sorry, could you pay for me for now? I'll give it back to you tomorrow.",
+   "words": [
+    "w-buhaoyisi",
+    "w-ni",
+    "w-xian",
+    "w-bang",
+    "w-wo",
+    "w-fu",
+    "w-mingtian",
+    "w-huan-return"
+   ],
+   "difficulty": 4,
+   "register": "polite"
+  },
+  {
+   "id": "s-u49-028",
+   "hant": "沒問題！",
+   "pinyin": "méi wèn tí !",
+   "en": "No problem!",
+   "words": [
+    "w-meiwenti"
+   ],
+   "difficulty": 1,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-029",
+   "hant": "現在的物價越來越高，連青菜都漲了。",
+   "pinyin": "xiàn zài de wù jià yuè lái yuè gāo , lián qīng cài dōu zhǎng le .",
+   "en": "Prices are getting higher and higher these days. Even vegetables have gone up.",
+   "words": [
+    "w-xianzai",
+    "w-de",
+    "w-wujia",
+    "w-yuelaiyue",
+    "w-gao",
+    "w-lian",
+    "w-qingcai",
+    "w-dou",
+    "w-zhang3",
+    "w-le"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-030",
+   "hant": "我們那裡也一樣。什麼都漲，只有薪水不漲。",
+   "pinyin": "wǒ men nà lǐ yě yī yàng . shén me dōu zhǎng , zhǐ yǒu xīn shuǐ bù zhǎng .",
+   "en": "It's the same where we are. Everything goes up except salaries.",
+   "words": [
+    "w-women",
+    "w-nali43",
+    "w-ye",
+    "w-yiyang",
+    "w-shenme",
+    "w-dou",
+    "w-zhang3",
+    "w-zhi",
+    "w-you",
+    "w-xinshui",
+    "w-bu"
+   ],
+   "difficulty": 5,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-031",
+   "hant": "對啊！你們年輕人要多存一點錢。",
+   "pinyin": "duì a ! nǐ men nián qīng rén yào duō cún yī diǎn qián .",
+   "en": "Exactly! You young people need to save a bit more.",
+   "words": [
+    "w-duia",
+    "w-nimen",
+    "w-nianqing",
+    "w-ren",
+    "w-yao",
+    "w-duo",
+    "w-cun",
+    "w-yidian",
+    "w-qian"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-032",
+   "hant": "我知道。我們每個月存一萬塊。",
+   "pinyin": "wǒ zhī dào . wǒ men měi ge yuè cún yī wàn kuài .",
+   "en": "I know. We save ten thousand dollars every month.",
+   "words": [
+    "w-wo",
+    "w-zhidao",
+    "w-women",
+    "w-mei",
+    "w-ge",
+    "w-yue",
+    "w-cun",
+    "w-yi",
+    "w-wan4",
+    "w-kuai4"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-033",
+   "hant": "很好。以後買房子要貸款，壓力很大。",
+   "pinyin": "hěn hǎo . yǐ hòu mǎi fáng zi yào dài kuǎn , yā lì hěn dà .",
+   "en": "Very good. Later you'll need a mortgage to buy a home, and that's a lot of pressure.",
+   "words": [
+    "w-hen",
+    "w-hao",
+    "w-yihou",
+    "w-mai",
+    "w-fangzi",
+    "w-yao",
+    "w-daikuan",
+    "w-yali",
+    "w-da"
+   ],
+   "difficulty": 4,
+   "register": "casual"
+  },
+  {
+   "id": "s-u49-034",
+   "hant": "伯母放心，我們有預算。",
+   "pinyin": "bó mǔ fàng xīn , wǒ men yǒu yù suàn .",
+   "en": "Don't worry, Auntie, we have a budget.",
+   "words": [
+    "w-bomu",
+    "w-fangxin",
+    "w-women",
+    "w-you",
+    "w-yusuan"
+   ],
+   "difficulty": 2,
+   "register": "polite"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d-u49-1",
+   "title": "Who is paying?",
+   "setting": "The bill arrives at the end of dinner with a friend.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "sentence": "s-u49-022"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u49-023"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u49-024"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u49-025"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u49-026"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u49-027"
+    },
+    {
+     "speaker": "Friend",
+     "sentence": "s-u49-028"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How do they decide to pay?",
+     "options": [
+      "The friend pays for both",
+      "Each pays their own share",
+      "The learner pays for both"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why can the learner not pay straight away?",
+     "options": [
+      "He has no cash and cards are not accepted",
+      "He forgot his wallet",
+      "The cash machine is broken"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "d-u49-2",
+   "title": "Prices these days",
+   "setting": "{partner}'s mother has just come back from the market.",
+   "lines": [
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u49-029"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u49-030"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u49-031"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u49-032"
+    },
+    {
+     "speaker": "Auntie",
+     "sentence": "s-u49-033"
+    },
+    {
+     "speaker": "You",
+     "sentence": "s-u49-034"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Auntie complain about?",
+     "options": [
+      "The weather",
+      "Rising prices",
+      "The neighbours"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much do the couple save each month?",
+     "options": [
+      "Five thousand",
+      "Ten thousand",
+      "Twenty thousand"
+     ],
+     "answer": 1
+    }
+   ],
+   "requires": [
+    "mother"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-u49-1",
+   "title": "Who pays",
+   "pattern": "我來付 / person + 付 / 幫 + person + 付",
+   "explanation": "我來付 is the offer to pay. To take turns, name the person before 付: 這次我付，下次你付. Paying on someone's behalf is 幫 … 付.",
+   "examples": [
+    "s-u49-001",
+    "s-u49-002"
+   ]
+  },
+  {
+   "id": "g-u49-2",
+   "title": "Even, with 連 … 都",
+   "pattern": "連 + surprising thing + 都 / 也 + verb",
+   "explanation": "連 picks out an extreme example and 都 or 也 must follow before the verb: 連便當都漲了. With a negative it means 'not even': 連一塊錢都沒有.",
+   "examples": [
+    "s-u49-011",
+    "s-u49-012",
+    "s-u49-029"
+   ]
+  },
+  {
+   "id": "g-u49-3",
+   "title": "Only, with 才",
+   "pattern": "才 + amount",
+   "explanation": "Before a number or amount, 才 means 'only' and suggests it is less than expected: 才一百塊. This is the same 才 that means 'not until' before a verb.",
+   "examples": [
+    "s-u49-015"
+   ]
+  }
+ ],
+ "culture": [
+  {
+   "title": "Cash, cards and phones",
+   "body": "Department stores, chains and taxis take cards and phone payments, but night markets, breakfast shops and many small restaurants still want cash. Every convenience store has a cash machine, and the 悠遊卡 pays for more than transport."
+  },
+  {
+   "title": "Splitting the bill",
+   "body": "Friends of the same age often split the bill. With elders, colleagues or anyone who invited you, one person pays for everyone and the favour is returned another day. Keeping rough track of whose turn it is matters."
+  },
+  {
+   "title": "Talking about money",
+   "body": "Money is discussed more openly than in many Western families: what things cost, what people earn and how much to save. Grumbling together about prices is everyday small talk."
+  }
+ ],
+ "pronunciation": [
+  {
+   "id": "p-u49-1",
+   "title": "Round your lips: 匯率 and 預算",
+   "body": "率 lǜ and 預 yù both have the ü vowel. 匯率 moves from 'hway' to a rounded lǜ, and 預算 starts rounded and opens to suàn.",
+   "examples": [
+    "w-huilv",
+    "w-yusuan",
+    "w-lvxing"
+   ]
+  },
+  {
+   "id": "p-u49-2",
+   "title": "f and h",
+   "body": "付 fù and 費 fèi start with f. 匯 huì and 換 huàn start with h. In Taiwan the two can sound close, especially before u, so listen carefully.",
+   "examples": [
+    "w-fu",
+    "w-mianfei",
+    "w-huilv",
+    "w-huan"
+   ]
+  }
+ ],
+ "mission": "Next time you eat out with {partner}'s friends or family, offer to pay in Chinese and see how the conversation goes.",
+ "family_focus": [
+  "mother",
+  "father"
+ ]
+}
