@@ -9,9 +9,11 @@ Plain HTML, CSS and JavaScript modules. No build step and no server: `app/` is t
 - `tools/sync.mjs` pulls the latest lessons and design from `/mnt/project-files/coopanese/` and regenerates the offline cache list. Run it after any change, before publishing.
 - `tools/test-logic.mjs` checks pinyin alignment, tone sandhi, scheduling and the tone classifier.
 - `tools/walk.mjs`, `tools/walk2.mjs` drive the app in a phone-sized Chromium (serve `app/` on port 8765 first).
+- `tools/voice-check.mjs` says one sentence into the app with a deep, a middle and a high synthetic voice (same setup). The tone score must be the same for all three.
 
 Run locally: `python3 -m http.server 8765 --directory app` then open http://localhost:8765.
 
 Speech: with an Azure Speech key (Settings, or a setup link `#setup=<base64 of {"key":"...","region":"..."}>`) the app uses
 Azure zh-TW neural voices and pronunciation assessment. Without one it uses the phone's zh-TW voice and the on-phone tone check.
+The tone check (`app/js/pitch.js`) fits each recording to the speaker's own voice, so how high or low someone speaks does not change the score, and nothing about the voice is remembered between recordings.
 Progress is stored in the browser's localStorage under `coopanese.v1`.
