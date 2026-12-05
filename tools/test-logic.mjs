@@ -43,7 +43,7 @@ assert.ok(voiced.length > 15, 'pitch found');
 const med = voiced.sort((a, b) => a - b)[voiced.length >> 1]; assert.ok(Math.abs(med - 150 * 2 ** (3.6 / 4)) < 12, 'pitch near expected, got ' + med);
 let total = 0, right = 0;
 for (const base of [110, 150, 210]) for (const seq of [[1, 2, 3, 4], [4, 1], [2, 4, 3], [3, 3, 1], [1, 4, 2, 2], [4, 4]]) {
-  const r = analyzeTones(synth(seq.map(t => T[t]), base), seq, null, 'standard');
+  const r = analyzeTones(synth(seq.map(t => T[t]), base), seq, 'standard');
   assert.ok(r.ok, 'analysed ' + seq);
   r.syllables.forEach((s, i) => { total++; if (s.heard === seq[i]) right++; });
   // the same audio must fail when a different tone is expected
@@ -52,8 +52,27 @@ console.log(`tone classifier on synthetic voice: ${right}/${total} syllables ide
 assert.ok(right / total > 0.85);
 let caught = 0, tries = 0;
 for (const [said, expected] of [[[1, 1], [4, 4]], [[4, 4], [2, 2]], [[2, 2], [4, 1]], [[3, 4], [1, 2]]]) {
-  const r = analyzeTones(synth(said.map(t => T[t]), 140), expected, null, 'standard');
+  const r = analyzeTones(synth(said.map(t => T[t]), 140), expected, 'standard');
   r.syllables.forEach(s => { tries++; if (!s.ok) caught++; });
 }
 console.log(`wrong tones flagged: ${caught}/${tries}`); assert.ok(caught / tries >= 0.75);
+
+// The score may not depend on how high or low the voice is. Deep, middle and high voices, with narrow
+// and wide ranges, say the same correct tones: every syllable must pass. The same voices saying the
+// wrong tones must still be caught.
+let accepted = 0, said = 0, flagged = 0, wrong = 0;
+for (const span of [6, 9, 12]) for (const base of [62, 80, 100, 130, 170, 210, 250]) {
+  for (const seq of [[1], [2], [3], [4], [1, 1], [3, 3], [1, 4], [2, 3], [4, 1], [3, 1], [1, 2, 3, 4], [3, 1, 4], [2, 4, 3], [1, 4, 2, 2], [1, 1, 4, 1]]) {
+    const r = analyzeTones(synth(seq.map(t => T[t]), base, span), seq, 'standard');
+    assert.ok(r.ok, `heard ${seq} at ${base} Hz`);
+    r.syllables.forEach((s, i) => { said++; if (s.ok) accepted++; else console.log(`  flagged a correct tone: ${seq.join('')} syllable ${i + 1} at ${base} Hz, range ${span}`); });
+  }
+  for (const [spoken, expected] of [[[4, 4], [1, 1]], [[1, 1], [2, 4]], [[2, 1], [4, 1]], [[1, 3, 4], [1, 3, 2]]]) {
+    const r = analyzeTones(synth(spoken.map(t => T[t]), base, span), expected, 'standard');
+    r.syllables.forEach((s, i) => { if (spoken[i] !== expected[i]) { wrong++; if (!s.ok) flagged++; } });
+  }
+}
+console.log(`correct tones accepted across deep and high voices: ${accepted}/${said}; wrong tones caught: ${flagged}/${wrong}`);
+assert.equal(accepted, said, 'a correct tone was marked wrong for some voice');
+assert.ok(flagged / wrong >= 0.85, 'wrong tones slipped through');
 console.log('logic tests passed');

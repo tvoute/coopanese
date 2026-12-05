@@ -2,7 +2,7 @@ import { html, useState, useEffect, useRef } from './vendor/preact-htm.js';
 import { getState, subscribe, update, today, recordSkill, recordTone } from './store.js';
 import { units as zhUnits, plainHant, person } from './content.js';
 import { applySandhi } from './pinyin.js';
-import { say, startRecording, canRecord, assess, hasAzure, learnVoice, stopAudio } from './speech.js';
+import { say, startRecording, canRecord, assess, hasAzure, stopAudio } from './speech.js';
 import { analyzeTones, TEMPLATES } from './pitch.js';
 
 export function useStore() {
@@ -126,7 +126,7 @@ export function ToneCurve({ tones, result }) {
     });
   }, [tones.join(','), result]);
   return html`<canvas class="curve" ref=${ref} aria-label="Tone shapes: the thick coloured line is the target, the dotted line is your voice"></canvas>
-    <p class="muted small center">Thick line: the target tone. Dotted line: your voice.</p>`;
+    <p class="muted small center">Thick line: the target tone. Dotted line: your voice. A deep or a high voice makes no difference.</p>`;
 }
 
 const PASS = { gentle: 55, standard: 70, strict: 82 };
@@ -153,7 +153,7 @@ export function SpeakCheck({ item, onResult, compact, hideModel }) {
     if (!rec.current) return;
     const r = rec.current.stop(); rec.current = null; last.current = r; setPhase('working');
     const st = getState();
-    const tone = analyzeTones(r.samples, tones, st.voice, st.settings.strictness);
+    const tone = analyzeTones(r.samples, tones, st.settings.strictness);
     let az = null, note = '';
     if (hasAzure()) { try { az = await assess(r, plainHant(item)); } catch (e) { note = e.message; } }
     const judged = tone.ok ? tone.syllables.filter(s => s.judged) : [];
@@ -162,7 +162,7 @@ export function SpeakCheck({ item, onResult, compact, hideModel }) {
     if (az && !az.empty) score = toneScore == null ? az.score : Math.round(az.score * 0.7 + toneScore * 0.3);
     else if (az && az.empty) score = 0;
     else score = toneScore;
-    if (tone.ok) { learnVoice(tone.range); judged.forEach(s => recordTone(s.expected, s.ok)); }
+    if (tone.ok) judged.forEach(s => recordTone(s.expected, s.ok));
     const out = { tone, az, toneScore, score, note, pass: score != null && score >= passMark(), heard: az ? az.heard : '' };
     setRes(out); setPhase('done');
     if (score != null) { recordSkill('speaking', out.pass); update(() => { today().spoken++; }); }

@@ -20,14 +20,13 @@ const DEFAULTS = () => ({
   skills: { listening: [0, 0], reading: [0, 0], speaking: [0, 0], tones: [0, 0], vocabulary: [0, 0], grammar: [0, 0] }, // [right, total], decayed
   tones: { 1: [0, 0], 2: [0, 0], 3: [0, 0], 4: [0, 0] },
   tests: [],      // { date, kind, level, unit, listening, reading, speaking, score }
-  voice: { n: 0, lo: 0, hi: 0 }, // learner's pitch range in semitones re 100 Hz
 });
 
 function merge(base, saved) {
   if (!saved || typeof saved !== 'object') return base;
   for (const k of Object.keys(base)) {
     if (saved[k] === undefined) continue;
-    if (base[k] && typeof base[k] === 'object' && !Array.isArray(base[k]) && ['profile', 'settings', 'skills', 'tones', 'voice'].includes(k)) base[k] = { ...base[k], ...saved[k] };
+    if (base[k] && typeof base[k] === 'object' && !Array.isArray(base[k]) && ['profile', 'settings', 'skills', 'tones'].includes(k)) base[k] = { ...base[k], ...saved[k] };
     else base[k] = saved[k];
   }
   return base;

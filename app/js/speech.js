@@ -2,7 +2,7 @@
 // Out: bundled lesson audio -> Azure neural Taiwan voice -> the phone's own zh-TW voice.
 // In:  Azure pronunciation assessment (zh-TW) when a key is set; otherwise the
 //      on-phone tone check and, where the browser offers it, built-in recognition.
-import { getState, update } from './store.js';
+import { getState } from './store.js';
 import { C } from './content.js';
 import { hanziOnly } from './pinyin.js';
 
@@ -181,15 +181,5 @@ export function listenOnce(lang = 'zh-TW', ms = 9000) {
     r.onend = () => fin([]);
     try { r.start(); } catch (e) { fin(null, e); }
     setTimeout(() => fin([]), ms);
-  });
-}
-
-// Remember the learner's pitch range so single words can be judged against it.
-export function learnVoice(range) {
-  if (!range) return;
-  update(s => {
-    const v = s.voice;
-    if (!v.n) { v.lo = range.lo; v.hi = range.hi; } else { v.lo = v.lo * 0.8 + range.lo * 0.2; v.hi = v.hi * 0.8 + range.hi * 0.2; }
-    v.n++;
   });
 }
