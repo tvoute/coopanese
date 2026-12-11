@@ -52,11 +52,15 @@ function fileIssue(props, n) {
   const safe = n.text.replace(/@/g, '@​').replace(/```/g, "'''");
   const meta = Object.assign({ id: n.id, kind: n.kind, at: n.at }, n.details ? { details: n.details } : {});
   const body = safe + '\n\n---\nSent from the Coopanese app.\n\n```json\n' + JSON.stringify(meta, null, 1) + '\n```\n';
-  const res = UrlFetchApp.fetch('https://api.github.com/repos/' + repo + '/issues', {
-    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
-    headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
-    payload: JSON.stringify({ title: title, body: body, labels: ['feedback', n.kind] }),
-  });
+  const send = function (labels) {
+    return UrlFetchApp.fetch('https://api.github.com/repos/' + repo + '/issues', {
+      method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+      headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+      payload: JSON.stringify(labels ? { title: title, body: body, labels: labels } : { title: title, body: body }),
+    });
+  };
+  let res = send(['feedback', n.kind]);
+  if (res.getResponseCode() === 422) res = send(null); // labels refused: the note matters more than its labels
   if (res.getResponseCode() !== 201) throw new Error('GitHub answered ' + res.getResponseCode() + ': ' + res.getContentText().slice(0, 300));
 }
 
