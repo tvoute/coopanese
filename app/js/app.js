@@ -12,7 +12,7 @@ import { TestHub, LevelTest, ProgressScreen, Settings, applyTheme } from './scre
 import { Feedback } from './screens/feedback.js';
 import { feedbackOn, startFeedback } from './feedback.js';
 import { DEMO } from './demo.js';
-import { DemoBar, DemoOptions, startDemo, markDemoPage } from './screens/demo.js';
+import { DemoBar, DemoOptions, startDemo } from './screens/demo.js';
 
 // A setup link (#setup=<base64 json>) carries the speech key so the learner never has to type it.
 function readSetupLink() {
@@ -75,7 +75,6 @@ function App() {
   </main>`;
 }
 
-markDemoPage();
 readSetupLink();
 applyTheme(getState().settings.theme);
 startFeedback();

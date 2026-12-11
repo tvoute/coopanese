@@ -1,4 +1,4 @@
-// Walks the demo (?demo) in a phone-sized Chromium: it starts as a sample learner, never reads or changes a learner's
+// Walks the demo (demo/) in a phone-sized Chromium: it starts as a sample learner, never reads or changes a learner's
 // saved progress, never sends a feedback note, and never shows for a learner. Serve app/ on port 8765 first.
 // Usage: node tools/walk-demo.mjs <shots dir> [light|dark]
 import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)('playwright');
@@ -17,7 +17,7 @@ p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|net
 await p.addInitScript(([s, n, url]) => { if (!localStorage['coopanese.v1']) { localStorage['coopanese.v1'] = s; localStorage['coopanese.feedback.v1'] = n; } globalThis.__coopFeedbackUrl = url; }, [real, realNotes, RELAY]);
 await ctx.route(RELAY, r => { posted.push(r.request().postData()); return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: '{"ok":true}' }); });
 const store = k => p.evaluate(key => localStorage.getItem(key), k);
-const go = async (h, demo = true) => { await p.goto(BASE + (demo ? '?demo' : '') + '#' + h); await p.waitForTimeout(500); };
+const go = async (h, demo = true) => { await p.goto(BASE + (demo ? 'demo/' : '') + '#' + h); await p.waitForTimeout(500); };
 const shot = n => p.screenshot({ path: `${OUT}/demo-${scheme}-${n}.png` });
 
 // 1. a learner's app: no sign of the demo
@@ -33,7 +33,12 @@ await go('/today');
 check('demo strip shows', await p.locator('.demo-bar').count() === 1, await p.locator('.demo-bar').innerText().catch(() => ''));
 check('starts three weeks in, as Cooper', await p.getByText('Cooper').count() > 0 && /Three weeks in/.test(await p.locator('.demo-bar').innerText()));
 check('the real name is nowhere', await p.getByText('Realperson').count() === 0);
-check('page title says Demo and the manifest is gone', await p.title() === 'Coopanese Demo' && await p.locator('link[rel=manifest]').count() === 0);
+check('the page is titled Coopanese Demo', await p.title() === 'Coopanese Demo');
+{ const cdp = await ctx.newCDPSession(p); const m = await cdp.send('Page.getAppManifest'); const man = JSON.parse(m.data || '{}');
+  check('its Home Screen settings open the demo, not the app', /\/demo\/manifest\.webmanifest$/.test(m.url) && new URL(man.start_url, m.url).pathname.endsWith('/demo/') && new URL(man.scope, m.url).pathname.endsWith('/demo/') && man.name === 'Coopanese Demo', m.url + ' ' + man.start_url);
+  check('the manifest has no errors and its icons load', (m.errors || []).length === 0 && (await p.evaluate(async u => (await fetch(u)).ok, new URL(man.icons[0].src, m.url).href)), JSON.stringify(m.errors)); }
+await go('/today', false); { const cdp = await ctx.newCDPSession(p); const m = await cdp.send('Page.getAppManifest'); check('the learner app keeps its own Home Screen settings', /\/manifest\.webmanifest$/.test(m.url) && !m.url.includes('/demo/') && JSON.parse(m.data).name === 'Coopanese'); }
+await p.goto(BASE + '?demo#/progress'); await p.waitForTimeout(700); check('the first demo link (?demo) lands on the demo address', new URL(p.url()).pathname.endsWith('/demo/') && p.url().endsWith('#/progress') && await p.locator('.demo-bar').count() === 1, p.url());
 await shot('today');
 for (const [n, h] of [['learn', '/learn'], ['progress', '/progress'], ['practice', '/practice'], ['cards', '/cards'], ['sentences', '/translate?n=3'], ['tests', '/test'], ['settings', '/settings']]) { await go(h); check('opens ' + h, await p.locator('.demo-bar').count() === 1 && await p.locator('.screen, .quiz').count() >= 1); await shot(n); }
 check('no sideways scroll, and a drill fits the screen', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
@@ -66,7 +71,15 @@ check('back to three weeks in', await p.getByText('Cooper').count() > 0);
 await p.evaluate(() => window.dispatchEvent(new Event('pagehide')));
 check('the real progress is byte for byte the same', await store('coopanese.v1') === realBefore);
 await go('/demo'); await p.getByRole('button', { name: 'Leave the demo' }).click(); await p.waitForTimeout(600);
-check('leaving opens the real app', !p.url().includes('demo') && await p.locator('.demo-bar').count() === 0 && await p.getByText('Realperson').count() > 0);
+check('leaving opens the real app', !p.url().includes('demo') && new URL(p.url()).pathname === '/' && await p.locator('.demo-bar').count() === 0 && await p.getByText('Realperson').count() > 0);
 await go('/today'); check('the demo is kept for next time', await p.getByText('Cooper').count() > 0);
+// 6. offline, each address opens its own page (the service worker only registers itself on https, so start it by hand here)
+await go('/today', false); await p.evaluate(async () => { await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready; }); await p.waitForTimeout(1500); await p.reload(); await p.waitForTimeout(500);
+check('the service worker is in charge', await p.evaluate(() => !!navigator.serviceWorker.controller));
+await ctx.setOffline(true);
+await go('/today', false); check('offline, the app opens as the app', await p.getByText('Realperson').count() > 0 && await p.locator('.demo-bar').count() === 0);
+await go('/today'); check('offline, the demo opens as the demo', await p.getByText('Cooper').count() > 0 && await p.locator('.demo-bar').count() === 1);
+await go('/learn'); check('offline, the demo still has its lessons', await p.locator('.screen').count() === 1 && await p.locator('.unit-row, .row-link').count() > 3);
+await ctx.setOffline(false);
 check('no page errors', errs.length === 0, errs.join(' | '));
 await b.close(); console.log(fails ? fails + ' FAILED' : 'all passed'); process.exit(fails ? 1 : 0);
