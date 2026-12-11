@@ -66,24 +66,41 @@ export function Ring({ value, size = 96, label, sub }) {
   </div>`;
 }
 
+const BLANK = '\u3000'; // a full-width space: the gap is as wide as the character it hides
+
+// Pinyin in practice follows the learner's setting. True when it should be on screen without a tap.
+export function pinyinOn() { return getState().settings.pinyin === 'always'; }
+// A small switch for the top of a practice screen: shows or hides pinyin everywhere, and remembers it.
+let pinyinWhenOn = 'always';
+export function PinyinToggle() {
+  const mode = useStore().settings.pinyin, on = mode !== 'never';
+  const flip = () => update(s => { if (on) { pinyinWhenOn = mode; s.settings.pinyin = 'never'; } else s.settings.pinyin = pinyinWhenOn; });
+  return html`<button class=${'py-toggle' + (on ? ' is-on' : '')} aria-pressed=${on} aria-label=${on ? 'Hide pinyin' : 'Show pinyin'} onClick=${flip}>pīn</button>`;
+}
+
 // Chinese text with pinyin above each character, coloured by tone.
+// pinyin: 'always' | 'tap' | 'never'; left out, it follows the learner's setting.
 // marks: optional array per syllable of 'ok' | 'bad' to underline results.
-export function Zh({ item, size = 'sentence', pinyin, marks, tones }) {
+// blank: optional { at, n, filled } leaves a gap over n characters from position `at` (a fill-the-gap question);
+//        filled 'ok' | 'no' puts the word back in, marked right or wrong.
+export function Zh({ item, size = 'sentence', pinyin, marks, tones, blank }) {
   const coloured = tones != null ? tones : size === 'hero'; // tone colours only on a focus word; sentence pinyin is one grey
-  const mode = pinyin || getState().settings.pinyin;
+  const mode = pinyin || useStore().settings.pinyin;
   const [shown, setShown] = useState(false);
   const us = applySandhi(zhUnits(item));
   const show = mode === 'always' || (mode === 'tap' && shown);
   // trailing punctuation rides with the character before it, so a line never starts with 。 or ！
   const groups = [];
-  for (const u of us) { const prev = groups[groups.length - 1]; if (u.kind === 'punct' && prev && prev.kind === 'syl' && !/[「『（(]/.test(u.h)) prev.tail = (prev.tail || '') + u.h; else groups.push({ ...u }); }
+  us.forEach((u, at) => { const prev = groups[groups.length - 1]; if (u.kind === 'punct' && prev && prev.kind === 'syl' && !/[「『（(]/.test(u.h)) prev.tail = (prev.tail || '') + u.h; else groups.push({ ...u, at }); });
   let k = -1;
   return html`<div class=${'zh zh-' + size + (show ? '' : ' zh-nopy') + (coloured ? '' : ' zh-grey')} lang="zh-Hant" onClick=${() => mode === 'tap' && setShown(!shown)}>
     ${groups.map(u => {
       if (u.kind !== 'syl') return html`<span class="zh-u zh-p"><span class="py"> </span><span class="hz">${u.h}</span></span>`;
       k++;
       const m = marks && marks[k];
-      return html`<span class=${'zh-u' + (m ? ' m-' + m : '')}><span class=${'py tone-' + u.tone}>${show ? u.p : ' '}</span><span class="hz">${u.h}${u.tail && html`<span class="zh-tail">${u.tail}</span>`}</span></span>`;
+      const gap = blank && u.at >= blank.at && u.at < blank.at + blank.n;
+      if (gap && !blank.filled) return html`<span class="zh-u zh-blank"><span class="py"> </span><span class="hz">${BLANK}${u.tail && html`<span class="zh-tail">${u.tail}</span>`}</span></span>`;
+      return html`<span class=${'zh-u' + (m ? ' m-' + m : '') + (gap ? ' zh-fill zh-fill-' + blank.filled : '')}><span class=${'py tone-' + u.tone}>${show ? u.p : ' '}</span><span class="hz">${u.h}${u.tail && html`<span class="zh-tail">${u.tail}</span>`}</span></span>`;
     })}
     ${mode === 'tap' && !shown && html`<span class="tap-hint">tap for pinyin</span>`}
   </div>`;

@@ -14,13 +14,13 @@ export function sessionSteps(st) {
   const unit = nextUnit(); const met = metSentences().length;
   const steps = [];
   if (due + fresh > 0) steps.push({ key: 'cards', icon: 'cards', title: due ? `Review ${due} ${due === 1 ? 'card' : 'cards'}` : `Learn ${Math.min(fresh, st.settings.newPerDay)} new words`,
-    sub: due && fresh ? `plus ${Math.min(fresh, st.settings.newPerDay)} new` : 'Flashcards', go: '/cards', min: Math.max(2, Math.round(m * 0.3)) });
+    sub: due && fresh ? `plus ${Math.min(fresh, st.settings.newPerDay)} new` : 'Flashcards', go: '/cards', min: Math.max(2, Math.round(m * 0.25)) });
   if (unit) steps.push({ key: 'unit:' + unit.id, icon: 'book', title: (st.units[unit.id] && st.units[unit.id].started ? 'Continue: ' : 'New: ') + person(unit.title, 'en'), sub: person(unit.goal, 'en'), go: '/unit/' + unit.id, min: Math.max(3, Math.round(m * 0.3)) });
   if (met) {
     const nSpeak = Math.max(3, Math.round(m / 4) + (weak.includes('speaking') ? 2 : 0));
-    const nTrans = Math.max(4, Math.round(m / 3));
-    steps.push({ key: 'speak', icon: 'mic', title: `Say ${nSpeak} sentences aloud`, sub: 'Pronunciation coach', go: '/speak?n=' + nSpeak, min: Math.max(2, Math.round(m * 0.2)) });
-    steps.push({ key: 'translate', icon: 'swap', title: `Translate ${nTrans} sentences`, sub: weak.includes('listening') ? 'More by ear, since listening needs work' : 'Both directions', go: '/translate?n=' + nTrans, min: Math.max(2, Math.round(m * 0.2)) });
+    const nSent = Math.max(6, Math.round(m / 2));
+    steps.push({ key: 'translate', icon: 'swap', title: `Work through ${nSent} sentences`, sub: weak.includes('listening') ? 'Fill the gap and translate, more by ear' : 'Fill the gap and translate, both ways', go: '/translate?n=' + nSent, min: Math.max(3, Math.round(m * 0.3)) });
+    steps.push({ key: 'speak', icon: 'mic', title: `Say ${nSpeak} sentences aloud`, sub: 'Pronunciation coach', go: '/speak?n=' + nSpeak, min: Math.max(2, Math.round(m * 0.15)) });
   }
   if (Object.keys(st.cards).length >= 4 && (weak.includes('tones') || m >= 20)) steps.push({ key: 'tones', icon: 'waveform', title: 'Tone ear training', sub: weak.includes('tones') ? 'Your results say tones need work' : '10 quick rounds', go: '/tones', min: 2 });
   return steps.map(s => ({ ...s, done: !!t.steps[s.key] }));

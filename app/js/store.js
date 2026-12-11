@@ -12,7 +12,7 @@ export const LEVELS = [
 const DEFAULTS = () => ({
   version: 1,
   profile: { onboarded: false, name: '', partner: '', relatives: [], targetDate: '', targetLevel: 'level2', minutes: 15, startDate: '', home_country: '', job: '', startLevel: 'novice1', skillProfile: null, boost: [] },
-  settings: { newPerDay: 8, pinyin: 'always', rate: 1, strictness: 'standard', translateOut: 'tiles', azureKey: '', azureRegion: '', voice: 'zh-TW-HsiaoChenNeural', theme: 'auto' },
+  settings: { newPerDay: 8, pinyin: 'always', rate: 1, strictness: 'standard', translateOut: 'tiles', cardSentences: 'some', azureKey: '', azureRegion: '', voice: 'zh-TW-HsiaoChenNeural', theme: 'auto' },
   cards: {},      // wordId -> { reps, interval, ease, due, lapses, last, added }
   sentences: {},  // sentenceId -> { seen, right, last }
   units: {},      // unitId -> { started, done }

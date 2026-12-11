@@ -2,7 +2,7 @@
 import { getState, LEVELS } from './store.js';
 import { align, isCJK } from './pinyin.js';
 
-export const C = { ready: false, levels: [], units: [], unitById: {}, wordById: {}, sentById: {}, wordUnit: {}, sentUnit: {}, kinship: [], audio: {}, placement: null, profileOptions: null, error: '' };
+export const C = { ready: false, levels: [], units: [], unitById: {}, wordById: {}, sentById: {}, wordUnit: {}, sentUnit: {}, wordSents: {}, kinship: [], audio: {}, placement: null, profileOptions: null, error: '' };
 
 async function getJSON(url, optional) {
   try {
@@ -28,7 +28,7 @@ export async function loadContent() {
       u.grammar = u.grammar || []; u.culture = u.culture || []; u.pronunciation = u.pronunciation || [];
       C.unitById[u.id] = u; C.units.push(u);
       for (const w of u.words) { C.wordById[w.id] = w; C.wordUnit[w.id] = u.id; }
-      for (const s of u.sentences) { C.sentById[s.id] = s; C.sentUnit[s.id] = u.id; }
+      for (const s of u.sentences) { C.sentById[s.id] = s; C.sentUnit[s.id] = u.id; for (const w of s.words || []) (C.wordSents[w] || (C.wordSents[w] = [])).push(s); }
     }
     const order = Object.fromEntries(ids.map((id, i) => [id, i]));
     C.units.sort((a, b) => order[a.id] - order[b.id]);
@@ -73,24 +73,36 @@ export function units(item) {
 }
 export function plainHant(item) { return person(item.hant); }
 
-// Split a sentence into tappable tiles (words where known, else single characters).
-export function tiles(sentence) {
-  const hant = profileTokens(sentence.hant, 'hant');
-  const words = (sentence.words || []).map(id => C.wordById[id]).filter(Boolean).map(w => w.hant).sort((a, b) => b.length - a.length);
+// A sentence cut into word-sized pieces, each with the pinyin of its characters.
+// -> [{ kind: 'word', t, us: [{ h, p, tone }], id?, at } | { kind: 'name', t } | { kind: 'punct', t }]
+// `id` is the lesson word the piece is, when it is one. `at` is the piece's first position in units(sentence).
+export function segments(sentence) {
+  const us = units(sentence);
+  const words = (sentence.words || []).map(id => C.wordById[id]).filter(w => w && !w.hant.includes('{')).map(w => ({ w, cs: Array.from(w.hant) })).sort((a, b) => b.cs.length - a.cs.length);
   const out = []; let i = 0;
-  while (i < hant.length) {
-    if (hant[i] === '{') { const j = hant.indexOf('}', i); out.push(person(hant.slice(i, j + 1))); i = j + 1; continue; }
-    if (!isCJK(hant[i])) {
-      let j = i, s = '';
-      while (j < hant.length && !isCJK(hant[j]) && hant[j] !== '{') { s += hant[j]; j++; }
-      const latin = s.replace(/[，。？！、；：「」,.?!;:\s]/g, '');
-      if (latin) out.push(latin);
-      i = j; continue;
-    }
-    const w = words.find(x => hant.startsWith(x, i));
-    if (w) { out.push(w); i += w.length; } else { out.push(hant[i]); i++; }
+  while (i < us.length) {
+    const u = us[i];
+    if (u.kind === 'punct') { out.push({ kind: 'punct', t: u.h }); i++; continue; }
+    if (u.kind === 'name') { const t = u.h.replace(/[，。？！、；：「」,.?!;:\s]/g, ''); if (t) out.push({ kind: 'name', t }); i++; continue; }
+    const hit = words.find(x => x.cs.every((c, k) => us[i + k] && us[i + k].kind === 'syl' && us[i + k].h === c));
+    const n = hit ? hit.cs.length : 1;
+    out.push({ kind: 'word', t: us.slice(i, i + n).map(x => x.h).join(''), us: us.slice(i, i + n), id: hit ? hit.w.id : null, at: i });
+    i += n;
   }
   return out;
+}
+// The tappable tiles for building a sentence (words where known, else single characters).
+export function tiles(sentence) { return segments(sentence).filter(x => x.kind !== 'punct'); }
+
+// Sentences that use a word and that the learner can be shown: from the word's own unit or any unit he has started.
+export function sentencesFor(word) {
+  const st = getState().units, home = C.wordUnit[word.id];
+  return (C.wordSents[word.id] || []).filter(s => allowed(s) && (C.sentUnit[s.id] === home || (st[C.sentUnit[s.id]] && st[C.sentUnit[s.id]].started)));
+}
+// Words taught up to and including a unit, for wrong answers that he has a fair chance of knowing.
+export function wordsUpTo(unitId) {
+  const i = C.units.findIndex(u => u.id === unitId);
+  return (i < 0 ? C.units : C.units.slice(0, i + 1)).flatMap(unitWords);
 }
 
 export function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }

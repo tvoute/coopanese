@@ -54,7 +54,7 @@ export function LevelTest({ id }) {
   if (pi < 0) return html`<div class="screen pad center-col"><div class="seal-big" lang="zh-Hant">考</div><h1>${L.tocfl} test</h1>
     <p class="muted">${parts.map(p => `${p[0]} (${p[1].length})`).join(', ')}. About 10 minutes. Pinyin is hidden in the reading part.</p>
     <button class="btn btn-primary btn-wide" onClick=${() => setPi(0)}>Begin</button><button class="btn btn-ghost btn-wide" onClick=${() => nav('/test')}>Not now</button></div>`;
-  return html`<${QuizRunner} key=${pi} questions=${parts[pi][1]} title=${parts[pi][0]} onFinish=${finishPart} onQuit=${() => nav('/test')} />`;
+  return html`<${QuizRunner} key=${pi} exam questions=${parts[pi][1]} title=${parts[pi][0]} onFinish=${finishPart} onQuit=${() => nav('/test')} />`;
 }
 
 // ---------------- progress
@@ -117,7 +117,8 @@ export function Settings() {
 
     <h2>Difficulty</h2><section class="card">
       <span class="label">New words a day</span><div class="chips">${[3, 5, 8, 12, 20].map(n => html`<button class=${'chip' + (s.newPerDay === n ? ' is-on' : '')} onClick=${() => setS({ newPerDay: n })}>${n}</button>`)}</div>
-      <span class="label">Pinyin</span>${seg('pinyin', [['always', 'Always'], ['tap', 'On tap'], ['never', 'Hidden']])}
+      <span class="label">Pinyin on cards and drills</span>${seg('pinyin', [['always', 'Shown'], ['tap', 'On tap'], ['never', 'Hidden']])}
+      <span class="label">Sentences in flashcards</span>${seg('cardSentences', [['off', 'None'], ['some', 'Some'], ['more', 'More']])}
       <span class="label">Voice speed</span>${seg('rate', [[0.8, 'Slower'], [1, 'Normal'], [1.15, 'Faster']])}
       <span class="label">Pronunciation check</span>${seg('strictness', [['gentle', 'Gentle'], ['standard', 'Standard'], ['strict', 'Strict']])}
       <span class="label">English to Chinese answers</span>${seg('translateOut', [['tiles', 'Word tiles'], ['both', 'Mixed'], ['speak', 'Spoken']])}</section>
