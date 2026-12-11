@@ -1,18 +1,18 @@
 import { html, useState, useMemo, useEffect } from '../vendor/preact-htm.js';
 import { getState, update, today, markStep, recordSkill } from '../store.js';
-import { C, person, en, plainHant, unitSentences, unitWords, metSentences, metWords, shuffle, allowed } from '../content.js';
+import { C, person, en, plainHant, unitSentences, unitWords, metSentences, metWords, sentencesFor, shuffle, allowed } from '../content.js';
 import { weakest } from '../plan.js';
 import { grade, schedule, newCard, dueCards, freshCards, relearning, counts } from '../srs.js';
 import { say, stopAudio } from '../speech.js';
-import { Question, qListen, qRead, qBuild, qSpeakTranslate, qTone } from '../quiz.js';
-import { Icon, Header, Zh, ListenBtn, SpeakCheck, nav, useStore, Empty, useTimer, Progress } from '../ui.js';
+import { Question, qListen, qRead, qBuild, qSpeakTranslate, qTone, qCloze, nearSentences } from '../quiz.js';
+import { Icon, Header, Zh, ListenBtn, SpeakCheck, PinyinToggle, nav, useStore, Empty, useTimer, Progress } from '../ui.js';
 
 export function Practice() {
   const st = useStore(); const c = counts(); const due = dueCards().length + relearning().length;
   const tiles = [
     ['/cards', 'cards', 'Flashcards', due ? `${due} due now` : `${c.known + c.strong + c.learning} words in play`],
+    ['/translate', 'swap', 'Sentences', 'Fill the gap and translate, both ways'],
     ['/speak', 'mic', 'Speak', 'Say it, see your tones, fix it'],
-    ['/translate', 'swap', 'Translate', 'English to Chinese and back'],
     ['/tones', 'waveform', 'Tone ear', 'Hear the difference between tones'],
     ['/test', 'checklist', 'Tests', 'Skill test, unit checks, level test'],
   ];
@@ -32,14 +32,43 @@ function buildDeck(unitId) {
   if (unitId && !rel.length && !due.length && !fresh.length) due = unitWords(C.unitById[unitId]).map(w => w.id).filter(i => cards[i]); // free practice of the unit
   return [...rel, ...due, ...fresh].filter(i => C.wordById[i] && allowed(C.wordById[i]));
 }
-function pickMode(card, weak) {
+// How a card is asked. Word modes: read, listen, speak. Sentence modes put the word to work in a lesson sentence:
+// cloze (fill the gap), sread (read it, pick the meaning), sbuild (put it into Chinese).
+const WORD_MODES = ['read', 'listen', 'speak'];
+const CARD_MIX = {
+  off: WORD_MODES,
+  some: ['cloze', 'read', 'sbuild', 'listen', 'sread', 'speak'],
+  more: ['cloze', 'sbuild', 'read', 'cloze', 'sread', 'listen', 'cloze', 'sbuild', 'speak'],
+};
+function pickMode(card, weak, mix) {
   if (!card.last) return 'intro';
-  const order = ['read', 'listen', 'speak'];
+  const order = (CARD_MIX[mix] || CARD_MIX.some).slice();
   if (weak.includes('listening')) order.push('listen');
   if (weak.includes('speaking')) order.push('speak');
   if (weak.includes('reading')) order.push('read');
   return order[(card.reps + card.lapses + Math.floor(card.added / 1000)) % order.length];
 }
+// The sentence question for a card, or null when the word has no sentence that fits.
+// Each review moves on to the word's next sentence, so he meets it in different company.
+function sentenceQuestion(w, card, mode) {
+  const ss = sentencesFor(w), k = card.reps + card.lapses, out = getState().settings.translateOut;
+  for (let j = 0; j < ss.length; j++) {
+    const s = ss[(k + j) % ss.length];
+    const q = mode === 'cloze' ? qCloze(s, w.id) : mode === 'sread' ? qRead(s, nearSentences(s)) : out === 'speak' || (out === 'both' && k % 2) ? qSpeakTranslate(s) : qBuild(s);
+    if (q && (!q.options || q.options.length >= 2)) return q;
+  }
+  return null;
+}
+function cardTask(w, card, weak) {
+  const mode = pickMode(card, weak, getState().settings.cardSentences);
+  if (WORD_MODES.includes(mode) || mode === 'intro') return { mode };
+  const q = sentenceQuestion(w, card, mode);
+  return q ? { mode, q } : { mode: WORD_MODES[(card.reps + card.lapses) % WORD_MODES.length] };
+}
+function noteSentence(id, ok) {
+  update(st => { const r = st.sentences[id] || (st.sentences[id] = { seen: 0, right: 0, last: 0 }); r.seen++; if (ok) r.right++; r.last = Date.now(); });
+}
+const CARD_SKILL = { listen: 'listening', speak: 'speaking', intro: 'vocabulary', read: 'reading', cloze: 'vocabulary', sread: 'reading', sbuild: 'grammar' };
 
 export function Cards({ query }) {
   useTimer();
@@ -49,18 +78,21 @@ export function Cards({ query }) {
   const [i, setI] = useState(0), [shown, setShown] = useState(false), [spoke, setSpoke] = useState(null), [stats, setStats] = useState({ n: 0, right: 0 });
   const weak = useMemo(() => weakest(2), []);
   const id = deck[i]; const w = id && C.wordById[id]; const card = (id && getState().cards[id]) || newCard();
-  const mode = useMemo(() => (w ? pickMode(card, weak) : 'read'), [id, i]);
+  const { mode, q } = useMemo(() => (w ? cardTask(w, card, weak) : { mode: 'read' }), [id, i]);
   useEffect(() => { setShown(mode === 'intro'); setSpoke(null); if (w && (mode === 'listen' || mode === 'intro')) say(person(w.hant), { id: w.id }); return stopAudio; }, [id, i]);
   if (!deck.length) return html`<div class="screen"><${Header} title="Flashcards" onBack=${() => nav('/practice')} /><${Empty} title="Nothing due right now" body="New words arrive when you start a unit, and reviews come back when your memory needs them." action="Go to Learn" onAction=${() => nav('/learn')} /></div>`;
   if (!w) {
     markStep('cards');
+    const sentences = unitId ? unitSentences(C.unitById[unitId] || { sentences: [] }).length : metSentences().length;
     return html`<div class="screen pad center-col"><div class="seal seal-ok seal-lg"><b>${stats.n}</b></div><h1>Cards done</h1>
       <p class="muted">${stats.right} of ${stats.n} remembered. They will come back just before you would forget them.</p>
-      <button class="btn btn-primary btn-wide" onClick=${() => nav(unitId ? '/unit/' + unitId : '/today')}>Continue</button></div>`;
+      ${sentences > 0 && unitId && html`<button class="btn btn-primary btn-wide" onClick=${() => nav('/translate?unit=' + unitId)}>Now use them in sentences</button>`}
+      <button class=${'btn btn-wide ' + (sentences > 0 && unitId ? 'btn-ghost' : 'btn-primary')} onClick=${() => nav(unitId ? '/unit/' + unitId : '/today')}>${sentences > 0 && unitId ? 'Back to the unit' : 'Continue'}</button>
+      ${sentences > 0 && !unitId && html`<button class="btn btn-ghost btn-wide" onClick=${() => nav('/translate')}>Practise sentences</button>`}</div>`;
   }
   const answer = g => {
     const wasNew = !card.last;
-    grade(id, g, mode === 'listen' ? 'listening' : mode === 'speak' ? 'speaking' : mode === 'intro' ? 'vocabulary' : 'reading');
+    grade(id, g, CARD_SKILL[mode] || 'reading');
     if (wasNew) update(() => { const t = today(); t.newWords = (t.newWords || 0) + 1; });
     setStats({ n: stats.n + 1, right: stats.right + (g >= 2 ? 1 : 0) });
     if (g === 0) setDeck([...deck, id]); // see it again before the session ends
@@ -68,14 +100,18 @@ export function Cards({ query }) {
   };
   const example = w.example && C.sentById[w.example];
   const hint = g => fmtInterval(schedule(card, g).interval || 0);
-  return html`<div class="quiz">
-    <div class="quiz-top"><button class="icon-btn" aria-label="Close" onClick=${() => nav(unitId ? '/unit/' + unitId : '/practice')}><${Icon} name="close" /></button>
-      <${Progress} value=${i / deck.length} /><span class="muted">${deck.length - i} left</span></div>
+  const top = html`<div class="quiz-top"><button class="icon-btn" aria-label="Close" onClick=${() => nav(unitId ? '/unit/' + unitId : '/practice')}><${Icon} name="close" /></button>
+      <${Progress} value=${i / deck.length} /><span class="muted">${deck.length - i} left</span><${PinyinToggle} /></div>`;
+  // A sentence card marks itself: right counts as Good. A missed gap means the word slipped (Again);
+  // a missed translation only slows the word down (Hard), since the slip may be elsewhere in the sentence.
+  if (q) return html`<div class="quiz">${top}
+    <${Question} key=${id + ':' + i} q=${q} quiet onAnswer=${ok => { noteSentence(q.item.id, ok); answer(ok ? 2 : mode === 'cloze' ? 0 : 1); }} /></div>`;
+  return html`<div class="quiz">${top}
     <div class=${'flash' + (shown ? ' is-shown' : '')}>
       <p class="label center">${{ intro: 'New word', read: 'Read it. What does it mean?', listen: 'Listen. What is it?', speak: 'Say it in Chinese' }[mode]}</p>
       ${mode === 'speak' && !shown ? html`<p class="prompt-en big">${en(w)}</p>`
         : mode === 'listen' && !shown ? html`<button class="big-play" aria-label="Play" onClick=${() => say(person(w.hant), { id: w.id })}><${Icon} name="speaker" size=${44} /></button>`
-        : html`<${Zh} item=${w} size="hero" pinyin=${shown ? 'always' : 'never'} />`}
+        : html`<${Zh} item=${w} size="hero" pinyin=${shown ? 'always' : undefined} />`}
       ${shown && html`<p class="prompt-en">${en(w)}</p>${w.note && html`<p class="muted center">${person(w.note, 'en')}</p>`}
         ${w.hans && w.hans !== w.hant && html`<p class="muted center">You may know it as <span lang="zh-Hans">${w.hans}</span> in Simplified.</p>`}
         <div class="row center"><${ListenBtn} item=${w} /></div>
@@ -123,7 +159,7 @@ export function Speak({ query }) {
   };
   return html`<div class="quiz">
     <div class="quiz-top"><button class="icon-btn" aria-label="Close" onClick=${() => nav(query.unit ? '/unit/' + query.unit : '/practice')}><${Icon} name="close" /></button>
-      <${Progress} value=${i / queue.length} /><span class="muted">${i + 1}/${queue.length}</span></div>
+      <${Progress} value=${i / queue.length} /><span class="muted">${i + 1}/${queue.length}</span><${PinyinToggle} /></div>
     <p class="label center">Listen, then say it</p>
     <p class="prompt-en">${en(s)}</p>
     <${SpeakCheck} key=${s.id} item=${s} onResult=${setRes} />
@@ -131,30 +167,43 @@ export function Speak({ query }) {
   </div>`;
 }
 
-// ---------------- translate (both directions, by eye and by ear)
-function translateQueue(query) {
+// ---------------- sentences: fill the gap, and translate both ways, by eye and by ear
+function sentenceQueue(query) {
   const st = getState(); const weak = weakest(2);
-  const pool = query.unit && C.unitById[query.unit] ? unitSentences(C.unitById[query.unit]) : metSentences();
-  const all = C.units.flatMap(unitSentences);
+  const unit = query.unit && C.unitById[query.unit];
   const n = Number(query.n) || 8;
-  const seen = s => (st.sentences[s.id] ? st.sentences[s.id].seen : 0);
-  const picks = shuffle(pool).sort((a, b) => seen(a) - seen(b)).slice(0, n);
+  // least practised first, and a sentence he got wrong comes back sooner
+  const need = s => { const r = st.sentences[s.id]; return r ? (r.seen || 0) - 2 * ((r.seen || 0) - (r.right || 0)) : 0; };
+  const rank = list => shuffle(list).sort((a, b) => need(a) - need(b));
+  let picks;
+  if (unit) picks = rank(unitSentences(unit)).slice(0, n);
+  else {
+    // half from the units he is working on now, half from everything he has met
+    const started = C.units.filter(u => st.units[u.id] && st.units[u.id].started);
+    const now = rank(started.slice(-2).flatMap(unitSentences)).slice(0, Math.ceil(n / 2));
+    const rest = rank(started.flatMap(unitSentences).filter(s => !now.includes(s))).slice(0, n - now.length);
+    picks = shuffle([...now, ...rest]);
+  }
   const out = st.settings.translateOut; // tiles | speak | both
-  const modes = ['read', 'build', 'hear', out === 'tiles' ? 'build' : 'say', 'read', out === 'speak' ? 'say' : 'build', 'hear', out === 'tiles' ? 'build' : 'say'];
-  if (weak.includes('listening')) modes.splice(1, 0, 'hear');
-  if (weak.includes('reading')) modes.splice(3, 0, 'read');
+  const zh = k => (out === 'tiles' ? 'build' : out === 'speak' ? 'say' : k % 2 ? 'say' : 'build');
+  const modes = ['gap', 'read', zh(0), 'gap', 'hear', zh(1), 'gap', 'read'];
+  if (weak.includes('listening')) modes.splice(2, 0, 'hear');
+  if (weak.includes('reading')) modes.splice(4, 0, 'read');
   if (query.mode) modes.splice(0, modes.length, query.mode);
-  return picks.map((s, i) => { const m = modes[i % modes.length]; return m === 'read' ? qRead(s, all) : m === 'hear' ? qListen(s, all) : m === 'say' ? qSpeakTranslate(s) : qBuild(s); });
+  return picks.map((s, i) => {
+    const m = modes[i % modes.length];
+    return (m === 'gap' && qCloze(s)) || (m === 'read' || m === 'gap' ? qRead(s, nearSentences(s)) : m === 'hear' ? qListen(s, nearSentences(s)) : m === 'say' ? qSpeakTranslate(s) : qBuild(s));
+  });
 }
 export function Translate({ query }) {
   useTimer();
-  const [qs] = useState(() => translateQueue(query));
+  const [qs] = useState(() => sentenceQueue(query));
   const [i, setI] = useState(0), [right, setRight] = useState(0);
-  if (!qs.length) return html`<div class="screen"><${Header} title="Translate" onBack=${() => nav('/practice')} /><${Empty} title="No sentences yet" body="Start a unit and its sentences appear here." action="Go to Learn" onAction=${() => nav('/learn')} /></div>`;
+  if (!qs.length) return html`<div class="screen"><${Header} title="Sentences" onBack=${() => nav('/practice')} /><${Empty} title="No sentences yet" body="Start a unit and its sentences appear here." action="Go to Learn" onAction=${() => nav('/learn')} /></div>`;
   const q = qs[i];
   if (!q) {
     markStep('translate');
-    return html`<div class="screen pad center-col"><div class="seal seal-ok seal-lg"><b>${Math.round(100 * right / qs.length)}</b></div><h1>Translation done</h1>
+    return html`<div class="screen pad center-col"><div class="seal seal-ok seal-lg"><b>${Math.round(100 * right / qs.length)}</b></div><h1>Sentences done</h1>
       <p class="muted">${right} of ${qs.length} correct.</p><button class="btn btn-primary btn-wide" onClick=${() => nav(query.unit ? '/unit/' + query.unit : '/today')}>Continue</button></div>`;
   }
   const answer = ok => {
@@ -163,7 +212,7 @@ export function Translate({ query }) {
   };
   return html`<div class="quiz">
     <div class="quiz-top"><button class="icon-btn" aria-label="Close" onClick=${() => nav(query.unit ? '/unit/' + query.unit : '/practice')}><${Icon} name="close" /></button>
-      <${Progress} value=${i / qs.length} /><span class="muted">${i + 1}/${qs.length}</span></div>
+      <${Progress} value=${i / qs.length} /><span class="muted">${i + 1}/${qs.length}</span><${PinyinToggle} /></div>
     <${Question} key=${i} q=${q} onAnswer=${answer} /></div>`;
 }
 

@@ -39,9 +39,11 @@ function splitHant(hant) {
       if (j > i) { out.push({ t: 'tok', s: chars.slice(i, j + 1).join('') }); i = j + 1; continue; }
     }
     if (isCJK(ch)) { out.push({ t: 'cjk', s: ch }); i++; continue; }
-    if (isPunct(ch)) { if (ch.trim()) out.push({ t: 'punct', s: ch }); i++; continue; }
+    // a mark inside a Latin word ("Wi-Fi") belongs to the word
+    const inWord = k => /[A-Za-z0-9]/.test(chars[k - 1] || '') && /[A-Za-z0-9]/.test(chars[k + 1] || '');
+    if (isPunct(ch) && !inWord(i)) { if (ch.trim()) out.push({ t: 'punct', s: ch }); i++; continue; }
     let j = i, s = '';
-    while (j < chars.length && !isCJK(chars[j]) && chars[j] !== '{' && !(isPunct(chars[j]) && chars[j].trim())) { s += chars[j]; j++; }
+    while (j < chars.length && !isCJK(chars[j]) && chars[j] !== '{' && !(isPunct(chars[j]) && chars[j].trim() && !inWord(j))) { s += chars[j]; j++; }
     if (s.trim()) out.push({ t: 'latin', s: s.trim() });
     i = j;
   }

@@ -1,13 +1,13 @@
 // Question types shared by the starting test, unit checks, level tests and translation drills.
 import { html, useState, useEffect, useRef } from './vendor/preact-htm.js';
 import { getState, recordSkill } from './store.js';
-import { C, person, en, plainHant, shuffle, sample, distractors, unitSentences, unitWords, tiles, allowed } from './content.js';
+import { C, person, en, plainHant, shuffle, sample, distractors, unitSentences, unitWords, tiles, segments, wordsUpTo, allowed } from './content.js';
 import { parseSyllable, toMarked, similarity, hanziOnly } from './pinyin.js';
 import { say, startRecording, canRecord, transcribe, hasAzure, hasDeviceRecognition, listenOnce, stopAudio } from './speech.js';
-import { Zh, Icon, Choice, SpeakCheck, ListenBtn } from './ui.js';
+import { Zh, Icon, Choice, SpeakCheck, ListenBtn, PinyinToggle, pinyinOn, useStore } from './ui.js';
 
 const SKILL_OF = { tone_choose: 'tones', listen_choose_meaning: 'listening', dialogue_q: 'listening', read_choose_meaning: 'reading', vocab_choose: 'vocabulary',
-  grammar_fill: 'grammar', speak_translate: 'speaking', speak_read: 'speaking', build: 'grammar' };
+  grammar_fill: 'grammar', cloze: 'vocabulary', speak_translate: 'speaking', speak_read: 'speaking', build: 'grammar' };
 export const skillOf = q => q.skill || SKILL_OF[q.type] || 'reading';
 
 function withAnswer(right, wrong) {
@@ -42,6 +42,33 @@ export function qGap(s, pool) {
   if (wrong.length < 3) return null;
   return { type: 'grammar_fill', hant: person(s.hant).replace(w.hant, '＿＿'), en: en(s), item: s, ...withAnswer(w.hant, wrong) };
 }
+// Fill the gap in a real lesson sentence. The gap is a whole lesson word: the one asked for, or else
+// one the sentence's own unit teaches. Wrong answers are words taught by then, the same kind of word first.
+const FUNCTION_WORDS = ['particle', 'measure', 'adv', 'pronoun', 'other'];
+export function qCloze(s, wordId) {
+  const segs = segments(s), full = plainHant(s);
+  const once = segs.filter(x => x.kind === 'word' && x.id && full.split(x.t).length === 2); // a word said twice would give itself away
+  let seg;
+  if (wordId) seg = once.find(x => x.id === wordId);
+  else { const own = once.filter(x => C.wordUnit[x.id] === C.sentUnit[s.id]); const from = own.length ? own : once; seg = from[Math.floor(Math.random() * from.length)]; }
+  if (!seg) return null;
+  const w = C.wordById[seg.id];
+  const pool = wordsUpTo(C.sentUnit[s.id]).filter(x => x.id !== w.id && !x.hant.includes('{') && !full.includes(x.hant) && !x.hant.includes(w.hant) && !w.hant.includes(x.hant));
+  const used = new Set([w.hant]), wrong = [];
+  for (const x of [...shuffle(pool.filter(x => x.pos === w.pos)), ...shuffle(pool.filter(x => x.pos !== w.pos))]) {
+    if (used.has(x.hant)) continue;
+    used.add(x.hant); wrong.push(x);
+    if (wrong.length === 3) break;
+  }
+  if (wrong.length < 3) return null;
+  const options = shuffle([w, ...wrong]);
+  return { type: 'cloze', item: s, word: w, blank: { at: seg.at, n: seg.us.length }, options, answer: options.indexOf(w), skill: FUNCTION_WORDS.includes(w.pos) ? 'grammar' : 'vocabulary' };
+}
+// Wrong English answers come from the same part of the course, so the choice takes reading and not just guessing the topic.
+export function nearSentences(s) {
+  const i = C.units.findIndex(u => u.id === C.sentUnit[s.id]);
+  return i < 0 ? C.units.flatMap(unitSentences) : C.units.slice(Math.max(0, i - 2), i + 2).flatMap(unitSentences);
+}
 export function qSpeakRead(s) { return { type: 'speak_read', item: s }; }
 export function qSpeakTranslate(s) { return { type: 'speak_translate', item: s, en: en(s), hant: s.hant, hant_alt: s.hant_alt || [], pinyin: s.pinyin }; }
 export function qBuild(s) { return { type: 'build', item: s }; }
@@ -64,7 +91,7 @@ export function buildQuiz(unitsIn, n, kinds = ['listen', 'read', 'vocab', 'gap',
     if (kind === 'listen' && s) q = qListen(s, allS);
     if (kind === 'read' && s) q = qRead(s, allS);
     if (kind === 'vocab' && w) q = qVocab(w, allW);
-    if (kind === 'gap' && s) q = qGap(s, allW);
+    if (kind === 'gap' && s) q = qCloze(s) || qGap(s, allW);
     if (kind === 'tone' && w) q = qTone(w);
     if (kind === 'speak' && s) q = qSpeakRead(s);
     if (kind === 'dialogue') { const ds = unitsIn.flatMap(u => u.dialogues.filter(allowed).map(d => qDialogue(d, u))).filter(Boolean); q = ds.length ? ds[Math.floor(Math.random() * ds.length)] : (s ? qListen(s, allS) : null); }
@@ -131,19 +158,22 @@ function SelfCheck({ q, err, onDone }) {
   </div>`;
 }
 
-function Build({ q, onDone }) {
-  const target = tiles(q.item);
-  const [pool, setPool] = useState(() => shuffle(target.map((t, i) => ({ t, i }))));
+function Tile({ p, py, ...rest }) {
+  return html`<button class="tile" ...${rest}>${p.us ? p.us.map(u => html`<span class="tile-u">${py && html`<span class="py">${u.p}</span>`}<span class="hz">${u.h}</span></span>`) : p.t}</button>`;
+}
+function Build({ q, onDone, exam }) {
+  const py = !exam && pinyinOn();
+  const [pool, setPool] = useState(() => shuffle(tiles(q.item)));
   const [picked, setPicked] = useState([]); const [checked, setChecked] = useState(null);
   const answers = [q.item.hant, ...(q.item.hant_alt || [])].map(h => hanziOnly(person(h)) + person(h).replace(/[^A-Za-z]/g, ''));
   const norm = s => hanziOnly(s) + s.replace(/[^A-Za-z]/g, '');
   const check = () => { const ok = answers.includes(norm(picked.map(p => p.t).join(''))); setChecked(ok); if (ok) say(plainHant(q.item), { id: q.item.id }); };
   return html`<div class="build">
     <div class=${'tray' + (checked === true ? ' ok' : checked === false ? ' no' : '')} lang="zh-Hant">
-      ${picked.map(p => html`<button class="tile" disabled=${checked != null} onClick=${() => { setPicked(picked.filter(x => x !== p)); setPool([...pool, p]); }}>${p.t}</button>`)}
+      ${picked.map(p => html`<${Tile} p=${p} py=${py} disabled=${checked != null} onClick=${() => { setPicked(picked.filter(x => x !== p)); setPool([...pool, p]); }} />`)}
       ${!picked.length && html`<span class="muted">Tap the words in order</span>`}
     </div>
-    <div class="tiles" lang="zh-Hant">${pool.map(p => html`<button class="tile" disabled=${checked != null} onClick=${() => { setPool(pool.filter(x => x !== p)); setPicked([...picked, p]); }}>${p.t}</button>`)}</div>
+    <div class="tiles" lang="zh-Hant">${pool.map(p => html`<${Tile} p=${p} py=${py} disabled=${checked != null} onClick=${() => { setPool(pool.filter(x => x !== p)); setPicked([...picked, p]); }} />`)}</div>
     ${checked == null ? html`<button class="btn btn-primary btn-wide" disabled=${!picked.length} onClick=${check}>Check</button>`
       : html`<div class="result"><p class=${'verdict ' + (checked ? 'ok' : 'no')}>${checked ? 'Correct.' : 'Not quite. Here is one good answer:'}</p>
           <${Zh} item=${q.item} pinyin="always" /><${ListenBtn} item=${q.item} />
@@ -152,8 +182,11 @@ function Build({ q, onDone }) {
 }
 
 // Renders one question. onAnswer(right) fires when the learner moves on.
-export function Question({ q, onAnswer, quiet }) {
+// exam: a test of reading, so pinyin stays hidden until the answer. Everywhere else pinyin follows the learner's setting.
+export function Question({ q, onAnswer, quiet, exam }) {
+  useStore(); // redraw when the pinyin switch is flipped
   const [state, setState] = useState(null); // null | { right }
+  const py = !exam && pinyinOn();
   useEffect(() => {
     setState(null); window.__coopQ = q; // lets automated tests see the current question
     if (q.type === 'listen_choose_meaning' || q.type === 'tone_choose') say(plainHant(q.item), { id: q.item.id });
@@ -178,15 +211,24 @@ export function Question({ q, onAnswer, quiet }) {
         ${q.lines.map(l => html`<${Zh} item=${l} size="small" pinyin="always" />`)}<button class="btn btn-primary btn-wide" onClick=${() => done(state.right)}>Continue</button></div>`}</div>`;
     case 'tone_choose': return html`<div class="q"><p class="label">Listen. Which tones did you hear?</p><div class="row gap center">${replay}</div>
       <${Choice} options=${q.options} answer=${q.answer} onPick=${pick} />${after}</div>`;
-    case 'read_choose_meaning': return html`<div class="q"><p class="label">Read. What does it mean?</p><${Zh} item=${q.item} pinyin=${state ? 'always' : 'never'} />
+    case 'read_choose_meaning': return html`<div class="q"><p class="label">Read. What does it mean?</p><${Zh} item=${q.item} pinyin=${state ? 'always' : exam ? 'never' : undefined} />
       <${Choice} options=${q.options} answer=${q.answer} onPick=${pick} />${state && html`<div class="result"><p class=${'verdict ' + (state.right ? 'ok' : 'no')}>${state.right ? 'Correct.' : 'Not quite: ' + en(q.item)}</p><${ListenBtn} item=${q.item} /><button class="btn btn-primary btn-wide" onClick=${() => done(state.right)}>Continue</button></div>`}</div>`;
     case 'vocab_choose': return html`<div class="q"><p class="label">Which one means</p><p class="prompt-en">${q.en}</p>
       <div class="choices">${q.options.map((o, i) => html`<button class=${'choice choice-zh' + (state ? (i === q.answer ? ' is-right' : i === state.i ? ' is-wrong' : ' is-dim') : '')} disabled=${!!state}
         onClick=${() => setState({ right: i === q.answer, i })}><span lang="zh-Hant" class="hz">${person(o.hant)}</span><span class="py-plain">${person(o.pinyin, 'pinyin')}</span></button>`)}</div>${after}</div>`;
     case 'grammar_fill': return html`<div class="q"><p class="label">Fill the gap</p><p class="gap-sentence" lang="zh-Hant">${person(q.hant)}</p>${q.en && html`<p class="muted">${person(q.en, 'en')}</p>`}
       <${Choice} zh options=${q.options.map(o => person(o))} answer=${q.answer} onPick=${pick} />${after}</div>`;
+    case 'cloze': return html`<div class="q"><p class="label">Complete the sentence</p>
+      <${Zh} item=${q.item} pinyin=${state ? 'always' : exam ? 'never' : undefined} blank=${{ ...q.blank, filled: state ? (state.right ? 'ok' : 'no') : null }} />
+      <p class="muted center">${en(q.item)}</p>
+      <div class=${'choices' + (q.options.every(o => Array.from(o.hant).length <= 4) ? ' choices-grid' : '')}>${q.options.map((o, i) => html`<button class=${'choice choice-word' + (state ? (i === q.answer ? ' is-right' : i === state.i ? ' is-wrong' : ' is-dim') : '')} disabled=${!!state}
+        onClick=${() => { setState({ right: i === q.answer, i }); say(plainHant(q.item), { id: q.item.id }); }}>${(py || state) && html`<span class="py-plain">${o.pinyin}</span>`}<span lang="zh-Hant" class="hz">${o.hant}</span></button>`)}</div>
+      ${state && html`<div class="result"><p class=${'verdict ' + (state.right ? 'ok' : 'no')}>${state.right ? 'Correct.' : 'Not quite.'}</p>
+        <p class="word-line"><b lang="zh-Hant">${q.word.hant}</b> <span class="py-plain">${q.word.pinyin}</span> <span class="muted">${en(q.word)}</span></p>
+        <div class="row"><${ListenBtn} item=${q.item} /></div>
+        <button class="btn btn-primary btn-wide" onClick=${() => done(state.right)}>Continue</button></div>`}</div>`;
     case 'speak_translate': return html`<div class="q"><p class="label">Say this in Chinese</p><p class="prompt-en">${person(q.en, 'en')}</p><${SayAnswer} q=${q} onDone=${done} /></div>`;
-    case 'build': return html`<div class="q"><p class="label">Build this in Chinese</p><p class="prompt-en">${en(q.item)}</p><${Build} q=${q} onDone=${done} /></div>`;
+    case 'build': return html`<div class="q"><p class="label">Build this in Chinese</p><p class="prompt-en">${en(q.item)}</p><${Build} q=${q} onDone=${done} exam=${exam} /></div>`;
     case 'speak_read': return html`<${SpeakRead} q=${q} onDone=${done} />`;
     default: return html`<p class="note">Unknown question type ${q.type}</p>`;
   }
@@ -208,7 +250,7 @@ export async function playLines(lines) {
 }
 
 // Runs a list of questions and reports per-skill results.
-export function QuizRunner({ questions, onFinish, title, onQuit }) {
+export function QuizRunner({ questions, onFinish, title, onQuit, exam }) {
   const [i, setI] = useState(0); const results = useRef([]);
   const q = questions[i];
   const answer = right => {
@@ -218,9 +260,9 @@ export function QuizRunner({ questions, onFinish, title, onQuit }) {
   if (!q) return null;
   return html`<div class="quiz">
     <div class="quiz-top"><button class="icon-btn" aria-label="Close" onClick=${onQuit}><${Icon} name="close" /></button>
-      <div class="bar"><i class="fill accent" style=${{ width: (100 * i / questions.length) + '%' }}></i></div><span class="muted">${i + 1}/${questions.length}</span></div>
+      <div class="bar"><i class="fill accent" style=${{ width: (100 * i / questions.length) + '%' }}></i></div><span class="muted">${i + 1}/${questions.length}</span>${!exam && html`<${PinyinToggle} />`}</div>
     ${title && html`<p class="label center">${title}</p>`}
-    <${Question} key=${i} q=${q} onAnswer=${answer} />
+    <${Question} key=${i} q=${q} onAnswer=${answer} exam=${exam} />
   </div>`;
 }
 

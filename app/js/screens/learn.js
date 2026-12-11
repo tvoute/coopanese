@@ -43,11 +43,10 @@ export function Unit({ id }) {
   const tabs = [['words', 'Words'], ['sentences', 'Sentences'], ...(u.dialogues.length ? [['talk', 'Dialogue']] : []), ...(u.grammar.length || u.pronunciation.length || u.culture.length ? [['notes', 'Notes']] : [])];
   return html`<div class="screen">
     <${Header} title=${person(u.title, 'en')} sub=${person(u.goal, 'en')} onBack=${() => nav('/learn')} />
-    <div class="row gap wrap">
-      <button class="btn btn-primary grow" onClick=${start}>${s.started ? 'Practise words' : 'Start this unit'}</button>
-      ${s.started && html`<button class="btn btn-soft" onClick=${() => nav('/speak?unit=' + u.id)}><${Icon} name="mic" /> Speak</button>
-        <button class="btn btn-soft" onClick=${() => nav('/translate?unit=' + u.id)}><${Icon} name="swap" /> Translate</button>`}
-    </div>
+    <button class="btn btn-primary btn-wide" onClick=${start}>${s.started ? 'Practise words' : 'Start this unit'}</button>
+    ${s.started && html`<div class="row gap">
+      <button class="btn btn-soft grow" onClick=${() => nav('/translate?unit=' + u.id)}><${Icon} name="swap" /> Sentences</button>
+      <button class="btn btn-soft grow" onClick=${() => nav('/speak?unit=' + u.id)}><${Icon} name="mic" /> Speak</button></div>`}
     ${s.started && html`<button class=${'btn btn-wide ' + (s.done ? 'btn-soft' : 'btn-outline')} onClick=${() => nav('/check/' + u.id)}><${Icon} name="checklist" /> ${s.done ? 'Unit check passed. Take it again' : 'Take the unit check'}</button>`}
     ${u.mission && html`<section class="card mission"><p class="label">Mission</p><p>${person(u.mission, 'en')}</p></section>`}
     <div class="tabs">${tabs.map(([k, l]) => html`<button class=${tab === k ? 'is-on' : ''} onClick=${() => setTab(k)}>${l}</button>`)}</div>

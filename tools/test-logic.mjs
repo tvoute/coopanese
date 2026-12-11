@@ -75,4 +75,29 @@ for (const span of [6, 9, 12]) for (const base of [62, 80, 100, 130, 170, 210, 2
 console.log(`correct tones accepted across deep and high voices: ${accepted}/${said}; wrong tones caught: ${flagged}/${wrong}`);
 assert.equal(accepted, said, 'a correct tone was marked wrong for some voice');
 assert.ok(flagged / wrong >= 0.85, 'wrong tones slipped through');
+
+// Sentence drills, checked against every lesson sentence: word pieces carry pinyin and rebuild the sentence,
+// and a fill-the-gap question has one right answer among four words the learner has been taught by then.
+{
+  const fs = await import('node:fs'); const APP = new URL('../app/', import.meta.url);
+  globalThis.fetch = async url => { const f = new URL(url, APP); return fs.existsSync(f) ? { ok: true, json: async () => JSON.parse(fs.readFileSync(f, 'utf8')) } : { ok: false, status: 404 }; };
+  const K = await import('../app/js/content.js'); const { getState } = await import('../app/js/store.js'); const { qCloze } = await import('../app/js/quiz.js');
+  await K.loadContent(); assert.ok(K.C.units.length > 0, 'lessons loaded');
+  getState().profile.relatives = ['mother', 'father', 'grandmother', 'older_brother', 'younger_sister'];
+  assert.deepEqual(align('這裡有Wi-Fi嗎？', 'zhè lǐ yǒu Wi-Fi ma ?').map(x => x.p || x.h), ['zhè', 'lǐ', 'yǒu', 'Wi-Fi', 'ma', '？']);
+  let sents = 0, made = 0;
+  for (const [ui, u] of K.C.units.entries()) for (const s of K.unitSentences(u)) {
+    sents++;
+    const us = K.units(s), segs = K.segments(s), full = K.plainHant(s);
+    assert.equal(segs.filter(x => x.kind === 'word').flatMap(x => x.us).length, us.filter(x => x.kind === 'syl').length, 'pieces cover ' + s.id);
+    for (const x of segs) if (x.kind === 'word') for (const c of x.us) assert.ok(c.p, `pinyin missing for ${c.h} in ${s.id}`);
+    const q = qCloze(s); if (!q) continue; made++;
+    assert.equal(new Set(q.options.map(o => o.hant)).size, 4, 'four different options ' + s.id);
+    assert.equal(q.options[q.answer], q.word);
+    assert.equal(us.slice(q.blank.at, q.blank.at + q.blank.n).map(x => x.h).join(''), q.word.hant, 'the gap is the answer ' + s.id);
+    q.options.forEach((o, i) => { if (i !== q.answer) assert.ok(!full.includes(o.hant), 'a wrong option is already in ' + s.id); assert.ok(K.C.units.findIndex(x => x.id === K.C.wordUnit[o.id]) <= ui, 'option not taught yet in ' + s.id); });
+  }
+  console.log(`fill-the-gap questions made for ${made}/${sents} sentences`);
+  assert.ok(made / sents > 0.95);
+}
 console.log('logic tests passed');

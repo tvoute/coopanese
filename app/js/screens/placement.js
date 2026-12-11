@@ -106,7 +106,7 @@ export function Placement() {
   return html`<div class="quiz">
     <div class="quiz-top"><button class="icon-btn" aria-label="Close" onClick=${() => nav('/today')}><${Icon} name="close" /></button>
       <div class="bar"><i class="fill accent" style=${{ width: (100 * doneCount / total) + '%' }}></i></div><span class="muted">${LEVELS.find(l => l.id === level.id).tocfl}</span></div>
-    <${Question} key=${li + '-' + qi} q=${q} onAnswer=${answer} quiet />
+    <${Question} key=${li + '-' + qi} q=${q} onAnswer=${answer} quiet exam />
     ${!['speak_translate', 'speak_read', 'build'].includes(q.type) && html`<button class="btn btn-ghost btn-wide" onClick=${() => answer(false)}>I don't know</button>`}
   </div>`;
 }
