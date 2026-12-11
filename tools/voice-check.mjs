@@ -7,6 +7,7 @@ const b = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '
 const errs = [];
 async function attempt(label, base, wrong) {
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, permissions: ['microphone'], deviceScaleFactor: OUT ? 2 : 1 });
+  await ctx.addInitScript(() => { globalThis.__coopFeedbackUrl = "http://127.0.0.1:9/feedback-stand-in"; });
   const p = await ctx.newPage();
   p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); }); p.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
   await p.addInitScript(() => {
@@ -31,7 +32,7 @@ async function attempt(label, base, wrong) {
       return dest.stream;
     };
   });
-  await p.goto('http://localhost:8765/#/speak?unit=u01-hello'); await p.waitForSelector('.rec');
+  await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/speak?unit=u01-hello'); await p.waitForSelector('.rec');
   const info = await p.evaluate(async () => {
     const { C, units, en } = await import('./js/content.js'); const { applySandhi } = await import('./js/pinyin.js');
     const prompt = document.querySelector('.prompt-en').innerText.trim();

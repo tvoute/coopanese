@@ -4,8 +4,8 @@ import { html, useState, useRef, useMemo } from '../vendor/preact-htm.js';
 import { getState, update, LEVELS, dayKey } from '../store.js';
 import { C, levelUnits, levelIndex, unitWords } from '../content.js';
 import { SKILL_LABEL } from '../plan.js';
-import { Question, buildQuiz, skillOf } from '../quiz.js';
-import { Icon, nav, Progress, useTimer } from '../ui.js';
+import { Question, QuizTop, buildQuiz, skillOf } from '../quiz.js';
+import { nav, Progress, useTimer, Finish } from '../ui.js';
 
 function normalise(it) {
   // placement.json item -> Question shape
@@ -84,29 +84,25 @@ export function Placement() {
     finish(levelUnits(nextId).length ? nextId : level.id);
   };
 
-  if (phase === 'intro') return html`<div class="screen pad center-col">
-    <div class="seal-big" lang="zh-Hant">測</div><h1>Skill test</h1>
-    <p class="muted">About ${Math.min(10, Math.max(3, Math.round(total / 6)))} minutes at most. Some questions play audio and a few ask you to speak, so find a quiet spot. Guessing is fine, and “I don't know” is a useful answer.</p>
-    <button class="btn btn-primary btn-wide" onClick=${() => setPhase('run')}>Begin</button>
-    <button class="btn btn-ghost btn-wide" onClick=${() => nav('/today')}>Not now</button></div>`;
+  if (phase === 'intro') return html`<${Finish} sign=${{ hant: '測驗', pinyin: 'cè yàn' }} signEn="a quick test" title="Skill test"
+    body=${`About ${Math.min(10, Math.max(3, Math.round(total / 6)))} minutes at most. Some questions play audio and a few ask you to speak, so find a quiet spot. Guessing is fine, and “I don't know” is a useful answer.`}
+    primary="Begin" onPrimary=${() => setPhase('run')} more="Not now" onMore=${() => nav('/today')} />`;
 
   if (phase === 'done') {
     const L = LEVELS.find(l => l.id === out.startLevel);
     const rows = Object.entries(out.skills).sort((a, b) => b[1] - a[1]);
     const weak = rows.filter(r => r[1] < 0.75).map(r => SKILL_LABEL[r[0]] || r[0]);
-    return html`<div class="screen pad">
-      <p class="label">Your starting point</p><h1>${L.tocfl}</h1><p class="muted">${L.cefr} · about ${L.hsk}</p>
-      <div class="card">${rows.map(([k, v]) => html`<div class="skill-row"><span>${SKILL_LABEL[k] || k}</span><${Progress} value=${v} tone=${v >= 0.75 ? 'success' : 'secondary'} /><b>${Math.round(v * 100)}</b></div>`)}</div>
-      <p class="note">${weak.length ? `Lessons will lean on ${(weak.length > 2 ? weak.slice(0, -1).join(', ') + ' and ' + weak.slice(-1) : weak.join(' and ')).toLowerCase()}: you will see more of those drills each day.` : 'Nicely balanced. Lessons will keep all the skills moving together.'}
+    return html`<div class="screen finish placed">
+      <div class="finish-main"><p class="kicker">Your starting point</p><h1>${L.tocfl}</h1><p class="lede">${L.cefr} · about ${L.hsk}</p>
+      <div class="group pad">${rows.map(([k, v]) => html`<div class="skill-row"><span>${SKILL_LABEL[k] || k}</span><${Progress} value=${v} tone=${v >= 0.75 ? 'accent' : 'soft'} /><i class="skill-mark" style=${{ left: 'calc(var(--skill-label) + (100% - var(--skill-label) - var(--skill-num)) * 0.75)' }}></i><b>${Math.round(v * 100)}</b></div>`)}</div>
+      <p class="footnote">${weak.length ? `Lessons will lean on ${(weak.length > 2 ? weak.slice(0, -1).join(', ') + ' and ' + weak.slice(-1) : weak.join(' and ')).toLowerCase()}: you will see more of those drills each day.` : 'Nicely balanced. Lessons will keep all the skills moving together.'}
         ${out.boost.length ? ` ${out.boost.length} earlier ${out.boost.length === 1 ? 'unit is' : 'units are'} kept on your list to patch the gaps the test found.` : ''}
-        ${levelIndex(out.startLevel) > 0 ? ' Words from the levels you skipped will come back as quick reviews to confirm them.' : ''}</p>
-      <button class="btn btn-primary btn-wide" onClick=${() => nav('/today')}>See my plan</button></div>`;
+        ${levelIndex(out.startLevel) > 0 ? ' Words from the levels you skipped will come back as quick reviews to confirm them.' : ''}</p></div>
+      <div class="dock"><button class="btn btn-primary btn-wide btn-lg" onClick=${() => nav('/today')}>See my plan</button></div></div>`;
   }
   const doneCount = res.current.length;
   return html`<div class="quiz">
-    <div class="quiz-top"><button class="icon-btn" aria-label="Close" onClick=${() => nav('/today')}><${Icon} name="close" /></button>
-      <div class="bar"><i class="fill accent" style=${{ width: (100 * doneCount / total) + '%' }}></i></div><span class="muted">${LEVELS.find(l => l.id === level.id).tocfl}</span></div>
-    <${Question} key=${li + '-' + qi} q=${q} onAnswer=${answer} quiet exam />
-    ${!['speak_translate', 'speak_read', 'build'].includes(q.type) && html`<button class="btn btn-ghost btn-wide" onClick=${() => answer(false)}>I don't know</button>`}
+    <${QuizTop} onClose=${() => nav('/today')} value=${doneCount / total} count=${LEVELS.find(l => l.id === level.id).tocfl} toggle=${false} />
+    <${Question} key=${li + '-' + qi} q=${q} onAnswer=${answer} quiet exam onSkip=${['speak_translate', 'speak_read', 'build'].includes(q.type) ? null : () => answer(false)} />
   </div>`;
 }

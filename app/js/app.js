@@ -1,7 +1,7 @@
 import { html, render, useState, useEffect } from './vendor/preact-htm.js';
 import { getState, update } from './store.js';
 import { loadContent, C } from './content.js';
-import { Icon, nav, useStore } from './ui.js';
+import { Icon, ToneLine, nav, useStore } from './ui.js';
 import { audioCtx } from './speech.js';
 import { Onboarding } from './screens/onboarding.js';
 import { Placement } from './screens/placement.js';
@@ -9,6 +9,8 @@ import { Today } from './screens/today.js';
 import { Learn, Unit, UnitCheck, Family } from './screens/learn.js';
 import { Practice, Cards, Speak, Translate, Tones } from './screens/practice.js';
 import { TestHub, LevelTest, ProgressScreen, Settings, applyTheme } from './screens/more.js';
+import { Feedback } from './screens/feedback.js';
+import { feedbackOn, startFeedback } from './feedback.js';
 
 // A setup link (#setup=<base64 json>) carries the speech key so the learner never has to type it.
 function readSetupLink() {
@@ -42,7 +44,7 @@ function App() {
     window.addEventListener('pointerdown', unlock);
     return () => window.removeEventListener('hashchange', on);
   }, []);
-  if (!ready) return html`<div class="splash"><div class="seal-big" lang="zh-Hant">你好</div></div>`;
+  if (!ready) return html`<div class="splash"><${ToneLine} tones=${[1, 2, 3, 4]} w=${36} h=${30} stroke=${4} /></div>`;
   if (!st.profile.onboarded) return html`<main class="app"><${Onboarding} /></main>`;
   const [a, b] = route.parts; let view, tabs = false;
   switch (a) {
@@ -60,15 +62,17 @@ function App() {
     case 'placement': view = html`<${Placement} />`; break;
     case 'progress': view = html`<${ProgressScreen} />`; tabs = true; break;
     case 'settings': view = html`<${Settings} />`; break;
+    case 'feedback': view = feedbackOn() ? html`<${Feedback} />` : html`<${Today} />`; tabs = !feedbackOn(); break;
     default: view = html`<${Today} />`; tabs = true;
   }
   const active = '/' + (a || 'today');
   return html`<main class=${'app' + (tabs ? ' has-tabs' : '')}>${view}
-    ${tabs && html`<nav class="tabbar" aria-label="Main">${TABS.map(([go, icon, label]) => html`<button class=${active === go ? 'is-on' : ''} aria-current=${active === go ? 'page' : null} onClick=${() => nav(go)}><${Icon} name=${icon} /><span>${label}</span></button>`)}</nav>`}
+    ${tabs && html`<div class="scroll-edge" aria-hidden="true"></div><nav class="tabbar" aria-label="Main">${TABS.map(([go, icon, label]) => html`<button class=${active === go ? 'is-on' : ''} aria-current=${active === go ? 'page' : null} onClick=${() => nav(go)}><${Icon} name=${icon} size=${24} weight=${active === go ? 2.1 : 1.8} /><span>${label}</span></button>`)}</nav>`}
   </main>`;
 }
 
 readSetupLink();
 applyTheme(getState().settings.theme);
+startFeedback();
 render(html`<${App} />`, document.getElementById('root'));
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -5,11 +5,14 @@ Plain HTML, CSS and JavaScript modules. No build step and no server: `app/` is t
 
 - `app/` the site. Host this folder as-is on any static host that serves HTTPS (GitHub Pages works).
 - `app/content/` lessons, copied from the lessons thread's output. Format: `/mnt/project-files/coopanese/contracts/content-format.md`.
-- `app/design/` design tokens and fonts from the design thread.
-- `tools/sync.mjs` pulls the latest lessons and design from `/mnt/project-files/coopanese/` and regenerates the offline cache list. Run it after any change, before publishing.
+- `app/css/` the look, called Tone Line: `tokens.css` (colours, type, shapes, motion; light values first, dark values in the block after) and `app.css`. `DESIGN-NOTES.md` explains the design.
+- `tools/sync.mjs` pulls the latest lessons and icons from `/mnt/project-files/coopanese/` and regenerates the offline cache list. Run it after any change, before publishing (`node tools/sync.mjs /nonexistent/` when only code changed).
+- `tools/shots.mjs` takes a fixed set of screenshots, light and dark, from a learner three weeks in. Every tool takes `PORT=<port>` if the app is not on 8765.
 - `tools/test-logic.mjs` checks pinyin alignment, tone sandhi, scheduling and the tone classifier.
 - `tools/walk.mjs`, `tools/walk2.mjs` drive the app in a phone-sized Chromium (serve `app/` on port 8765 first).
 - `tools/walk3.mjs` walks the sentence drills, the sentence flashcards and the pinyin switch from an older saved state (same setup).
+- `tools/walk-feedback.mjs` walks the Feedback screen against a stand-in relay (same setup).
+- `tools/feedback-relay/` the small Google Apps Script that receives feedback notes and files them privately. Its setup is in the comment at the top of `Code.gs`.
 - `tools/voice-check.mjs` says one sentence into the app with a deep, a middle and a high synthetic voice (same setup). The tone score must be the same for all three.
 
 Run locally: `python3 -m http.server 8765 --directory app` then open http://localhost:8765.
@@ -22,3 +25,8 @@ Practice leans on sentences. `qCloze` in `app/js/quiz.js` makes a fill-the-gap q
 flashcards"); a sentence card marks the word itself, so the review schedule is unchanged. Pinyin follows the Settings choice on cards and drills
 and the "pīn" switch at the top of a practice screen flips it; the level test and the starting test keep it hidden.
 Progress is stored in the browser's localStorage under `coopanese.v1`. New settings need a default in `app/js/store.js` so older saved progress keeps loading.
+Feedback: the Feedback screen (`#/feedback`, opened from Today and Settings) keeps each note on the phone and posts it to the relay address in
+`app/js/config.js`; with no address the screen and its buttons stay hidden. A note that cannot be sent waits and goes out the next time the app is
+open and online. The relay files each note as an issue in a private repository, so nothing the learner writes is public and no secret lives in this
+repository or in the app. Replies ship with the app in `app/feedback/replies.json` (`{ "<note id>": { "date": "YYYY-MM-DD", "text": "..." } }`) and
+show under the note they answer; this file is public, so a reply must not quote the note or name anyone.
