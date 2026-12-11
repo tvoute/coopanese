@@ -136,7 +136,13 @@ function backupCount(props, what, limit) {
   props.setProperty('BSTATS', JSON.stringify(s));
   return true;
 }
-function backupSeen(props, what) { try { return JSON.parse(props.getProperty('BSTATS') || '{}')[what] || 0; } catch (e) { return 0; } }
+function backupSeen(props, what) { // today's count so far (the number of learners is not a daily count)
+  try {
+    const s = JSON.parse(props.getProperty('BSTATS') || '{}');
+    if (what !== 'learners' && s.day !== Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd')) return 0;
+    return s[what] || 0;
+  } catch (e) { return 0; }
+}
 
 function gh(props, method, path, payload) {
   const token = props.getProperty('GITHUB_TOKEN'), repo = props.getProperty('GITHUB_REPO');

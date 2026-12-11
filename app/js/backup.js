@@ -22,7 +22,6 @@ export const CODE_LEN = 12;
 
 // A demo (the address has ?demo) shows sample progress. It must never reach a real backup, in either direction.
 const demo = () => DEMO || !!globalThis.__coopDemo;
-export function backupPossible() { return !demo() && !!relayUrl(); }
 
 const BLANK = () => ({ on: false, code: '', rev: '', sig: '', savedAt: 0, ready: false, asked: 0, asks: 0, err: '', errAt: 0 });
 let meta = BLANK();
@@ -118,7 +117,8 @@ export function saveNow(opts = {}) {
     setMeta({ err, errAt: meta.errAt || Date.now() });
     if (!timer) plan(retryIn); retryIn = Math.min(retryIn * 2, 30 * 60 * 1000); // offline or relay busy: try again, less and less often
     throw e;
-  }).finally(() => { saving = null; });
+  }).finally(() => { saving = null; subs.forEach(f => f()); });
+  subs.forEach(f => f()); // a screen showing the backup follows a save from start to end
   return saving;
 }
 export function isSaving() { return !!saving; }
@@ -166,7 +166,7 @@ export function startBackup() {
   if (demo() || !relayUrl()) return;
   subscribe(onChange);
   const wake = () => { if (backupOn() && !upToDate()) saveNow().catch(() => {}); };
-  setTimeout(async () => { if (!meta.ready) await checkReady(); wake(); }, 2500);
+  setTimeout(async () => { if (!meta.ready) await checkReady(); wake(); }, getState().profile.onboarded ? 2500 : 0); // a new phone asks at once: the first screen offers a restore
   addEventListener('online', wake);
   // Putting the app away is the moment that matters most: send what changed before the phone suspends the page.
   const leave = () => { if (backupOn() && !upToDate()) saveNow({ keepalive: true }).catch(() => {}); };
