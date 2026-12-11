@@ -1,8 +1,8 @@
 import { html, render, useState, useEffect } from './vendor/preact-htm.js';
-import { getState, update } from './store.js';
+import { getState, update, VOICES } from './store.js';
 import { loadContent, C } from './content.js';
 import { Icon, ToneLine, nav, useStore } from './ui.js';
-import { audioCtx } from './speech.js';
+import { audioCtx, wakeSound } from './speech.js';
 import { Onboarding } from './screens/onboarding.js';
 import { Placement } from './screens/placement.js';
 import { Today } from './screens/today.js';
@@ -22,7 +22,7 @@ function readSetupLink() {
   if (!m) return;
   try {
     const d = JSON.parse(atob(decodeURIComponent(m[1])));
-    update(s => { if (d.key) s.settings.azureKey = d.key; if (d.region) s.settings.azureRegion = d.region; if (d.voice) s.settings.voice = d.voice; });
+    update(s => { if (d.key) s.settings.azureKey = d.key; if (d.region) s.settings.azureRegion = d.region; if (d.voice && VOICES.some(v => v[0] === d.voice)) s.settings.speaker = d.voice; });
   } catch (e) { console.warn('bad setup link'); }
   history.replaceState(null, '', location.pathname + location.search + '#/today');
 }
@@ -49,6 +49,9 @@ function App() {
     loadContent().then(() => { startDemo(); setReady(true); });
     const unlock = () => { try { audioCtx(); } catch (e) { /* ignore */ } window.removeEventListener('pointerdown', unlock); };
     window.addEventListener('pointerdown', unlock);
+    // an iPhone only lets a page start sound from a finished tap: the first one readies the player (see speech.js)
+    const wake = () => { wakeSound(); window.removeEventListener('touchend', wake, true); window.removeEventListener('click', wake, true); };
+    window.addEventListener('touchend', wake, true); window.addEventListener('click', wake, true);
     return () => window.removeEventListener('hashchange', on);
   }, []);
   if (!ready) return html`<div class="splash"><${ToneLine} tones=${[1, 2, 3, 4]} w=${36} h=${30} stroke=${4} /></div>`;
