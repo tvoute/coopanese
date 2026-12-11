@@ -8,7 +8,7 @@ p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
 p.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
 let n = 0; const shot = async name => { await p.waitForTimeout(350); await p.screenshot({ path: `${OUT}/${String(++n).padStart(2, '0')}-${name}.png` }); };
 const click = async (text, opt = {}) => { await p.getByRole('button', { name: text, exact: opt.exact ?? false }).first().click(); await p.waitForTimeout(250); };
-await p.goto('http://localhost:8765/'); await p.waitForSelector('.onb'); await shot('welcome');
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/'); await p.waitForSelector('.onb'); await shot('welcome');
 await click('Get started'); await p.fill('input[placeholder="Cooper"]', 'Cooper'); await p.fill('input[placeholder^="Her name"]', 'Mei'); await shot('names');
 await click('Continue'); for (const r of ['Her mother', 'Her father', 'Older sister', "Grandmother (mum's side)"]) await p.getByRole('button', { name: r, exact: false }).first().click().catch(e => errs.push('rel ' + r)); await shot('family');
 await click('Continue'); await shot('about'); await p.locator('.chip').first().click();
@@ -30,7 +30,7 @@ for (let i = 0; i < 70; i++) {
   await p.waitForTimeout(300);
 }
 await shot('placement-result'); await click('See my plan'); await shot('today');
-await p.goto('http://localhost:8765/#/learn'); await shot('learn');
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/learn'); await shot('learn');
 await p.locator('.unit-row').first().click(); await shot('unit');
 for (const t of ['Sentences', 'Dialogue', 'Notes']) { await p.locator('.tabs button', { hasText: t }).click(); await shot('unit-' + t); }
 await click('Start this unit'); await shot('card-intro');
@@ -40,10 +40,10 @@ await shot('card-intro2');
 await p.locator('.rec').click(); await p.waitForTimeout(1800); await p.locator('.rec').click(); await p.waitForTimeout(1200); await shot('card-recorded');
 for (let i = 0; i < 40; i++) { const g = p.getByRole('button', { name: 'Got it' }); if (await g.count()) await g.click(); else break; await p.waitForTimeout(60); }
 await shot('cards-done');
-await p.goto('http://localhost:8765/#/speak?n=2'); await p.waitForTimeout(500); await shot('speak');
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/speak?n=2'); await p.waitForTimeout(500); await shot('speak');
 await p.locator('.rec').click(); await p.waitForTimeout(2500); await p.locator('.rec').click(); await p.waitForTimeout(1500); await shot('speak-result');
 await p.evaluate(() => window.scrollTo(0, 9999)); await shot('speak-result-b');
-await p.goto('http://localhost:8765/#/translate?n=4'); await p.waitForTimeout(500);
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/translate?n=4'); await p.waitForTimeout(500);
 for (let i = 0; i < 4; i++) {
   await shot('tr-q' + i);
   const choice = p.locator('.choice:not([disabled])'); const tile = p.locator('.tiles .tile');
@@ -53,12 +53,12 @@ for (let i = 0; i < 4; i++) {
   await shot('tr-a' + i); await click('Continue', { exact: true });
 }
 await shot('translate-done');
-await p.goto('http://localhost:8765/#/tones'); await p.waitForTimeout(500); await shot('tones');
-await p.goto('http://localhost:8765/#/cards'); await p.waitForTimeout(500); await shot('cards-review');
-await p.goto('http://localhost:8765/#/check/u01-hello'); await p.waitForTimeout(500);
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/tones'); await p.waitForTimeout(500); await shot('tones');
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/cards'); await p.waitForTimeout(500); await shot('cards-review');
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/check/u01-hello'); await p.waitForTimeout(500);
 for (let i = 0; i < 10; i++) { const choice = p.locator('.choice:not([disabled])'); if (!(await choice.count())) break; if (i < 3) await shot('check-q' + i); await choice.first().click(); await p.waitForTimeout(100); await click('Continue', { exact: true }); }
 await shot('check-done');
-for (const r of ['today', 'practice', 'progress', 'test', 'settings', 'family', 'leveltest/novice1']) { await p.goto('http://localhost:8765/#/' + r); await p.waitForTimeout(400); await shot(r.replace('/', '-')); if (r === 'progress' || r === 'settings') { await p.evaluate(() => window.scrollTo(0, 900)); await shot(r + '-b'); } }
+for (const r of ['today', 'practice', 'progress', 'test', 'settings', 'family', 'leveltest/novice1']) { await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/' + r); await p.waitForTimeout(400); await shot(r.replace('/', '-')); if (r === 'progress' || r === 'settings') { await p.evaluate(() => window.scrollTo(0, 900)); await shot(r + '-b'); } }
 console.log('ERRORS', JSON.stringify(errs, null, 1));
 console.log(await p.evaluate(() => JSON.stringify({ p: JSON.parse(localStorage['coopanese.v1']).profile, units: JSON.parse(localStorage['coopanese.v1']).units, tests: JSON.parse(localStorage['coopanese.v1']).tests, cards: Object.keys(JSON.parse(localStorage['coopanese.v1']).cards).length })));
 await b.close();

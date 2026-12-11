@@ -16,7 +16,7 @@ const saved = { version: 1, profile: { onboarded: true, name: 'Cooper', partner:
   cards, sentences: { 's-u01-001': { seen: 2, right: 1, last: now } }, units: Object.fromEntries(units.map(u => [u, { started: true }])), days: {}, tests: [] };
 await p.addInitScript(s => { if (!localStorage['coopanese.v1']) localStorage['coopanese.v1'] = s; }, JSON.stringify(saved));
 const shot = n => p.screenshot({ path: `${OUT}/${scheme}-${n}.png` });
-const go = async h => { await p.goto('http://localhost:8765/#' + h); await p.waitForTimeout(500); };
+const go = async h => { await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#' + h); await p.waitForTimeout(500); };
 await go('/today'); await shot('today');
 await go('/practice'); await shot('practice');
 // flashcards: walk 24 cards, note the modes

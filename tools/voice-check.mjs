@@ -31,7 +31,7 @@ async function attempt(label, base, wrong) {
       return dest.stream;
     };
   });
-  await p.goto('http://localhost:8765/#/speak?unit=u01-hello'); await p.waitForSelector('.rec');
+  await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/speak?unit=u01-hello'); await p.waitForSelector('.rec');
   const info = await p.evaluate(async () => {
     const { C, units, en } = await import('./js/content.js'); const { applySandhi } = await import('./js/pinyin.js');
     const prompt = document.querySelector('.prompt-en').innerText.trim();

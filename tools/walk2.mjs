@@ -15,11 +15,11 @@ async function answerAll(max) {
     break;
   }
 }
-await p.goto('http://localhost:8765/#/check/u01-hello'); await p.waitForTimeout(600); await answerAll(12);
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/check/u01-hello'); await p.waitForTimeout(600); await answerAll(12);
 await p.screenshot({ path: OUT + '/w2-check.png' }); console.log('check:', (await p.locator('.screen').innerText()).replace(/\n+/g, ' | ').slice(0, 160));
-await p.goto('http://localhost:8765/#/leveltest/novice1'); await p.waitForTimeout(500); await p.getByRole('button', { name: 'Begin' }).click(); await answerAll(30);
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/leveltest/novice1'); await p.waitForTimeout(500); await p.getByRole('button', { name: 'Begin' }).click(); await answerAll(30);
 await p.screenshot({ path: OUT + '/w2-level.png' }); console.log('level:', (await p.locator('.screen').innerText()).replace(/\n+/g, ' | ').slice(0, 300));
-await p.goto('http://localhost:8765/#/progress'); await p.waitForTimeout(500); await p.screenshot({ path: OUT + '/w2-progress.png' });
-await p.goto('http://localhost:8765/#/today'); await p.waitForTimeout(500); await p.screenshot({ path: OUT + '/w2-today.png' });
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/progress'); await p.waitForTimeout(500); await p.screenshot({ path: OUT + '/w2-progress.png' });
+await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#/today'); await p.waitForTimeout(500); await p.screenshot({ path: OUT + '/w2-today.png' });
 console.log('ERRORS', JSON.stringify(errs));
 await b.close();
