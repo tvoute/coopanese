@@ -157,7 +157,7 @@ export function Settings() {
   const [msg, setMsg] = useState(''); const file = useRef(null); const bk = useBackup();
   const lastCopy = bk.savedAt ? new Date(bk.savedAt).toLocaleString(undefined, { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }) : '';
   const seg = (key, opts) => html`<div class="seg">${opts.map(([v, l]) => html`<button class=${s[key] === v ? 'is-on' : ''} aria-pressed=${s[key] === v} onClick=${() => { setS({ [key]: v }); if (key === 'theme') applyTheme(v); }}>${l}</button>`)}</div>`;
-  const pickVoice = v => { setS({ speaker: v }); if (hasAzure()) say('你好，很高興認識你。'); };
+  const pickVoice = v => { setS({ voice: v }); if (hasAzure()) say('你好，很高興認識你。'); };
   const test = async () => { setMsg('Checking…'); try { await testAzure(); setMsg('The speech service is connected.'); say('你好，很高興認識你。'); } catch (e) { setMsg(e.message || 'Could not reach the speech service.'); } };
   const backup = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([exportJSON()], { type: 'application/json' })); a.download = 'coopanese-backup-' + dayKey() + '.json'; a.click(); };
   const restore = async e => { const f = e.target.files[0]; if (!f) return; try { importJSON(await f.text()); setMsg('Backup restored.'); } catch (err) { setMsg(err.message); } };
@@ -181,7 +181,7 @@ export function Settings() {
 
     <section><div class="section-head"><h2>Voice and scoring</h2></div><div class="group pad">
       <p class="muted">${hasAzure() ? 'Connected to Azure Speech: Taiwan voices and scored pronunciation.' : 'Without a speech key the app uses the phone’s own voice and the on-phone tone check. Add a free Azure Speech key for natural Taiwan voices and scored pronunciation.'}</p>
-      ${opt('Voice', html`<div class="seg">${VOICES.map(([v, l]) => html`<button class=${s.speaker === v ? 'is-on' : ''} aria-pressed=${s.speaker === v} onClick=${() => pickVoice(v)}>${l}</button>`)}</div>`,
+      ${opt('Voice', html`<div class="seg">${VOICES.map(([v, l]) => html`<button class=${s.voice === v ? 'is-on' : ''} aria-pressed=${s.voice === v} onClick=${() => pickVoice(v)}>${l}</button>`)}</div>`,
         hasAzure() ? 'Tap one to hear it.' : 'These voices need the speech key below. Until it is added, the phone’s own voice reads aloud, and an iPhone has only a female one for Taiwan Mandarin.')}
       <label class="field"><span class="label">Azure Speech key</span><input type="password" value=${s.azureKey} autocomplete="off" onInput=${e => setS({ azureKey: e.target.value.trim() })} /></label>
       <label class="field"><span class="label">Region (for example eastus)</span><input type="text" value=${s.azureRegion} autocapitalize="off" autocomplete="off" onInput=${e => setS({ azureRegion: e.target.value.trim().toLowerCase() })} /></label>

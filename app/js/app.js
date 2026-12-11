@@ -22,7 +22,7 @@ function readSetupLink() {
   if (!m) return;
   try {
     const d = JSON.parse(atob(decodeURIComponent(m[1])));
-    update(s => { if (d.key) s.settings.azureKey = d.key; if (d.region) s.settings.azureRegion = d.region; if (d.voice && VOICES.some(v => v[0] === d.voice)) s.settings.speaker = d.voice; });
+    update(s => { if (d.key) s.settings.azureKey = d.key; if (d.region) s.settings.azureRegion = d.region; if (d.voice && VOICES.some(v => v[0] === d.voice)) s.settings.voice = d.voice; });
   } catch (e) { console.warn('bad setup link'); }
   history.replaceState(null, '', location.pathname + location.search + '#/today');
 }

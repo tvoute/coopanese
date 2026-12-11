@@ -12,17 +12,13 @@ export const LEVELS = [
   { id: 'level3', tocfl: 'Band B · Level 3', cefr: 'B1', hsk: 'HSK 5' },
 ];
 
-// The Azure voice that reads the Chinese aloud. The choice is saved as settings.speaker. Saved progress from before
-// the choice was offered carries settings.voice instead: that was the old female default unless someone changed it,
-// so it moves to the male default, and a voice that was picked on purpose is kept (see merge below).
-export const MALE_VOICE = 'zh-TW-YunJheNeural';
-export const VOICES = [[MALE_VOICE, 'Male'], ['zh-TW-HsiaoChenNeural', 'Female 1'], ['zh-TW-HsiaoYuNeural', 'Female 2']];
-const OLD_DEFAULT_VOICE = 'zh-TW-HsiaoChenNeural';
+// The Azure voices that can read the Chinese aloud, as Settings names them. The choice is settings.voice.
+export const VOICES = [['zh-TW-HsiaoChenNeural', 'Female 1'], ['zh-TW-HsiaoYuNeural', 'Female 2'], ['zh-TW-YunJheNeural', 'Male']];
 
 const DEFAULTS = () => ({
   version: 1,
   profile: { onboarded: false, name: '', partner: '', relatives: [], targetDate: '', targetLevel: 'level2', minutes: 15, startDate: '', home_country: '', job: '', startLevel: 'novice1', skillProfile: null, boost: [] },
-  settings: { newPerDay: 8, pinyin: 'always', rate: 1, strictness: 'standard', translateOut: 'tiles', cardSentences: 'some', azureKey: '', azureRegion: '', speaker: MALE_VOICE, theme: 'auto' },
+  settings: { newPerDay: 8, pinyin: 'always', rate: 1, strictness: 'standard', translateOut: 'tiles', cardSentences: 'some', azureKey: '', azureRegion: '', voice: 'zh-TW-HsiaoChenNeural', theme: 'auto' },
   cards: {},      // wordId -> { reps, interval, ease, due, lapses, last, added }
   sentences: {},  // sentenceId -> { seen, right, last }
   units: {},      // unitId -> { started, done }
@@ -40,10 +36,6 @@ function merge(base, saved) {
     if (base[k] && typeof base[k] === 'object' && !Array.isArray(base[k]) && ['profile', 'settings', 'skills', 'tones'].includes(k)) base[k] = { ...base[k], ...saved[k] };
     else base[k] = saved[k];
   }
-  const old = saved.settings;
-  if (old && typeof old === 'object' && old.speaker === undefined && old.voice && old.voice !== OLD_DEFAULT_VOICE && VOICES.some(v => v[0] === old.voice)) base.settings.speaker = old.voice;
-  if (!VOICES.some(v => v[0] === base.settings.speaker)) base.settings.speaker = MALE_VOICE;
-  delete base.settings.voice;
   return base;
 }
 

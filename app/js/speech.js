@@ -73,11 +73,11 @@ export function playClip(url) { stopAudio(); return playUrl(url, 1).catch(() => 
 const ttsCache = new Map();
 function xml(s) { return s.replace(/[<>&"']/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' }[c])); }
 async function azureTTS(text) {
-  const s = getState().settings; const key = s.speaker + '|' + text;
+  const s = getState().settings; const key = s.voice + '|' + text;
   if (ttsCache.has(key)) return ttsCache.get(key);
   let cache = null;
   try { cache = await caches.open('coopanese-tts-v1'); const hit = await cache.match('/tts/' + encodeURIComponent(key)); if (hit) { const u = URL.createObjectURL(await hit.blob()); ttsCache.set(key, u); return u; } } catch (e) { /* no cache storage */ }
-  const ssml = `<speak version="1.0" xml:lang="zh-TW"><voice name="${xml(s.speaker)}">${xml(text)}</voice></speak>`;
+  const ssml = `<speak version="1.0" xml:lang="zh-TW"><voice name="${xml(s.voice)}">${xml(text)}</voice></speak>`;
   const r = await fetch(`https://${s.azureRegion}.tts.speech.microsoft.com/cognitiveservices/v1`, {
     method: 'POST', body: ssml,
     headers: { 'Ocp-Apim-Subscription-Key': s.azureKey, 'Content-Type': 'application/ssml+xml', 'X-Microsoft-OutputFormat': 'audio-24khz-48kbitrate-mono-mp3' },

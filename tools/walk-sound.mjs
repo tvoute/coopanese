@@ -1,4 +1,4 @@
-// Walks the sound: the voice choice (male by default, older saved progress carried over untouched) and the steps
+// Walks the sound: the voice choice in Settings (a learner's saved voice and progress left exactly as they were) and the steps
 // that make an iPhone play through its ring/silent switch. Chromium has no such switch, so this checks that the app
 // does the right things in the right order against a stand-in for the iPhone's audio session; whether the phone then
 // plays is only provable on a real iPhone. Serve app/ on port 8765 first.
@@ -6,7 +6,7 @@
 import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)('playwright');
 import { SOUND_ON_SILENT } from '../app/js/config.js';
 const OUT = process.argv[2] || ''; const BASE = 'http://localhost:' + (process.env.PORT || 8765) + '/';
-const MALE = 'zh-TW-YunJheNeural';
+const MALE = 'zh-TW-YunJheNeural', FIRST = 'zh-TW-HsiaoChenNeural';
 const saved = voice => ({ version: 1, profile: { onboarded: true, name: 'Realperson', partner: 'Mei', relatives: ['mother'], targetDate: '2027-05-26', targetLevel: 'level2', minutes: 15, startDate: '2026-11-26' },
   settings: { newPerDay: 8, pinyin: 'always', rate: 1, strictness: 'standard', translateOut: 'tiles', cardSentences: 'some', azureKey: '', azureRegion: '', voice, theme: 'auto' },
   cards: { w0001: { reps: 3, interval: 6, ease: 2.5, due: '2026-12-14', lapses: 0, last: 1765400000000, added: 1764200000000 } }, sentences: { s0001: { seen: 2, right: 2, last: 1765400000000 } },
@@ -42,45 +42,43 @@ async function open(state, { demo = false, hash = '/today' } = {}) {
 const sayIt = p => p.evaluate(async () => Promise.race([(await import('/js/speech.js')).say('謝謝你'), new Promise(r => setTimeout(() => r('never'), 4000))]));
 const setup = o => '/x#setup=' + encodeURIComponent(Buffer.from(JSON.stringify(o)).toString('base64'));
 
-// 1. older saved progress: the voice moves to the male one, nothing else changes
+// 1. saved progress: the voice and everything else stay as they were, and Settings offers the choice
 {
-  const before = saved('zh-TW-HsiaoChenNeural'); const t = await open(before);
+  const before = saved(FIRST); const t = await open(before);
   const after = await t.store();
-  check('saved progress from before: the voice becomes the male one', after.settings.speaker === MALE && after.settings.voice === undefined, JSON.stringify(after.settings.speaker));
+  check('saved progress: the voice the learner has now is kept', after.settings.voice === FIRST, JSON.stringify(after.settings.voice));
   const same = k => k === 'profile' ? Object.keys(before.profile).every(f => JSON.stringify(after.profile[f]) === JSON.stringify(before.profile[f]))
     : k === 'days' ? Object.keys(before.days).every(d => JSON.stringify(after.days[d]) === JSON.stringify(before.days[d])) : JSON.stringify(after[k]) === JSON.stringify(before[k]); // (opening the app adds today to days)
   const changed = ['cards', 'sentences', 'units', 'days', 'tests', 'profile'].filter(k => !same(k));
   check('and every word, sentence, lesson and day is as it was', changed.length === 0, changed.join(' '));
-  check('the other settings are as they were', Object.keys(before.settings).filter(f => f !== 'voice').every(f => after.settings[f] === before.settings[f]));
+  check('every setting is as it was', Object.keys(before.settings).every(f => after.settings[f] === before.settings[f]) && Object.keys(after.settings).length === Object.keys(before.settings).length);
   await t.go('/settings');
   const row = t.p.locator('.opt', { hasText: 'Voice' }).filter({ has: t.p.getByRole('button', { name: 'Male', exact: true }) });
-  check('Settings offers Male, Female 1 and Female 2, with Male chosen', await row.getByRole('button').count() === 3 && await row.getByRole('button', { name: 'Male', exact: true }).getAttribute('aria-pressed') === 'true');
+  check('Settings offers Female 1, Female 2 and Male, with the current one chosen', await row.getByRole('button').count() === 3 && await row.getByRole('button', { name: 'Female 1' }).getAttribute('aria-pressed') === 'true');
   check('without the speech key it says why the phone voice is still used', await row.getByText('need the speech key').count() === 1);
   await row.scrollIntoViewIfNeeded(); if (OUT) await t.p.screenshot({ path: `${OUT}/sound-settings.png` });
-  await row.getByRole('button', { name: 'Female 2' }).click(); await t.p.waitForTimeout(250);
-  check('a choice made in Settings is kept', (await t.store()).settings.speaker === 'zh-TW-HsiaoYuNeural');
+  await row.getByRole('button', { name: 'Male', exact: true }).click(); await t.p.waitForTimeout(250);
+  check('a choice made in Settings is kept', (await t.store()).settings.voice === MALE);
   await t.p.reload(); await t.p.waitForTimeout(600);
-  check('and is still there after the app is opened again', (await t.store()).settings.speaker === 'zh-TW-HsiaoYuNeural');
+  check('and is still there after the app is opened again', (await t.store()).settings.voice === MALE);
   check('no errors', t.errs.length === 0, t.errs.join(' | ')); await t.ctx.close();
 }
-{
-  const t = await open(saved('zh-TW-HsiaoYuNeural'));
-  check('a voice that was picked on purpose before is kept', (await t.store()).settings.speaker === 'zh-TW-HsiaoYuNeural'); await t.ctx.close();
-}
-{
-  const t = await open(null, { hash: '/today' });
-  check('a new learner starts with the male voice', (await t.store()).settings.speaker === MALE); await t.ctx.close();
+for (const v of ['zh-TW-HsiaoYuNeural', MALE]) {
+  const t = await open(saved(v));
+  check('a learner who had picked ' + v + ' keeps it', (await t.store()).settings.voice === v); await t.ctx.close();
 }
 
-// 2. with the speech key: the chosen voice is the one asked for
+// 2. with the speech key: the voice in Settings is the one asked for
 {
   const t = await open(saved('zh-TW-HsiaoChenNeural'), { hash: setup({ key: 'k'.repeat(32), region: 'eastus' }).slice(3) });
   await t.go('/unit/u01-hello'); await t.clear(); await t.p.locator('.word-row').first().click(); await t.p.waitForTimeout(700);
-  check('the speech service is asked for the male voice', t.asked.length === 1 && t.asked[0].includes(`<voice name="${MALE}">`), (t.asked[0] || '').slice(0, 90));
+  check('the speech service is asked for the voice the learner has now', t.asked.length === 1 && t.asked[0].includes(`<voice name="${FIRST}">`), (t.asked[0] || '').slice(0, 90));
   check('and the clip is played', (await t.log()).some(l => l.startsWith('play:')), (await t.log()).join(' '));
   check('a clip that plays to its end reports so (a dialogue waits on this to read its next line)', await sayIt(t.p) === true);
-  await t.go('/settings'); await t.p.locator('.opt', { hasText: 'Voice' }).getByRole('button', { name: 'Female 1' }).click(); await t.p.waitForTimeout(700);
-  check('picking a voice in Settings plays a sample in that voice', t.asked.length === 3 && t.asked[2].includes('<voice name="zh-TW-HsiaoChenNeural">'));
+  await t.go('/settings'); await t.p.locator('.opt', { hasText: 'Voice' }).getByRole('button', { name: 'Male', exact: true }).click(); await t.p.waitForTimeout(700);
+  check('picking Male in Settings plays a sample in the male voice', t.asked.length === 3 && t.asked[2].includes(`<voice name="${MALE}">`));
+  await t.go('/unit/u01-hello'); await t.p.locator('.word-row').nth(2).click(); await t.p.waitForTimeout(700);
+  check('and from then on the lessons are read in it', t.asked.length === 4 && t.asked[3].includes(`<voice name="${MALE}">`));
   if (SOUND_ON_SILENT !== 'all') check('a learner\'s app leaves the phone\'s audio session alone for now', !(await t.log()).some(l => l.startsWith('session:')));
   check('no errors', t.errs.length === 0, t.errs.join(' | ')); await t.ctx.close();
 }
@@ -114,7 +112,7 @@ else {
   await t.p.locator('.word-row').nth(0).tap(); await t.p.waitForTimeout(600); await t.p.locator('.word-row').nth(1).tap(); await t.p.waitForTimeout(600);
   l = await t.log(); const players = new Set(l.filter(x => x.startsWith('play:')).map(x => x.split(':')[1]));
   check('speech service voice: every clip goes through the one player', players.size === 1 && t.asked.length === 2 && !l.some(x => x.startsWith('speak:')), l.join(' '));
-  check('and asks for the male voice', t.asked.every(a => a.includes(`<voice name="${MALE}">`)));
+  check('and asks for the voice in Settings', t.asked.every(a => a.includes(`<voice name="${FIRST}">`)));
   check('a clip that plays to its end reports so', await sayIt(t.p) === true);
   check('a clip cut short by the next one does not fall back to the phone voice', await t.p.evaluate(async () => { const m = await import('/js/speech.js'); window.__log.length = 0; m.say('一二三四五'); await new Promise(r => setTimeout(r, 30)); await m.say('好'); return !window.__log.some(x => x.startsWith('speak:')); }));
   await t.go('/speak?n=1'); await t.p.waitForTimeout(700); await t.clear();
