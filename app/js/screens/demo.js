@@ -3,7 +3,7 @@ import { html, useState } from '../vendor/preact-htm.js';
 import { Icon, Header, nav } from '../ui.js';
 import { C } from '../content.js';
 import { resetAll, loadState } from '../store.js';
-import { DEMO, SAMPLES, buildSample, loadedSample, markSample } from '../demo.js';
+import { DEMO, SAMPLES, buildSample, loadedSample, markSample, realAppUrl } from '../demo.js';
 
 // Start the demo again as one of the sample learners. Replaces whatever the demo held; a learner's progress is in other storage.
 export function startSample(kind) {
@@ -14,16 +14,8 @@ export function startSample(kind) {
 // First visit: begin as the learner three weeks in, the most telling place to look around from.
 export function startDemo() { if (DEMO && !loadedSample()) startSample('weeks'); }
 
-// In a demo, Add to Home Screen should make a "Coopanese Demo" icon that opens the demo, not the real app:
-// without the manifest, iOS keeps the address the page was added from.
-export function markDemoPage() {
-  if (!DEMO) return;
-  document.documentElement.classList.add('is-demo');
-  document.title = 'Coopanese Demo';
-  document.querySelector('link[rel="manifest"]')?.remove();
-  document.querySelector('meta[name="apple-mobile-web-app-title"]')?.setAttribute('content', 'Coopanese Demo');
-}
-
+// Opened from a Home Screen icon: there is no address bar, so nowhere to leave to.
+const installed = () => !!(navigator.standalone || (globalThis.matchMedia && matchMedia('(display-mode: standalone)').matches));
 const sampleTitle = () => { const s = loadedSample(); return (SAMPLES.find(x => x.id === (s && s.kind)) || SAMPLES[1]).title; };
 
 export function DemoBar() {
@@ -39,8 +31,10 @@ export function DemoOptions() {
         <span class=${'unit-num' + (cur && cur.kind === s.id ? ' is-done' : '')}>${cur && cur.kind === s.id && html`<${Icon} name="check" size=${16} weight=${2.4} />`}</span>
         <span class="step-text"><b>${s.title}</b><small>${s.body}</small></span><${Icon} name="chevron-right" size=${20} /></button>`)}</div>
       <p class="footnote">Choosing one starts it fresh, dated back from today. Choose the same one again to start over.</p></section>
+    ${!installed() && html`<section><div class="section-head"><h2>On your Home Screen</h2></div><div class="group pad">
+      <p class="muted">On an iPhone, open this page in Safari, tap Share, then Add to Home Screen. The icon is named Coopanese Demo and always opens the demo.</p></div></section>
     <section><div class="section-head"><h2>The real app</h2></div><div class="group pad">
       <p class="muted">Leaving opens Coopanese the way a learner gets it on this device: your own empty start, and feedback notes that really are sent. Open the demo link again to come back; the demo is kept as you left it.</p>
-      <button class="btn btn-soft btn-wide" onClick=${() => { location.href = location.pathname; }}>Leave the demo</button></div></section>
+      <button class="btn btn-soft btn-wide" onClick=${() => { location.href = realAppUrl(); }}>Leave the demo</button></div></section>`}
   </div>`;
 }
