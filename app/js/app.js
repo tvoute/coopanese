@@ -11,6 +11,8 @@ import { Practice, Cards, Speak, Translate, Tones } from './screens/practice.js'
 import { TestHub, LevelTest, ProgressScreen, Settings, applyTheme } from './screens/more.js';
 import { Feedback } from './screens/feedback.js';
 import { feedbackOn, startFeedback } from './feedback.js';
+import { DEMO } from './demo.js';
+import { DemoBar, DemoOptions, startDemo, markDemoPage } from './screens/demo.js';
 
 // A setup link (#setup=<base64 json>) carries the speech key so the learner never has to type it.
 function readSetupLink() {
@@ -20,7 +22,7 @@ function readSetupLink() {
     const d = JSON.parse(atob(decodeURIComponent(m[1])));
     update(s => { if (d.key) s.settings.azureKey = d.key; if (d.region) s.settings.azureRegion = d.region; if (d.voice) s.settings.voice = d.voice; });
   } catch (e) { console.warn('bad setup link'); }
-  history.replaceState(null, '', location.pathname + '#/today');
+  history.replaceState(null, '', location.pathname + location.search + '#/today');
 }
 
 function parseHash() {
@@ -39,14 +41,16 @@ function App() {
   useEffect(() => {
     const on = () => { setRoute(parseHash()); window.scrollTo(0, 0); };
     window.addEventListener('hashchange', on);
-    loadContent().then(() => setReady(true));
+    loadContent().then(() => { startDemo(); setReady(true); });
     const unlock = () => { try { audioCtx(); } catch (e) { /* ignore */ } window.removeEventListener('pointerdown', unlock); };
     window.addEventListener('pointerdown', unlock);
     return () => window.removeEventListener('hashchange', on);
   }, []);
   if (!ready) return html`<div class="splash"><${ToneLine} tones=${[1, 2, 3, 4]} w=${36} h=${30} stroke=${4} /></div>`;
-  if (!st.profile.onboarded) return html`<main class="app"><${Onboarding} /></main>`;
-  const [a, b] = route.parts; let view, tabs = false;
+  const demoBar = DEMO && html`<${DemoBar} />`;
+  const [a, b] = route.parts;
+  if (DEMO && a === 'demo') return html`${demoBar}<main class="app"><${DemoOptions} /></main>`;
+  if (!st.profile.onboarded) return html`${demoBar}<main class="app"><${Onboarding} /></main>`; let view, tabs = false;
   switch (a) {
     case 'learn': view = html`<${Learn} />`; tabs = true; break;
     case 'family': view = html`<${Family} />`; break;
@@ -66,11 +70,12 @@ function App() {
     default: view = html`<${Today} />`; tabs = true;
   }
   const active = '/' + (a || 'today');
-  return html`<main class=${'app' + (tabs ? ' has-tabs' : '')}>${view}
+  return html`${demoBar}<main class=${'app' + (tabs ? ' has-tabs' : '')}>${view}
     ${tabs && html`<div class="scroll-edge" aria-hidden="true"></div><nav class="tabbar" aria-label="Main">${TABS.map(([go, icon, label]) => html`<button class=${active === go ? 'is-on' : ''} aria-current=${active === go ? 'page' : null} onClick=${() => nav(go)}><${Icon} name=${icon} size=${24} weight=${active === go ? 2.1 : 1.8} /><span>${label}</span></button>`)}</nav>`}
   </main>`;
 }
 
+markDemoPage();
 readSetupLink();
 applyTheme(getState().settings.theme);
 startFeedback();
