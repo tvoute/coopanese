@@ -36,7 +36,6 @@ const ICONS = {
   people: 'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 4.3a3.5 3.5 0 0 1 0 6.4M18.5 14.2a6.5 6.5 0 0 1 3 5.8',
   sliders: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4',
   stop: 'M8 8h8v8H8z',
-  turtle: 'M5 14a7 5 0 0 1 14 0zM19 13l2-1M7 14v3M16 14v3M3 15h2',
   tilde: 'M6 13.5c1.5-3 3.5-3 6-1.5s4.5 1.5 6-1.5',
   arrow: 'M5 12h14M13 6l6 6-6 6',
 };
@@ -110,13 +109,13 @@ export function tonePath(tone, x0, x1, y) {
   if (!tpl) { const m = (x0 + x1) / 2, w = (x1 - x0) * 0.16; return `M${(m - w).toFixed(1)} ${y(NEUTRAL[0]).toFixed(1)} L${(m + w).toFixed(1)} ${y(NEUTRAL[1]).toFixed(1)}`; }
   return smooth(tpl.map((v, j) => [x0 + (x1 - x0) * j / (tpl.length - 1), y(v)]));
 }
-// One tone shape, drawn in its colour. `draw` lets it stroke itself on.
-// `voice` (a recorded contour) is drawn over it in ink: the shape softens into a band and the learner's own line sits on top.
+// One tone shape. Everywhere in the app a tone is drawn the same way: a soft band in the tone's colour.
+// `draw` lets it stroke itself on. `voice` (a recorded contour) is the learner's own line, drawn over the band in ink.
 export function ToneGlyph({ tone, w = 36, h = 28, stroke = 3.5, draw, delay = 0, voice }) {
-  const pad = stroke / 2 + 1, y = v => h - pad - (Math.max(0.6, Math.min(5.4, v)) - 1) / 4 * (h - 2 * pad);
+  const band = Math.max(5, stroke * 2), pad = band / 2 + 0.5, y = v => h - pad - (Math.max(0.6, Math.min(5.4, v)) - 1) / 4 * (h - 2 * pad);
   const heard = voice && voice.length > 1;
   return html`<svg class=${'tone-glyph tone-' + tone + (draw && !heard ? ' is-draw' : '') + (heard ? ' has-voice' : '')} width=${w} height=${h} viewBox=${`0 0 ${w} ${h}`} aria-hidden="true">
-    <path class="tg-tone" d=${tonePath(tone, pad + 1, w - pad - 1, y)} pathLength="1" fill="none" stroke="currentColor" stroke-width=${heard ? stroke * 2.2 : stroke} stroke-linecap="round" stroke-linejoin="round" style=${draw && !heard ? { animationDelay: delay + 'ms' } : null} />
+    <path class="tg-tone" d=${tonePath(tone, pad + 1, w - pad - 1, y)} pathLength="1" fill="none" stroke="currentColor" stroke-width=${band} stroke-linecap="round" stroke-linejoin="round" style=${draw && !heard ? { animationDelay: delay + 'ms' } : null} />
     ${heard && html`<path class="tg-voice" pathLength="1" fill="none" d=${smooth(voice.map((v, j) => [pad + 1 + (w - 2 * pad - 2) * j / (voice.length - 1), y(v)]))} />`}</svg>`;
 }
 // The tone line of a word or phrase: one shape per syllable, as it is spoken (after tone changes).
@@ -125,7 +124,7 @@ export function ToneLine({ item, tones, w = 30, h = 24, stroke = 3, draw }) {
   return html`<span class="tone-line" aria-hidden="true">${ts.map((t, i) => html`<${ToneGlyph} tone=${t} w=${w} h=${h} stroke=${stroke} draw=${draw} delay=${i * 140} />`)}</span>`;
 }
 
-const GLYPH = { hero: { w: 46, h: 34, stroke: 4 }, title: { w: 34, h: 26, stroke: 3.5 }, card: { w: 30, h: 24, stroke: 3 }, sentence: { w: 22, h: 17, stroke: 2.5 }, small: { w: 20, h: 16, stroke: 2.5 } };
+const GLYPH = { wide: { w: 64, h: 34, stroke: 4.5 }, hero: { w: 46, h: 34, stroke: 4 }, title: { w: 34, h: 26, stroke: 3.5 }, card: { w: 30, h: 24, stroke: 3 }, sentence: { w: 22, h: 17, stroke: 2.5 }, small: { w: 20, h: 16, stroke: 2.5 } };
 const BLANK = '\u3000'; // a full-width space: the gap is as wide as the character it hides
 
 // Pinyin in practice follows the learner's setting. True when it should be on screen without a tap.
@@ -180,6 +179,7 @@ export function Zh({ item, size = 'sentence', pinyin, marks, tones, blank, conto
   const groups = tailGroups(us);
   let k = -1;
   const big = size === 'hero', nSyl = groups.filter(g => g.kind === 'syl').length;
+  const glyph = big ? (nSyl <= 2 ? GLYPH.wide : GLYPH.hero) : GLYPH[size] || GLYPH.sentence; // under one or two large characters the band is drawn wider
   return html`<div class=${'zh zh-' + size + (show ? '' : ' zh-nopy') + (coloured ? '' : ' zh-grey') + (mode === 'tap' ? ' zh-tap' : '') + (contour && (show || (voice && voice.ok)) && (size === 'hero' || size === 'title' || size === 'card') ? ' zh-stave' : '') + (big && groups.filter(g => g.kind === 'syl').length > 2 ? ' zh-long' : '') + (big && groups.filter(g => g.kind === 'syl').length > 4 ? ' zh-xlong' : '') + (size === 'sentence' ? (nSyl <= 5 ? ' zh-brief' : nSyl > 8 ? ' zh-lengthy' : '') : '')} lang="zh-Hant" onClick=${() => mode === 'tap' && setShown(!shown)}>
     ${wordGroups(groups, blank).map(w => { const last = w.us[w.us.length - 1]; const units = w.us.map(u => {
       if (u.kind !== 'syl') return punct(u.h);
@@ -188,7 +188,7 @@ export function Zh({ item, size = 'sentence', pinyin, marks, tones, blank, conto
       const gap = w.gap;
       const heard = voice && voice.ok && voice.syllables[k] && voice.syllables[k].contour;
       if (gap && !blank.filled) return html`<span class="zh-u zh-blank"><span class="py"> </span><span class="hz">${BLANK}</span></span>`;
-      return html`<span class=${'zh-u' + (m ? ' m-' + m : '') + (gap ? ' zh-fill zh-fill-' + blank.filled : '')}><span class=${'py tone-' + u.tone}>${show ? u.p : ' '}</span><span class="hz">${u.h}</span>${contour && html`<span class="ct">${(show || heard) && html`<${ToneGlyph} tone=${u.spoken} ...${GLYPH[size] || GLYPH.sentence} draw=${draw} delay=${k * 140} voice=${heard} />`}</span>`}</span>`;
+      return html`<span class=${'zh-u' + (m ? ' m-' + m : '') + (gap ? ' zh-fill zh-fill-' + blank.filled : '')}><span class=${'py tone-' + u.tone}>${show ? u.p : ' '}</span><span class="hz">${u.h}</span>${contour && html`<span class="ct">${(show || heard) && html`<${ToneGlyph} tone=${u.spoken} ...${glyph} draw=${draw} delay=${k * 140} voice=${heard} />`}</span>`}</span>`;
     });
       // punctuation sits in the same unbreakable group as the word before it, at its own full width, outside the gap box
       return html`<span class="zh-w">${w.gap ? html`<span class=${'zh-gap' + (blank.filled ? ' is-' + blank.filled : '')}>${units}</span>` : units}${last.tail && punct(last.tail)}</span>`; })}
@@ -204,14 +204,14 @@ export function Py({ text, cls = 'py-plain' }) {
   return html`<span class=${cls}>${(text || '').trim().split(/\s+/).map((t, i) => html`${i ? ' ' : ''}<span class=${'tone-' + parseSyllable(t).tone}>${t}</span>`)}</span>`;
 }
 
-// Listening controls: a speaker and a slower turtle. With a label the speaker becomes a pill.
+// Listening controls: a speaker, and the word Slow for the slower reading. With a label the speaker becomes a pill.
 export function ListenBtn({ item, label, big }) {
   const [busy, setBusy] = useState(false);
   const go = async rate => { setBusy(true); await say(plainHant(item), { id: item.id, rate }); setBusy(false); };
   return html`<div class="listen">
-    ${label ? html`<button class=${'btn ' + (big ? 'btn-primary' : 'btn-soft') + (busy ? ' is-busy' : '')} onClick=${() => go(null)}><${Icon} name="speaker" size=${22} /> ${label}</button>`
+    ${label ? html`<button class=${'btn ' + (big ? 'btn-primary' : 'btn-soft btn-sm') + (busy ? ' is-busy' : '')} onClick=${() => go(null)}><${Icon} name="speaker" size=${20} /> ${label}</button>`
       : html`<button class=${'round' + (busy ? ' is-busy' : '')} aria-label="Listen" onClick=${() => go(null)}><${Icon} name="speaker" size=${22} /></button>`}
-    <button class="round" aria-label="Listen slowly" onClick=${() => go(0.7)}><${Icon} name="turtle" size=${22} /></button>
+    <button class="btn btn-soft btn-sm" aria-label="Listen slowly" onClick=${() => go(0.7)}>Slow</button>
   </div>`;
 }
 
@@ -235,9 +235,13 @@ function staveRows(cols) {
   rows.push(cols.slice(start)); return rows;
 }
 // cols: [{ kind: 'syl' | 'name', h, p, tone, spoken, tail, inWord, k (syllable index), wf (width in columns) }]
-export function ToneCurve({ cols, result, marks, showPy = true }) {
+// focus: the syllable the hint under the chart talks about. It alone gets a wash; other misses carry only a small mark.
+export function ToneCurve({ cols, result, marks, showPy = true, focus }) {
   const rows = staveRows(cols), W = 350, widest = Math.max(...rows.map(r => r.reduce((n, c) => n + c.wf, 0)));
-  const cw = Math.min(W / widest, 92);
+  // a name (Mei, Cooper) is plain text in the line: it takes the room its letters need, and the syllables share the rest
+  const nameW = c => Math.min(180, Array.from(c.h).length * 11.5 + 22);
+  const colW = c => (c.kind === 'syl' ? cw : nameW(c));
+  const cw = Math.min(92, ...rows.map(r => (W - r.reduce((n, c) => n + (c.kind === 'syl' ? 0 : nameW(c)), 0)) / Math.max(1, r.filter(c => c.kind === 'syl').length)));
   const short = typeof innerHeight === 'number' && innerHeight < 720; // a small phone gets a lower stave, so the result still fits one screen
   const plot = rows.length === 1 ? (short ? 84 : widest <= 4 ? 128 : widest <= 6 ? 116 : 104) : rows.length === 2 ? (short ? 56 : 68) : (short ? 46 : 54);
   const big = cw >= 58, pyH = showPy ? (big ? 20 : 18) : 0, hzH = big ? 30 : 24;
@@ -252,19 +256,19 @@ export function ToneCurve({ cols, result, marks, showPy = true }) {
         const top = r * (rowH + gap) + 8, bottom = top + plot;
         const y = v => bottom - 6 - (Math.max(0.5, Math.min(5.5, v)) - 1) / 4 * (plot - 12);
         const inset = cw * (cw < 50 ? 0.14 : 0.2);
-        let x = (W - row.reduce((n, c) => n + c.wf, 0) * cw) / 2;
-        return html`<g><line class="tc-rule" x1="0" x2=${W} y1=${y(5)} y2=${y(5)} /><line class="tc-rule" x1="0" x2=${W} y1=${y(1)} y2=${y(1)} />
+        let x = (W - row.reduce((n, c) => n + colW(c), 0)) / 2;
+        return html`<g><line class="tc-rule" x1="0" x2=${W} y1=${top - 3} y2=${top - 3} /><line class="tc-rule" x1="0" x2=${W} y1=${bottom + 3} y2=${bottom + 3} />
           ${row.map(c => {
-            const x0 = x, w = c.wf * cw, mid = x0 + w / 2; x += w;
+            const x0 = x, w = colW(c), mid = x0 + w / 2; x += w;
             const base = bottom + 12 + pyH + hzH - 2;
-            if (c.kind !== 'syl') return html`<text class="tc-name" x=${mid} y=${base - 2} text-anchor="middle">${c.h}${c.tail && html`<tspan class="tc-tail" dx="2" lang="zh-Hant">${c.tail}</tspan>`}</text>`;
+            if (c.kind !== 'syl') return html`<text class=${'tc-name' + (big ? ' is-big' : '')} x=${mid} y=${base - 2} text-anchor="middle">${c.h}${c.tail && html`<tspan class="tc-tail" dx="2" lang="zh-Hant">${c.tail}</tspan>`}</text>`;
             const a = x0 + inset, b = x0 + w - inset, s = drawn && result.syllables[c.k], m = marks && marks[c.k];
             const miss = m === 'bad' || (s && s.judged && !s.ok), hit = !miss && (m === 'ok' || (s && s.judged));
             return html`<g class=${'tc-col tone-' + c.spoken + (miss ? ' is-miss' : hit ? ' is-ok' : '')}>
-              ${miss && html`<rect class="tc-wash" x=${x0 + 2} y=${top - 4} width=${w - 4} height=${plot + 8} rx="13" />`}
+              ${miss && c.k === focus && html`<rect class="tc-wash" x=${x0 + 2} y=${top} width=${w - 4} height=${plot} rx="12" />`}
               <path class="tc-target" d=${tonePath(c.spoken, a, b, y)} />
               ${s && s.contour.length > 1 && html`<path class="tc-voice" pathLength="1" style=${{ animationDelay: 120 + c.k * 90 + 'ms' }} d=${smooth(s.contour.map((v, j) => [a + (b - a) * j / (s.contour.length - 1), y(v)]))} />`}
-              ${showPy && html`<text class=${'tc-py tone-' + c.tone + (small ? ' is-small' : big ? ' is-big' : '')} x=${mid} y=${bottom + 12 + (big ? 15 : 13)} text-anchor="middle">${c.p}</text>`}
+              ${showPy && html`<text class=${'tc-py tone-' + c.tone + (small ? ' is-small' : big ? ' is-big' : '')} x=${mid} y=${bottom + 12 + (big ? 15 : 13)} text-anchor="middle" textLength=${small && c.p.length * 6.5 > cw - 2 ? (cw - 3).toFixed(1) : null} lengthAdjust="spacingAndGlyphs">${c.p}</text>`}
               <text class=${'tc-hz' + (big ? ' is-big' : '')} x=${mid} y=${base} text-anchor="middle" lang="zh-Hant">${c.h}</text>
               ${c.tail && html`<text class="tc-tail" x=${mid + (big ? 15 : 12)} y=${base} lang="zh-Hant">${c.tail}</text>`}
               ${miss ? html`<path class="tc-again" d=${`M${mid - 6} ${base + 15} q3 -5.5 6 -2 t6 -2`} />`
@@ -273,9 +277,9 @@ export function ToneCurve({ cols, result, marks, showPy = true }) {
           })}</g>`;
       })}
     </svg>
-    <figcaption>${drawn ? 'Shaded: the tone to aim for. Line: your voice.'
+    <figcaption>${drawn ? html`<span class="key"><i class="key-band"></i>the tone to aim for</span><span class="key"><i class="key-line"></i>your voice</span>`
       : moved.length && showPy ? html`Follow the shaded shapes. Said in this phrase, ${moved.length === 1 ? html`<span lang="zh-Hant">${moved[0].h}</span> shifts to tone ${moved[0].spoken}` : html`${moved.slice(0, 3).map((c, i, l) => html`${i ? (i === l.length - 1 ? ' and ' : ', ') : ''}<span lang="zh-Hant">${c.h}</span>`)} shift tone`}, so the shape differs from the mark.`
-      : 'Follow the shaded shapes. Your voice is drawn on top, and a deep or a high voice makes no difference.'}</figcaption>
+      : 'Follow the shaded shapes. Your voice is drawn over them as a line, and a deep or a high voice makes no difference.'}</figcaption>
   </figure>`;
 }
 
@@ -343,7 +347,7 @@ export function SpeakCheck({ item, onResult, compact, onNext, nextLabel = 'Next'
   const cols = []; let k = 0;
   for (const u of tailGroups(applySandhi(zhUnits(item)))) {
     if (u.kind === 'syl') cols.push({ ...u, k: k++, wf: 1 });
-    else if (u.kind === 'name') cols.push({ ...u, wf: Math.max(1, Math.min(4, Math.ceil(Array.from(u.h).length * 0.36))) });
+    else if (u.kind === 'name') cols.push({ ...u, wf: Math.max(1, Math.min(4, Math.ceil(Array.from(u.h).length * 0.3))) });
   }
   let c = 0; for (const w of wordGroups(cols, null)) w.us.forEach((u, j) => { cols[c++].inWord = j > 0; });
 
@@ -361,9 +365,11 @@ export function SpeakCheck({ item, onResult, compact, onNext, nextLabel = 'Next'
     : html`<button class=${'rec' + (phase === 'working' ? ' is-working' : '') + (res ? ' is-again' : '')} onClick=${start} disabled=${phase === 'working'} aria-label=${res ? 'Record again' : 'Record your voice'}><${Icon} name="mic" size=${size} /></button>`;
   const exact = res && res.az && !res.az.empty;
   const word = res && res.score != null && (res.pass ? (res.score >= 90 ? 'Excellent' : 'Good, that works') : 'Not quite yet');
-  const detail = res && res.score != null && `${judgedN ? `${judgedN - wrongTones.length} of ${judgedN} ${judgedN === 1 ? 'tone' : 'tones'} clear` : ''}${exact ? `${judgedN ? ' · ' : ''}Sounds ${res.az.accuracy} · Flow ${res.az.fluency}` : judgedN ? ' · tone check only' : ''}`;
+  const clearN = judgedN - wrongTones.length;
+  const counted = !judgedN ? '' : !wrongTones.length ? (judgedN === 1 ? 'The tone is clear' : `All ${judgedN} tones clear`) : clearN ? `${clearN} clear, ${wrongTones.length} to say again` : `${wrongTones.length} to say again`;
+  const detail = res && res.score != null && `${counted}${exact ? `${judgedN ? ' · ' : ''}Sounds ${res.az.accuracy} · Flow ${res.az.fluency}` : judgedN ? ' · tones only' : ''}`;
   const score = res && res.score != null && html`<span class="sr-score seal" aria-label=${(exact ? 'Score ' : 'Score about ') + res.score}>${!exact && html`<i>≈</i>`}<b>${res.score}</b></span>`;
-  const tip = wrongTones.slice(0, 1).map(x => html`<p class="tip"><${ToneGlyph} tone=${x.s.expected} w=${24} h=${20} stroke=${3} /><span><b lang="zh-Hant">${x.u.h}</b> <span class=${'tone-' + x.u.tone}>${x.u.p}</span> ${x.u.tone !== x.s.expected ? `is said as tone ${x.s.expected} here` : `is tone ${x.s.expected}`}: ${TONE_TIP[x.s.expected]}.${x.s.heard ? ` It sounded like tone ${x.s.heard}.` : ''}</span></p>`);
+  const tip = wrongTones.slice(0, 1).map(x => html`<p class="tip"><${ToneGlyph} tone=${x.s.expected} w=${26} h=${20} stroke=${3} /><span>${wrongTones.length > 1 ? 'First, ' : ''}<b lang="zh-Hant">${x.u.h}</b> <span class=${'tone-' + x.u.tone}>${x.u.p}</span> ${x.u.tone !== x.s.expected ? `is said as tone ${x.s.expected} here` : `is tone ${x.s.expected}`}: ${TONE_TIP[x.s.expected]}.${x.s.heard ? ` It sounded like tone ${x.s.heard}.` : ''}</span></p>`);
   const notes = res && html`
     ${res.score == null && html`<p class="note">I could not hear that clearly. Move somewhere quieter, hold the phone closer and try again.</p>`}
     ${res.az && res.az.empty && html`<p class="note">The speech service did not recognise any Chinese in that recording.</p>`}
@@ -375,7 +381,7 @@ export function SpeakCheck({ item, onResult, compact, onNext, nextLabel = 'Next'
   // inside a flashcard: one row, and the result takes the place of the invitation
   if (compact) return html`<div class="speak-check is-compact">
     <div class="rec-row">${recBtn}
-      ${word ? html`<div class="sr-text" role="status"><p class="sr-word"><span class=${'mark ' + (res.pass ? 'ok' : 'no')}><${Icon} name=${res.pass ? 'check' : 'tilde'} size=${14} weight=${2.6} /></span>${word}</p><p class="muted small">${exact ? `Sounds ${res.az.accuracy} · Flow ${res.az.fluency}` : judgedN ? `${judgedN - wrongTones.length} of ${judgedN} ${judgedN === 1 ? 'tone' : 'tones'} clear` : 'Tap to try again'}</p></div>${score}`
+      ${word ? html`<div class="sr-text" role="status"><p class="sr-word"><span class=${'mark ' + (res.pass ? 'ok' : 'no')}><${Icon} name=${res.pass ? 'check' : 'tilde'} size=${14} weight=${2.6} /></span>${word}</p><p class="muted small">${exact ? `Sounds ${res.az.accuracy} · Flow ${res.az.fluency}` : judgedN ? counted : 'Tap to try again'}</p></div>${score}`
         : html`<div class="sr-text"><p class="sr-word">${phase === 'rec' ? 'Listening…' : phase === 'working' ? 'Checking…' : 'Your turn'}</p><p class="muted small">${phase === 'rec' ? 'Tap to finish' : phase === 'working' ? ' ' : res ? 'Tap to try again' : 'Tap and say it aloud'}</p></div>`}
     </div>
     ${err && html`<p class="note warn">${err}</p>`}
@@ -385,7 +391,7 @@ export function SpeakCheck({ item, onResult, compact, onNext, nextLabel = 'Next'
   const tapPy = pyMode === 'tap' && !pyShown && !res;
   return html`<div class=${'speak-check' + (res ? ' has-result' : '')} ref=${glide}>
     <div class="speak-stage" data-glide="chart" onClick=${() => pyMode === 'tap' && setPyShown(!pyShown)}>
-      <${ToneCurve} cols=${cols} result=${res && res.tone} marks=${marks} showPy=${pyMode === 'always' || !!res || (pyMode === 'tap' && pyShown)} />
+      <${ToneCurve} cols=${cols} result=${res && res.tone} marks=${marks} focus=${wrongTones.length ? us.indexOf(wrongTones[0].u) : null} showPy=${pyMode === 'always' || !!res || (pyMode === 'tap' && pyShown)} />
       ${tapPy && html`<span class="tap-hint">tap for pinyin</span>`}
     </div>
     ${err && html`<p class="note warn">${err}</p>`}
@@ -403,7 +409,7 @@ export function SpeakCheck({ item, onResult, compact, onNext, nextLabel = 'Next'
     <div class="speak-bar">
       <div class="sb-side">
         <button class="round" aria-label="Listen to the model" onClick=${() => say(plainHant(item), { id: item.id })}><${Icon} name="speaker" size=${22} /></button>
-        <button class="round" aria-label="Listen slowly" onClick=${() => say(plainHant(item), { id: item.id, rate: 0.7 })}><${Icon} name="turtle" size=${22} /></button>
+        <button class="btn btn-soft btn-sm" aria-label="Listen slowly" onClick=${() => say(plainHant(item), { id: item.id, rate: 0.7 })}>Slow</button>
       </div>
       ${recBtn}
       <div class="sb-side sb-end">${onNext && html`<button class=${'btn ' + (res ? 'btn-primary' : 'btn-ghost')} onClick=${onNext}>${res ? nextLabel : 'Skip'}</button>`}</div>

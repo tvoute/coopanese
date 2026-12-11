@@ -228,7 +228,7 @@ export function Question({ q, onAnswer, quiet, exam, onSkip, again }) {
   const answerLine = q.item && html`<${Zh} item=${q.item} size="small" pinyin="always" /><p class="muted">${en(q.item)}</p>`;
   const player = html`<div class="player" data-glide="stage">
     <button class="big-play" aria-label="Play again" onClick=${() => (q.type === 'dialogue_q' ? playLines(q.lines) : say(plainHant(q.item), { id: q.item.id }))}><${Icon} name="speaker" size=${34} /></button>
-    ${q.type !== 'dialogue_q' && html`<button class="round" aria-label="Slowly" onClick=${() => say(plainHant(q.item), { id: q.item.id, rate: 0.7 })}><${Icon} name="turtle" size=${22} /></button>`}</div>`;
+    ${q.type !== 'dialogue_q' && html`<button class="btn btn-soft btn-sm" aria-label="Listen slowly" onClick=${() => say(plainHant(q.item), { id: q.item.id, rate: 0.7 })}>Slow</button>`}</div>`;
   switch (q.type) {
     case 'listen_choose_meaning': return html`<div class=${qc} ref=${glide}><p class="label">Listen. What does it mean?</p><div class="stage">${player}</div>
       <${Choice} options=${q.options} answer=${q.answer} onPick=${pick} /></div>${sheet(answerLine)}`;

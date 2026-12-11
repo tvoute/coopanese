@@ -143,7 +143,7 @@ export function Cards({ query }) {
         <p class=${'meaning' + (en(w).length > 22 ? ' is-long' : '')}>${en(w)}</p>${w.note && html`<p class="muted">${person(w.note, 'en')}</p>`}
         ${w.hans && w.hans !== w.hant && html`<p class="muted small">You may know it as <span lang="zh-Hans">${w.hans}</span> in Simplified.</p>`}
         ${shifts(w).slice(0, 1).map(u => html`<p class="muted small">Said aloud, <span lang="zh-Hant">${u.h}</span> shifts to tone ${u.spoken} here, as the line under it shows.</p>`)}
-        <div class="row center"><${ListenBtn} item=${w} /></div>
+        <div class="row center"><${ListenBtn} item=${w} label="Listen" /></div>
         ${example && html`<button class="example" onClick=${() => say(person(example.hant), { id: example.id })}><${Zh} item=${example} size="small" pinyin="always" /><span class="muted">${en(example)}</span></button>`}
       </div>` : html`<p class="flash-cue">${mode === 'speak' ? 'Say it, or tap to show' : 'Tap to show'}</p>`}
       ${(shown || mode === 'speak') && html`<div class="flash-say" onClick=${e => e.stopPropagation()}><${SpeakCheck} key=${id + ':' + i} item=${w} compact onResult=${r => { setSpoke(r); if (mode === 'speak') setShown(true); }} /></div>`}
@@ -154,9 +154,9 @@ export function Cards({ query }) {
         : html`<p class="dock-q">${spoke && spoke.score != null ? (spoke.pass ? 'Pronunciation passed. Did you remember it?' : 'Worth saying once more. Did you remember it?') : 'How well did you remember it?'}</p>
           <div class="grades">
             <button class="grade g-again" onClick=${() => answer(0)}><b>Again</b><small>soon</small></button>
+            <button class="grade g-hard" onClick=${() => answer(1)}><b>Hard</b><small>${hint(1)}</small></button>
             <button class="grade g-good" onClick=${() => answer(2)}><b>Got it</b><small>${hint(2)}</small></button>
-            <button class="grade g-more g-hard" onClick=${() => answer(1)}><b>Hard</b><small>${hint(1)}</small></button>
-            <button class="grade g-more g-easy" onClick=${() => answer(3)}><b>Easy</b><small>${hint(3)}</small></button>
+            <button class="grade g-easy" onClick=${() => answer(3)}><b>Easy</b><small>${hint(3)}</small></button>
           </div>`}
     </${Dock}>
   </div>`;

@@ -1,6 +1,6 @@
 import { html } from '../vendor/preact-htm.js';
 import { today, streak, parseDay, dayKey } from '../store.js';
-import { C, person, en, metSentences, unitSentences, unitWords } from '../content.js';
+import { C, person, en, metSentences, unitSentences } from '../content.js';
 import { pace, nextUnit, weakest, SKILL_LABEL } from '../plan.js';
 import { dueCards, freshCards, relearning } from '../srs.js';
 import { say } from '../speech.js';
@@ -67,21 +67,29 @@ export function Today() {
   const isUnit = next && next.key.startsWith('unit:');
   const heroTitle = next ? (isUnit ? person(unit.title, 'en') : next.title) : '';
   const heroSub = next ? (isUnit ? next.sub : next.key === 'cards' ? (next.sub === 'Flashcards' ? 'Your reviews, timed for just before you would forget.' : `Your reviews, ${next.sub}.`) : next.sub + '.') : '';
+  // The day is one route: finished steps ticked, the next one opened in place with the one button, the rest waiting below.
+  const doneN = steps.filter(s => s.done).length;
+  const route = open => html`<ol class="plan">${steps.map((s, i) => {
+    const u = s.key.startsWith('unit:') && C.unitById[s.key.slice(5)]; // a unit shows by its own name: no "Continue:" above a Continue button
+    const mark = html`<span class="step-mark">${s.done ? html`<${Icon} name="check" size=${16} weight=${2.4} />` : i + 1}</span>`;
+    if (open && s === next) return html`<li class="plan-step is-next is-open">${mark}<div class="plan-open">
+      <p class="kicker">${t.sec > 30 || at > 0 ? 'Next' : 'Start here'} · about ${s.min} min</p>
+      <h2>${heroTitle}</h2>
+      <p class="now-sub">${heroSub}</p>
+      <button class="btn btn-primary btn-wide btn-lg" onClick=${() => nav(s.go)}>${t.sec > 30 ? 'Continue' : 'Start today’s session'}<${Icon} name="arrow" size=${20} /></button></div></li>`;
+    return html`<li class=${'plan-step' + (s.done ? ' is-done' : s === next ? ' is-next' : '')}><button class="plan-row" onClick=${() => nav(s.go)}>${mark}
+      <span class="step-text"><b>${u ? person(u.title, 'en') : s.title}</b></span><span class="step-min">${s.done ? 'Done' : s.min + ' min'}</span></button></li>`; })}</ol>`;
   return html`<div class="screen today">
     <header class="today-head">
       <div><p class="today-date">${new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
-        <${Zh} item=${zh} size="title" pinyin="always" contour draw />
-        <h1>${enGreet}, ${p.name || 'friend'}</h1></div>
+        <h1 class="greet" aria-label=${`${enGreet}, ${p.name || 'friend'}`}><${Zh} item=${zh} size="title" pinyin="always" contour draw /><span class="greet-name">, ${p.name || 'friend'}</span></h1></div>
       <button class="icon-btn" aria-label="Settings" onClick=${() => nav('/settings')}><${Icon} name="sliders" size=${22} /></button>
     </header>
 
     ${!C.units.length && html`<p class="note">No lessons are loaded yet.</p>`}
-    ${next && !met && html`<section class="now">
-      <p class="kicker">${t.sec > 30 || at > 0 ? `Next, step ${at + 1} of ${steps.length}` : 'Start here'} · about ${next.min} min</p>
-      <h2>${heroTitle}</h2>
-      <p class="now-sub">${heroSub}</p>
-      <button class="btn btn-primary btn-wide btn-lg" onClick=${() => nav(next.go)}>${t.sec > 30 ? 'Continue' : 'Start today’s session'}<${Icon} name="arrow" size=${20} /></button>
-      <div class="now-meter"><${Progress} value=${mins / Math.max(1, p.minutes)} /><span>${mins} of ${p.minutes} min today</span></div>
+    ${next && !met && html`<section class="now is-plan">
+      ${route(true)}
+      <div class="now-meter"><${Progress} value=${mins / Math.max(1, p.minutes)} /><span>${doneN} of ${steps.length} ${steps.length === 1 ? 'step' : 'steps'} · ${mins} of ${p.minutes} min</span></div>
     </section>`}
     ${(met || allDone) && html`<section class="now is-done">
       <${Zh} item=${{ hant: '好了', pinyin: 'hǎo le' }} size="card" pinyin="always" contour />
@@ -97,19 +105,15 @@ export function Today() {
         <${Zh} item=${line} size="small" pinyin="always" /><span class="muted">${en(line)}</span></span>
       <span class="round" aria-hidden="true"><${Icon} name="speaker" size=${22} /></span></button>`}
 
-    ${steps.length > 0 && html`<section>
-      <div class="section-head"><h2>Today’s session</h2><span>${steps.filter(s => s.done).length} of ${steps.length} done</span></div>
-      <div class="group steps">${steps.map((s, i) => { const u = s.key.startsWith('unit:') && C.unitById[s.key.slice(5)]; // a unit shows by its own name: no "Continue:" above a Continue button
-        return html`<button class=${'step' + (s.done ? ' is-done' : s === next ? ' is-next' : '')} onClick=${() => nav(s.go)}>
-        <span class="step-mark">${s.done ? html`<${Icon} name="check" size=${16} weight=${2.4} />` : i + 1}</span>
-        <span class="step-text"><b>${u ? person(u.title, 'en') : s.title}</b><small>${u ? `Unit ${u.order || ''} · ${unitWords(u).length} words, ${unitSentences(u).length} sentences` : s.sub}</small></span><span class="step-min">${s.min} min</span></button>`; })}</div>
-      ${weak.length > 0 && html`<p class="footnote">Leaning on ${weak.map(k => SKILL_LABEL[k].toLowerCase()).join(' and ')} this week, based on your results.</p>`}
+    ${steps.length > 0 && (met || allDone) && html`<section>
+      <div class="section-head"><h2>Today’s session</h2><span>${doneN} of ${steps.length} done</span></div>
+      <div class="now is-plan is-flat">${route(false)}</div>
     </section>`}
 
     <section>
       <div class="section-head"><h2>This week</h2><span>${weekOn} of 7 days</span></div>
       <div class="week" role="img" aria-label=${`Practised on ${weekOn} of 7 days this week`}>${week.map(d => html`<div class=${'day' + (d.on ? ' is-on' : '') + (d.met ? ' is-met' : '') + (d.today ? ' is-today' : '') + (d.future ? ' is-future' : '')}><i></i><span>${d.letter}</span></div>`)}</div>
-      <p class="footnote">${all > 0 ? `${all} ${all === 1 ? 'day' : 'days'} of practice so far${run > 1 ? `, ${run} in a row` : ''}. A day off never undoes them.` : 'Your first day starts whenever you are ready.'}</p>
+      <p class="footnote">${all > 0 ? `${all} ${all === 1 ? 'day' : 'days'} of practice so far${run > 1 ? `, ${run} in a row` : ''}. A day off never undoes them.` : 'Your first day starts whenever you are ready.'}${weak.length > 0 ? ` The plan leans on ${weak.map(k => SKILL_LABEL[k].toLowerCase()).join(' and ')} this week, based on your results.` : ''}</p>
     </section>
 
     ${pc.status !== 'none' && html`<section>

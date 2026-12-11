@@ -4,19 +4,20 @@
 Paper, ink, no brand colour. Colour means tone: red high, amber rising, green low, blue falling, grey neutral. Pinyin wears it; characters stay ink. A shape always accompanies colour.
 
 ## Signature
-The tone line: each word's tones drawn on a dotted stave under it, as spoken. In Speak the stave becomes the chart, with your voice in ink over the shaded tone.
+A tone is drawn one way everywhere: a soft band in its colour, between two dotted lines. It sits under words on the welcome, Today, flashcards and Practice, and grows into the speaking chart. An ink line over a band is always your own voice.
 
-## Round two
-- **Drills:** question above, answers at the thumb; feedback rises under them. Words and gaps never split across lines. Tiles keep their place in the word bank.
-- **Flashcards:** the microphone lives in the card; your voice is drawn over the word's own line. Four real grade buttons.
-- **Speak:** pinyin, characters and a tick or "once more" mark per syllable; verdict and one hint under the chart; microphone docked, Skip as text. Up to 18 syllables fit one screen.
-- **Warmth:** welcome opens on 大家好, Today offers "a line to try on Mei", Learn has a resume row and the family titles, and the day's last session ends on 明天見, "That's today, Cooper."
-- **Small phones:** a tighter layout.
+## How it works
+- **Today:** one greeting (早安, Cooper) and the day as one route: finished steps ticked, the next step open in place with the only button.
+- **Flashcards:** the character as hero, Listen and Slow in words, a quiet microphone in the card, and four grades in one row with one primary.
+- **Drills:** question above, answers at the thumb; feedback rises under them. Words never split across lines.
+- **Speak:** the stave hangs under the sentence. The verdict is in words ("3 clear, 1 to say again"), one hint leads, and only the syllable it names is highlighted. Names (Cooper, Mei) keep their place in the line. Up to 18 syllables fit one screen.
+- **Warmth:** "a line to try on Mei", the family titles in Learn, and a day that ends on 明天見, "That's today, Cooper."
 
 ## Not finished
 - Not tried on a real iPhone; screenshots use Chromium, stand-in fonts and a synthetic hum.
 - On an iPhone SE, long speaking results and some answered drills scroll a little. 19 of 1,930 sentences pass one screen in Speak.
 - Colours rely on CSS `light-dark()` (iOS 17.5 or later).
 - No swipe-to-grade or Dynamic Type.
+- The walk test's "Grandmother" tap finds no button: the app labels it "Her mother's mother".
 
-**Pitch for Thomas:** Coopanese looks like ink on paper and the only colour is the sound of Mandarin: every word shows the shape of its tones, your voice is drawn over that shape when you speak, and it now feels made for the man joining Mei's family.
+**Pitch for Thomas:** Coopanese looks like ink on paper and the only colour is the sound of Mandarin: every word shows the shape of its tones, and when Cooper speaks, his own voice is drawn over that shape.
