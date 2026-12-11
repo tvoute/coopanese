@@ -31,7 +31,9 @@ Feedback: the Feedback screen (`#/feedback`, opened from Today and Settings) kee
 open and online. The relay files each note as an issue in a private repository, so nothing the learner writes is public and no secret lives in this
 repository or in the app. Replies ship with the app in `app/feedback/replies.json` (`{ "<note id>": { "date": "YYYY-MM-DD", "text": "..." } }`) and
 show under the note they answer; this file is public, so a reply must not quote the note or name anyone.
-Demo: opening the app with `?demo` in the address (`https://<host>/coopanese/?demo`) starts a demo for whoever looks after the app. It begins as a sample learner three weeks in
+Demo: `app/demo/` is the same app at its own address (`https://<host>/coopanese/demo/`), for whoever looks after the app. It begins as a sample learner three weeks in
 (`app/js/demo.js` builds the samples, dated back from today), keeps its own storage keys (`coopanese.demo.*`) and never posts a feedback note. A strip above every screen says it is a demo
-and opens `#/demo`, where the sample can be changed or the demo left. Nothing in the app links to the demo, and without `?demo` none of it is drawn. Anything that sends or syncs
-learner data must do nothing when `DEMO` (or `globalThis.__coopDemo`) is set.
+and opens `#/demo`, where the sample can be changed or the demo left. `app/demo/index.html` is `app/index.html` with `<base href="../">` and its own manifest, so Add to Home Screen
+makes a "Coopanese Demo" icon that opens the demo (a phone drops `?demo` when it saves a web app; that first link now forwards to `demo/`). Keep the two pages in step when
+`app/index.html` changes. Nothing in the app links to the demo, and away from that address none of it is drawn. Anything that sends or syncs learner data must do nothing when `DEMO`
+(or `globalThis.__coopDemo`) is set.

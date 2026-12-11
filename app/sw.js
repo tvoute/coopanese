@@ -1,11 +1,11 @@
 // Coopanese service worker: keeps the whole app available offline and updates quietly.
-const VERSION = 'a821f3069e';
+const VERSION = 'a88f62b01b';
 const CACHE = 'coopanese-' + VERSION;
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const list = await (await fetch('precache.json', { cache: 'no-cache' })).json();
     const c = await caches.open(CACHE);
-    await c.addAll(['./', ...list.files]);
+    await c.addAll(['./', 'demo/', ...list.files]);
     self.skipWaiting();
   })());
 });
@@ -22,6 +22,6 @@ self.addEventListener('fetch', e => {
     const c = await caches.open(CACHE);
     const hit = await c.match(e.request, { ignoreSearch: true });
     if (hit) return hit;
-    try { return await fetch(e.request); } catch (err) { return (await c.match('./')) || Response.error(); }
+    try { return await fetch(e.request); } catch (err) { return (await c.match(/\/demo\//.test(url.pathname) ? 'demo/' : './')) || Response.error(); } // offline: the demo falls back to the demo page, never to the app's
   })());
 });

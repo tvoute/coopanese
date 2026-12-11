@@ -12,7 +12,7 @@ import { TestHub, LevelTest, ProgressScreen, Settings, applyTheme } from './scre
 import { Feedback } from './screens/feedback.js';
 import { feedbackOn, startFeedback } from './feedback.js';
 import { DEMO } from './demo.js';
-import { DemoBar, DemoOptions, startDemo, markDemoPage } from './screens/demo.js';
+import { DemoBar, DemoOptions, startDemo } from './screens/demo.js';
 import { Backup, BackupIntro, Restore, useBackup } from './screens/backup.js';
 import { startBackup, shouldAsk } from './backup.js';
 
@@ -84,7 +84,6 @@ function App() {
   </main>`;
 }
 
-markDemoPage();
 readSetupLink();
 applyTheme(getState().settings.theme);
 startFeedback();

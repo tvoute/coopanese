@@ -1,9 +1,16 @@
-// Demo mode: the app opened with ?demo in its address. It is for looking around, not for learning.
+// Demo mode: the app opened from its own address, <site>/demo/. It is for looking around, not for learning.
 // A demo keeps its own saved state (separate storage keys), starts as a sample learner, and never sends a
 // feedback note anywhere. Nothing in the app links to it, so a learner never meets it, and nothing done in a
 // demo can reach a learner's progress: the demo lives only in the browser that opened the demo address.
-export const DEMO = typeof location !== 'undefined' && new URLSearchParams(location.search).has('demo');
+// It has its own page and manifest (app/demo/) so that Add to Home Screen makes a "Coopanese Demo" icon that
+// opens the demo: a phone drops anything after a "?" when it saves a web app, so the address has to carry it.
+const here = typeof location !== 'undefined';
+const asked = here && new URLSearchParams(location.search).has('demo'); // the first demo link, ?demo: still honoured
+export const DEMO = here && (/\/demo\/(index\.html)?$/.test(location.pathname) || asked);
 if (DEMO) globalThis.__coopDemo = true; // for code that must stand still in a demo without importing this file
+if (asked && !/\/demo\/(index\.html)?$/.test(location.pathname)) location.replace(new URL('demo/', document.baseURI).href + location.hash);
+// The real app's address, for leaving the demo.
+export const realAppUrl = () => new URL('./', document.baseURI).href;
 
 // The storage key to use: 'coopanese.v1' stays as it is for a learner and becomes 'coopanese.demo.v1' in a demo.
 export const storageKey = k => (DEMO ? k.replace('coopanese.', 'coopanese.demo.') : k);
