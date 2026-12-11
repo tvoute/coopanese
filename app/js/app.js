@@ -9,6 +9,8 @@ import { Today } from './screens/today.js';
 import { Learn, Unit, UnitCheck, Family } from './screens/learn.js';
 import { Practice, Cards, Speak, Translate, Tones } from './screens/practice.js';
 import { TestHub, LevelTest, ProgressScreen, Settings, applyTheme } from './screens/more.js';
+import { Feedback } from './screens/feedback.js';
+import { feedbackOn, startFeedback } from './feedback.js';
 
 // A setup link (#setup=<base64 json>) carries the speech key so the learner never has to type it.
 function readSetupLink() {
@@ -60,6 +62,7 @@ function App() {
     case 'placement': view = html`<${Placement} />`; break;
     case 'progress': view = html`<${ProgressScreen} />`; tabs = true; break;
     case 'settings': view = html`<${Settings} />`; break;
+    case 'feedback': view = feedbackOn() ? html`<${Feedback} />` : html`<${Today} />`; tabs = !feedbackOn(); break;
     default: view = html`<${Today} />`; tabs = true;
   }
   const active = '/' + (a || 'today');
@@ -70,5 +73,6 @@ function App() {
 
 readSetupLink();
 applyTheme(getState().settings.theme);
+startFeedback();
 render(html`<${App} />`, document.getElementById('root'));
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

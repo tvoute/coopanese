@@ -36,6 +36,7 @@ const ICONS = {
   person: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0',
   sliders: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4',
   stop: 'M7 7h10v10H7z',
+  bubble: 'M6 5h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5l-5 4v-4H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z',
   turtle: 'M5 14a7 5 0 0 1 14 0zM19 13l2-1M7 14v3M16 14v3M3 15h2',
 };
 export function Icon({ name, size = 24 }) {

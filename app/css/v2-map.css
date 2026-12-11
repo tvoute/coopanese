@@ -13,7 +13,7 @@
 .stats { flex-direction: row; padding: var(--space-md) 0; } .stats .stat { flex: 1; background: none; border: 0; box-shadow: none; border-radius: 0; padding: 0 8px; border-left: 1px solid var(--separator); }
 .stats .stat:first-child { border-left: 0; }
 .step-icon, .unit-num { border-radius: var(--radius-tile); }
-.choice, .option, .tile, .chip, .grade, input[type=text], input[type=password], input[type=date] { border-color: var(--outline); }
+.choice, .option, .tile, .chip, .grade, input[type=text], input[type=password], input[type=date], textarea { border-color: var(--outline); }
 .choice, .option { border-radius: var(--radius-option); border-width: 1px; }
 .tabs, .seg { background: var(--fill); border-radius: 13px; } .tabs button, .seg button { border-radius: var(--radius-segment); }
 .bar { background: var(--fill); }

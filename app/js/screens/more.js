@@ -6,6 +6,7 @@ import { buildQuiz, QuizRunner, tally } from '../quiz.js';
 import { hasAzure, testAzure, deviceVoiceInfo, say } from '../speech.js';
 import { Icon, Header, Progress, Ring, nav, useStore, Empty, useTimer } from '../ui.js';
 import { PlanFields, MinutesField, PaceNote, RELATIVES } from './onboarding.js';
+import { feedbackOn } from '../feedback.js';
 
 // ---------------- tests
 export function TestHub() {
@@ -137,6 +138,9 @@ export function Settings() {
       <p class="muted small">Phone voice: ${deviceVoiceInfo() === 'none' ? 'no Taiwan Mandarin voice found. Add one under Settings, Accessibility, Spoken Content, Voices, Chinese.' : deviceVoiceInfo()}</p></section>
 
     <h2>Appearance</h2><section class="card">${seg('theme', [['auto', 'Match phone'], ['light', 'Light'], ['dark', 'Dark']])}</section>
+
+    ${feedbackOn() && html`<h2>Feedback</h2><section class="card"><p class="muted">Tell the builder of Coopanese what to fix, add or keep. It goes straight there.</p>
+      <button class="btn btn-soft btn-wide" onClick=${() => nav('/feedback')}><${Icon} name="bubble" /> Send feedback</button></section>`}
 
     <h2>Your data</h2><section class="card"><p class="muted">Progress is saved on this phone only. Keep a backup before changing phones.</p>
       <div class="row gap"><button class="btn btn-soft grow" onClick=${backup}>Save a backup</button><button class="btn btn-soft grow" onClick=${() => file.current.click()}>Restore</button></div>

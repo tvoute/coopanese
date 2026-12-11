@@ -4,6 +4,7 @@ import { C, person, metSentences } from '../content.js';
 import { pace, nextUnit, unitProgress, weakest, SKILL_LABEL, estimate } from '../plan.js';
 import { dueCards, freshCards, relearning } from '../srs.js';
 import { Icon, Ring, Progress, nav, useStore } from '../ui.js';
+import { feedbackOn } from '../feedback.js';
 
 function greeting() { const h = new Date().getHours(); return h < 11 ? ['早安', 'Good morning'] : h < 18 ? ['午安', 'Good afternoon'] : ['晚安', 'Good evening']; }
 
@@ -36,7 +37,8 @@ export function Today() {
   return html`<div class="screen">
     <div class="top-row"><div><p class="label">${new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
       <h1><span lang="zh-Hant" class="hz-title">${zh}</span>, ${p.name || 'friend'}</h1></div>
-      <button class="icon-btn" aria-label="Settings" onClick=${() => nav('/settings')}><${Icon} name="sliders" /></button></div>
+      <div class="top-actions">${feedbackOn() && html`<button class="icon-btn" aria-label="Send feedback" onClick=${() => nav('/feedback')}><${Icon} name="bubble" /></button>`}
+        <button class="icon-btn" aria-label="Settings" onClick=${() => nav('/settings')}><${Icon} name="sliders" /></button></div></div>
 
     <section class="hero">
       <span class="ghost" lang="zh-Hant" aria-hidden="true">${unit && unit.words[0] ? Array.from(unit.words[0].hant)[0] : '學'}</span>
