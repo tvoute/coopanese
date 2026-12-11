@@ -11,6 +11,8 @@ import { Practice, Cards, Speak, Translate, Tones } from './screens/practice.js'
 import { TestHub, LevelTest, ProgressScreen, Settings, applyTheme } from './screens/more.js';
 import { Feedback } from './screens/feedback.js';
 import { feedbackOn, startFeedback } from './feedback.js';
+import { Backup, BackupIntro, Restore, useBackup } from './screens/backup.js';
+import { startBackup, shouldAsk } from './backup.js';
 
 // A setup link (#setup=<base64 json>) carries the speech key so the learner never has to type it.
 function readSetupLink() {
@@ -36,6 +38,9 @@ function App() {
   const st = useStore();
   const [route, setRoute] = useState(parseHash());
   const [ready, setReady] = useState(C.ready);
+  const bk = useBackup(); const [intro, setIntro] = useState(false);
+  const calm = ['today', 'learn', 'practice', 'progress', undefined].includes(route.parts[0]); // never in the middle of a lesson
+  useEffect(() => { if (ready && calm && !intro && shouldAsk()) setIntro(true); }, [ready, calm, bk.ready, st.profile.onboarded]);
   useEffect(() => {
     const on = () => { setRoute(parseHash()); window.scrollTo(0, 0); };
     window.addEventListener('hashchange', on);
@@ -45,8 +50,10 @@ function App() {
     return () => window.removeEventListener('hashchange', on);
   }, []);
   if (!ready) return html`<div class="splash"><${ToneLine} tones=${[1, 2, 3, 4]} w=${36} h=${30} stroke=${4} /></div>`;
-  if (!st.profile.onboarded) return html`<main class="app"><${Onboarding} /></main>`;
   const [a, b] = route.parts; let view, tabs = false;
+  if (a === 'restore') return html`<main class="app"><${Restore} /></main>`; // also the way in on a new phone, before any setup
+  if (!st.profile.onboarded) return html`<main class="app"><${Onboarding} /></main>`;
+  if (intro) return html`<main class="app"><${BackupIntro} onDone=${() => setIntro(false)} /></main>`;
   switch (a) {
     case 'learn': view = html`<${Learn} />`; tabs = true; break;
     case 'family': view = html`<${Family} />`; break;
@@ -62,6 +69,7 @@ function App() {
     case 'placement': view = html`<${Placement} />`; break;
     case 'progress': view = html`<${ProgressScreen} />`; tabs = true; break;
     case 'settings': view = html`<${Settings} />`; break;
+    case 'backup': view = html`<${Backup} />`; break;
     case 'feedback': view = feedbackOn() ? html`<${Feedback} />` : html`<${Today} />`; tabs = !feedbackOn(); break;
     default: view = html`<${Today} />`; tabs = true;
   }
@@ -74,5 +82,6 @@ function App() {
 readSetupLink();
 applyTheme(getState().settings.theme);
 startFeedback();
+startBackup();
 render(html`<${App} />`, document.getElementById('root'));
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

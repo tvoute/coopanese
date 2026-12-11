@@ -13,6 +13,7 @@ export const KINDS = [['idea', 'An idea'], ['bug', 'Something broke'], ['content
 
 // Tests set globalThis.__coopFeedbackUrl: a stand-in relay, or '' to switch feedback off.
 const relay = () => globalThis.__coopFeedbackUrl !== undefined ? globalThis.__coopFeedbackUrl : FEEDBACK_URL;
+export const relayUrl = relay; // the progress backup (backup.js) talks to the same relay
 export function feedbackOn() { return !!relay(); }
 
 let notes = [];
