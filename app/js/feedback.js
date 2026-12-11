@@ -11,8 +11,9 @@ const KEEP = 20, MAX_TRIES = 12;
 export const MAX_LEN = 2000;
 export const KINDS = [['idea', 'An idea'], ['bug', 'Something broke'], ['content', 'A lesson or word'], ['praise', 'Something I like']];
 
-export function feedbackOn() { return !!(globalThis.__coopFeedbackUrl || FEEDBACK_URL); }
-const relay = () => globalThis.__coopFeedbackUrl || FEEDBACK_URL; // the override is for tests
+// Tests set globalThis.__coopFeedbackUrl: a stand-in relay, or '' to switch feedback off.
+const relay = () => globalThis.__coopFeedbackUrl !== undefined ? globalThis.__coopFeedbackUrl : FEEDBACK_URL;
+export function feedbackOn() { return !!relay(); }
 
 let notes = [];
 try { const saved = JSON.parse(localStorage.getItem(KEY) || '[]'); if (Array.isArray(saved)) notes = saved; } catch (e) { /* start empty */ }

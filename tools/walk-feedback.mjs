@@ -14,7 +14,7 @@ async function open(withRelay) {
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: scheme, deviceScaleFactor: 2 });
   const p = await ctx.newPage(); const errs = []; const got = []; const state = { mode: 'ok' };
   p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) errs.push(m.text()); }); p.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
-  await p.addInitScript(([s, url]) => { if (!localStorage['coopanese.v1']) localStorage['coopanese.v1'] = s; if (url) globalThis.__coopFeedbackUrl = url; }, [JSON.stringify(saved), withRelay ? RELAY : '']);
+  await p.addInitScript(([s, url]) => { if (!localStorage['coopanese.v1']) localStorage['coopanese.v1'] = s; globalThis.__coopFeedbackUrl = url; }, [JSON.stringify(saved), withRelay ? RELAY : '']);
   await ctx.route(RELAY, async r => {
     if (state.mode === 'down') return r.abort('internetdisconnected');
     const req = r.request(); got.push({ type: req.headers()['content-type'], body: JSON.parse(req.postData()) });
@@ -25,7 +25,7 @@ async function open(withRelay) {
   return { ctx, p, errs, got, state, go, shot };
 }
 
-// 1. no relay set: nothing shows
+// 1. no relay set: nothing shows (and the walk never posts to the real relay)
 { const { ctx, p, go, errs } = await open(false);
   await go('/today'); check('hidden on Today without a relay', await p.getByRole('button', { name: 'Send feedback' }).count() === 0);
   await go('/settings'); check('hidden in Settings without a relay', await p.getByText('Send feedback').count() === 0);
