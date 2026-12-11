@@ -3,7 +3,7 @@ import { getState, update, dayKey, LEVELS } from '../store.js';
 import { C } from '../content.js';
 import { pace } from '../plan.js';
 import { Icon, Zh, nav } from '../ui.js';
-import { relayUrl } from '../feedback.js';
+import { backupPossible } from '../backup.js';
 
 // The classic first lesson in tones: one syllable, four words.
 const FOUR = [['媽', 'mā', 'mother'], ['麻', 'má', 'hemp'], ['馬', 'mǎ', 'horse'], ['罵', 'mà', 'to scold']];
@@ -91,7 +91,7 @@ export function Onboarding() {
       <p class="muted small four-note">One syllable, four tones, four different words. Coopanese draws the shape of each tone wherever you meet a word, and again when you say it.</p>`}
     </div>
     ${name !== 'start' ? html`<div class="dock onb-foot"><button class="btn btn-primary btn-wide btn-lg" disabled=${!canNext} onClick=${next}>${name === 'welcome' ? 'Get started' : 'Continue'}</button>
-        ${name === 'welcome' && relayUrl() && html`<button class="btn btn-ghost btn-wide" onClick=${() => nav('/restore')}>I have a recovery code</button>`}</div>`
+        ${name === 'welcome' && backupPossible() && html`<button class="btn btn-ghost btn-wide" onClick=${() => nav('/restore')}>I have a recovery code</button>`}</div>`
       : html`<div class="dock onb-foot"><button class="btn btn-primary btn-wide btn-lg" onClick=${() => finish(true)}>Take the skill test</button>
       <button class="btn btn-ghost btn-wide" onClick=${() => finish(false)}>Start from the very beginning</button></div>`}
   </div>`;

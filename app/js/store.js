@@ -1,6 +1,8 @@
 // Saved state. Everything lives in localStorage on the phone. backup.js keeps a private copy of it off the phone
 // once the learner turns that on; nothing here depends on it.
-const KEY = 'coopanese.v1', SAFE = 'coopanese.v1.before-restore';
+import { storageKey } from './demo.js';
+const KEY = storageKey('coopanese.v1'); // a demo (?demo) keeps its own copy and never reads a learner's
+const SAFE = KEY + '.before-restore';
 
 export const LEVELS = [
   { id: 'novice1', tocfl: 'Novice 1', cefr: 'pre-A1', hsk: 'HSK 1' },
@@ -59,6 +61,8 @@ export function replaceState(next, keep = false) {
   state = merge(DEFAULTS(), JSON.parse(JSON.stringify(next))); flush(); subs.forEach(f => f());
 }
 export function resetAll() { state = DEFAULTS(); flush(); subs.forEach(f => f()); }
+// Replace everything with a ready-made state (a demo's sample learner).
+export function loadState(data) { state = merge(DEFAULTS(), data); flush(); subs.forEach(f => f()); }
 export function exportJSON() { return JSON.stringify(state, null, 1); }
 export function importJSON(text) {
   const data = JSON.parse(text);

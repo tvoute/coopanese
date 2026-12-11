@@ -9,6 +9,7 @@
 //      different one, the two are combined on the phone and the result is saved.
 // The speech key is left out of the copy. Kept apart from the progress save (its own storage key).
 import { relayUrl } from './feedback.js';
+import { DEMO } from './demo.js';
 import { getState, subscribe, replaceState, flush } from './store.js';
 import { mergeStates, hasProgress, summarize } from './merge.js';
 
@@ -20,7 +21,8 @@ const ALPHABET = '23456789ABCDEFGHJKMNPQRSTVWXYZ'; // no 0 1 I L O U: nothing th
 export const CODE_LEN = 12;
 
 // A demo (the address has ?demo) shows sample progress. It must never reach a real backup, in either direction.
-const demo = () => !!globalThis.__coopDemo || (typeof location !== 'undefined' && new URLSearchParams(location.search || '').has('demo'));
+const demo = () => DEMO || !!globalThis.__coopDemo;
+export function backupPossible() { return !demo() && !!relayUrl(); }
 
 const BLANK = () => ({ on: false, code: '', rev: '', sig: '', savedAt: 0, ready: false, asked: 0, asks: 0, err: '', errAt: 0 });
 let meta = BLANK();

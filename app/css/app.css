@@ -15,7 +15,7 @@ h1, h2, h3, p, dl, dd, dt, ul, figure { margin: 0; padding: 0; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 8px; }
 .icon { flex: none; display: block; }
 
-.app { max-width: var(--content-max); margin: 0 auto; min-height: 100vh; min-height: 100dvh; position: relative; }
+.app { max-width: var(--content-max); margin: 0 auto; min-height: calc(100vh - var(--demo-h, 0px)); min-height: calc(100dvh - var(--demo-h, 0px)); position: relative; }
 .splash { display: grid; place-items: center; height: 100vh; height: 100dvh; }
 .splash .tone-line { gap: 10px; }
 
@@ -190,7 +190,7 @@ input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px;
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
 /* ---------- practice: the shell shared by cards, drills, speaking and tests */
-.quiz { padding: 0 var(--margin); display: flex; flex-direction: column; gap: 16px; min-height: calc(100vh - env(safe-area-inset-top)); min-height: calc(100dvh - env(safe-area-inset-top)); animation: enter .36s var(--ease-out) both; }
+.quiz { padding: 0 var(--margin); display: flex; flex-direction: column; gap: 16px; min-height: calc(100vh - env(safe-area-inset-top) - var(--demo-h, 0px)); min-height: calc(100dvh - env(safe-area-inset-top) - var(--demo-h, 0px)); animation: enter .36s var(--ease-out) both; }
 .quiz-top { display: flex; align-items: center; gap: 12px; height: 52px; flex: none; }
 .quiz-top .icon-btn { margin-left: -6px; background: none; }
 .count { font: var(--t-footnote); color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -361,7 +361,7 @@ input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px;
 .is-compact .speak-result { scroll-margin-bottom: 210px; }
 
 /* the end of a session, and the start of a test */
-.finish { min-height: calc(100vh - env(safe-area-inset-top)); min-height: calc(100dvh - env(safe-area-inset-top)); padding-bottom: 0; gap: 0; }
+.finish { min-height: calc(100vh - env(safe-area-inset-top) - var(--demo-h, 0px)); min-height: calc(100dvh - env(safe-area-inset-top) - var(--demo-h, 0px)); padding-bottom: 0; gap: 0; }
 .has-tabs .finish { padding-bottom: 0; }
 .finish-main { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 32px 0; }
 .finish-sign { display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px; }
@@ -577,7 +577,7 @@ span.stage i { width: 4px; border-radius: 2px; background: var(--hairline-strong
 .section-head .link { align-self: auto; margin: -12px 0; }
 
 /* ---------- onboarding */
-.onb { min-height: calc(100vh - env(safe-area-inset-top)); min-height: calc(100dvh - env(safe-area-inset-top)); display: flex; flex-direction: column; padding: 0 var(--margin); }
+.onb { min-height: calc(100vh - env(safe-area-inset-top) - var(--demo-h, 0px)); min-height: calc(100dvh - env(safe-area-inset-top) - var(--demo-h, 0px)); display: flex; flex-direction: column; padding: 0 var(--margin); }
 .onb-top { display: flex; align-items: center; justify-content: space-between; height: 52px; margin: 0 -6px; flex: none; }
 .dots { display: flex; gap: 5px; } .dots i { width: 22px; height: 4px; border-radius: 2px; background: var(--fill-strong); transition: background-color .3s; } .dots i.on { background: var(--ink); }
 .onb-body { flex: 1; display: flex; flex-direction: column; gap: 20px; padding: 20px 0 8px; animation: enter .4s var(--ease-out) both; }
@@ -651,6 +651,13 @@ textarea::placeholder { color: var(--ink-2); }
 .fb-sent { display: inline-flex; align-items: center; gap: 4px; color: var(--ok); } .fb-waiting { color: var(--near); }
 .fb-text { white-space: pre-wrap; overflow-wrap: anywhere; }
 .fb-reply { display: flex; flex-direction: column; gap: 4px; }
+
+/* ---- demo (?demo): a strip above every screen, so a demo is never mistaken for the real app. Never drawn for a learner. */
+.is-demo { --demo-h: 44px; }
+.demo-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: min(calc(100% - 2 * var(--margin)), calc(var(--content-max) - 2 * var(--margin))); height: 32px; margin: 6px auto; padding: 0 8px 0 14px; border-radius: var(--r-pill); background: var(--ink); color: var(--on-ink); font: var(--t-footnote); }
+.demo-bar b { font-weight: 700; }
+.demo-bar-go { display: inline-flex; align-items: center; gap: 1px; font-weight: 600; opacity: .82; }
+.demo-bar:active { opacity: .8; }
 
 /* ---- backup: the recovery code, set large and evenly spaced so it can be copied down by eye */
 .code-big { font: 700 30px/38px ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: .03em; font-variant-numeric: tabular-nums; -webkit-user-select: all; user-select: all; overflow-wrap: anywhere; }
