@@ -74,11 +74,12 @@ export function Today() {
       <div class="now-meter"><${Progress} value=${mins / Math.max(1, p.minutes)} /><span>${mins} of ${p.minutes} min today</span></div>
     </section>`}
     ${(met || allDone) && html`<section class="now is-done">
+      <${Zh} item=${{ hant: '好了', pinyin: 'hǎo le' }} size="card" pinyin="always" contour />
       <p class="kicker">${mins} ${mins === 1 ? 'minute' : 'minutes'} today${t.reviews ? ` · ${t.reviews} reviews` : ''}</p>
       <h2>That’s today done.</h2>
       <p class="now-sub">${allDone ? 'Every step is finished. It will all be here tomorrow.' : `You reached your ${p.minutes} minutes. Anything more is a bonus, and it will keep until tomorrow.`}</p>
       ${next && html`<button class="btn btn-soft btn-wide" onClick=${() => nav(next.go)}>One more: ${heroTitle} · ${next.min} min</button>`}
-      <div class="now-meter"><${Progress} value=${1} /><span>${mins} of ${p.minutes} min today</span></div>
+      <div class="now-meter"><${Progress} value=${Math.min(1, mins / Math.max(1, p.minutes))} /><span>${met ? `${p.minutes} minute goal met` : `${mins} of ${p.minutes} min today`}</span></div>
     </section>`}
 
     ${steps.length > 0 && html`<section>

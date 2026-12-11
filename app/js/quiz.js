@@ -4,7 +4,7 @@ import { getState, recordSkill } from './store.js';
 import { C, person, en, plainHant, shuffle, sample, distractors, unitSentences, unitWords, tiles, segments, wordsUpTo, allowed } from './content.js';
 import { parseSyllable, toMarked, similarity, hanziOnly } from './pinyin.js';
 import { say, startRecording, canRecord, transcribe, hasAzure, hasDeviceRecognition, listenOnce, stopAudio } from './speech.js';
-import { Zh, Py, Icon, Choice, ChoiceMark, SpeakCheck, ListenBtn, PinyinToggle, pinyinOn, useStore, Dock, Sheet, ToneLine, Progress } from './ui.js';
+import { Zh, Py, Icon, Choice, ChoiceMark, SpeakCheck, ListenBtn, PinyinToggle, pinyinOn, useStore, Dock, Sheet, ToneLine, ToneGlyph, shifts, Progress } from './ui.js';
 
 const SKILL_OF = { tone_choose: 'tones', listen_choose_meaning: 'listening', dialogue_q: 'listening', read_choose_meaning: 'reading', vocab_choose: 'vocabulary',
   grammar_fill: 'grammar', cloze: 'vocabulary', speak_translate: 'speaking', speak_read: 'speaking', build: 'grammar' };
@@ -230,7 +230,8 @@ export function Question({ q, onAnswer, quiet, exam, onSkip, again }) {
     case 'tone_choose': return html`<div class="q"><p class="label">Listen. Which tones did you hear?</p>${player}
       <div class="choices choices-grid">${q.options.map((o, i) => html`<button class=${'choice choice-tone' + cls(i)} disabled=${!!state} onClick=${() => setState({ right: i === q.answer, i })}>
         <${ToneLine} tones=${o.trim().split(/\s+/).map(t => parseSyllable(t).tone)} w=${40} h=${34} stroke=${4} /><${Py} text=${o} cls="py-opt" /><${ChoiceMark} /></button>`)}</div></div>
-      ${sheet(html`<${Zh} item=${q.item} size="small" pinyin="always" contour />${q.item.en && html`<p class="muted">${en(q.item)}</p>`}`)}`;
+      ${sheet(html`<${Zh} item=${q.item} size="small" pinyin="always" />${q.item.en && html`<p class="muted">${en(q.item)}</p>`}
+        ${shifts(q.item).slice(0, 1).map(u => html`<p class="tip"><${ToneGlyph} tone=${u.spoken} w=${24} h=${20} stroke=${3} /><span>Said in a phrase, <b lang="zh-Hant">${u.h}</b> shifts to tone ${u.spoken} here. It is still written <span class=${'tone-' + u.tone}>${u.p}</span>.</span></p>`)}`)}`;
     case 'read_choose_meaning': return html`<div class="q"><p class="label">Read. What does it mean?</p><div class="stage"><${Zh} item=${q.item} pinyin=${state ? 'always' : exam ? 'never' : undefined} /></div>
       <${Choice} options=${q.options} answer=${q.answer} onPick=${pick} /></div>
       ${sheet(state && !state.right && html`<span class="label">It means</span><p class="sheet-answer">${en(q.item)}</p>`)}`;

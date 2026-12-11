@@ -4,6 +4,9 @@ import { C } from '../content.js';
 import { pace } from '../plan.js';
 import { Icon, Zh, nav } from '../ui.js';
 
+// The classic first lesson in tones: one syllable, four words.
+const FOUR = [['媽', 'mā', 'mother'], ['麻', 'má', 'hemp'], ['馬', 'mǎ', 'horse'], ['罵', 'mà', 'to scold']];
+
 export const RELATIVES = [
   ['mother', 'Her mother'], ['father', 'Her father'], ['older_sister', 'Older sister'], ['younger_sister', 'Younger sister'],
   ['older_brother', 'Older brother'], ['younger_brother', 'Younger brother'], ['grandmother_maternal', "Grandmother (mum's side)"], ['grandfather_maternal', "Grandfather (mum's side)"],
@@ -39,11 +42,11 @@ export function PaceNote() {
   if (!C.ready) return null;
   const pc = pace(); const p = getState().profile;
   if (pc.status === 'none' || pc.status === 'done') return null;
-  const fmt = k => new Date(k + 'T12:00').toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
-  const cls = pc.status === 'on-track' ? 'ok' : 'warn';
-  return html`<p class=${'note ' + cls}>${pc.status === 'on-track'
+  const fmt = k => new Date(k + 'T12:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+  // said plainly, without alarm: both numbers, and the choice stays his
+  return html`<p class=${'note' + (pc.status === 'on-track' ? ' ok' : '')}>${pc.status === 'on-track'
     ? `That fits. ${pc.left} units in ${pc.daysLeft} days is about ${pc.unitsPerWeek} a week, and ${p.minutes} minutes a day covers it.`
-    : `That is ${pc.status === 'tight' ? 'a stretch' : 'more than the time allows'}. Reaching the goal by ${fmt(p.targetDate)} needs about ${pc.needPerDay} minutes a day. At ${p.minutes} minutes a day you would get there around ${fmt(pc.finishDate)}. Either is fine, and you can change it any time.`}</p>`;
+    : `At ${p.minutes} minutes a day you would get there around ${fmt(pc.finishDate)}. About ${pc.needPerDay} minutes a day reaches it by ${fmt(p.targetDate)}. Either is fine, and you can change it any time.`}</p>`;
 }
 
 export function Onboarding() {
@@ -81,7 +84,9 @@ export function Onboarding() {
     ${name === 'goal' && html`<h1>What are you aiming for?</h1><p class="lede">A trip, a holiday dinner, the wedding. A date makes the plan real.</p><${PlanFields} p=${p} set=${set} />`}
     ${name === 'minutes' && html`<h1>How much time each day?</h1><p class="lede">Short and daily beats long and rare. You can change this any time.</p><${MinutesField} p=${p} set=${set} /><${PaceNote} />`}
     ${name === 'start' && html`<h1>Find your starting point</h1>
-      <p class="lede">A short skill test checks your tones, listening, reading, vocabulary and speaking. It sets where you start and what the lessons lean on. It stops as soon as it gets hard.</p>`}
+      <p class="lede">A short skill test checks your tones, listening, reading, vocabulary and speaking. It sets where you start and what the lessons lean on. It stops as soon as it gets hard.</p>
+      <div class="four-tones">${FOUR.map(([hant, pinyin, en]) => html`<div><${Zh} item=${{ hant, pinyin }} size="card" pinyin="always" contour draw /><span>${en}</span></div>`)}</div>
+      <p class="muted small four-note">One syllable, four tones, four different words. Coopanese draws the shape of each tone wherever you meet a word, and again when you say it.</p>`}
     </div>
     ${name !== 'start' ? html`<div class="dock onb-foot"><button class="btn btn-primary btn-wide btn-lg" disabled=${!canNext} onClick=${next}>${name === 'welcome' ? 'Get started' : 'Continue'}</button></div>`
       : html`<div class="dock onb-foot"><button class="btn btn-primary btn-wide btn-lg" onClick=${() => finish(true)}>Take the skill test</button>

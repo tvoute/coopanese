@@ -90,7 +90,7 @@ export function UnitCheck({ id }) {
     update(s => { s.tests.push({ date: dayKey(), kind: 'unit', unit: id, score: t.pct }); if (pass) s.units[id] = { ...(s.units[id] || {}), started: true, done: (s.units[id] && s.units[id].done) || dayKey() }; });
     setOut({ ...t, pass });
   };
-  if (out) return html`<${Finish} numeral=${out.pct} title=${out.pass ? 'Unit complete' : 'Nearly there'}
+  if (out) return html`<${Finish} numeral=${out.pct} title=${out.pass ? 'Unit complete' : out.pct >= 50 ? 'Nearly there' : 'Not yet'}
     body=${`${out.right} of ${out.total} correct. ${out.pass ? 'The words stay in your reviews so they stick.' : 'You need 70 to pass. A round of flashcards and speaking will get you there.'}`}
     primary=${out.pass ? 'Next unit' : 'Back to the unit'} onPrimary=${() => nav(out.pass ? '/learn' : '/unit/' + id)} />`;
   return html`<${QuizRunner} questions=${qs} title=${person(u.title, 'en')} onFinish=${finish} onQuit=${() => nav('/unit/' + id)} />`;

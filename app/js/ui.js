@@ -144,6 +144,9 @@ export function Zh({ item, size = 'sentence', pinyin, marks, tones, blank, conto
   </div>`;
 }
 
+// Syllables whose tone changes when the phrase is spoken (the two thirds, 一 and 不).
+export function shifts(item) { return applySandhi(zhUnits(item)).filter(u => u.kind === 'syl' && u.spoken !== u.tone); }
+
 // A plain pinyin string, each syllable in its tone's colour.
 export function Py({ text, cls = 'py-plain' }) {
   return html`<span class=${cls}>${(text || '').trim().split(/\s+/).map((t, i) => html`${i ? ' ' : ''}<span class=${'tone-' + parseSyllable(t).tone}>${t}</span>`)}</span>`;
@@ -201,7 +204,7 @@ export function SpeakCheck({ item, onResult, compact, hideModel }) {
   const [phase, setPhase] = useState('idle'); // idle | rec | working | done | error
   const [res, setRes] = useState(null);
   const [err, setErr] = useState('');
-  const rec = useRef(null), timer = useRef(null), last = useRef(null);
+  const rec = useRef(null), timer = useRef(null), last = useRef(null), box = useRef(null);
   const us = applySandhi(zhUnits(item)).filter(u => u.kind === 'syl');
   const tones = us.map(u => u.spoken);
   useEffect(() => { setPhase('idle'); setRes(null); setErr(''); return () => { clearTimeout(timer.current); if (rec.current) { try { rec.current.stop(); } catch (e) { /* ignore */ } rec.current = null; } stopAudio(); }; }, [item.id]);
@@ -231,6 +234,12 @@ export function SpeakCheck({ item, onResult, compact, hideModel }) {
     if (score != null) { recordSkill('speaking', out.pass); update(() => { today().spoken++; }); }
     onResult && onResult(out);
   };
+  // bring the result into view above the pinned button, so nobody has to hunt for it
+  useEffect(() => {
+    if (!res || !box.current) return;
+    const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    box.current.scrollIntoView({ block: 'end', behavior: calm ? 'auto' : 'smooth' });
+  }, [res]);
   const marks = res && us.map((u, i) => {
     const t = res.tone.ok && res.tone.syllables[i];
     const a = res.az && !res.az.empty && res.az.chars.find((c, j) => c.h === u.h && (res.az.chars.length !== us.length || j === i));
@@ -261,14 +270,14 @@ export function SpeakCheck({ item, onResult, compact, hideModel }) {
           <button class="round round-lg" aria-label="Listen slowly" onClick=${() => say(plainHant(item), { id: item.id, rate: 0.7 })}><${Icon} name="turtle" /></button>
         </div><p class="rec-hint">${hint}</p>`}
     ${err && html`<p class="note warn">${err}</p>`}
-    ${res && html`<div class="speak-result">
+    ${res && html`<div class="speak-result" ref=${box}>
       ${res.score == null
         ? html`<p class="note">I could not hear that clearly. Move somewhere quieter, hold the phone closer and try again.</p>`
         : html`<div class="sr-head">
             <span class=${'mark ' + (res.pass ? 'ok' : 'no')}><${Icon} name=${res.pass ? 'check' : 'tilde'} size=${20} weight=${2.4} /></span>
             <div class="sr-text"><p class="sr-word">${res.pass ? (res.score >= 90 ? 'Excellent' : 'Good, that works') : 'Not quite yet'}</p>
-              <p class="muted small">${judgedN ? `${judgedN - wrongTones.length} of ${judgedN} ${judgedN === 1 ? 'tone' : 'tones'} clear` : ''}${res.az && !res.az.empty ? `${judgedN ? ' · ' : ''}Sounds ${res.az.accuracy} · Flow ${res.az.fluency}` : judgedN ? ' · tone check only, approximate' : ''}</p></div>
-            <b class="sr-score" aria-label=${'Score ' + res.score}>${res.score}</b>
+              <p class="muted small">${judgedN ? `${judgedN - wrongTones.length} of ${judgedN} ${judgedN === 1 ? 'tone' : 'tones'} clear` : ''}${res.az && !res.az.empty ? `${judgedN ? ' · ' : ''}Sounds ${res.az.accuracy} · Flow ${res.az.fluency}` : judgedN ? ' · tone check only' : ''}</p></div>
+            <b class="sr-score" aria-label=${(res.az && !res.az.empty ? 'Score ' : 'Score about ') + res.score}>${!(res.az && !res.az.empty) && html`<i>≈</i>`}${res.score}</b>
           </div>`}
       ${res.az && res.az.empty && html`<p class="note">The speech service did not recognise any Chinese in that recording.</p>`}
       ${res.az && res.az.heard && html`<p class="heard"><span class="label">Heard</span> <span lang="zh-Hant">${res.az.heard}</span></p>`}

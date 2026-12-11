@@ -5,7 +5,7 @@ import { weakest } from '../plan.js';
 import { grade, schedule, newCard, dueCards, freshCards, relearning, counts } from '../srs.js';
 import { say, stopAudio } from '../speech.js';
 import { Question, QuizTop, qListen, qRead, qBuild, qSpeakTranslate, qTone, qCloze, nearSentences } from '../quiz.js';
-import { Icon, Header, Zh, ListenBtn, SpeakCheck, nav, useStore, Empty, useTimer, Dock, Finish } from '../ui.js';
+import { Icon, Header, Zh, ListenBtn, SpeakCheck, nav, useStore, Empty, useTimer, Dock, Finish, shifts } from '../ui.js';
 
 // Each way to practise is named by its own Chinese word, set large with its tone line: the app's signature, and a free lesson.
 const MODES = [
@@ -125,8 +125,9 @@ export function Cards({ query }) {
         : html`<${Zh} item=${w} size="hero" pinyin=${shown ? 'always' : undefined} contour />`}
       </div>
       ${shown ? html`<div class="flash-back" onClick=${e => e.stopPropagation()}>
-        <p class="meaning">${en(w)}</p>${w.note && html`<p class="muted">${person(w.note, 'en')}</p>`}
+        <p class=${'meaning' + (en(w).length > 22 ? ' is-long' : '')}>${en(w)}</p>${w.note && html`<p class="muted">${person(w.note, 'en')}</p>`}
         ${w.hans && w.hans !== w.hant && html`<p class="muted small">You may know it as <span lang="zh-Hans">${w.hans}</span> in Simplified.</p>`}
+        ${shifts(w).slice(0, 1).map(u => html`<p class="muted small">Said aloud, <span lang="zh-Hant">${u.h}</span> shifts to tone ${u.spoken} here, as the line under it shows.</p>`)}
         <div class="row center"><${ListenBtn} item=${w} /></div>
         ${example && html`<button class="example" onClick=${() => say(person(example.hant), { id: example.id })}><${Zh} item=${example} size="small" pinyin="always" /><span class="muted">${en(example)}</span></button>`}
       </div>` : html`<p class="flash-cue">Tap to show</p>`}
@@ -135,7 +136,7 @@ export function Cards({ query }) {
     <${Dock}>
       ${!shown ? html`<button class="btn btn-primary btn-wide btn-lg" onClick=${reveal}>Show answer</button>`
         : mode === 'intro' ? html`<button class="btn btn-primary btn-wide btn-lg" onClick=${() => answer(2)}>Got it</button>`
-        : html`<p class="dock-q">${spoke && spoke.score != null ? (spoke.pass ? 'Your pronunciation passed. How well did you remember it?' : 'Pronunciation needs another go. How well did you remember it?') : 'How well did you remember it?'}</p>
+        : html`<p class="dock-q">${spoke && spoke.score != null ? (spoke.pass ? 'Pronunciation passed. Did you remember it?' : 'Worth saying once more. Did you remember it?') : 'How well did you remember it?'}</p>
           <div class="grades">
             <button class="grade g-again" onClick=${() => answer(0)}><b>Again</b><small>soon</small></button>
             <button class="grade g-good" onClick=${() => answer(2)}><b>Got it</b><small>${hint(2)}</small></button>
