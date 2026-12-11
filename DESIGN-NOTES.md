@@ -16,7 +16,7 @@ A tone is drawn one way everywhere: a soft band in its colour, between two dotte
 ## Not finished
 - Not tried on a real iPhone; screenshots use Chromium, stand-in fonts and a synthetic hum.
 - On an iPhone SE, long speaking results and some answered drills scroll a little. 19 of 1,930 sentences pass one screen in Speak.
-- Colours rely on CSS `light-dark()` (iOS 17.5 or later).
+- Feedback (hidden until a relay address is set) uses the same form group and the shared sign-off: 謝謝 with its tone line.
 - No swipe-to-grade or Dynamic Type.
 - The walk test's "Grandmother" tap finds no button: the app labels it "Her mother's mother".
 

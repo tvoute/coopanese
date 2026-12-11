@@ -1,48 +1,52 @@
 /* Coopanese design tokens: "Tone Line".
    Ink on paper. The interface has no accent hue of its own: colour is reserved for the four tones
    (and a soft green or amber wash when an answer is marked), so colour always means something.
-   Light and dark come from one list through light-dark(); Settings can force either with [data-theme].
+   Light values first, dark values in the block after them; Settings can force either with [data-theme].
    System fonts only: SF Pro and PingFang TC on the iPhone. */
 
 :root {
   color-scheme: light dark;
 
   /* planes */
-  --bg: light-dark(#F5F4F0, #0F1012);              /* the paper: an opaque, calm content plane */
-  --surface: light-dark(#FFFFFF, #1B1C1F);         /* a sheet of paper on it: cards, groups */
-  --surface-2: light-dark(#FFFFFF, #26272B);       /* raised above a surface: tiles, the knob of a switch */
-  --fill: light-dark(rgb(23 24 26 / .06), rgb(243 242 238 / .09));        /* quiet buttons, tracks */
-  --fill-strong: light-dark(rgb(23 24 26 / .10), rgb(243 242 238 / .15));
-  --hairline: light-dark(rgb(23 24 26 / .09), rgb(243 242 238 / .10));
-  --hairline-strong: light-dark(rgb(23 24 26 / .20), rgb(243 242 238 / .24));
-  --glass: light-dark(rgb(255 255 255 / .82), rgb(34 35 39 / .82));       /* the one floating control layer */
-  --glass-edge: light-dark(rgb(255 255 255 / .9), rgb(255 255 255 / .10));
+  --bg: #F5F4F0;              /* the paper: an opaque, calm content plane */
+  --surface: #FFFFFF;         /* a sheet of paper on it: cards, groups */
+  --surface-2: #FFFFFF;       /* raised above a surface: tiles, the knob of a switch */
+  --fill: rgb(23 24 26 / .06);        /* quiet buttons, tracks */
+  --fill-strong: rgb(23 24 26 / .10);
+  --hairline: rgb(23 24 26 / .09);
+  --hairline-strong: rgb(23 24 26 / .20);
+  --glass: rgb(255 255 255 / .82);       /* the one floating control layer */
+  --glass-edge: rgb(255 255 255 / .9);
 
   /* ink */
-  --ink: light-dark(#17181A, #F3F2EE);
-  --ink-2: light-dark(#5C5E64, #A6A8AF);           /* secondary text: 5.9:1 on paper, 8:1 on dark */
-  --ink-3: light-dark(#8A8C92, #70727A);           /* never for text that must be read */
-  --on-ink: light-dark(#FFFFFF, #0F1012);
+  --ink: #17181A;
+  --ink-2: #5C5E64;           /* secondary text: 5.9:1 on paper, 8:1 on dark */
+  --ink-3: #8A8C92;           /* never for text that must be read */
+  --on-ink: #FFFFFF;
 
   /* the four tones and the neutral tone: the only hues in the app */
-  --tone-1: light-dark(#C4283F, #FF7A85);          /* high and level: crimson */
-  --tone-2: light-dark(#A15C00, #F0B24A);          /* rising: amber */
-  --tone-3: light-dark(#0C7A5B, #45D3A0);          /* low: jade */
-  --tone-4: light-dark(#1F4FC9, #7FA2FF);          /* falling: cobalt */
-  --tone-5: light-dark(#666B74, #A0A4AE);          /* neutral: slate */
+  --tone-1: #C4283F;          /* high and level: crimson */
+  --tone-2: #A15C00;          /* rising: amber */
+  --tone-3: #0C7A5B;          /* low: jade */
+  --tone-4: #1F4FC9;          /* falling: cobalt */
+  --tone-5: #666B74;          /* neutral: slate */
 
   /* marking an answer: a soft wash, always with a word and a sign */
-  --ok: light-dark(#0A6A4D, #6FE0B5);
-  --ok-wash: light-dark(#E2F2EA, #13302A);
-  --ok-edge: light-dark(#9FD3BD, #23604E);
-  --near: light-dark(#7A4A00, #F4C77A);
-  --near-wash: light-dark(#FAEFD9, #33290F);
-  --near-edge: light-dark(#E3C68C, #6B5420);
-  --rec: light-dark(#D23A33, #FF6A5E);             /* the microphone while it is listening */
-  --danger: light-dark(#B3261E, #FF8A80);
+  --ok: #0A6A4D;
+  --ok-wash: #E2F2EA;
+  --ok-edge: #9FD3BD;
+  --near: #7A4A00;
+  --near-wash: #FAEFD9;
+  --near-edge: #E3C68C;
+  --rec: #D23A33;             /* the microphone while it is listening */
+  --danger: #B3261E;
 
-  --shadow-card: 0 1px 0 light-dark(rgb(23 24 26 / .03), transparent), 0 14px 32px -18px light-dark(rgb(23 24 26 / .18), transparent);
-  --shadow-float: 0 10px 30px -6px light-dark(rgb(23 24 26 / .18), rgb(0 0 0 / .6)), 0 1px 3px light-dark(rgb(23 24 26 / .06), rgb(0 0 0 / .4));
+  --seg-on: #FFFFFF;          /* the chosen segment of a control */
+  --seg-shadow: rgb(23 24 26 / .12);
+  --sheet-btn: rgb(255 255 255 / .7);
+
+  --shadow-card: 0 1px 0 rgb(23 24 26 / .03), 0 14px 32px -18px rgb(23 24 26 / .18);
+  --shadow-float: 0 10px 30px -6px rgb(23 24 26 / .18), 0 1px 3px rgb(23 24 26 / .06);
 
   /* type: Apple's scale, four weights */
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Inter", "Helvetica Neue", Arial, sans-serif;
@@ -69,14 +73,91 @@
 
   --content-max: 430px;
 }
+
+/* Dark values. Written out as two blocks and not with the light-dark() function, so the colours also work on an
+   iPhone older than iOS 17.5: once for a phone set to dark (unless Settings says Light), once for Settings set to
+   Dark. Keep the two lists identical. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F1012;
+    --surface: #1B1C1F;
+    --surface-2: #26272B;
+    --fill: rgb(243 242 238 / .09);
+    --fill-strong: rgb(243 242 238 / .15);
+    --hairline: rgb(243 242 238 / .10);
+    --hairline-strong: rgb(243 242 238 / .24);
+    --glass: rgb(34 35 39 / .82);
+    --glass-edge: rgb(255 255 255 / .10);
+    --ink: #F3F2EE;
+    --ink-2: #A6A8AF;
+    --ink-3: #70727A;
+    --on-ink: #0F1012;
+    --tone-1: #FF7A85;
+    --tone-2: #F0B24A;
+    --tone-3: #45D3A0;
+    --tone-4: #7FA2FF;
+    --tone-5: #A0A4AE;
+    --ok: #6FE0B5;
+    --ok-wash: #13302A;
+    --ok-edge: #23604E;
+    --near: #F4C77A;
+    --near-wash: #33290F;
+    --near-edge: #6B5420;
+    --rec: #FF6A5E;
+    --danger: #FF8A80;
+    --seg-on: #4A4B51;
+    --seg-shadow: rgb(0 0 0 / .4);
+    --sheet-btn: rgb(255 255 255 / .1);
+    --shadow-card: 0 1px 0 transparent, 0 14px 32px -18px transparent;
+    --shadow-float: 0 10px 30px -6px rgb(0 0 0 / .6), 0 1px 3px rgb(0 0 0 / .4);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F1012;
+  --surface: #1B1C1F;
+  --surface-2: #26272B;
+  --fill: rgb(243 242 238 / .09);
+  --fill-strong: rgb(243 242 238 / .15);
+  --hairline: rgb(243 242 238 / .10);
+  --hairline-strong: rgb(243 242 238 / .24);
+  --glass: rgb(34 35 39 / .82);
+  --glass-edge: rgb(255 255 255 / .10);
+  --ink: #F3F2EE;
+  --ink-2: #A6A8AF;
+  --ink-3: #70727A;
+  --on-ink: #0F1012;
+  --tone-1: #FF7A85;
+  --tone-2: #F0B24A;
+  --tone-3: #45D3A0;
+  --tone-4: #7FA2FF;
+  --tone-5: #A0A4AE;
+  --ok: #6FE0B5;
+  --ok-wash: #13302A;
+  --ok-edge: #23604E;
+  --near: #F4C77A;
+  --near-wash: #33290F;
+  --near-edge: #6B5420;
+  --rec: #FF6A5E;
+  --danger: #FF8A80;
+  --seg-on: #4A4B51;
+  --seg-shadow: rgb(0 0 0 / .4);
+  --sheet-btn: rgb(255 255 255 / .1);
+  --shadow-card: 0 1px 0 transparent, 0 14px 32px -18px transparent;
+  --shadow-float: 0 10px 30px -6px rgb(0 0 0 / .6), 0 1px 3px rgb(0 0 0 / .4);
+}
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 
+
 @media (prefers-contrast: more) {
   :root {
-    --ink-2: light-dark(#3E4046, #C9CBD1);
-    --hairline: light-dark(rgb(23 24 26 / .28), rgb(243 242 238 / .34));
-    --hairline-strong: light-dark(rgb(23 24 26 / .55), rgb(243 242 238 / .6));
+    --ink-2: #3E4046;
+    --hairline: rgb(23 24 26 / .28);
+    --hairline-strong: rgb(23 24 26 / .55);
     --glass: var(--surface);
   }
+  :root[data-theme="dark"] { --ink-2: #C9CBD1; --hairline: rgb(243 242 238 / .34); --hairline-strong: rgb(243 242 238 / .6); }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --ink-2: #C9CBD1; --hairline: rgb(243 242 238 / .34); --hairline-strong: rgb(243 242 238 / .6); }
 }

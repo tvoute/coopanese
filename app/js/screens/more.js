@@ -9,6 +9,7 @@ import { PlanFields, MinutesField, PaceNote, RELATIVES, GOALS } from './onboardi
 import { weekDays, daysPractised } from './today.js';
 
 const SkillRow = ({ label, value, text, mark }) => html`<div class="skill-row"><span>${label}</span><${Progress} value=${value || 0} tone=${value == null ? 'none' : value >= 0.75 ? 'accent' : 'soft'} />${mark && html`<i class="skill-mark" style=${{ left: `calc(var(--skill-label) + (100% - var(--skill-label) - var(--skill-num)) * ${mark})` }}></i>`}<b>${text}</b></div>`;
+import { feedbackOn } from '../feedback.js';
 
 // ---------------- tests
 export function TestHub() {
@@ -183,6 +184,9 @@ export function Settings() {
       <p class="opt-hint">Phone voice: ${deviceVoiceInfo() === 'none' ? 'no Taiwan Mandarin voice found. Add one under Settings, Accessibility, Spoken Content, Voices, Chinese.' : deviceVoiceInfo()}</p></div></section>
 
     <section><div class="section-head"><h2>Appearance</h2></div><div class="group pad">${seg('theme', [['auto', 'Match phone'], ['light', 'Light'], ['dark', 'Dark']])}</div></section>
+
+    ${feedbackOn() && html`<section><div class="section-head"><h2>Feedback</h2></div><div class="group pad"><p class="muted">Tell the builder of Coopanese what to fix, add or keep. It goes straight there.</p>
+      <button class="btn btn-soft btn-wide" onClick=${() => nav('/feedback')}><${Icon} name="bubble" size=${20} />Send feedback</button></div></section>`}
 
     <section><div class="section-head"><h2>Your data</h2></div><div class="group pad"><p class="muted">Progress is saved on this phone only. Keep a backup before changing phones.</p>
       <div class="pair"><button class="btn btn-soft" onClick=${backup}>Save a backup</button><button class="btn btn-soft" onClick=${() => file.current.click()}>Restore</button></div>

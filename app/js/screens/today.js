@@ -6,6 +6,7 @@ import { dueCards, freshCards, relearning } from '../srs.js';
 import { say } from '../speech.js';
 import { Icon, Progress, Zh, nav, useStore } from '../ui.js';
 import { GOALS } from './onboarding.js';
+import { feedbackOn } from '../feedback.js';
 
 function greeting() {
   const h = new Date().getHours();
@@ -83,7 +84,8 @@ export function Today() {
     <header class="today-head">
       <div><p class="today-date">${new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
         <h1 class="greet" aria-label=${`${enGreet}, ${p.name || 'friend'}`}><${Zh} item=${zh} size="title" pinyin="always" contour draw /><span class="greet-name">, ${p.name || 'friend'}</span></h1></div>
-      <button class="icon-btn" aria-label="Settings" onClick=${() => nav('/settings')}><${Icon} name="sliders" size=${22} /></button>
+      <div class="top-actions">${feedbackOn() && html`<button class="icon-btn" aria-label="Send feedback" onClick=${() => nav('/feedback')}><${Icon} name="bubble" size=${22} /></button>`}
+        <button class="icon-btn" aria-label="Settings" onClick=${() => nav('/settings')}><${Icon} name="sliders" size=${22} /></button></div>
     </header>
 
     ${!C.units.length && html`<p class="note">No lessons are loaded yet.</p>`}

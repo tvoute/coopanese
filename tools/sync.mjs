@@ -16,14 +16,12 @@ if (fs.existsSync(path.join(cdir, 'index.json'))) {
   for (const f of walk(cdir)) if (f.endsWith('.json')) cp(f, path.join(APP, 'content', path.relative(cdir, f)));
   console.log('lessons copied');
 }
-// design tokens and fonts
+// app icons
 const ddir = path.join(SRC, 'design/');
 if (fs.existsSync(path.join(ddir, 'tokens.css'))) {
-  cp(path.join(ddir, 'tokens.css'), path.join(APP, 'design/tokens.css'));
-  if (fs.existsSync(path.join(ddir, 'v2-app-patch.css'))) cp(path.join(ddir, 'v2-app-patch.css'), path.join(APP, 'design/v2-app-patch.css'));
-  fs.rmSync(path.join(APP, 'design/assets'), { recursive: true, force: true });
+  // The look now lives in app/css/tokens.css and app/css/app.css (Tone Line); only the icon files still come from the shared folder.
   for (const n of ['icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png']) { const f = path.join(ddir, 'assets', n); if (fs.existsSync(f)) cp(f, path.join(APP, 'icons', n)); }
-  console.log('design copied');
+  console.log('icons copied');
 }
 // offline file list + version for the service worker
 const files = walk(APP).map(f => path.relative(APP, f).split(path.sep).join('/')).filter(f => !f.startsWith('.') && f !== 'sw.js' && f !== 'precache.json').sort();

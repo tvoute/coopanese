@@ -38,6 +38,7 @@ const ICONS = {
   stop: 'M8 8h8v8H8z',
   tilde: 'M6 13.5c1.5-3 3.5-3 6-1.5s4.5 1.5 6-1.5',
   arrow: 'M5 12h14M13 6l6 6-6 6',
+  bubble: 'M6 5h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5l-5 4v-4H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z',
 };
 export function Icon({ name, size = 24, weight = 1.8 }) {
   return html`<svg class="icon" width=${size} height=${size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=${weight} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d=${ICONS[name] || ''} /></svg>`;
