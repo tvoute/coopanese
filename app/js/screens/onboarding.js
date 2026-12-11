@@ -69,9 +69,10 @@ export function Onboarding() {
     ${step > 0 && html`<div class="onb-top"><button class="icon-btn" aria-label="Back" onClick=${() => setStep(step - 1)}><${Icon} name="chevron-left" /></button>
       <div class="dots" role="img" aria-label=${`Step ${step} of ${steps.length - 1}`}>${steps.slice(1).map((s, i) => html`<i class=${i < step ? 'on' : ''}></i>`)}</div><span class="nav-pad"></span></div>`}
     <div class="onb-body" key=${name}>
-    ${name === 'welcome' && html`<div class="welcome"><div class="welcome-sign"><${Zh} item=${{ hant: '你好', pinyin: 'nǐ hǎo' }} size="hero" pinyin="always" contour draw /></div>
+    ${name === 'welcome' && html`<div class="welcome"><div class="welcome-sign"><${Zh} item=${{ hant: '大家好', pinyin: 'dà jiā hǎo' }} size="hero" pinyin="always" contour draw />
+        <p class="welcome-gloss">“Hello, everyone.” The first thing you will say to her family, in the three tones it takes: falling, high, low.</p></div>
       <h1>Coopanese</h1>
-      <p class="lead">Mandarin the way it is spoken in Taiwan, so you can talk with the family.</p>
+      <p class="lead">Mandarin the way it is spoken in Taiwan, for the family you are joining.</p>
       <p class="muted">A few questions first, so the lessons are about your people and your timeline.</p></div>`}
     ${name === 'names' && html`<h1>Who is learning?</h1><p class="lede">Lessons use these names in the sentences you practise.</p>
       <div class="group pad"><label class="field"><span class="label">Your first name</span><input type="text" value=${p.name} placeholder="Cooper" autocomplete="given-name" onInput=${e => set({ name: e.target.value })} /></label>

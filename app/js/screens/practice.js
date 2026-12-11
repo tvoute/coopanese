@@ -6,6 +6,7 @@ import { grade, schedule, newCard, dueCards, freshCards, relearning, counts } fr
 import { say, stopAudio } from '../speech.js';
 import { Question, QuizTop, qListen, qRead, qBuild, qSpeakTranslate, qTone, qCloze, nearSentences } from '../quiz.js';
 import { Icon, Header, Zh, ListenBtn, SpeakCheck, nav, useStore, Empty, useTimer, Dock, Finish, shifts, ToneLine, pinyinOn } from '../ui.js';
+import { sessionSteps } from './today.js';
 
 // Each way to practise is named by its own Chinese word, set large with its tone line: the app's signature, and a free lesson.
 const MODES = [
@@ -13,7 +14,7 @@ const MODES = [
   ['/translate', { hant: '句子', pinyin: 'jù zi' }, 'Sentences'],
   ['/speak', { hant: '說', pinyin: 'shuō' }, 'Speak'],
   ['/tones', { hant: '聽', pinyin: 'tīng' }, 'Tone ear'],
-  ['/test', { hant: '考試', pinyin: 'kǎo shì' }, 'Tests'],
+  ['/test', { hant: '考', pinyin: 'kǎo' }, 'Tests'],
 ];
 export function Practice() {
   const st = useStore(); const c = counts(); const due = dueCards().length + relearning().length;
@@ -27,8 +28,20 @@ export function Practice() {
     <div class="mode-grid">${MODES.slice(0, 2).map(([go, zh, title]) => html`<button class="mode mode-lg" onClick=${() => nav(go)}>
       <${Zh} item=${zh} size="card" pinyin="always" contour /><span class="mode-text"><b>${title}</b><small>${sub[go]}</small></span></button>`)}</div>
     <div class="group">${MODES.slice(2).map(([go, zh, title]) => html`<button class="mode mode-row" onClick=${() => nav(go)}>
-      <span class="mode-zh"><${Zh} item=${zh} size="small" pinyin="always" contour /></span><span class="mode-text"><b>${title}</b><small>${sub[go]}</small></span><${Icon} name="chevron-right" size=${20} /></button>`)}</div>
-    ${!Object.keys(st.cards).length && html`<p class="footnote">Start a unit in Learn and its words and sentences show up here.</p>`}</div>`;
+      <span class="mode-zh"><${Zh} item=${zh} size="small" pinyin="always" /></span><span class="mode-text"><b>${title}</b><small>${sub[go]}</small></span><${Icon} name="chevron-right" size=${20} /></button>`)}</div>
+    ${Object.keys(st.cards).length > 0
+      ? html`<dl class="facts hub-facts"><div><dt>words met</dt><dd>${c.known + c.strong + c.learning}</dd></div><div><dt>in memory</dt><dd>${c.known + c.strong}</dd></div><div><dt>sentences met</dt><dd>${met}</dd></div></dl>
+        <p class="footnote">Each word comes back just before you would forget it${st.settings.cardSentences === 'off' ? '' : ', often inside a sentence'}.</p>`
+      : html`<p class="footnote">Start a unit in Learn and its words and sentences show up here.</p>`}</div>`;
+}
+
+// When a session was the last thing on today's plan, or carried him past his minutes, its ending says so:
+// the day visibly ends, with a see-you-tomorrow instead of another task. Reads the plan; changes nothing.
+function dayEnd(key, title, body) {
+  const st = getState(), steps = sessionSteps(st);
+  const done = steps.length > 0 && steps.every(s => s.done || s.key === key), met = Math.floor(today().sec / 60) >= st.profile.minutes;
+  if (!done && !met) return { title, body };
+  return { sign: { hant: '明天見', pinyin: 'míng tiān jiàn' }, signEn: 'see you tomorrow', title: `That’s today, ${st.profile.name || 'friend'}.`, body: `${title}. ${body}`, last: true };
 }
 
 // ---------------- flashcards
@@ -95,10 +108,11 @@ export function Cards({ query }) {
     markStep('cards');
     const sentences = unitId ? unitSentences(C.unitById[unitId] || { sentences: [] }).length : metSentences().length;
     const next = nextDue();
-    return html`<${Finish} title="Cards done" body="They come back just before you would forget them. Nothing more to do here today."
+    const end = dayEnd('cards', 'Cards done', 'They come back just before you would forget them. Nothing more to do here today.');
+    return html`<${Finish} ...${end}
       facts=${[[stats.n, 'reviewed'], [stats.right, 'remembered'], next]}
       onPrimary=${() => nav(unitId ? '/unit/' + unitId : '/today')}
-      more=${sentences > 0 ? (unitId ? 'One more: use them in sentences' : 'One more: practise sentences') : null} onMore=${() => nav(unitId ? '/translate?unit=' + unitId : '/translate')} />`;
+      more=${sentences > 0 && !end.last ? (unitId ? 'One more: use them in sentences' : 'One more: practise sentences') : null} onMore=${() => nav(unitId ? '/translate?unit=' + unitId : '/translate')} />`;
   }
   const answer = g => {
     const wasNew = !card.last;
@@ -123,7 +137,7 @@ export function Cards({ query }) {
       ${mode === 'speak' && !shown ? html`<p class="prompt-en big">${en(w)}</p>`
         : mode === 'listen' && !shown ? html`<div class="listen-face"><button class="big-play" aria-label="Play" onClick=${e => { e.stopPropagation(); say(person(w.hant), { id: w.id }); }}><${Icon} name="speaker" size=${40} /></button>
             ${pinyinOn() && html`<${ToneLine} item=${w} w=${46} h=${34} stroke=${4} draw />`}</div>`
-        : html`<${Zh} item=${w} size="hero" pinyin=${shown ? 'always' : undefined} contour />`}
+        : html`<${Zh} item=${w} size="hero" pinyin=${shown ? 'always' : undefined} contour voice=${spoke && spoke.tone} />`}
       </div>
       ${shown ? html`<div class="flash-back" onClick=${e => e.stopPropagation()}>
         <p class=${'meaning' + (en(w).length > 22 ? ' is-long' : '')}>${en(w)}</p>${w.note && html`<p class="muted">${person(w.note, 'en')}</p>`}
@@ -131,9 +145,9 @@ export function Cards({ query }) {
         ${shifts(w).slice(0, 1).map(u => html`<p class="muted small">Said aloud, <span lang="zh-Hant">${u.h}</span> shifts to tone ${u.spoken} here, as the line under it shows.</p>`)}
         <div class="row center"><${ListenBtn} item=${w} /></div>
         ${example && html`<button class="example" onClick=${() => say(person(example.hant), { id: example.id })}><${Zh} item=${example} size="small" pinyin="always" /><span class="muted">${en(example)}</span></button>`}
-      </div>` : html`<p class="flash-cue">Tap to show</p>`}
+      </div>` : html`<p class="flash-cue">${mode === 'speak' ? 'Say it, or tap to show' : 'Tap to show'}</p>`}
+      ${(shown || mode === 'speak') && html`<div class="flash-say" onClick=${e => e.stopPropagation()}><${SpeakCheck} key=${id + ':' + i} item=${w} compact onResult=${r => { setSpoke(r); if (mode === 'speak') setShown(true); }} /></div>`}
     </div>
-    ${(shown || mode === 'speak') && html`<${SpeakCheck} key=${id + ':' + i} item=${w} compact onResult=${r => { setSpoke(r); if (mode === 'speak') setShown(true); }} />`}
     <${Dock}>
       ${!shown ? html`<button class="btn btn-primary btn-wide btn-lg" onClick=${reveal}>Show answer</button>`
         : mode === 'intro' ? html`<button class="btn btn-primary btn-wide btn-lg" onClick=${() => answer(2)}>Got it</button>`
@@ -141,10 +155,8 @@ export function Cards({ query }) {
           <div class="grades">
             <button class="grade g-again" onClick=${() => answer(0)}><b>Again</b><small>soon</small></button>
             <button class="grade g-good" onClick=${() => answer(2)}><b>Got it</b><small>${hint(2)}</small></button>
-          </div>
-          <div class="grades-more">
-            <button class="grade g-hard" onClick=${() => answer(1)}><b>Hard</b><small>${hint(1)}</small></button>
-            <button class="grade g-easy" onClick=${() => answer(3)}><b>Easy</b><small>${hint(3)}</small></button>
+            <button class="grade g-more g-hard" onClick=${() => answer(1)}><b>Hard</b><small>${hint(1)}</small></button>
+            <button class="grade g-more g-easy" onClick=${() => answer(3)}><b>Easy</b><small>${hint(3)}</small></button>
           </div>`}
     </${Dock}>
   </div>`;
@@ -183,7 +195,8 @@ export function Speak({ query }) {
   if (!s) {
     markStep('speak');
     const got = scores.filter(x => x != null); const avg = got.length ? Math.round(got.reduce((a, b) => a + b, 0) / got.length) : null;
-    return html`<${Finish} title="Speaking done" body=${avg == null ? 'You practised without scoring this time. Saying it aloud still counts.' : 'Each sentence you say aloud makes the next one easier to reach for.'}
+    const partner = getState().profile.partner;
+    return html`<${Finish} ...${dayEnd('speak', 'Speaking done', avg == null ? 'You practised without scoring this time. Saying it aloud still counts.' : `Each sentence you say aloud makes the next one easier to reach for.${partner ? ` Try one on ${partner} tonight.` : ''}`)}
       facts=${avg == null ? [[queue.length, queue.length === 1 ? 'sentence' : 'sentences']] : [[queue.length, queue.length === 1 ? 'sentence' : 'sentences'], [got.length, 'scored'], [avg, 'average score']]}
       onPrimary=${() => nav(query.unit ? '/unit/' + query.unit : '/today')} />`;
   }
@@ -195,8 +208,7 @@ export function Speak({ query }) {
     <${QuizTop} onClose=${() => nav(query.unit ? '/unit/' + query.unit : '/practice')} value=${i / queue.length} count=${`${i + 1}/${queue.length}`} />
     <div class="q q-speak"><p class="label">Listen, then say it</p>
       <p class="prompt-en">${en(s)}</p>
-      <${SpeakCheck} key=${s.id} item=${s} onResult=${setRes} /></div>
-    <${Dock}><button class=${'btn btn-wide btn-lg ' + (res ? 'btn-primary' : 'btn-soft')} onClick=${next}>${res ? 'Next' : 'Skip'}</button></${Dock}>
+      <${SpeakCheck} key=${s.id} item=${s} onResult=${setRes} onNext=${next} /></div>
   </div>`;
 }
 
@@ -236,7 +248,7 @@ export function Translate({ query }) {
   const q = qs[i];
   if (!q) {
     markStep('translate');
-    return html`<${Finish} title="Sentences done" body=${right === qs.length ? 'A clean round. The ones you know well will come up less often.' : 'The ones you missed come back sooner next time.'}
+    return html`<${Finish} ...${dayEnd('translate', 'Sentences done', right === qs.length ? 'A clean round. The ones you know well will come up less often.' : 'The ones you missed come back sooner next time.')}
       facts=${[[qs.length, qs.length === 1 ? 'sentence' : 'sentences'], [right, 'correct']]}
       onPrimary=${() => nav(query.unit ? '/unit/' + query.unit : '/today')} />`;
   }
@@ -261,7 +273,7 @@ export function Tones() {
   const q = qs[i];
   if (!q) {
     markStep('tones');
-    return html`<${Finish} title="Tone ear done" body="Tone 2 against tone 3 is the hardest pair for everyone, including native speakers. It sharpens fast with short daily rounds."
+    return html`<${Finish} ...${dayEnd('tones', 'Tone ear done', 'Tone 2 against tone 3 is the hardest pair for everyone, including native speakers. It sharpens fast with short daily rounds.')}
       facts=${[[qs.length, 'rounds'], [right, 'heard right']]} onPrimary=${() => nav('/today')} />`;
   }
   return html`<div class="quiz">

@@ -1,14 +1,25 @@
 import { html } from '../vendor/preact-htm.js';
 import { today, streak, parseDay, dayKey } from '../store.js';
-import { C, person, metSentences } from '../content.js';
+import { C, person, en, metSentences, unitSentences, unitWords } from '../content.js';
 import { pace, nextUnit, weakest, SKILL_LABEL } from '../plan.js';
 import { dueCards, freshCards, relearning } from '../srs.js';
+import { say } from '../speech.js';
 import { Icon, Progress, Zh, nav, useStore } from '../ui.js';
 import { GOALS } from './onboarding.js';
 
 function greeting() {
   const h = new Date().getHours();
   return h < 11 ? [{ hant: '早安', pinyin: 'zǎo ān' }, 'Good morning'] : h < 18 ? [{ hant: '午安', pinyin: 'wǔ ān' }, 'Good afternoon'] : [{ hant: '晚安', pinyin: 'wǎn ān' }, 'Good evening'];
+}
+
+// One short sentence a day to try on his partner: from the units he is working on, a different one each day.
+// Only chooses among lesson sentences he has already met; nothing is recorded.
+export function lineOfTheDay(st) {
+  const started = C.units.filter(u => st.units[u.id] && st.units[u.id].started);
+  const pool = started.slice(-2).flatMap(unitSentences).filter(s => { const n = Array.from(s.hant).filter(c => /[\u3400-\u9fff]/.test(c)).length; return n >= 3 && n <= 9; });
+  if (!pool.length) return null;
+  const d = new Date();
+  return pool[Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000) % pool.length];
 }
 
 // Today's steps, sized to the minutes he chose and tilted toward his weak skills.
@@ -49,10 +60,9 @@ export function Today() {
   const mins = Math.floor(t.sec / 60); const unit = nextUnit();
   const next = steps.find(s => !s.done), at = steps.indexOf(next);
   const met = mins >= p.minutes, allDone = steps.length > 0 && !next;
-  const left = steps.filter(s => !s.done).reduce((n, s) => n + s.min, 0);
   const fmt = k => parseDay(k).toLocaleDateString(undefined, { day: 'numeric', month: 'long' });
   const week = weekDays(st), weekOn = week.filter(d => d.on).length, run = streak(), all = daysPractised(st);
-  const weak = weakest(2);
+  const weak = weakest(2), line = lineOfTheDay(st);
   // The hero names the step plainly: a unit by its own title, anything else by what he will do.
   const isUnit = next && next.key.startsWith('unit:');
   const heroTitle = next ? (isUnit ? person(unit.title, 'en') : next.title) : '';
@@ -76,17 +86,23 @@ export function Today() {
     ${(met || allDone) && html`<section class="now is-done">
       <${Zh} item=${{ hant: '好了', pinyin: 'hǎo le' }} size="card" pinyin="always" contour />
       <p class="kicker">${mins} ${mins === 1 ? 'minute' : 'minutes'} today${t.reviews ? ` · ${t.reviews} reviews` : ''}</p>
-      <h2>That’s today done.</h2>
+      <h2>That’s today, ${p.name || 'friend'}.</h2>
       <p class="now-sub">${allDone ? 'Every step is finished. It will all be here tomorrow.' : `You reached your ${p.minutes} minutes. Anything more is a bonus, and it will keep until tomorrow.`}</p>
       ${next && html`<button class="btn btn-soft btn-wide" onClick=${() => nav(next.go)}>One more: ${heroTitle} · ${next.min} min</button>`}
       <div class="now-meter"><${Progress} value=${Math.min(1, mins / Math.max(1, p.minutes))} /><span>${met ? `${p.minutes} minute goal met` : `${mins} of ${p.minutes} min today`}</span></div>
     </section>`}
 
+    ${line && html`<button class="aside say-line" onClick=${() => say(person(line.hant), { id: line.id })}>
+      <span class="aside-text"><span class="kicker">A line to try on ${p.partner || 'her'} today</span>
+        <${Zh} item=${line} size="small" pinyin="always" /><span class="muted">${en(line)}</span></span>
+      <span class="round" aria-hidden="true"><${Icon} name="speaker" size=${22} /></span></button>`}
+
     ${steps.length > 0 && html`<section>
-      <div class="section-head"><h2>Today’s session</h2>${left > 0 && html`<span>about ${left} min left</span>`}</div>
-      <div class="group steps">${steps.map((s, i) => html`<button class=${'step' + (s.done ? ' is-done' : s === next ? ' is-next' : '')} onClick=${() => nav(s.go)}>
+      <div class="section-head"><h2>Today’s session</h2><span>${steps.filter(s => s.done).length} of ${steps.length} done</span></div>
+      <div class="group steps">${steps.map((s, i) => { const u = s.key.startsWith('unit:') && C.unitById[s.key.slice(5)]; // a unit shows by its own name: no "Continue:" above a Continue button
+        return html`<button class=${'step' + (s.done ? ' is-done' : s === next ? ' is-next' : '')} onClick=${() => nav(s.go)}>
         <span class="step-mark">${s.done ? html`<${Icon} name="check" size=${16} weight=${2.4} />` : i + 1}</span>
-        <span class="step-text"><b>${s.title}</b><small>${s.sub}</small></span><span class="step-min">${s.min} min</span></button>`)}</div>
+        <span class="step-text"><b>${u ? person(u.title, 'en') : s.title}</b><small>${u ? `Unit ${u.order || ''} · ${unitWords(u).length} words, ${unitSentences(u).length} sentences` : s.sub}</small></span><span class="step-min">${s.min} min</span></button>`; })}</div>
       ${weak.length > 0 && html`<p class="footnote">Leaning on ${weak.map(k => SKILL_LABEL[k].toLowerCase()).join(' and ')} this week, based on your results.</p>`}
     </section>`}
 
@@ -109,6 +125,6 @@ export function Today() {
       ${(pc.status === 'tight' || pc.status === 'behind') && html`<button class="btn btn-ghost link" onClick=${() => nav('/settings')}>Adjust the date or the minutes<${Icon} name="chevron-right" size=${16} /></button>`}
     </section>`}
 
-    ${unit && unit.mission && html`<section class="mission"><p class="kicker">This week’s mission</p><p class="mission-text">${person(unit.mission, 'en')}</p></section>`}
+    ${unit && unit.mission && html`<section class="aside mission"><p class="kicker">This week’s mission</p><p class="mission-text">${person(unit.mission, 'en')}</p></section>`}
   </div>`;
 }

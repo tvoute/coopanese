@@ -12,9 +12,21 @@ export function Learn() {
   const st = useStore();
   if (!C.units.length) return html`<div class="screen"><h1 class="large">Learn</h1><${Empty} title="Lessons are on their way" body=${C.error || 'No units are loaded yet.'} /></div>`;
   const boost = st.profile.boost || []; const now = nextUnit();
+  const nowS = now ? st.units[now.id] || {} : {};
+  // the family, by the words he will use to their faces: the people the course is for
+  const have = st.profile.relatives || [];
+  const kin = C.kinship.filter(k => have.includes(k.key) && k.address && k.address.hant && !k.address.hant.includes('{')).slice(0, 4);
   return html`<div class="screen learn"><h1 class="large">Learn</h1>
-    ${C.kinship.length > 0 && html`<div class="group"><button class="row-link" onClick=${() => nav('/family')}><span class="row-icon"><${Icon} name="people" size=${22} /></span>
-      <span class="step-text"><b>What to call everyone</b><small>The right word for each person in her family</small></span><${Icon} name="chevron-right" size=${20} /></button></div>`}
+    <div class="group">
+      ${now && html`<button class="row-link resume" onClick=${() => nav('/unit/' + now.id)}>
+        <span class="step-text"><span class="kicker">${nowS.started ? 'Carry on' : 'Start here'} · Unit ${now.order || ''}</span><b>${person(now.title, 'en')}</b>
+          ${nowS.started ? html`<span class="unit-prog"><${Progress} value=${unitProgress(now)} /><span>${Math.round(unitProgress(now) * 100)}% in memory</span></span>` : html`<small>${person(now.goal, 'en')}</small>`}</span>
+        <span class="go" aria-hidden="true"><${Icon} name="arrow" size=${20} /></span></button>`}
+      ${C.kinship.length > 0 && html`<button class="row-link kin-row" onClick=${() => nav('/family')}>
+        <span class="step-text"><b>What to call everyone</b><small>The right word for each person in her family</small>
+          ${kin.length > 0 && html`<span class="kin-line">${kin.map(k => html`<${Zh} item=${k.address} size="small" pinyin="always" />`)}</span>`}</span>
+        <${Icon} name="chevron-right" size=${20} /></button>`}
+    </div>
     ${C.levels.map(l => {
       const us = levelUnits(l.id); if (!us.length) return null;
       const done = us.filter(u => (st.units[u.id] || {}).done).length;
@@ -57,7 +69,7 @@ export function Unit({ id }) {
       <button class="action" onClick=${() => nav('/translate?unit=' + u.id)}><${Icon} name="swap" size=${22} /><span>Sentences</span></button>
       <button class="action" onClick=${() => nav('/speak?unit=' + u.id)}><${Icon} name="mic" size=${22} /><span>Speak</span></button>
       <button class=${'action' + (s.done ? ' is-done' : '')} aria-label=${s.done ? 'Unit check passed. Take it again' : 'Take the unit check'} onClick=${() => nav('/check/' + u.id)}><${Icon} name=${s.done ? 'check' : 'checklist'} size=${22} /><span>${s.done ? 'Check passed' : 'Unit check'}</span></button></div>`}
-    ${u.mission && html`<section class="mission"><p class="kicker">Mission</p><p class="mission-text">${person(u.mission, 'en')}</p></section>`}
+    ${u.mission && html`<section class="aside mission"><p class="kicker">Mission</p><p class="mission-text">${person(u.mission, 'en')}</p></section>`}
     <div class="tabs" role="tablist">${tabs.map(([k, l]) => html`<button role="tab" aria-selected=${tab === k} class=${tab === k ? 'is-on' : ''} onClick=${() => setTab(k)}>${l}</button>`)}</div>
     ${tab === 'words' && html`<div class="list words">${words.map(w => html`<button class="word-row" onClick=${() => say(person(w.hant), { id: w.id })}>
       <${Zh} item=${w} size="small" pinyin="always" tones /><span class="word-en">${en(w)}${w.note ? html`<small>${person(w.note, 'en')}</small>` : ''}</span>
