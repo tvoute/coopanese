@@ -2,17 +2,21 @@
 import { html, useState } from '../vendor/preact-htm.js';
 import { Icon, Header, nav } from '../ui.js';
 import { C } from '../content.js';
-import { resetAll, loadState } from '../store.js';
-import { DEMO, SAMPLES, buildSample, loadedSample, markSample, realAppUrl } from '../demo.js';
+import { resetAll, loadState, getState, update } from '../store.js';
+import { DEMO, SAMPLES, buildSample, loadedSample, markSample, realAppUrl, samplePartnerDue, samplePartnerDone } from '../demo.js';
 
 // Start the demo again as one of the sample learners. Replaces whatever the demo held; a learner's progress is in other storage.
 export function startSample(kind) {
   const data = buildSample(kind, C);
   if (data) loadState(data); else resetAll();
-  markSample(kind);
+  markSample(kind); samplePartnerDone();
 }
 // First visit: begin as the learner three weeks in, the most telling place to look around from.
-export function startDemo() { if (DEMO && !loadedSample()) startSample('weeks'); }
+export function startDemo() {
+  if (!DEMO) return;
+  if (!loadedSample()) return startSample('weeks');
+  if (samplePartnerDue()) { if (getState().profile.partner === 'Mei') update(s => { s.profile.partner = 'Ashlee'; }); samplePartnerDone(); } // a demo from before the sample's fiancée was renamed
+}
 
 // Opened from a Home Screen icon: there is no address bar, so nowhere to leave to.
 const installed = () => !!(navigator.standalone || (globalThis.matchMedia && matchMedia('(display-mode: standalone)').matches));

@@ -16,6 +16,12 @@ export const realAppUrl = () => new URL('./', document.baseURI).href;
 export const storageKey = k => (DEMO ? k.replace('coopanese.', 'coopanese.demo.') : k);
 
 const SAMPLE_KEY = 'coopanese.demo.sample';
+// The sample learner's fiancée. A demo begun while she was still called Mei is renamed once (renameSamplePartner);
+// after that a name typed into the demo's Settings is left alone. None of this ever runs for a learner.
+export const SAMPLE_PARTNER = 'Ashlee';
+const NAMED_KEY = 'coopanese.demo.partner';
+export function samplePartnerDue() { try { return localStorage.getItem(NAMED_KEY) !== SAMPLE_PARTNER; } catch (e) { return false; } }
+export function samplePartnerDone() { try { localStorage.setItem(NAMED_KEY, SAMPLE_PARTNER); } catch (e) { /* ignore */ } }
 export const SAMPLES = [
   { id: 'new', title: 'Brand new', body: 'The welcome screens, the starting test and the first lesson.' },
   { id: 'weeks', title: 'Three weeks in', body: 'Seven lessons done, reviews due today, a streak under way.' },
@@ -72,7 +78,7 @@ export function buildSample(kind, C) {
   } else { check(2, 12, 88); check(5, 4, 92); }
 
   return { version: 1,
-    profile: { onboarded: true, name: 'Cooper', partner: 'Mei', relatives: ['mother', 'father', 'older_sister'], targetDate: dk(new Date(now + (long ? 120 : 160) * DAY)), targetLevel: 'level2', minutes: 15,
+    profile: { onboarded: true, name: 'Cooper', partner: SAMPLE_PARTNER, relatives: ['mother', 'father', 'older_sister'], targetDate: dk(new Date(now + (long ? 120 : 160) * DAY)), targetLevel: 'level2', minutes: 15,
       startDate: ago(span), home_country: 'us', job: '', startLevel: 'novice1', skillProfile: placement, boost: [] },
     cards, sentences,
     units: Object.fromEntries([...done.map((id, i) => [id, { started: true, done: ago(Math.max(1, Math.round(span - (i + 1) * span / (done.length + 1)))) }]), ...started.map(id => [id, { started: true }])]),
