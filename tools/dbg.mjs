@@ -1,7 +1,7 @@
 import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)('playwright');
 const b = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] });
 const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, permissions: ['microphone'] });
-await ctx.addInitScript(() => { globalThis.__coopFeedbackUrl = "http://127.0.0.1:9/feedback-stand-in"; }); await ctx.route('http://127.0.0.1:9/**', r => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: '{"ok":false,"error":"bad"}' })); // the stand-in answers like a relay with no backup
+await ctx.addInitScript(() => { globalThis.__coopFeedbackUrl = "http://127.0.0.1:9/feedback-stand-in"; }); await ctx.route('http://127.0.0.1:9/**', r => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: '{"ok":false,"error":"bad"}' }));
 const p = await ctx.newPage();
 p.on('console', m => console.log('C:', m.type(), m.text().slice(0, 300)));
 p.on('pageerror', e => console.log('PAGEERROR', e.message, e.stack.split('\n').slice(0,4).join(' | ')));
