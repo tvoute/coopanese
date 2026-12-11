@@ -15,7 +15,8 @@ const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorSch
 const p = await ctx.newPage(); const errs = []; const posted = [];
 p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) errs.push(m.text()); }); p.on('pageerror', e => errs.push('PAGEERROR ' + e.message));
 await p.addInitScript(([s, n, url]) => { if (!localStorage['coopanese.v1']) { localStorage['coopanese.v1'] = s; localStorage['coopanese.feedback.v1'] = n; } globalThis.__coopFeedbackUrl = url; }, [real, realNotes, RELAY]);
-await ctx.route(RELAY, r => { posted.push(r.request().postData()); return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: '{"ok":true}' }); });
+// (a learner's own page asks the relay once whether backup exists; that is not the demo's doing and is not counted)
+await ctx.route(RELAY, r => { const inDemo = /[?]demo|\/demo\//.test(r.request().frame().url()); if (inDemo || !/"op":"hello"/.test(r.request().postData() || '')) posted.push(r.request().postData()); return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: '{"ok":true}' }); });
 const store = k => p.evaluate(key => localStorage.getItem(key), k);
 const go = async (h, demo = true) => { await p.goto(BASE + (demo ? 'demo/' : '') + '#' + h); await p.waitForTimeout(500); };
 const shot = n => p.screenshot({ path: `${OUT}/demo-${scheme}-${n}.png` });

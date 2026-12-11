@@ -658,3 +658,13 @@ textarea::placeholder { color: var(--ink-2); }
 .demo-bar b { font-weight: 700; }
 .demo-bar-go { display: inline-flex; align-items: center; gap: 1px; font-weight: 600; opacity: .82; }
 .demo-bar:active { opacity: .8; }
+
+/* ---- backup: the recovery code, set large and evenly spaced so it can be copied down by eye */
+.code-big { font: 700 30px/38px ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: .03em; font-variant-numeric: tabular-nums; -webkit-user-select: all; user-select: all; overflow-wrap: anywhere; }
+.code-input { font: 600 22px/28px ui-monospace, "SF Mono", Menlo, Consolas, monospace !important; letter-spacing: .04em; text-transform: uppercase; }
+.code-input::placeholder { color: var(--ink-3); }
+.backup-state { display: flex; align-items: center; gap: 14px; min-height: 44px; }
+.backup > section > .btn { margin-top: 8px; }
+.found-name { font: var(--t-title1); letter-spacing: -.02em; margin-top: -10px; }
+.backup .facts { margin-top: 0; }
+.finish .code-card { margin-top: 0; } .finish .section-head { margin-top: 10px; }

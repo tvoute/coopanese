@@ -10,6 +10,8 @@ import { weekDays, daysPractised } from './today.js';
 
 const SkillRow = ({ label, value, text, mark }) => html`<div class="skill-row"><span>${label}</span><${Progress} value=${value || 0} tone=${value == null ? 'none' : value >= 0.75 ? 'accent' : 'soft'} />${mark && html`<i class="skill-mark" style=${{ left: `calc(var(--skill-label) + (100% - var(--skill-label) - var(--skill-num)) * ${mark})` }}></i>`}<b>${text}</b></div>`;
 import { feedbackOn } from '../feedback.js';
+import { backupReady, backupOn, turnOff } from '../backup.js';
+import { useBackup } from './backup.js';
 
 // ---------------- tests
 export function TestHub() {
@@ -152,7 +154,8 @@ export function ProgressScreen() {
 export function Settings() {
   const st = useStore(); const p = st.profile, s = st.settings;
   const setP = patch => update(x => Object.assign(x.profile, patch)); const setS = patch => update(x => Object.assign(x.settings, patch));
-  const [msg, setMsg] = useState(''); const file = useRef(null);
+  const [msg, setMsg] = useState(''); const file = useRef(null); const bk = useBackup();
+  const lastCopy = bk.savedAt ? new Date(bk.savedAt).toLocaleString(undefined, { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }) : '';
   const seg = (key, opts) => html`<div class="seg">${opts.map(([v, l]) => html`<button class=${s[key] === v ? 'is-on' : ''} aria-pressed=${s[key] === v} onClick=${() => { setS({ [key]: v }); if (key === 'theme') applyTheme(v); }}>${l}</button>`)}</div>`;
   const test = async () => { setMsg('Checking…'); try { await testAzure(); setMsg('The speech service is connected.'); say('你好，很高興認識你。'); } catch (e) { setMsg(e.message || 'Could not reach the speech service.'); } };
   const backup = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([exportJSON()], { type: 'application/json' })); a.download = 'coopanese-backup-' + dayKey() + '.json'; a.click(); };
@@ -188,10 +191,14 @@ export function Settings() {
     ${feedbackOn() && html`<section><div class="section-head"><h2>Feedback</h2></div><div class="group pad"><p class="muted">Tell the builder of Coopanese what to fix, add or keep. It goes straight there.</p>
       <button class="btn btn-soft btn-wide" onClick=${() => nav('/feedback')}><${Icon} name="bubble" size=${20} />Send feedback</button></div></section>`}
 
-    <section><div class="section-head"><h2>Your data</h2></div><div class="group pad"><p class="muted">Progress is saved on this phone only. Keep a backup before changing phones.</p>
-      <div class="pair"><button class="btn btn-soft" onClick=${backup}>Save a backup</button><button class="btn btn-soft" onClick=${() => file.current.click()}>Restore</button></div>
+    ${(backupReady() || backupOn()) && html`<section><div class="section-head"><h2>Backup</h2></div><div class="group pad">
+      <p class="muted">${backupOn() ? (lastCopy ? `Coopanese keeps a copy of your progress by itself. Last copy saved ${lastCopy}.` : 'Backup is on. The first copy goes up as soon as there is a connection.') : 'Your progress lives only on this phone. Turn on backup so a lost or new phone does not cost you your work.'}</p>
+      <button class=${'btn btn-wide ' + (backupOn() ? 'btn-soft' : 'btn-primary')} onClick=${() => nav('/backup')}>${backupOn() ? 'Backup and recovery code' : 'Turn on backup'}</button></div></section>`}
+
+    <section><div class="section-head"><h2>Your data</h2></div><div class="group pad"><p class="muted">${backupOn() ? 'You can also keep a copy as a file.' : 'Progress is saved on this phone only. Keep a backup before changing phones.'}</p>
+      <div class="pair"><button class="btn btn-soft" onClick=${backup}>${backupOn() ? 'Save a file' : 'Save a backup'}</button><button class="btn btn-soft" onClick=${() => file.current.click()}>${backupOn() ? 'Restore a file' : 'Restore'}</button></div>
       <input type="file" accept="application/json" ref=${file} style="display:none" onChange=${restore} />
-      <button class="btn btn-ghost btn-wide danger" onClick=${() => { if (confirm('Erase all progress on this phone? This cannot be undone.')) { resetAll(); nav('/'); } }}>Erase all progress</button></div></section>
+      <button class="btn btn-ghost btn-wide danger" onClick=${() => { if (confirm(backupOn() ? 'Erase all progress on this phone? Backup stops on this phone, and the copy saved so far is kept: your recovery code still restores it.' : 'Erase all progress on this phone? This cannot be undone.')) { if (backupOn()) turnOff(); resetAll(); nav('/'); } }}>Erase all progress</button></div></section>
     ${msg && html`<p class="note toast" role="status" onClick=${() => setMsg('')}>${msg}</p>`}
     <p class="footnote center">Coopanese · ${C.units.length} units · ${Object.keys(C.wordById).length} words</p>
   </div>`;

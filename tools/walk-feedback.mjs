@@ -17,7 +17,9 @@ async function open(withRelay) {
   await p.addInitScript(([s, url]) => { if (!localStorage['coopanese.v1']) localStorage['coopanese.v1'] = s; globalThis.__coopFeedbackUrl = url; }, [JSON.stringify(saved), withRelay ? RELAY : '']);
   await ctx.route(RELAY, async r => {
     if (state.mode === 'down') return r.abort('internetdisconnected');
-    const req = r.request(); got.push({ type: req.headers()['content-type'], body: JSON.parse(req.postData()) });
+    const req = r.request(); const sent = JSON.parse(req.postData());
+    if (sent.op) return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: '{"ok":false,"error":"bad"}' }); // the backup asking whether it exists here: it does not
+    got.push({ type: req.headers()['content-type'], body: sent });
     return r.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: JSON.stringify(state.mode === 'refuse' ? { ok: false, error: 'limit' } : { ok: true }) });
   });
   const go = async h => { await p.goto('http://localhost:' + (process.env.PORT || 8765) + '/#' + h); await p.waitForTimeout(400); };

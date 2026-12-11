@@ -3,6 +3,8 @@ import { getState, update, dayKey, LEVELS } from '../store.js';
 import { C } from '../content.js';
 import { pace } from '../plan.js';
 import { Icon, Zh, nav } from '../ui.js';
+import { backupReady } from '../backup.js';
+import { useBackup } from './backup.js';
 
 // The classic first lesson in tones: one syllable, four words.
 const FOUR = [['媽', 'mā', 'mother'], ['麻', 'má', 'hemp'], ['馬', 'mǎ', 'horse'], ['罵', 'mà', 'to scold']];
@@ -51,6 +53,7 @@ export function PaceNote() {
 
 export function Onboarding() {
   const [step, setStep] = useState(0);
+  useBackup(); // the way back in for someone with a recovery code shows once the relay says backup exists
   const st = getState(); const p = st.profile;
   const set = patch => update(s => Object.assign(s.profile, patch));
   const kin = Object.fromEntries((C.kinship || []).map(k => [k.key, k.label_en]));
@@ -89,7 +92,8 @@ export function Onboarding() {
       <div class="four-tones">${FOUR.map(([hant, pinyin, en]) => html`<div><${Zh} item=${{ hant, pinyin }} size="card" pinyin="always" contour draw /><span>${en}</span></div>`)}</div>
       <p class="muted small four-note">One syllable, four tones, four different words. Coopanese draws the shape of each tone wherever you meet a word, and again when you say it.</p>`}
     </div>
-    ${name !== 'start' ? html`<div class="dock onb-foot"><button class="btn btn-primary btn-wide btn-lg" disabled=${!canNext} onClick=${next}>${name === 'welcome' ? 'Get started' : 'Continue'}</button></div>`
+    ${name !== 'start' ? html`<div class="dock onb-foot"><button class="btn btn-primary btn-wide btn-lg" disabled=${!canNext} onClick=${next}>${name === 'welcome' ? 'Get started' : 'Continue'}</button>
+        ${name === 'welcome' && backupReady() && html`<button class="btn btn-ghost btn-wide" onClick=${() => nav('/restore')}>I have a recovery code</button>`}</div>`
       : html`<div class="dock onb-foot"><button class="btn btn-primary btn-wide btn-lg" onClick=${() => finish(true)}>Take the skill test</button>
       <button class="btn btn-ghost btn-wide" onClick=${() => finish(false)}>Start from the very beginning</button></div>`}
   </div>`;

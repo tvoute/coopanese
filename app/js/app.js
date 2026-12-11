@@ -13,6 +13,8 @@ import { Feedback } from './screens/feedback.js';
 import { feedbackOn, startFeedback } from './feedback.js';
 import { DEMO } from './demo.js';
 import { DemoBar, DemoOptions, startDemo } from './screens/demo.js';
+import { Backup, BackupIntro, Restore, useBackup } from './screens/backup.js';
+import { startBackup, shouldAsk } from './backup.js';
 
 // A setup link (#setup=<base64 json>) carries the speech key so the learner never has to type it.
 function readSetupLink() {
@@ -38,6 +40,9 @@ function App() {
   const st = useStore();
   const [route, setRoute] = useState(parseHash());
   const [ready, setReady] = useState(C.ready);
+  const bk = useBackup(); const [intro, setIntro] = useState(false);
+  const calm = ['today', 'learn', 'practice', 'progress', undefined].includes(route.parts[0]); // never in the middle of a lesson
+  useEffect(() => { if (ready && calm && !intro && shouldAsk()) setIntro(true); }, [ready, calm, bk.ready, st.profile.onboarded]);
   useEffect(() => {
     const on = () => { setRoute(parseHash()); window.scrollTo(0, 0); };
     window.addEventListener('hashchange', on);
@@ -50,7 +55,10 @@ function App() {
   const demoBar = DEMO && html`<${DemoBar} />`;
   const [a, b] = route.parts;
   if (DEMO && a === 'demo') return html`${demoBar}<main class="app"><${DemoOptions} /></main>`;
-  if (!st.profile.onboarded) return html`${demoBar}<main class="app"><${Onboarding} /></main>`; let view, tabs = false;
+  if (!DEMO && a === 'restore') return html`<main class="app"><${Restore} /></main>`; // also the way in on a new phone, before any setup
+  if (!st.profile.onboarded) return html`${demoBar}<main class="app"><${Onboarding} /></main>`;
+  if (intro) return html`<main class="app"><${BackupIntro} onDone=${() => setIntro(false)} /></main>`; // never in a demo: shouldAsk() is false there
+  let view, tabs = false;
   switch (a) {
     case 'learn': view = html`<${Learn} />`; tabs = true; break;
     case 'family': view = html`<${Family} />`; break;
@@ -66,6 +74,7 @@ function App() {
     case 'placement': view = html`<${Placement} />`; break;
     case 'progress': view = html`<${ProgressScreen} />`; tabs = true; break;
     case 'settings': view = html`<${Settings} />`; break;
+    case 'backup': view = html`<${Backup} />`; break;
     case 'feedback': view = feedbackOn() ? html`<${Feedback} />` : html`<${Today} />`; tabs = !feedbackOn(); break;
     default: view = html`<${Today} />`; tabs = true;
   }
@@ -78,5 +87,6 @@ function App() {
 readSetupLink();
 applyTheme(getState().settings.theme);
 startFeedback();
+startBackup();
 render(html`<${App} />`, document.getElementById('root'));
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

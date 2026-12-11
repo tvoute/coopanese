@@ -1,6 +1,8 @@
-// Saved state. Everything lives in localStorage on the phone; there is no server.
+// Saved state. Everything lives in localStorage on the phone. backup.js keeps a private copy of it off the phone
+// once the learner turns that on; nothing here depends on it.
 import { storageKey } from './demo.js';
 const KEY = storageKey('coopanese.v1'); // a demo (?demo) keeps its own copy and never reads a learner's
+const SAFE = KEY + '.before-restore';
 
 export const LEVELS = [
   { id: 'novice1', tocfl: 'Novice 1', cefr: 'pre-A1', hsk: 'HSK 1' },
@@ -21,6 +23,7 @@ const DEFAULTS = () => ({
   skills: { listening: [0, 0], reading: [0, 0], speaking: [0, 0], tones: [0, 0], vocabulary: [0, 0], grammar: [0, 0] }, // [right, total], decayed
   tones: { 1: [0, 0], 2: [0, 0], 3: [0, 0], 4: [0, 0] },
   tests: [],      // { date, kind, level, unit, listening, reading, speaking, score }
+  stamp: 0,       // when anything here last changed (ms); a backup uses it to tell which copy is the more recent
 });
 
 function merge(base, saved) {
@@ -43,12 +46,20 @@ function persist() {
   timer = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } }, 150);
 }
 export function getState() { return state; }
-export function update(fn) { fn(state); persist(); subs.forEach(f => f()); }
+export function update(fn) { fn(state); state.stamp = Date.now(); persist(); subs.forEach(f => f()); }
 export function subscribe(f) { subs.add(f); return () => subs.delete(f); }
 export function flush() { clearTimeout(timer); try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* ignore */ } }
 window.addEventListener('pagehide', flush);
 document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
 
+// Swaps in a whole saved state (a restored or combined backup). With keep, what was on the phone until now is
+// set aside first under its own key, so a restore can always be undone by hand.
+export function replaceState(next, keep = false) {
+  if (!next || next.version !== 1 || !next.profile) throw new Error('Not a Coopanese backup');
+  flush();
+  if (keep) { try { localStorage.setItem(SAFE, JSON.stringify({ at: new Date().toISOString(), state })); } catch (e) { /* no room: go on, the backup copy still exists */ } }
+  state = merge(DEFAULTS(), JSON.parse(JSON.stringify(next))); flush(); subs.forEach(f => f());
+}
 export function resetAll() { state = DEFAULTS(); flush(); subs.forEach(f => f()); }
 // Replace everything with a ready-made state (a demo's sample learner).
 export function loadState(data) { state = merge(DEFAULTS(), data); flush(); subs.forEach(f => f()); }
