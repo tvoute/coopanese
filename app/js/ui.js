@@ -2,7 +2,7 @@ import { html, useState, useEffect, useLayoutEffect, useRef } from './vendor/pre
 import { getState, subscribe, update, today, recordSkill, recordTone } from './store.js';
 import { C, units as zhUnits, plainHant, person } from './content.js';
 import { applySandhi, parseSyllable } from './pinyin.js';
-import { say, startRecording, canRecord, assess, hasAzure, stopAudio } from './speech.js';
+import { say, startRecording, canRecord, assess, hasAzure, stopAudio, playClip } from './speech.js';
 import { analyzeTones, TEMPLATES } from './pitch.js';
 
 export function useStore() {
@@ -358,8 +358,8 @@ export function SpeakCheck({ item, onResult, compact, onNext, nextLabel = 'Next'
     ${onNext && html`<${Dock}><button class="btn btn-soft btn-wide btn-lg" onClick=${onNext}>Skip</button></${Dock}>`}`;
   const judgedN = res && res.tone.ok ? res.tone.syllables.filter(s => s.judged).length : 0;
   const hint = phase === 'rec' ? 'Listening… tap to finish' : phase === 'working' ? 'Checking…' : res ? 'Tap to try again' : 'Tap and say it aloud';
-  const playMine = () => { stopAudio(); new Audio(last.current.url).play(); };
-  const compare = async () => { stopAudio(); await say(plainHant(item), { id: item.id }); if (last.current) new Audio(last.current.url).play(); };
+  const playMine = () => { playClip(last.current.url); };
+  const compare = async () => { const mine = last.current; await say(plainHant(item), { id: item.id }); if (mine && last.current === mine) playClip(mine.url); };
   const size = compact ? 24 : 30;
   const recBtn = phase === 'rec'
     ? html`<button class="rec is-on" onClick=${stop} aria-label="Stop recording"><${Icon} name="stop" size=${size} /></button>`

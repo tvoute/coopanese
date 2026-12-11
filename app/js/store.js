@@ -12,6 +12,9 @@ export const LEVELS = [
   { id: 'level3', tocfl: 'Band B · Level 3', cefr: 'B1', hsk: 'HSK 5' },
 ];
 
+// The Azure voices that can read the Chinese aloud, as Settings names them. The choice is settings.voice.
+export const VOICES = [['zh-TW-HsiaoChenNeural', 'Female 1'], ['zh-TW-HsiaoYuNeural', 'Female 2'], ['zh-TW-YunJheNeural', 'Male']];
+
 const DEFAULTS = () => ({
   version: 1,
   profile: { onboarded: false, name: '', partner: '', relatives: [], targetDate: '', targetLevel: 'level2', minutes: 15, startDate: '', home_country: '', job: '', startLevel: 'novice1', skillProfile: null, boost: [] },

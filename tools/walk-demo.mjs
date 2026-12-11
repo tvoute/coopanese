@@ -82,5 +82,15 @@ await go('/today', false); check('offline, the app opens as the app', await p.ge
 await go('/today'); check('offline, the demo opens as the demo', await p.getByText('Cooper').count() > 0 && await p.locator('.demo-bar').count() === 1);
 await go('/learn'); check('offline, the demo still has its lessons', await p.locator('.screen').count() === 1 && await p.locator('.unit-row, .row-link').count() > 3);
 await ctx.setOffline(false);
+// 7. the sample's fiancée is Ashlee; a demo begun when she was Mei is renamed once; a learner's own Mei is never touched
+const demoState = async () => JSON.parse(await p.evaluate(() => { window.dispatchEvent(new Event('pagehide')); return localStorage.getItem('coopanese.demo.v1'); }));
+await go('/today'); check('the sample learner\'s fiancée is Ashlee', (await demoState()).profile.partner === 'Ashlee');
+await p.evaluate(() => { const st = JSON.parse(localStorage.getItem('coopanese.demo.v1')); st.profile.partner = 'Mei'; localStorage.setItem('coopanese.demo.v1', JSON.stringify(st)); localStorage.removeItem('coopanese.demo.partner'); });
+await go('/today'); await p.reload(); await p.waitForTimeout(600); const keptCards = Object.keys((await demoState()).cards).length;
+check('a demo begun as Mei becomes Ashlee, with its progress kept', (await demoState()).profile.partner === 'Ashlee' && keptCards > 10, String(keptCards));
+await go('/settings'); await p.locator('label.field', { hasText: "Partner's name" }).locator('input').fill('Mei'); await p.waitForTimeout(300);
+await go('/today'); await p.reload(); await p.waitForTimeout(600); check('a name typed into the demo afterwards is left alone', (await demoState()).profile.partner === 'Mei');
+await go('/today', false); await p.evaluate(() => window.dispatchEvent(new Event('pagehide')));
+check('a learner whose fiancée is called Mei keeps her name', JSON.parse(await store('coopanese.v1')).profile.partner === 'Mei' && await store('coopanese.demo.partner') !== null);
 check('no page errors', errs.length === 0, errs.join(' | '));
 await b.close(); console.log(fails ? fails + ' FAILED' : 'all passed'); process.exit(fails ? 1 : 0);

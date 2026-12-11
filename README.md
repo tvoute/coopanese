@@ -16,12 +16,19 @@ Plain HTML, CSS and JavaScript modules. No build step and no server: `app/` is t
 - `tools/relay-sim.mjs` runs that script outside Google against a pretend GitHub. `tools/test-relay.mjs` uses it to check the backup store's rules and the rules for combining two copies of progress (no browser needed).
 - `tools/walk-backup.mjs` walks the backup against the same simulator: turning it on with progress already on the phone, saving by itself, restoring on a new phone, combining, two phones on one code (serve `app/` on port 8765 first).
 - `tools/walk-demo.mjs` walks the demo: the sample learners, a learner's saved progress left byte for byte alone, and no note posted (same setup).
+- `tools/walk-sound.mjs` walks the voice choice (saved progress and its voice left as they were) and the steps that take sound past an iPhone's silent switch (same setup).
 - `tools/voice-check.mjs` says one sentence into the app with a deep, a middle and a high synthetic voice (same setup). The tone score must be the same for all three.
 
 Run locally: `python3 -m http.server 8765 --directory app` then open http://localhost:8765.
 
 Speech: with an Azure Speech key (Settings, or a setup link `#setup=<base64 of {"key":"...","region":"..."}>`) the app uses
 Azure zh-TW neural voices and pronunciation assessment. Without one it uses the phone's zh-TW voice and the on-phone tone check.
+The Azure voice is the learner's choice in Settings (`settings.voice`: Female 1, the default, Female 2 or Male). Without a key the phone reads aloud, and an iPhone
+has only a female Taiwan Mandarin voice.
+Sound on a silenced iPhone: the ring/silent switch mutes a web page unless it says it plays media. `app/js/speech.js` does that (`navigator.audioSession.type = 'playback'`,
+iOS 17 on), plays every clip through one `<audio>` player that a tap has started, sends a blink of silence through it before the phone's own voice speaks, and hands the mode
+back to the phone while the microphone is open. `SOUND_ON_SILENT` in `app/js/config.js` says who gets this: `'demo'` (only the demo, to try it on a real phone first), `'all'` or `'off'`.
+`tools/walk-sound.mjs` checks the steps and the voice choice against a stand-in audio session; only a real iPhone can show that the switch is passed.
 The tone check (`app/js/pitch.js`) fits each recording to the speaker's own voice, so how high or low someone speaks does not change the score, and nothing about the voice is remembered between recordings.
 Practice leans on sentences. `qCloze` in `app/js/quiz.js` makes a fill-the-gap question from any lesson sentence, and the Sentences screen
 (`#/translate`) mixes it with translation both ways. Flashcards ask about half of their reviews inside a sentence (Settings, "Sentences in
@@ -34,7 +41,7 @@ open and online. The relay files each note as an issue in a private repository, 
 repository or in the app. Replies ship with the app in `app/feedback/replies.json` (`{ "<note id>": { "date": "YYYY-MM-DD", "text": "..." } }`) and
 show under the note they answer; this file is public, so a reply must not quote the note or name anyone.
 Demo: `app/demo/` is the same app at its own address (`https://<host>/coopanese/demo/`), for whoever looks after the app. It begins as a sample learner three weeks in
-(`app/js/demo.js` builds the samples, dated back from today), keeps its own storage keys (`coopanese.demo.*`) and never posts a feedback note. A strip above every screen says it is a demo
+(`app/js/demo.js` builds the samples, dated back from today), keeps its own storage keys (`coopanese.demo.*`) and never posts a feedback note. The sample learner is Cooper and his fiancée Ashlee (`SAMPLE_PARTNER`); a learner's app has no built-in name and uses what was typed at setup. A strip above every screen says it is a demo
 and opens `#/demo`, where the sample can be changed or the demo left. `app/demo/index.html` is `app/index.html` with `<base href="../">` and its own manifest, so Add to Home Screen
 makes a "Coopanese Demo" icon that opens the demo (a phone drops `?demo` when it saves a web app; that first link now forwards to `demo/`). Keep the two pages in step when
 `app/index.html` changes. Nothing in the app links to the demo, and away from that address none of it is drawn. Anything that sends or syncs learner data must do nothing when `DEMO`
