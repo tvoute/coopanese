@@ -122,7 +122,7 @@ export function Restore() {
       <p class="footnote">Lost the code? Ask the person who set Coopanese up for you. They can look it up.</p></section>`}
     ${phase === 'found' && html`<section><div class="group pad">
       <p class="kicker">Found it</p><h2 class="found-name">${found.name ? found.name + '’s progress' : 'Your progress'}</h2>
-      <dl class="facts"><div><dt>words met</dt><dd>${s.words}</dd></div><div><dt>units done</dt><dd>${s.unitsDone}</dd></div><div><dt>days of practice</dt><dd>${s.days}</dd></div></dl>
+      <dl class="facts"><div><dt>words met</dt><dd>${s.words}</dd></div><div><dt>units done</dt><dd>${s.unitsDone}</dd></div><div><dt>days</dt><dd>${s.days}</dd></div></dl>
       <p class="muted">Last saved ${found.savedAt ? when(new Date(found.savedAt).getTime()) : 'some time ago'}.</p>
       ${mine && html`<p class="note">This phone already has progress of its own (${here.words} ${here.words === 1 ? 'word' : 'words'} met). Restoring combines the two. Nothing is removed, and the name, goal and settings come from the backup.</p>`}</div>
       <button class="btn btn-primary btn-wide btn-lg" onClick=${bring}>${mine ? 'Combine and restore' : 'Restore'}</button>

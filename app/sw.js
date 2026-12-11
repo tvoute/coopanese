@@ -1,5 +1,5 @@
 // Coopanese service worker: keeps the whole app available offline and updates quietly.
-const VERSION = 'a88f62b01b';
+const VERSION = 'eaa08f16ac';
 const CACHE = 'coopanese-' + VERSION;
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
