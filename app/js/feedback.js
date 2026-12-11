@@ -5,8 +5,9 @@ import { FEEDBACK_URL } from './config.js';
 import { getState } from './store.js';
 import { C } from './content.js';
 import { estimate } from './plan.js';
+import { DEMO, storageKey } from './demo.js';
 
-const KEY = 'coopanese.feedback.v1';
+const KEY = storageKey('coopanese.feedback.v1');
 const KEEP = 20, MAX_TRIES = 12;
 export const MAX_LEN = 2000;
 export const KINDS = [['idea', 'An idea'], ['bug', 'Something broke'], ['content', 'A lesson or word'], ['praise', 'Something I like']];
@@ -42,6 +43,7 @@ export async function appDetails() {
 }
 
 async function post(n) {
+  if (DEMO) { await new Promise(r => setTimeout(r, 500)); return; } // a demo shows the whole screen but sends nothing
   const res = await fetch(relay(), { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, // a "simple" request: no preflight
     body: JSON.stringify({ v: 1, id: n.id, kind: n.kind, text: n.text, at: n.at, details: n.details || null }) });
   if (!res.ok) throw new Error('relay ' + res.status);
@@ -81,7 +83,7 @@ export async function loadReplies() {
 }
 
 export function startFeedback() {
-  if (!feedbackOn()) return;
+  if (!feedbackOn() || DEMO) return;
   setTimeout(flushOutbox, 4000);
   addEventListener('online', flushOutbox);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) flushOutbox(); });

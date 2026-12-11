@@ -1,5 +1,6 @@
 // Saved state. Everything lives in localStorage on the phone; there is no server.
-const KEY = 'coopanese.v1';
+import { storageKey } from './demo.js';
+const KEY = storageKey('coopanese.v1'); // a demo (?demo) keeps its own copy and never reads a learner's
 
 export const LEVELS = [
   { id: 'novice1', tocfl: 'Novice 1', cefr: 'pre-A1', hsk: 'HSK 1' },
@@ -49,6 +50,8 @@ window.addEventListener('pagehide', flush);
 document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
 
 export function resetAll() { state = DEFAULTS(); flush(); subs.forEach(f => f()); }
+// Replace everything with a ready-made state (a demo's sample learner).
+export function loadState(data) { state = merge(DEFAULTS(), data); flush(); subs.forEach(f => f()); }
 export function exportJSON() { return JSON.stringify(state, null, 1); }
 export function importJSON(text) {
   const data = JSON.parse(text);
