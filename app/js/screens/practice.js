@@ -5,7 +5,7 @@ import { weakest } from '../plan.js';
 import { grade, schedule, newCard, dueCards, freshCards, relearning, counts } from '../srs.js';
 import { say, stopAudio } from '../speech.js';
 import { Question, QuizTop, qListen, qRead, qBuild, qSpeakTranslate, qTone, qCloze, nearSentences } from '../quiz.js';
-import { Icon, Header, Zh, ListenBtn, SpeakCheck, nav, useStore, Empty, useTimer, Dock, Finish, shifts } from '../ui.js';
+import { Icon, Header, Zh, ListenBtn, SpeakCheck, nav, useStore, Empty, useTimer, Dock, Finish, shifts, ToneLine, pinyinOn } from '../ui.js';
 
 // Each way to practise is named by its own Chinese word, set large with its tone line: the app's signature, and a free lesson.
 const MODES = [
@@ -121,7 +121,8 @@ export function Cards({ query }) {
       <p class="label">${{ intro: 'New word', read: 'Read it. What does it mean?', listen: 'Listen. What is it?', speak: 'Say it in Chinese' }[mode]}</p>
       <div class="flash-face">
       ${mode === 'speak' && !shown ? html`<p class="prompt-en big">${en(w)}</p>`
-        : mode === 'listen' && !shown ? html`<button class="big-play" aria-label="Play" onClick=${e => { e.stopPropagation(); say(person(w.hant), { id: w.id }); }}><${Icon} name="speaker" size=${40} /></button>`
+        : mode === 'listen' && !shown ? html`<div class="listen-face"><button class="big-play" aria-label="Play" onClick=${e => { e.stopPropagation(); say(person(w.hant), { id: w.id }); }}><${Icon} name="speaker" size=${40} /></button>
+            ${pinyinOn() && html`<${ToneLine} item=${w} w=${46} h=${34} stroke=${4} draw />`}</div>`
         : html`<${Zh} item=${w} size="hero" pinyin=${shown ? 'always' : undefined} contour />`}
       </div>
       ${shown ? html`<div class="flash-back" onClick=${e => e.stopPropagation()}>

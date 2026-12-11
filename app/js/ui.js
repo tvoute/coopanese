@@ -174,8 +174,9 @@ export function ToneCurve({ tones, result, units, compact }) {
   const y = v => bottom - 6 - (Math.max(0.5, Math.min(5.5, v)) - 1) / 4 * (plot - 12);
   const inset = cw * (n > 6 ? 0.14 : 0.2);
   const drawn = result && result.ok;
+  const band = Math.max(6, Math.min(13, cw * 0.3)).toFixed(1); // a long sentence gets slimmer bands, so the shapes stay apart
   return html`<figure class=${'tone-chart' + (drawn ? ' has-voice' : '')}>
-    <svg viewBox=${`0 0 ${W} ${H}`} role="img" aria-label=${drawn ? 'Tone chart: the soft coloured shapes are the tones to aim for, the dark line is your voice' : 'Tone chart: the soft coloured shapes are the tones to aim for'}>
+    <svg viewBox=${`0 0 ${W} ${H}`} style=${{ '--band': band }} role="img" aria-label=${drawn ? 'Tone chart: the soft coloured shapes are the tones to aim for, the dark line is your voice' : 'Tone chart: the soft coloured shapes are the tones to aim for'}>
       <line class="tc-rule" x1=${x0} x2=${x0 + cw * n} y1=${y(5)} y2=${y(5)} /><line class="tc-rule" x1=${x0} x2=${x0 + cw * n} y1=${y(1)} y2=${y(1)} />
       ${tones.map((t, i) => {
         const a = x0 + i * cw + inset, b = x0 + (i + 1) * cw - inset, s = drawn && result.syllables[i];
