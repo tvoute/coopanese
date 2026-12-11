@@ -1,0 +1,82 @@
+/* Coopanese design tokens: "Tone Line".
+   Ink on paper. The interface has no accent hue of its own: colour is reserved for the four tones
+   (and a soft green or amber wash when an answer is marked), so colour always means something.
+   Light and dark come from one list through light-dark(); Settings can force either with [data-theme].
+   System fonts only: SF Pro and PingFang TC on the iPhone. */
+
+:root {
+  color-scheme: light dark;
+
+  /* planes */
+  --bg: light-dark(#F5F4F0, #0F1012);              /* the paper: an opaque, calm content plane */
+  --surface: light-dark(#FFFFFF, #1B1C1F);         /* a sheet of paper on it: cards, groups */
+  --surface-2: light-dark(#FFFFFF, #26272B);       /* raised above a surface: tiles, the knob of a switch */
+  --fill: light-dark(rgb(23 24 26 / .06), rgb(243 242 238 / .09));        /* quiet buttons, tracks */
+  --fill-strong: light-dark(rgb(23 24 26 / .10), rgb(243 242 238 / .15));
+  --hairline: light-dark(rgb(23 24 26 / .09), rgb(243 242 238 / .10));
+  --hairline-strong: light-dark(rgb(23 24 26 / .20), rgb(243 242 238 / .24));
+  --glass: light-dark(rgb(255 255 255 / .82), rgb(34 35 39 / .82));       /* the one floating control layer */
+  --glass-edge: light-dark(rgb(255 255 255 / .9), rgb(255 255 255 / .10));
+
+  /* ink */
+  --ink: light-dark(#17181A, #F3F2EE);
+  --ink-2: light-dark(#5C5E64, #A6A8AF);           /* secondary text: 5.9:1 on paper, 8:1 on dark */
+  --ink-3: light-dark(#8A8C92, #70727A);           /* never for text that must be read */
+  --on-ink: light-dark(#FFFFFF, #0F1012);
+
+  /* the four tones and the neutral tone: the only hues in the app */
+  --tone-1: light-dark(#C4283F, #FF7A85);          /* high and level: crimson */
+  --tone-2: light-dark(#A15C00, #F0B24A);          /* rising: amber */
+  --tone-3: light-dark(#0C7A5B, #45D3A0);          /* low: jade */
+  --tone-4: light-dark(#1F4FC9, #7FA2FF);          /* falling: cobalt */
+  --tone-5: light-dark(#666B74, #A0A4AE);          /* neutral: slate */
+
+  /* marking an answer: a soft wash, always with a word and a sign */
+  --ok: light-dark(#0A6A4D, #6FE0B5);
+  --ok-wash: light-dark(#E2F2EA, #13302A);
+  --ok-edge: light-dark(#9FD3BD, #23604E);
+  --near: light-dark(#7A4A00, #F4C77A);
+  --near-wash: light-dark(#FAEFD9, #33290F);
+  --near-edge: light-dark(#E3C68C, #6B5420);
+  --rec: light-dark(#D23A33, #FF6A5E);             /* the microphone while it is listening */
+  --danger: light-dark(#B3261E, #FF8A80);
+
+  --shadow-card: 0 1px 0 light-dark(rgb(23 24 26 / .03), transparent), 0 14px 32px -18px light-dark(rgb(23 24 26 / .18), transparent);
+  --shadow-float: 0 10px 30px -6px light-dark(rgb(23 24 26 / .18), rgb(0 0 0 / .6)), 0 1px 3px light-dark(rgb(23 24 26 / .06), rgb(0 0 0 / .4));
+
+  /* type: Apple's scale, four weights */
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-zh: "PingFang TC", -apple-system, "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
+  --t-large: 700 34px/40px var(--font);
+  --t-title1: 700 28px/33px var(--font);
+  --t-title2: 700 22px/28px var(--font);
+  --t-title3: 600 20px/25px var(--font);
+  --t-headline: 600 17px/22px var(--font);
+  --t-body: 400 17px/24px var(--font);
+  --t-subhead: 400 15px/21px var(--font);
+  --t-footnote: 400 13px/18px var(--font);
+  --t-caption: 500 12px/16px var(--font);
+
+  /* shape: a capsule, or radii that nest (inner = outer minus the padding between them) */
+  --r-sheet: 40px; --r-card: 28px; --r-group: 22px; --r-tile: 16px; --r-field: 14px; --r-pill: 999px;
+  --margin: 20px;
+
+  /* motion: springs sampled into linear(), and one ease-out */
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --spring-snappy: linear(0, .186, .466, .682, .821, .903, .949, .973, .986, .993, .997, .998, 1);
+  --spring-smooth: linear(0, .128, .364, .588, .759, .874, .943, .98, .998, 1.005, 1.006, 1.005, 1.004, 1.003, 1);
+  --spring-bouncy: linear(0, .148, .442, .729, .936, 1.051, 1.093, 1.088, 1.062, 1.034, 1.012, .998, .992, .991, .993, .996, .998, 1, 1);
+
+  --content-max: 430px;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+@media (prefers-contrast: more) {
+  :root {
+    --ink-2: light-dark(#3E4046, #C9CBD1);
+    --hairline: light-dark(rgb(23 24 26 / .28), rgb(243 242 238 / .34));
+    --hairline-strong: light-dark(rgb(23 24 26 / .55), rgb(243 242 238 / .6));
+    --glass: var(--surface);
+  }
+}
